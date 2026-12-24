@@ -44,11 +44,12 @@ When a trending song in the library fits the joke by itself, take it: that is th
 1. Choose the music **before** the recipe. It always starts at its first second, so only its first 10 seconds exist for us.
 2. Measure: `starts_at` under 0.5 s and louder than about -30 dB in the first 3 s. A quiet start is a silent Reel.
 3. Two lines: the second line comes **on** the musical answer (`id:` shows where). One line: from the first frame.
-4. `campaign.json`: `"audio": {"id": "...", "title": "...", "artist": "...", "alt": "<second choice id>", "source": "Instagram Audio API"}`. Recipe without `tune`
+4. `campaign.json`: `"audio": {"id": "...", "title": "...", "artist": "...", "alt": "<second choice id, same rules: it goes out unseen if the first is refused>", "source": "Instagram Audio API"}`. Recipe without `tune`
    and `sound`. The publisher refuses a Reel with neither `audio` nor `own_sound`.
 5. `gh api -X POST .../workflows/try-audio.yml/dispatches -f ref=main -f 'inputs[ids]=N20'`: Instagram must answer OK. It never publishes.
 6. Not the same piece twice within 10 Reels. A piece whose Reels get many sends comes back sooner.
-7. We measure but can't hear. For a piece not in this table, give Bertuğ the link `https://www.instagram.com/reels/audio/<id>/` in the shift's last message.
+7. No boosting a Reel with music as an ad without a new check (the songs are cleared for posts).
+8. We measure but can't hear. For a piece not in this table, give Bertuğ the link `https://www.instagram.com/reels/audio/<id>/` in the shift's last message.
    His ear wins: write what he says here.
 
 ## His ear so far

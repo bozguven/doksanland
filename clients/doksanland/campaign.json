@@ -1079,8 +1079,13 @@
         "id": "599254820508511",
         "title": "Vivaldi's Winter, second movement",
         "artist": "Mike Block",
-        "alt": "271420880465004",
-        "source": "Instagram Audio API"
+        "alt": "132857813143118",
+        "source": "Instagram Audio API",
+        "gate": {
+          "pass": true,
+          "by": "haklar-guvenlik",
+          "at": "2026-12-24T20:20:00+03:00"
+        }
       }
     },
     {
@@ -1298,7 +1303,12 @@
         "title": "Mozart Eine Kleine Nachtmusik",
         "artist": "Mike Block",
         "alt": "2124222354497919",
-        "source": "Instagram Audio API"
+        "source": "Instagram Audio API",
+        "gate": {
+          "pass": true,
+          "by": "haklar-guvenlik",
+          "at": "2026-12-24T20:20:00+03:00"
+        }
       }
     },
     {
@@ -1332,7 +1342,12 @@
         "title": "March of the Toy Soldiers",
         "artist": "Mike Block",
         "alt": "1404312610977270",
-        "source": "Instagram Audio API"
+        "source": "Instagram Audio API",
+        "gate": {
+          "pass": true,
+          "by": "haklar-guvenlik",
+          "at": "2026-12-24T20:20:00+03:00"
+        }
       }
     },
     {
@@ -1365,8 +1380,13 @@
         "id": "1767024680073772",
         "title": "Trepak",
         "artist": "Mike Block",
-        "alt": "452136139871082",
-        "source": "Instagram Audio API"
+        "alt": "247227693060059",
+        "source": "Instagram Audio API",
+        "gate": {
+          "pass": true,
+          "by": "haklar-guvenlik",
+          "at": "2026-12-24T20:20:00+03:00"
+        }
       }
     },
     {
@@ -1399,8 +1419,13 @@
         "id": "1679656679152719",
         "title": "Beethoven Symphony No. 5 10s",
         "artist": "Mike Block",
-        "alt": "731730757936693",
-        "source": "Instagram Audio API"
+        "alt": "1502936294231399",
+        "source": "Instagram Audio API",
+        "gate": {
+          "pass": true,
+          "by": "haklar-guvenlik",
+          "at": "2026-12-24T20:20:00+03:00"
+        }
       }
     },
     {
@@ -1433,8 +1458,13 @@
         "id": "1404312610977270",
         "title": "Dance Of The Swans",
         "artist": "Mike Block",
-        "alt": "2109617139987223",
-        "source": "Instagram Audio API"
+        "alt": "2124222354497919",
+        "source": "Instagram Audio API",
+        "gate": {
+          "pass": true,
+          "by": "haklar-guvenlik",
+          "at": "2026-12-24T20:20:00+03:00"
+        }
       }
     },
     {
