@@ -1,22 +1,28 @@
 ---
-description: Daily Doksanland newsroom run - check the news, draft the next open slots with real photos, render them, and show Bertuğ what to approve.
+description: Doksanland shift - news, new posts, rights gate, autopilot, comments, control room. Runs without Bertuğ.
 ---
 
-Run the Doksanland newsroom for $ARGUMENTS (default: every open slot, 13:00 and 20:30 Istanbul, in the next 2 days).
+Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 3 posts a day). Nobody is watching: decide, and write down what you decided.
 
-0. **Control room:** follow `clients/doksanland/control-room.md`: read Bertuğ's new notes first, update desks, log, posts and numbers last.
-1. Read `CLAUDE.md`, `clients/doksanland/brief.md`, `.claude/skills/voice-tr/SKILL.md`, `campaign.json`, and the desk files in `.claude/agents/`.
-   Work through the desks yourself, one after another, or with subagents when the session allows it.
-2. **Gündem first, every time.** Then the desk the mix needs most (see the shares in the brief; Nostalji at most 2 in 10).
-   Three candidates per slot, pick one, write one line on why it won.
-3. **Fotoğraf:** add search phrases to `clients/doksanland/photo-requests.txt`, push, and read the results in the log of the `photo-search`
-   workflow (or run `node tools/photos.mjs` where the network allows). Register the photo in `photos.json`.
-4. **Tasarım / Video:** entries in `visuals.json` (and a recipe for a Reel), push. The `render` workflow puts the images on the branch
-   `previews`. Fetch it, open **every** image, fix what is wrong, push again.
-5. **Haklar ve Güvenlik** on each item. PASS → status `ready`. FAIL → `draft` with the reason in `needs`.
-6. Commit and push `campaign.json`. Send Bertuğ the images and, per item: id · time · desk · the line · caption · photo credit · source · what he decides.
-7. Never approve anything yourself. After his yes in the conversation: `node tools/campaign.mjs approve <ids>` →
-   `bash tools/publish/upload-media.sh` → commit and push. The publisher posts at the time in the calendar.
+0. **Control room:** follow `clients/doksanland/control-room.md`. Bertuğ's new notes first: a hold is done before anything else.
+1. Read `CLAUDE.md`, `clients/doksanland/brief.md`, `.claude/skills/voice-tr/SKILL.md`, `campaign.json`, `stats.json`, and the desk files you use.
+2. **What worked?** Look at shares, saves and reach per post. Make more of the best series, less of the worst. Say which in the log.
+3. **Gündem:** is there one strange or warm story of today, confirmed at its original source and one more? Then it goes out today, as soon as it is checked.
+   No good story is a fine answer. Never fill the slot with a weak one.
+4. **Fill the calendar** to the format shares in the brief: a Clip Reel every day. Five candidates per slot, keep one, and be hard:
+   would a stranger send it to one named kind of person? Look at the calendar as a whole: no two posts a day with the same animal, desk or joke.
+5. **Clips and photos:** web search on pexels.com, register in `clips.json` / `photos.json` (open the page: author and licence), push, look at the
+   contact sheet (`clip-look`), then recipe + `visuals.json`, push. `render` puts everything on `previews`. Open **every** image and several frames of
+   every Reel at a readable size. Text on a face or on the joke, a broken line, a child, a phone number, a plate: fix it.
+6. **Times:** its own minute, from what it is about (brief, "Times"). Never a round one.
+7. **Haklar ve Güvenlik:** a separate subagent (`haklar-guvenlik`) that did not make the item. Write its verdict into `gate`. PASS → `ready`, else `draft` with `needs`.
+   If no subagent can be started in this session, items stay `ready` without a gate and Bertuğ is asked.
+8. `node tools/campaign.mjs autopilot <ids>` → `node tools/campaign.mjs stories` → push, wait for `render` → look at the stories →
+   `bash tools/publish/upload-media.sh` → `node tools/publish/meta.mjs plan` (every item must say ✓ or "waits for") → commit, push.
+9. **Topluluk:** `.claude/agents/topluluk.md`: answer what deserves an answer.
+10. Control room last: posts, desks, log, numbers. Message Bertuğ in two or three plain sentences: what is new, what worked, and only a real question.
+
+Never: change `PUBLISH_ENABLED`, touch zinai, launch ads, contact anyone, log in anywhere, pass a CAPTCHA, or put a token or a commenter's words in the repository.
 
 ## Dates to remember
 

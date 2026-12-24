@@ -14,6 +14,8 @@ in one line, and does not explain the joke. It laughs at life, never at people.
 - The photo and the line do **different** work. If the line describes the photo, delete it.
 - Full stop, no exclamation mark, no emoji, no hashtag. Sentence case.
 - News cover: the fact itself, in the plainest words. The fact is the joke.
+- **Clip Reel:** the clip is the actor, the line is what it would say or what it is. The line is there from the first frame. Two lines only as question and answer:
+  "Kaç kişisiniz?" / "Dört kişiyiz, iki kişi yolda." over ducklings looking around.
 - Carousel: each slide is a step up. The last slide is the drop, the calmest line of all.
 
 ## The caption

@@ -24,3 +24,8 @@ Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.md`.
 
 `PASS` or `FAIL`, then one line per problem with the fix. On FAIL the editor keeps the item `draft`
 and writes your reasons into `needs`. You never approve anything for publishing: only Bertuğ does.
+
+## Autopilot
+
+Your PASS is what publishes a post now, nobody looks after you. So: never pass an item you made or helped to write, open every file yourself,
+and when you hesitate, FAIL with the reason. Write `gate: {"pass": true, "by": "haklar-guvenlik", "at": "<ISO time>", "note": "<one line>"}`.
