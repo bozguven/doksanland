@@ -219,7 +219,7 @@ if (cmd === 'plan') {
 } else if (cmd === 'media') {
   const files = new Set();
   // only items that could really go out: the repo is public, so blocked media is never uploaded
-  for (const { i } of queue) if (!blockers(i).filter((b) => !b.startsWith('missing file')).length) for (const t of targets(i)) for (const f of t.files || [t.file]) files.add(f);
+  for (const { i } of queue) if (!blockers(i).filter((b) => !/^(missing file|waits for)/.test(b)).length) for (const t of targets(i)) for (const f of t.files || [t.file]) files.add(f);
   log([...files].join('\n'));
 } else if (cmd === 'check') {
   if (!TOKEN) { log('META_PAGE_TOKEN is not set.'); process.exit(1); }
