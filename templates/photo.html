@@ -14,6 +14,7 @@ render.mjs injects one entry of visuals.json as window.CARD and screenshots .car
   credit  "@handle" for reposted material: always printed on the image
   blur    [[x,y,w,h], ...] in % of the card: softens a phone number, a plate, a private name in the photo
   by      small credit under the wordmark (stories have no caption, so the photographer is named on the image)
+  by_top  optional: the credit's distance from the top in px, when its usual place covers the joke
   layer   "photo" | "text": used by the Reel tool to get the two layers apart
 -->
 <html lang="tr"><head><meta charset="utf-8"><style>
@@ -63,7 +64,7 @@ document.body.innerHTML=`<div class="card ${c.format||'post'} at-${c.at||'bottom
 <img class="ph" src="${e(c.photo_url)}" style="object-position:${e(c.focus||'50% 50%')};transform:scale(${+c.zoom||1});transform-origin:${e(c.focus||'50% 50%')}">
 ${(c.blur||[]).map(([x,y,w,h])=>`<div class="bl" style="left:${+x}%;top:${+y}%;width:${+w}%;height:${+h}%"></div>`).join('')}<div class="sh"></div>${c.text?`<div class="tx"><div class="t">${e(c.text)}</div>${c.sub?`<div class="sub">${e(c.sub)}</div>`:''}</div>`:''}
 <div class="ft"><i></i>DOKSANLAND${c.credit?`<span class="r">Kaynak: ${e(c.credit)}</span>`:c.count&&!c.stamp?`<span class="r">${e(c.count)}</span>`:''}</div>
-${c.by?`<div class="by">${e(c.by)}</div>`:''}
+${c.by?`<div class="by"${c.by_top?` style="top:${+c.by_top}px;bottom:auto"`:''}>${e(c.by)}</div>`:''}
 ${c.stamp&&!c.credit?`<div class="st">${e(c.stamp)}</div>`:''}</div>`;
 const im=document.querySelector('.ph');
 Promise.all([document.fonts.ready,c.layer==='text'?0:im.decode()]).then(()=>{

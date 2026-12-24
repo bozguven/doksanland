@@ -293,7 +293,7 @@
   "text": "Teknik arıza",
   "type": "dar",
   "at": "top",
-  "by": "Fotoğraf: “Noname blank compact cassette, loose tape”\nTim Reckmann, CC BY 2.0, kırpıldı\ncreativecommons.org/licenses/by/2.0"
+  "by": "Fotoğraf: “Noname blank compact cassette, loose tape”\nTim Reckmann, CC BY 2.0, kırpıldı, yazı eklendi\ncreativecommons.org/licenses/by/2.0"
  },
  {
   "id": "n07-1-s",
@@ -374,7 +374,8 @@
   "text": "Cuma, 16:41.\nBen çıktım sayılır.",
   "at": "top",
   "by": "Fotoğraf: Svetlana Bützberger / Pexels",
-  "focus": "22% 50%"
+  "focus": "22% 50%",
+  "by_top": 500
  },
  {
   "id": "n19-1",
@@ -398,8 +399,9 @@
   "photo": "kedi-masa",
   "text": "Pazartesi, 12:19.\nHafta çok yoğun geçti.",
   "at": "top",
-  "by": "Fotoğraf: Beyzaa Yurtkuran / Pexels",
+  "by": "Fotoğraf: Beyzaa / Pexels",
   "focus": "92% 100%",
-  "zoom": 1.55
+  "zoom": 1.55,
+  "by_top": 490
  }
 ]

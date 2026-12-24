@@ -28,6 +28,7 @@ Never: change `PUBLISH_ENABLED`, touch zinai, launch ads, contact anyone, log in
 ## Dates to remember
 
 - **26 December 2026, first thing:** N04 says it rains in Istanbul instead of snowing and goes out at 10:52. Check the weather. Dry or snow → take it out.
-- **25 December 2026:** N05S still needs the rights gate (new licence line on the image).
+- **Before 27 December 2026, 09:00 Istanbul:** N15 (gulls) is the weakest under the originality rule: the line only says what the clip shows. Make a stronger
+  Reel for that slot and retire N15. If you have none, N15 stays. Same question for N04 when you check the weather.
 - **From 10 March 2027:** remind Bertuğ every shift to renew the Meta token. Its data access ends on 24 March 2027 (the token itself
   never expires). Same steps as on 24 December 2026; `token-test` checks the new one.
