@@ -18,7 +18,7 @@ Use the claude-artifacts tools: `db_query` / `db_get` to read, `db_write` to wri
 | --- | --- | --- |
 | `agents` | desk id | `state`: on (always running) · idle · wait (needs Bertuğ) · off; `now`: one short true line. Update `now` for every desk that worked |
 | `log` | `<yyyymmdd>-<hhmm>-<desk>` | `at` (ISO with offset), `agent`, `text`: one plain sentence on what was really done. Never log work that did not happen |
-| `posts` | item id | `date, time, desk, format, line, caption, imgs, status` (draft · hold · approved · published · retired), `ask` (a question for him), `video` (Reels: `p/<video>.mp4`, 720 px wide, under 3 MB, without sound: Instagram adds the music, name it in `ask`-free text of the log; `imgs` stay as stills) |
+| `posts` | item id | `date, time, desk, format, line, caption, imgs, status` (draft · hold · approved · published · retired), `ask` (a question for him), `video` (Reels: `p/<video>.mp4`, 720 px wide, under 3 MB, without sound: Instagram adds the music, name it as the last line of `caption` here, in brackets, in English; `imgs` stay as stills) |
 | `meta/stats` | | copy of `clients/doksanland/stats.json` |
 | `meta/todo` | | `items: [{title, why}]`, only what he must do himself |
 | `meta/tests` | | `items: [text]`, what we are testing and what we learned |
