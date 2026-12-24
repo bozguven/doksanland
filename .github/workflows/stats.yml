@@ -1,4 +1,4 @@
-# Counts followers, likes and comments twice a day into clients/doksanland/stats.json. Reads only, never posts.
+# Counts followers, likes, comments, reach, shares and saves twice a day into clients/doksanland/stats.json. Reads only, never posts.
 name: stats
 on:
   workflow_dispatch:
@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW || secrets.META_PAGE_TOKEN }}
       META_PAGE_ID: ${{ vars.META_PAGE_ID }}
       META_IG_USER_ID: ${{ vars.META_IG_USER_ID }}
     steps:

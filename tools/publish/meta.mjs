@@ -283,7 +283,13 @@ if (cmd === 'plan') {
   const day = now.toLocaleDateString('sv-SE', { timeZone: TZ });
   const history = [...old.history.filter((h) => h.day !== day), { day, followers: me.followers_count, posts: me.media_count }];
   const byId = Object.fromEntries((c.items || []).flatMap((i) => Object.values(i.published || {}).map((p) => [p.id, i.id])));
-  const posts = m.data.map((p) => ({ item: byId[p.id] || null, permalink: p.permalink, type: p.media_type, at: p.timestamp, likes: p.like_count, comments: p.comments_count }));
+  // reach, views, shares and saves need instagram_manage_insights; a post too new or a missing permission just leaves them out
+  const insight = async (id) => {
+    const r = await api('GET', `${id}/insights`, { metric: 'reach,views,shares,saved' }).catch((e) => (log(`no insights for ${byId[id] || id}: ${e.message}`), { data: [] }));
+    return Object.fromEntries(r.data.map((q) => [q.name === 'saved' ? 'saves' : q.name, q.values?.[0]?.value ?? q.total_value?.value ?? 0]));
+  };
+  const posts = [];
+  for (const p of m.data) posts.push({ item: byId[p.id] || null, permalink: p.permalink, type: p.media_type, at: p.timestamp, likes: p.like_count, comments: p.comments_count, ...(await insight(p.id)) });
   fs.writeFileSync(f, JSON.stringify({ at: now.toISOString(), followers: me.followers_count, posts_count: me.media_count, history, posts }, null, 1) + '\n');
   log(`stats: ${me.followers_count} followers, ${me.media_count} posts`);
 } else {
