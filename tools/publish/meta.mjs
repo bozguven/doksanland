@@ -331,7 +331,8 @@ if (cmd === 'plan') {
   if (!peers || peers.day !== day) { peers = { day, before: old.peers?.list ? Object.fromEntries(old.peers.list.map((p) => [p.page, p.followers])) : {}, list: [] };
     for (const h of ['halkekmag', 'onediocom', 'aylakanimasyon', 'unfilteredcorporate', 'listelistcom', 'catsofistanbul']) try {
       const b = (await api('GET', x.ig, { fields: `business_discovery.username(${h}){followers_count,media.limit(25){timestamp,like_count}}` })).business_discovery, L = b.media.data.map((q) => q.like_count ?? 0).sort((p, q) => p - q);
-      const span = (Date.parse(b.media.data[0].timestamp) - Date.parse(b.media.data.at(-1).timestamp)) / D; peers.list.push({ page: h, followers: b.followers_count, likes: L[L.length >> 1], per_day: +(b.media.data.length / Math.max(span, 1)).toFixed(1) });
+      const W = b.media.data.map((q) => Date.parse(q.timestamp)).sort((p, q) => q - p).slice(0, 15), span = (W[0] - W.at(-1)) / D; // pinned old posts fall out
+      peers.list.push({ page: h, followers: b.followers_count, likes: L[L.length >> 1], per_day: +(W.length / Math.max(span, 1)).toFixed(1) });
     } catch (e) { log(`${h}: ${e.message}`); } }
   fs.writeFileSync(f, JSON.stringify({ at: now.toISOString(), followers: me.followers_count, posts_count: me.media_count, account, history, posts, stories, peers }, null, 1) + '\n');
   log(`stats: ${me.followers_count} followers, ${me.media_count} posts`);

@@ -1,0 +1,14 @@
+{
+ "_": "Settings of the control room. Times are Europe/Paris. Change a shift here when its scheduled task changes.",
+ "shifts": [
+  { "at": "07:52", "name": "Morning meeting", "desks": ["yonetmen", "gundem", "teneffus", "yasam", "nostalji", "ekran", "repost", "fotograf", "tasarim", "video", "hikaye", "haklar", "topluluk"], "monday": ["analitik"], "what": "Reads your notes and the lessons, fills the next four days, checks everything, answers comments" },
+  { "at": "14:37", "name": "News and comments", "desks": ["gundem", "haklar", "topluluk"], "what": "Looks for today's story, answers comments" },
+  { "at": "20:53", "name": "Evening shift", "desks": ["topluluk", "yayin"], "what": "Checks that everything went out, answers comments" }
+ ],
+ "always": [
+  { "desk": "gundem", "every": "10 min", "from": "05:30", "to": "21:30", "what": "Radar reads 11 news feeds and wakes Claude when something is big" },
+  { "desk": "topluluk", "every": "15 min", "from": "00:00", "to": "24:00", "what": "Collects new comments" },
+  { "desk": "analitik", "every": "1 hour", "from": "00:00", "to": "24:00", "what": "Counts views, sends and followers" }
+ ],
+ "account_status": { "good": true, "seen": "2026-12-24", "how": "Bertuğ's screenshot of the dashboard" }
+}

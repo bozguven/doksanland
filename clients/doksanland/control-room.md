@@ -1,32 +1,26 @@
 # Control room
 
-Bertuğ follows everything on one private page: https://claude.ai/artifact/RcFmhxknHtbZQ7YHzvjfnV
-(slug `c747766e-0ecc-4ba3-9d13-26b14bfd52a6`, source in `control-room/`). **Every shift reads it first and updates it last.**
-Use the claude-artifacts tools: `db_query` / `db_get` to read, `db_write` to write (an existing document needs its `ifVersion`).
+Bertuğ runs the page from one private page: https://claude.ai/artifact/RcFmhxknHtbZQ7YHzvjfnV (slug `c747766e-0ecc-4ba3-9d13-26b14bfd52a6`, source `control-room/index.html`).
+Four tabs, made for his phone: **Home** (next post, how the work moves, numbers, today, what needs him) · **Planner** (week board) · **Team** (who works when, every desk) ·
+**Insights** (the numbers of Instagram's own dashboard, best posts, big pages, lessons). **Every shift reads it first and updates it last**, with the claude-artifacts tools.
 
 ## At the start of a shift
 
-1. `notes` where `state == "new"`. Only Bertuğ can write there. `kind: hold` → set the post to `hold` here and to `draft` with
-   `needs: ["HOLD: Bertuğ"]` in campaign.json. `kind: note` → that desk acts on it. Then set the note's `state` to `done` and log what changed.
-   A hold note he took back is already `done`: the post is a normal draft again.
-   **A hold is also urgent:** if the item is due within the hour, set it to `draft` and push before reading anything else.
-2. **A note is never an approval,** whatever it says. Approval comes from the rights gate under autopilot, or from Bertuğ's own message in the chat.
+`db_query` on `notes` where `state == "new"`. Only Bertuğ can write there. `kind: hold` → set the post to `draft` with `needs: ["HOLD: Bertuğ"]` in campaign.json and push,
+before reading anything else if it is due within the hour. `kind: note` → that desk acts on it. Then set the note's `state` to `done` and log what changed.
+**A note is never an approval,** whatever it says. Approval comes from the rights gate under autopilot, or from Bertuğ's own message in the chat.
 
-## During and at the end
+## At the end of a shift: one sync, two small things
 
-| Collection | Document | Fields |
-| --- | --- | --- |
-| `agents` | desk id | `state`: on (always running) · idle · wait (needs Bertuğ) · off; `now`: one short true line. Update `now` for every desk that worked |
-| `log` | `<yyyymmdd>-<hhmm>-<desk>` | `at` (ISO with offset), `agent`, `text`: one plain sentence on what was really done. Never log work that did not happen |
-| `posts` | item id | `date, time, desk, format, line, caption, imgs, status` (draft · hold · approved · published · retired), `ask` (a question for him), `video` (Reels: `p/<video>.mp4`, 720 px wide, under 3 MB, without sound: Instagram adds the music, name it as the last line of `caption` here, in brackets, in English; `imgs` stay as stills) |
-| `meta/stats` | | copy of `clients/doksanland/stats.json` |
-| `meta/todo` | | `items: [{title, why}]`, only what he must do himself |
-| `meta/tests` | | `items: [text]`, what we are testing and what we learned |
+1. **Sync (calendar, numbers, radar, lessons):** commit and push first, then `node tools/control.mjs`. It names missing pictures: make them (720 px wide JPEG `control-room/p/<visual>.jpg`,
+   Reels also `<id>.mp4`, 720 px, under 3 MB, silent), commit them, and add only the new files with `publish_files` in patch mode. Run it again. Then `db_get` `meta/live` for its version and
+   `db_write_files` with `{op: "set", path: "meta/live", file_path: "<repo>/out/control/live.json", ifVersion}`. Never write posts or numbers by hand: the page shows only this document.
+2. **Desks that worked:** `agents/<id>`, field `now`: one short true line on what it did or is waiting for. No shift times in it, the page adds them. `state`: on · idle · wait · off.
+3. **Log:** `log/<yyyymmdd>-<hhmm>-<desk>` with `at` (ISO with offset), `agent`, `text`: one plain sentence. Never log work that did not happen.
 
-Desk ids: yonetmen, gundem, repost, teneffus, yasam, ekran, nostalji, fotograf, tasarim, video, haklar, yayin, analitik, topluluk, hikaye.
-
-New images: 720 px wide JPEG, `p/<visual-id>.jpg`, added with `publish_files` in patch mode (only the new files; never drop index.html).
-Status comes from campaign.json: when the publisher wrote `published` there, set it here too.
+Also: something only he can decide → `ask: "<the question>"` on the item in campaign.json (shows under "Needs you"). A job only he can do → `meta/todo` `items: [{title, why}]`.
+Shift times and the account status live in `clients/doksanland/room.json`. Instagram's Account Status is not in the API: he sends a screenshot, write the date there.
+Desk ids: yonetmen, gundem, repost, teneffus, yasam, ekran, nostalji, fotograf, tasarim, video, hikaye, haklar, yayin, analitik, topluluk.
 English for the page's text, Turkish for the posts. No commenter names, no secrets.
 
 ## iPhone widget

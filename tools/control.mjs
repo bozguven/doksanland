@@ -1,0 +1,25 @@
+// One file for the control room: calendar + numbers + radar + lessons -> out/control/live.json (the document meta/live of the artifact).
+//   node tools/control.mjs        then db_get meta/live for its version, and db_write_files {op: "set", path: "meta/live", file_path, ifVersion}
+// It also names the pictures that the artifact still needs. Everything on the page comes from here except desk status, log and notes.
+import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
+const D = 'clients/doksanland/', J = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
+const c = J(D + 'campaign.json').items, vis = Object.fromEntries(J(D + 'visuals.json').map((v) => [v.id, v])), stats = J(D + 'stats.json', {}), room = J(D + 'room.json', {});
+let radar = {}; try { execFileSync('git', ['fetch', '-q', 'origin', 'radar']); radar = JSON.parse(execFileSync('git', ['show', 'FETCH_HEAD:radar.json'], { encoding: 'utf8', maxBuffer: 1e8 })); } catch {}
+const have = (f) => fs.existsSync('control-room/p/' + f), missing = new Set(), by = Object.fromEntries((stats.posts || []).map((p) => [p.item, p]));
+const posts = c.filter((i) => i.status !== 'retired' && /^\d{4}-/.test(i.date)).map((i) => {
+  const reel = i.format === 'reel', base = (v) => v.replace(/-s$/, ''), lines = reel ? Object.values(vis).filter((v) => v.id.startsWith(i.id.toLowerCase() + '-') && v.text).map((v) => v.text) : [];
+  const imgs = reel ? [i.id.toLowerCase() + '-1'] : (i.visuals || []).filter((v) => !v.startsWith('video:')).map(base), n = by[i.id], st = (stats.stories || {})[i.id];
+  for (const f of imgs) if (!have(f + '.jpg')) missing.add(f + '.jpg');
+  if (reel && !have(i.id.toLowerCase() + '.mp4')) missing.add(i.id.toLowerCase() + '.mp4');
+  return { id: i.id, date: i.date, time: i.time, desk: i.desk, format: i.format, line: (reel ? lines.join('\n') : vis[base(i.visuals?.[0] || '')]?.text) || i.title.replace(/^Story: /, ''), caption: i.caption_tr || '', imgs, ...(reel ? { video: i.id.toLowerCase() } : {}),
+    status: i.status, ...(i.ask ? { ask: i.ask } : {}), ...((i.needs || []).length ? { needs: i.needs } : {}), ...(i.audio ? { music: `${i.audio.title}, ${i.audio.artist}` } : {}), ...(i.after ? { after: i.after } : {}), ...(i.gate?.note ? { gate: i.gate.note } : {}),
+    ...(n ? { link: n.permalink, n: { likes: n.likes, comments: n.comments, reach: n.reach, views: n.views, shares: n.shares, saves: n.saves } } : st ? { n: st } : {}) };
+});
+const md = fs.readFileSync(D + 'lessons.md', 'utf8').split(/^## /m).slice(1).map((s) => { const [h, ...r] = s.split('\n'); return { from: h.replace(/\s*\(.*/, ''), items: r.filter((l) => l.startsWith('- ')).map((l) => l.slice(2)) }; });
+const live = { at: new Date().toISOString(), counted: stats.at, followers: stats.followers, account: stats.account, history: stats.history, peers: stats.peers, posts,
+  radar: { at: radar.at, feeds: Object.keys(radar.health || {}).length, failed: Object.values(radar.health || {}).filter((h) => /failed|HTTP/.test(h)).length, wakes: radar.wakes || [], leads: (radar.leads || []).slice(0, 8).map(({ title, about, link, sources, searches, hot, at }) => ({ title, about, link, sources, searches, hot, at })) },
+  lessons: md, ...room };
+delete live._; fs.mkdirSync('out/control', { recursive: true }); fs.writeFileSync('out/control/live.json', JSON.stringify(live));
+console.log(`live.json: ${posts.length} posts, ${(JSON.stringify(live).length / 1024).toFixed(0)} KB. Counted ${stats.at}, radar ${radar.at}.`);
+console.log(missing.size ? `Pictures the control room still needs (720 px wide): ${[...missing].join(' ')}` : 'All pictures are there.');
