@@ -1,13 +1,26 @@
 {
- "at": "2026-12-24T15:49:07.814Z",
- "followers": 0,
- "posts_count": 0,
+ "at": "2026-12-24T16:40:42.800Z",
+ "followers": 1,
+ "posts_count": 1,
  "history": [
   {
    "day": "2026-12-24",
-   "followers": 0,
-   "posts": 0
+   "followers": 1,
+   "posts": 1
   }
  ],
- "posts": []
+ "posts": [
+  {
+   "item": "N01",
+   "permalink": "https://www.instagram.com/p/DhVpbhvHfRo/",
+   "type": "CAROUSEL_ALBUM",
+   "at": "2026-12-24T16:36:51+0000",
+   "likes": 0,
+   "comments": 0,
+   "reach": 0,
+   "views": 0,
+   "shares": 0,
+   "saves": 0
+  }
+ ]
 }
