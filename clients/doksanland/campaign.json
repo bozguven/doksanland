@@ -1055,22 +1055,17 @@
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "Teknik servis (kaset ve kalem)",
-      "caption_tr": "garanti kapsamında değildi ama hep çalıştı.\n\nFotoğraf: Nascimento Jr. / Pexels",
+      "title": "Teknik arıza (bandı çıkmış kaset)",
+      "caption_tr": "kalem getirin.\n\nFotoğraf: Tim Reckmann / Wikimedia Commons, CC BY 2.0 (kırpıldı, yazı eklendi)",
       "visuals": [
         "n05-1"
       ],
       "credit": null,
-      "needs": [
-        "HOLD: the photo shows a signed, framed artwork. The photographer's licence may not cover it. Find another cassette-and-pen photo."
-      ],
+      "needs": [],
       "status": "draft",
       "approval": {
         "bertug": null
-      },
-      "blocked_by": [
-        "photo shows a signed artwork"
-      ]
+      }
     },
     {
       "id": "N06",
