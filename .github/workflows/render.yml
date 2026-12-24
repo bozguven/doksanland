@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main, v2]
-    paths: ['clients/doksanland/visuals.json', 'clients/doksanland/photos.json', 'templates/**', 'render.mjs', 'videos/recipes/**', 'tools/video/photo_reel.py', '.github/workflows/render.yml']
+    paths: ['clients/doksanland/visuals.json', 'clients/doksanland/photos.json', 'clients/doksanland/clips.json', 'templates/**', 'render.mjs', 'videos/recipes/**', 'tools/video/*.py', '.github/workflows/render.yml']
 permissions:
   contents: write
 concurrency:
@@ -24,7 +24,9 @@ jobs:
       - name: Images
         run: node render.mjs doksanland
       - name: Reels
-        run: for f in videos/recipes/*.json; do python3 tools/video/photo_reel.py "$f"; done
+        run: |
+          python3 -c 'import numpy' 2>/dev/null || pip install -q numpy
+          for f in videos/recipes/*.json; do if grep -q '"clip"' "$f"; then python3 tools/video/clip_reel.py "$f"; else python3 tools/video/photo_reel.py "$f"; fi; done
       - name: Put them on the branch previews
         run: |
           rm -f out/doksanland/*-photo.png out/doksanland/*-text.png

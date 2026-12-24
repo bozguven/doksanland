@@ -1,0 +1,15 @@
+{
+ "id": "n15",
+ "clip": "marti-surusu",
+ "start": 3,
+ "sec": 8,
+ "tune": null,
+ "clip_audio": 1,
+ "lines": [
+  {
+   "v": "n15-1-text",
+   "from": 0,
+   "to": 8
+  }
+ ]
+}

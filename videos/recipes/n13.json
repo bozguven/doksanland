@@ -1,0 +1,15 @@
+{
+ "id": "n13",
+ "clip": "penguen-ekip",
+ "start": 4,
+ "sec": 10,
+ "tune": 0,
+ "clip_audio": 0.5,
+ "lines": [
+  {
+   "v": "n13-1-text",
+   "from": 0,
+   "to": 10
+  }
+ ]
+}

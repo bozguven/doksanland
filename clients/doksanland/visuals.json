@@ -244,5 +244,68 @@
     13
    ]
   ]
+ },
+ {
+  "id": "n13-1-text",
+  "format": "story",
+  "clip": "penguen-ekip",
+  "text": "Öğle yemeğine\nçıkan ekip",
+  "at": "top",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n14-1-text",
+  "format": "story",
+  "clip": "kedi-kristal",
+  "text": "Misafir bardağından\nsu içebilen tek kişi",
+  "at": "top",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n15-1-text",
+  "format": "story",
+  "clip": "marti-surusu",
+  "text": "Vapurda simit\nçıkardıktan\n4 saniye sonra",
+  "at": "top",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n16-1-text",
+  "format": "story",
+  "clip": "cay-dokme",
+  "text": "“Biz yavaştan\nkalkalım.”",
+  "at": "top",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n16-2-text",
+  "format": "story",
+  "clip": "cay-dokme",
+  "text": "“Bir çay daha\niçersiniz.”",
+  "at": "top",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n17-1-text",
+  "format": "story",
+  "clip": "ordek-yavru",
+  "text": "“Kaç kişisiniz?”",
+  "at": "top",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n17-2-text",
+  "format": "story",
+  "clip": "ordek-yavru",
+  "text": "“Dört kişiyiz,\niki kişi yolda.”",
+  "at": "top",
+  "type": "duz",
+  "layer": "text"
  }
 ]

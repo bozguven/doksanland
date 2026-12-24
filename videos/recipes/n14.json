@@ -1,0 +1,14 @@
+{
+ "id": "n14",
+ "clip": "kedi-kristal",
+ "start": 0,
+ "sec": 8,
+ "tune": 1,
+ "lines": [
+  {
+   "v": "n14-1-text",
+   "from": 0,
+   "to": 8
+  }
+ ]
+}
