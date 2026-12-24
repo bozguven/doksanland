@@ -32,8 +32,8 @@ for (const [type, q] of jobs) {
   console.log(`\n== ${type} ${q || 'trending'}`);
   try {
     const r = await get('ig_audio', { audio_type: type, user_id: ig, ...(q ? { search_query: q } : {}) });
-    if (!r.data?.length) console.log('empty answer:', JSON.stringify(r).slice(0, 600));
-    for (const a of (r.data || []).slice(0, 25)) {
+    if (!(r.audio || r.data)?.length) console.log('empty answer:', JSON.stringify(r).slice(0, 600));
+    for (const a of (r.audio || r.data || []).slice(0, 25)) {
       const m = await measure(a.download_url), x = { id: a.audio_id, type, q, title: a.title, artist: a.display_artist || (a.ig_username && '@' + a.ig_username), sec: Math.round((a.duration_in_ms || 0) / 1000), ...m };
       out.push(x); console.log(JSON.stringify(x));
     }
