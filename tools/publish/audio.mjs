@@ -1,5 +1,6 @@
 // Finds sound for our Reels with Meta's official Instagram Audio API (music and sounds cleared for apps like ours). Reads only.
 //   node tools/publish/audio.mjs            trending music and trending original sounds
+//   node tools/publish/audio.mjs id:1679656679152719     one song: loudness every 0.2 s for the first 11 s, to put a line on the right note
 //   node tools/publish/audio.mjs "hüzünlü piyano" "klarnet"     searches
 // A song always starts at its first second (the API has no start time), so what counts is how the FIRST 10 seconds sound: measured here with ffmpeg.
 // Preview files are only measured in a temporary folder and thrown away; the song itself is attached by Instagram, never put into our file.
@@ -29,6 +30,16 @@ async function measure(url) {
 }
 const jobs = process.argv.length > 2 ? process.argv.slice(2).map((q) => ['music', q]) : [['music', ''], ['original_sound', '']], out = [];
 for (const [type, q] of jobs) {
+  if (q.startsWith('id:')) {
+    try {
+      const a = await get(q.slice(3), { user_id: ig, fields: 'title,display_artist,duration_in_ms,download_url' }), f = join(dir, 'b');
+      writeFileSync(f, Buffer.from(await (await fetch(a.download_url)).arrayBuffer()));
+      const p = execFileSync('ffmpeg', ['-v', 'error', '-t', '11', '-i', f, '-ac', '1', '-ar', '11025', '-f', 's16le', '-'], { maxBuffer: 1e8 }), x = new Int16Array(p.buffer, p.byteOffset, p.length >> 1), L = [];
+      for (let i = 0; i + 2205 <= x.length; i += 2205) { let s = 0; for (let k = 0; k < 2205; k++) s += (x[i + k] / 32768) ** 2; L.push(Math.round(10 * Math.log10(s / 2205 + 1e-9))); }
+      console.log(`== ${a.title || q}: dB every 0.2 s`); for (let s = 0; s * 5 < L.length; s++) console.log(`== ${String(s).padStart(2)}s ${L.slice(s * 5, s * 5 + 5).join(' ')}`);
+    } catch (e) { console.log('ERROR', q, e.message); }
+    continue;
+  }
   console.log(`\n== ${type} ${q || 'trending'}`);
   try {
     const r = await get('ig_audio', { audio_type: type, user_id: ig, ...(q ? { search_query: q } : {}) });
