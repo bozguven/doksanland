@@ -57,7 +57,7 @@
    "every": "5 min",
    "from": "00:00",
    "to": "24:00",
-   "what": "Collects new comments and wakes Claude when somebody writes"
+   "what": "Collects new comments; Claude answers at each shift"
   },
   {
    "desk": "analitik",
