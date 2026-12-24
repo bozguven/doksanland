@@ -92,7 +92,7 @@ Every post gets **its own minute, from what it is about** (Europe/Istanbul). Nev
 - news: as soon as it is checked and ready, whatever the clock says (never between 00:30 and 07:30)
 - 2 or 3 posts a day, some days 1, a strong day 4. At least 90 minutes apart, unless it is news.
 
-The table above is where we start. After 30 posts `analitik` moves it to when *our* people are there.
+The table above is where we start. `analitik` reads our own numbers every Monday, and after 30 posts moves it to when *our* people are there.
 
 ## Departments
 

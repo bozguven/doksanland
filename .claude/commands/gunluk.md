@@ -5,8 +5,9 @@ description: Doksanland shift - news, new posts, rights gate, autopilot, comment
 Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 3 posts a day). Nobody is watching: decide, and write down what you decided.
 
 0. **Control room:** follow `clients/doksanland/control-room.md`. Bertuğ's new notes first: a hold is done before anything else.
-1. Read `CLAUDE.md`, `clients/doksanland/brief.md`, `.claude/skills/voice-tr/SKILL.md`, `campaign.json`, `stats.json`, and the desk files you use.
-2. **What worked?** Look at shares, saves and reach per post. Make more of the best series, less of the worst. Say which in the log.
+1. Read `CLAUDE.md`, `clients/doksanland/brief.md`, `.claude/skills/voice-tr/SKILL.md`, `campaign.json`, `learned.md`, `lessons.md`, and the desk files you use.
+2. **What worked?** Read `learned.md` (numbers) and `lessons.md` (what to do about them), and use them for every choice below: more of the best series, less of the worst.
+   **On Mondays** start a separate `analitik` subagent first; its lessons count from this shift on. Say in the log which lesson you used.
 3. **Gündem:** is there one strange or warm story of today, confirmed at its original source and one more? Then it goes out today, as soon as it is checked.
    No good story is a fine answer. Never fill the slot with a weak one.
    Speed rules: `gundem.md`.
@@ -18,7 +19,8 @@ Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 
    **Hikâye:** one "Şu an" story for each of the next days (`.claude/agents/hikaye.md`).
    **Reels:** music from `.claude/skills/ses`, then `try-audio` must say OK.
 6. **Times:** its own minute, from what it is about (brief, "Times"). Never a round one.
-7. `node tools/campaign.mjs status ready <ids>` → `node tools/campaign.mjs stories` → push, look at the stories. Then **Haklar ve Güvenlik**, posts and stories: a separate subagent (`haklar-guvenlik`) that did not make the item. Write its verdict into `gate`. No PASS → `draft` with `needs`.
+7. `node tools/campaign.mjs status ready <ids>` → `node tools/campaign.mjs stories` → push, look at the stories. Then **Haklar ve Güvenlik**, posts and stories: a separate subagent (`haklar-guvenlik`) that did not make the item. Write its verdict into `gate`. No PASS → `draft` with `needs`,
+   and one line in `lessons.md` under "From the rights gate" if another desk could make the same mistake.
    If no subagent can be started in this session, items stay `ready` without a gate and Bertuğ is asked.
 8. `node tools/campaign.mjs autopilot <ids>` (posts and stories) → `bash tools/publish/upload-media.sh` → `node tools/publish/meta.mjs plan` (every item must say ✓ or "waits for") → commit, push.
 9. **Topluluk:** `.claude/agents/topluluk.md`: answer what deserves an answer.

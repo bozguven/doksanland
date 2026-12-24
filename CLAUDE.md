@@ -13,8 +13,10 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
 2. Read `clients/doksanland/campaign.json` (or `node tools/campaign.mjs list`): every slot, its desk, status.
 3. **Every Reel gets its music from `.claude/skills/ses/SKILL.md`** (Instagram's own library, attached when it goes out).
    **All Turkish copy follows `.claude/skills/voice-tr/SKILL.md`** and passes its self-check.
-4. Bertuğ follows the work in the control room: `clients/doksanland/control-room.md`. Log what each desk really did.
-5. The newsroom is in `.claude/agents/`; the daily run is `.claude/commands/gunluk.md`.
+4. **Read `clients/doksanland/lessons.md` and `learned.md` before making anything.** This is how the desks learn from each other: numbers, Bertuğ, rights gate.
+   When Bertuğ says what he likes or not, write it into `lessons.md` the same minute.
+5. Bertuğ follows the work in the control room: `clients/doksanland/control-room.md`. Log what each desk really did.
+6. The newsroom is in `.claude/agents/`; the daily run is `.claude/commands/gunluk.md`.
 
 ## Rules (never break these)
 
@@ -39,6 +41,8 @@ clients/doksanland/
   photos.json       every photo we may use: source, licence, photographer
   clips.json        every video clip we may use: source, licence, author
   visuals.json      every image: the photo, the line on it, the layout
+  learned.md        our numbers by desk, format, music, hour (tools/learn.mjs, after every count)
+  lessons.md        the shared notebook: what to do differently next time
 .claude/agents/     genel-yayin-yonetmeni (editor) · gundem · teneffus · nostalji · ekran · yasam · repost · hikaye (stories)
                     · fotograf (photo editor) · tasarim (design) · video · haklar-guvenlik (rights gate) · analitik
 .claude/commands/   gunluk (daily newsroom run)
