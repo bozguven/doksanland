@@ -190,5 +190,51 @@
   "at": "top",
   "type": "duz",
   "layer": "text"
+ },
+ {
+  "id": "n10-1",
+  "format": "post",
+  "photo": "kaplumbaga",
+  "text": "“Yılbaşından sonra\nbakarız.”",
+  "at": "top"
+ },
+ {
+  "id": "n11-1",
+  "format": "post",
+  "photo": "marti-bakis",
+  "text": "“Müsaitsen iki dakika\narayayım mı?”",
+  "at": "bottom"
+ },
+ {
+  "id": "n12-1",
+  "format": "post",
+  "photo": "kedi-laptop-oturan",
+  "text": "Ofis kedisinin\n2026 özeti",
+  "at": "top",
+  "count": "1/4"
+ },
+ {
+  "id": "n12-2",
+  "format": "post",
+  "photo": "kedi-klavye",
+  "text": "Katıldığı toplantı: 214\nDavet edildiği: 0",
+  "at": "top",
+  "count": "2/4"
+ },
+ {
+  "id": "n12-3",
+  "format": "post",
+  "photo": "kedi-pati-klavye",
+  "text": "Yaptığı iş: 0\nAldığı övgü: sınırsız",
+  "at": "top",
+  "count": "3/4"
+ },
+ {
+  "id": "n12-4",
+  "format": "post",
+  "photo": "kedi-lamba",
+  "text": "2027 hedefi:\naynen devam.",
+  "at": "top",
+  "count": "4/4"
  }
 ]

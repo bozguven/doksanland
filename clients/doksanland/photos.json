@@ -209,6 +209,72 @@
    "shows": "blank cassette with its tape pulled out",
    "people": "none",
    "checked": "2026-12-24"
+  },
+  "kaplumbaga": {
+   "source": "pexels",
+   "id": 22863509,
+   "by": "Doğan Alpaslan Demir",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/22863509/",
+   "url": "https://images.pexels.com/photos/22863509/pexels-photo-22863509.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "tortoise crawling on concrete, Bornova, İzmir",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "marti-bakis": {
+   "source": "pexels",
+   "id": 9916977,
+   "by": "Sami Aksu",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/9916977/",
+   "url": "https://images.pexels.com/photos/9916977/pexels-photo-9916977.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "seagull by the sea looking into the camera",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "kedi-laptop-oturan": {
+   "source": "pexels",
+   "id": 3512505,
+   "by": "João Jesus",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/3512505/",
+   "url": "https://images.pexels.com/photos/3512505/pexels-photo-3512505.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "tabby cat sitting next to a laptop",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "kedi-klavye": {
+   "source": "pexels",
+   "id": 7265613,
+   "by": "Tom Fisk",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/7265613/",
+   "url": "https://images.pexels.com/photos/7265613/pexels-photo-7265613.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "black and white cat lying on a laptop keyboard",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "kedi-pati-klavye": {
+   "source": "pexels",
+   "id": 17290068,
+   "by": "Gülşah PEHLİVAN",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/17290068/",
+   "url": "https://images.pexels.com/photos/17290068/pexels-photo-17290068.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "cat paws next to a keyboard, notebook and pen",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "kedi-lamba": {
+   "source": "pexels",
+   "id": 33356403,
+   "by": "",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/33356403/",
+   "url": "https://images.pexels.com/photos/33356403/pexels-photo-33356403.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "ginger cat sleeping on a desk under a lamp",
+   "people": "none",
+   "checked": "2026-12-24"
   }
  }
 }
