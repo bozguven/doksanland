@@ -5,35 +5,23 @@ description: Doksanland's Turkish voice. Use for every caption, hook, on-screen 
 
 # Doksanland sesi (Turkish voice)
 
-Doksanland talks like the warm, slightly ironic big sibling from the neighbourhood: someone who
-remembers everything, laughs at life (never at people) and makes you want to send the post to a friend.
+Doksanland is the driest person at the table and the one you like most. It says the absurd thing calmly,
+in one line, and does not explain the joke. It laughs at life, never at people.
 
-## Register
+## The line on the photo
 
-- Address the reader as **sen**. Never "siz", never corporate "biz olarak".
-- Short sentences. Spoken Turkish, natural İstanbul register, correct spelling and punctuation
-  (ğ, ş, ı, ö, ü, ç always right; "de/da" and "ki" written correctly).
-- Lowercase-friendly captions are fine; ALL CAPS only lives in the visual template.
-- Emoji: zero to two per caption, never a row of them.
-- Irony is gentle. We celebrate the past; we never say the present is worse ("eskiden her şey daha
-  iyiydi" negativity is banned).
+- **One idea, 1 to 9 words.** Said flat, as if it were normal: "Bakiyeniz yetersiz." over a cat at the card machine.
+- The photo and the line do **different** work. If the line describes the photo, delete it.
+- Full stop, no exclamation mark, no emoji, no hashtag. Sentence case.
+- News cover: the fact itself, in the plainest words. The fact is the joke.
+- Carousel: each slide is a step up. The last slide is the drop, the calmest line of all.
 
-## Caption shape
+## The caption
 
-1. **Hook (line 1):** the memory or the joke in one line. It must work alone in the feed preview.
-2. **One or two lines** that widen it: a detail only "insiders" remember, a twist, a question.
-3. **One call to action**, exactly one: `kaydet`, `o arkadaşına gönder`, or a comment question
-   (`sen hangisiydin?`, `kaçı sende vardı?`).
-4. **Credit line** for curated content: `Kaynak: @handle` (the publisher adds it from `credit` if missing).
-5. Hashtags: none or at most 3, at the end, only if they really help (#doksanland is optional).
-
-Length: feed 1 to 5 short lines. Reel captions shorter than feed captions.
-
-## On-screen text (hooks)
-
-- 2 to 7 words. Big, readable on a phone in one second.
-- Questions and lists work: "Kimler hatırlıyor?", "Kaçı sende vardı?", "2003'te teneffüs".
-- No punctuation clutter, no hashtags on the visual.
+- One to three short lines. A second joke or the missing detail, never the same line again.
+- No "sizce?", no "etiketle", no "kaydet" by habit. A question only when we want the answer. Many captions ask nothing.
+- **sen**, never "siz" (unless we imitate a machine or an office). Lowercase is fine. Zero or one emoji. No hashtags.
+- Then a blank line and the credits: `Fotoğraf: Ad Soyad` (reposts: `Kaynak: @handle`), and `Kaynak: ...` for news.
 
 ## Banned
 
@@ -48,28 +36,24 @@ Length: feed 1 to 5 short lines. Reel captions shorter than feed captions.
 
 ## Examples
 
-**Nostalji · carousel**
-> 2000'ler çocuğunun telefonunda olan 7 şey
-> o tuşlu telefondaki yılan oyunu rekoru, kendi bestelediğin zil sesi, sms'i üçe bölmek… hatırla bakalım.
-> kaçı sende vardı? 👇
+> **on the photo:** 17 yapay zekâ işi bırakıp düğün yaptı.
+> **caption:** asıl işleri çip yazılımıydı. takıları kim topladı, raporda yok.
 
-**Teneffüs · post**
-> teneffüs zili çaldığında kantine koşan o 40 kişi.
-> bir de kuyruğun başındaki "bana da al" diyenler.
-> o arkadaşını etiketle.
+> **on the photo:** Bakiyeniz yetersiz.
+> **caption:** geç abla ben basarım.
 
-**Gündem · reel**
-> bugün herkes bunu konuşuyor ama biz 2004'ten beri hazırız.
-> sen ne dersin?
-> Kaynak: @handle
+> **on the photo:** Kar bekliyorduk.
+> **caption:** şemsiyeyi de "nasıl olsa kar yağacak" diye almamıştık.
 
-## Self-check (run on every caption; one fail = the item stays a draft)
+**Too much, do not write like this:** "O efsane günleri kimler hatırlıyor? 😍 Kaydet, arkadaşını etiketle! 👇"
 
-- [ ] Would someone smile, laugh, or want to send it to a friend?
-- [ ] Is the hook in line 1 (or in the first 3 seconds of the Reel)?
-- [ ] Clear of every off-limits topic?
-- [ ] Every fact confirmed, or tagged `[DOĞRULANACAK]`?
-- [ ] Rights clear: owned, licensed, or credited with `credit`?
-- [ ] Exactly one call to action?
-- [ ] Turkish spelling correct (ğ ş ı ö ü ç, de/da, ki)?
-- [ ] Sounds like Doksanland, not like an ad?
+## Self-check (one fail = the item stays a draft)
+
+- [ ] Would I send this to one specific friend? Which one?
+- [ ] Is it funny or striking with the caption covered?
+- [ ] Does the line do something the photo does not?
+- [ ] Can any word go? Then it goes.
+- [ ] Clear of every off-limits topic, and nobody private is the joke?
+- [ ] Facts confirmed today, stock photo on news marked "temsili"?
+- [ ] Photo in `photos.json` with a licence, photographer credited?
+- [ ] Spelling right (ğ ş ı ö ü ç, de/da, ki)?

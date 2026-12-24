@@ -4,7 +4,9 @@
   "format": "post",
   "photo": "dugun-dans",
   "text": "17 yapay zekâ\nişi bırakıp\ndüğün yaptı.",
-  "stamp": "24 12 '26"
+  "stamp": "24 12 '26",
+  "focus": "50% 100%",
+  "zoom": 1.12
  },
  {
   "id": "n01-2",
@@ -17,10 +19,10 @@
   "id": "n01-3",
   "format": "post",
   "photo": "dugun-siluet",
-  "text": "“Kıskanıyorum.\nBen de seni seviyorum.\nÖp beni.”",
-  "type": "serif",
+  "text": "“Kıskanıyorum. Ben de seni seviyorum.\nÖp beni.”",
+  "type": "altyazi",
   "count": "3/4",
-  "at": "top"
+  "at": "bottom"
  },
  {
   "id": "n01-4",
@@ -58,7 +60,9 @@
   "photo": "telefon-duvar",
   "text": "“Kim arıyor diyeyim?”",
   "type": "altyazi",
-  "count": "3/4"
+  "count": "3/4",
+  "zoom": 1.45,
+  "focus": "45% 88%"
  },
  {
   "id": "n03-4",
@@ -87,8 +91,7 @@
   "id": "n07-1",
   "format": "post",
   "photo": "tv-hali",
-  "text": "Evin en hızlı koşusu:\nreklam arası",
-  "stamp": "27 12 '26"
+  "text": "Evin en hızlı koşusu:\nreklam arası"
  },
  {
   "id": "n08-1",

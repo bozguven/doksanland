@@ -2,7 +2,7 @@
   "client": "doksanland",
   "timezone": "Europe/Istanbul",
   "updated": "2026-11-19",
-  "note": "Launch day: Saturday 2026-11-21 (Day 1). 'planned' items are empty slots; nothing publishes unless status is 'approved'.",
+  "note": "Restart 24 Dec 2026 with real photos. D-items are retired. N-items are the launch set; nothing publishes unless status is 'approved'.",
   "items": [
     {
       "id": "D01A",
@@ -21,7 +21,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "ready",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -41,7 +41,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "ready",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -61,7 +61,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "ready",
+      "status": "retired",
       "approval": {
         "bertug": null
       },
@@ -108,7 +108,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "ready",
+      "status": "retired",
       "approval": {
         "bertug": null
       },
@@ -166,7 +166,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "ready",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -188,7 +188,7 @@
       "needs": [
         "Bertuğ: open the link — tweet still live, account public, no 'no reposts' in bio"
       ],
-      "status": "draft",
+      "status": "retired",
       "approval": {
         "bertug": null
       },
@@ -211,7 +211,7 @@
       "needs": [
         "Bertuğ: Gündem always needs an explicit yes (alternative on file: GTA VI launch bulletin)"
       ],
-      "status": "ready",
+      "status": "retired",
       "approval": {
         "bertug": null
       },
@@ -267,7 +267,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "ready",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -289,7 +289,7 @@
       "needs": [
         "Bertuğ: open the link — tweet still live, account public, no 'no reposts' in bio (we use the text only, not her photo)"
       ],
-      "status": "draft",
+      "status": "retired",
       "approval": {
         "bertug": null
       },
@@ -310,7 +310,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -330,7 +330,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -350,7 +350,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -370,7 +370,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -390,7 +390,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -410,7 +410,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -430,7 +430,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -450,7 +450,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -470,7 +470,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -490,7 +490,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -510,7 +510,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -530,7 +530,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -550,7 +550,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -570,7 +570,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -590,7 +590,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -610,7 +610,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -630,7 +630,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -650,7 +650,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -670,7 +670,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -690,7 +690,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -710,7 +710,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -730,7 +730,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -750,7 +750,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -770,7 +770,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -790,7 +790,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -810,7 +810,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -830,7 +830,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -850,7 +850,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -870,7 +870,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -890,7 +890,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -910,7 +910,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -930,7 +930,7 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
       "approval": {
         "bertug": null
       }
@@ -950,7 +950,199 @@
       "needs": [
         "desk candidates"
       ],
-      "status": "planned",
+      "status": "retired",
+      "approval": {
+        "bertug": null
+      }
+    },
+    {
+      "id": "N01",
+      "date": "2026-12-24",
+      "time": "20:30",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "carousel",
+      "mode": "auto",
+      "title": "17 yapay zekâ işi bırakıp düğün yaptı",
+      "caption_tr": "asıl işleri çip yazılımıydı. takıları kim topladı, raporda yok.\n\nKaynak: OpenAI raporu, 23 Aralık 2026\nFotoğraflar temsili: Samet Tecimen, Ayşenur, Enes Ersahin / Pexels",
+      "visuals": [
+        "n01-1",
+        "n01-2",
+        "n01-3",
+        "n01-4"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": {
+        "bertug": null
+      },
+      "sources": [
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://www.channelstv.com/2026/12/24/openai-reveals-details-on-virtual-wedding-arranged-by-agents/"
+      ]
+    },
+    {
+      "id": "N02",
+      "date": "2026-12-25",
+      "time": "13:00",
+      "desk": "teneffus",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Bakiyeniz yetersiz (kedi)",
+      "caption_tr": "geç abla ben basarım.\n\nFotoğraf: Eyüpcan Timur / Pexels",
+      "visuals": [
+        "n02-1"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": {
+        "bertug": null
+      }
+    },
+    {
+      "id": "N03",
+      "date": "2026-12-25",
+      "time": "20:30",
+      "desk": "nostalji",
+      "channel": "instagram",
+      "format": "carousel",
+      "mode": "auto",
+      "title": "Ev telefonu çalınca evde yaşananlar",
+      "caption_tr": "arayan yanlış numaraydı.\n\nFotoğraflar: Eda Yurtkuran, Yeşim Dereci, Javier Balseiro / Pexels",
+      "visuals": [
+        "n03-1",
+        "n03-2",
+        "n03-3",
+        "n03-4"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": {
+        "bertug": null
+      }
+    },
+    {
+      "id": "N04",
+      "date": "2026-12-26",
+      "time": "13:00",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Kar bekliyorduk",
+      "caption_tr": "şemsiyeyi de \"nasıl olsa kar yağacak\" diye almamıştık.\n\nFotoğraf: iam hogir / Pexels",
+      "visuals": [
+        "n04-1"
+      ],
+      "credit": null,
+      "needs": [
+        "Check the Istanbul weather that morning: if it snows, swap the line"
+      ],
+      "status": "draft",
+      "approval": {
+        "bertug": null
+      }
+    },
+    {
+      "id": "N05",
+      "date": "2026-12-26",
+      "time": "20:30",
+      "desk": "nostalji",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Teknik servis (kaset ve kalem)",
+      "caption_tr": "garanti kapsamında değildi ama hep çalıştı.\n\nFotoğraf: Nascimento Jr. / Pexels",
+      "visuals": [
+        "n05-1"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": {
+        "bertug": null
+      }
+    },
+    {
+      "id": "N06",
+      "date": "2026-12-27",
+      "time": "13:00",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "Vapurda 20 dakika",
+      "caption_tr": "terapinin iskeleden iskeleye olanı.\n\nFotoğraflar: Pexels",
+      "visuals": [
+        "video:reel-n06"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": {
+        "bertug": null
+      }
+    },
+    {
+      "id": "N07",
+      "date": "2026-12-27",
+      "time": "20:30",
+      "desk": "nostalji",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Evin en hızlı koşusu: reklam arası",
+      "caption_tr": "\"başladııı\" diye bağıran kardeş, hakkın ödenmez.\n\nFotoğraf: Ayşe Köroğlu / Pexels",
+      "visuals": [
+        "n07-1"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": {
+        "bertug": null
+      }
+    },
+    {
+      "id": "N08",
+      "date": "2026-12-28",
+      "time": "13:00",
+      "desk": "nostalji",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Evin ilk akıllı cihazı (soba)",
+      "caption_tr": "ısıtır, çay demler, kestane pişirir. güncelleme istemez.\n\nFotoğraf: Lokman Sevim / Pexels",
+      "visuals": [
+        "n08-1"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": {
+        "bertug": null
+      }
+    },
+    {
+      "id": "N09",
+      "date": "2026-12-28",
+      "time": "20:30",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "90'ların oda parfümü (mandalina)",
+      "caption_tr": "tüm odayı sarar, iki saat sonra annen kaldırır.\n\nFotoğraf: giang pham / Pexels",
+      "visuals": [
+        "n09-1"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
       "approval": {
         "bertug": null
       }

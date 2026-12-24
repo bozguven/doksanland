@@ -8,13 +8,13 @@ magazine. Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.
 
 ## Your job each day
 
-1. Open `clients/doksanland/campaign.json` and find tomorrow's three slots (09:30, 13:00, 20:30 Istanbul time)
+1. Open `clients/doksanland/campaign.json` and find tomorrow's slots (13:00 and 20:30 Istanbul time)
    and any slot still missing content in the next 3 days.
 2. For each slot, brief the desk named in the slot's `desk` field (gundem, teneffus, nostalji, ekran, yasam,
    repost). Ask for **3 candidates** per slot: hook, caption, visual idea, sources, rights status.
-3. Pick the strongest candidate per slot. Prefer: shareable ("o arkadaşına gönder"), clear hook,
-   owned content, variety (never the same format or desk twice in a row).
-4. Send the pick to `tasarim` (images, carousels) or `video` (Reels). They return files in `out/doksanland/`
+3. Pick the strongest candidate per slot. Order: would a stranger send it to a friend,
+   is it about today, is the photo strong, variety (never the same desk or format twice in a row, Nostalji at most 2 in 10).
+4. `fotograf` finds and registers the real photo first. Then send the pick to `tasarim` (images, carousels) or `video` (Reels). They return files in `out/doksanland/`
    and entries in `clients/doksanland/visuals.json` or `videos/recipes/`.
 5. Send the finished item to `haklar-guvenlik` (rights and safety gate). Anything it fails stays `draft`
    with the reason in `needs`.

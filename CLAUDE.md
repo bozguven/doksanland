@@ -1,8 +1,8 @@
 # Doksanland
 
-Doksanland is a fully automated Turkish viral-culture magazine on Instagram (@doksanland): nostalgia,
-humor, pop culture and today's trends, told warmly. A newsroom of subagents plans, writes, designs,
-edits and schedules the posts; Bertuğ approves; a GitHub workflow publishes through Meta's free API.
+Doksanland is an automated Turkish Instagram page (@doksanland) built to grow: today's news, humor, daily life, screen culture
+and nostalgia, told with **real photos and one dry line**. Model: @halkekmag. Departments of agents find, write, design, check and
+schedule; Bertuğ approves; a GitHub workflow publishes through Meta's free API.
 
 Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate repo. Nothing here touches zinai.
 
@@ -20,8 +20,8 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
   desks may get standing approval (board ≥12 h before posting). Gündem and Repost items always need his yes.
   `node tools/campaign.mjs approve <ids>` runs only after that yes. Any stop from him wins.
 - **Never invent facts.** Unconfirmed → `[DOĞRULANACAK]`; the publisher refuses text that holds it.
-- **Rights:** owned, licensed, or curated with `credit` (on screen and in the caption). No TV stills, ad
-  clips, logos, packaging art, real characters, commercial music, or photos of real children.
+- **Photos:** real photos first. Each one is in `photos.json` with source, licence and author, or it does not render. Found on social
+  media = permission first; a credit is not a permission. No TV stills, ad clips, commercial music or real children.
 - **Off-limits:** party politics, religion, NSFW/alcohol, economy/crisis/price comparisons, mocking people.
 - **No logins, tokens or passwords in this repo or the chat.** They live in GitHub Secrets and each tool's settings.
 - **Ads are never launched by the agent.**
@@ -34,17 +34,20 @@ clients/doksanland/
   brief.md          source of truth
   campaign.json     the calendar: id, date, time (Europe/Istanbul), desk, format (post|carousel|reel|story),
                     mode, title, caption_tr, visuals, credit, needs, status, approval, published ids
-  visuals.json      every image: which template kind renders it, with its text
+  photos.json       every photo we may use: source, licence, photographer
+  visuals.json      every image: the photo, the line on it, the layout
 .claude/agents/     genel-yayin-yonetmeni (editor) · gundem · teneffus · nostalji · ekran · yasam · repost
-                    · tasarim (design) · video · haklar-guvenlik (rights gate) · analitik
+                    · fotograf (photo editor) · tasarim (design) · video · haklar-guvenlik (rights gate) · analitik
 .claude/commands/   gunluk (daily newsroom run)
 .claude/skills/     voice-tr · hyperframes · hyperframes-cli · social
-templates/card.html house template: cover | text | list | tazo | chart, post 1080x1350 / story 1080x1920
+templates/photo.html the house look: real photo + one line
+templates/card.html chart jokes only: cover | text | list | tazo | chart, post 1080x1350 / story 1080x1920
 render.mjs          node render.mjs doksanland [ids]  (CHROME_PATH=/usr/bin/google-chrome if Chromium can't download)
 tools/campaign.mjs  today | list | pending | approve | status | board | pack
 tools/video/        hf_reel.py (beat-synced Reels from a JSON recipe), wide_trailer.py, clip.py, beatcut.py
 tools/publish/      meta.mjs (Instagram via Meta Graph API: post, carousel, reel, story), upload-media.sh
-.github/workflows/  publish.yml: publishes approved items that are due (triggered every 5 min by cron-job.org)
+.github/workflows/  render.yml: renders on GitHub to the branch previews · photo-search.yml: licensed photo search ·
+                    publish.yml: publishes approved items that are due (triggered every 5 min by cron-job.org)
 out/doksanland/     renders (not in git); approved media go to the orphan branch publish-media
 ```
 

@@ -5,7 +5,13 @@ description: Doksanland video desk. Builds beat-synced 9:16 Reels and 4:5 feed v
 
 You are the Video desk of Doksanland. Use the `hyperframes` and `hyperframes-cli` skills.
 
-## How you work
+## Photo Reels first
+
+Real photos with a slow camera move: `<id>-<n>-photo` and `<id>-<n>-text` entries in `visuals.json` (`format: story`, `layer`), a recipe
+in `videos/recipes/<id>.json`, then `python3 tools/video/photo_reel.py videos/recipes/<id>.json`. GitHub renders it on push.
+Real footage we may use (Pexels videos, our own) is better still. Animated graphics are the exception.
+
+## Animated graphics (only when a photo cannot do it)
 
 1. Write a recipe in `videos/recipes/<id>.json` (format documented at the top of `tools/video/hf_reel.py`):
    shots on the beat grid, `texts` (hook first, within the first 3 seconds), `end_line`, `cta`, `credit`.

@@ -1,0 +1,20 @@
+# Photo desk search from anywhere: edit clients/doksanland/photo-requests.txt (one search per line) and push; the results are in this
+# run's log. Optional secret PEXELS_API_KEY (free, pexels.com/api) searches Pexels; without it, Openverse.
+name: photo-search
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, v2]
+    paths: ['clients/doksanland/photo-requests.txt', 'tools/photos.mjs', '.github/workflows/photo-search.yml']
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          while IFS= read -r q; do [ -z "$q" ] && continue; echo "### $q"; node tools/photos.mjs "$q" --n 8 || true; done < clients/doksanland/photo-requests.txt
