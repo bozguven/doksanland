@@ -1,8 +1,8 @@
 // News radar. Runs on GitHub every 10 minutes (radar.yml), costs nothing, uses no AI, never posts.
 // Reads public RSS feeds, drops what is off-limits, groups the same story across sources, writes radar.json (branch "radar").
 // A headline here is a lead, never a source: the news desk opens the original.
-// When something is hot it may wake the news desk, at most 4 times a day (secrets NEWS_WAKE_URL and NEWS_WAKE_TOKEN; without them it only writes).
-import { writeFileSync, existsSync, readFileSync } from 'node:fs';
+// When something is hot it wakes the news desk, at most 4 times a day, through a GitHub release (radar.yml).
+import { writeFileSync, appendFileSync, existsSync, readFileSync } from 'node:fs';
 const FEEDS = [
   ['trends', 'https://trends.google.com/trending/rss?geo=TR'],
   ['onedio-goygoy', 'https://onedio.com/Publisher/publisher-goygoy.rss'],
@@ -68,11 +68,11 @@ let wakes = (old.wakes || []).filter((w) => now - Date.parse(w) < 48 * 36e5);
 const fresh = leads.filter((l) => l.hot && !told.has(l.title));
 const today = wakes.filter((w) => new Date(Date.parse(w) + 3 * 36e5).toISOString().slice(0, 10) === day).length;
 const why = !fresh.length ? 'nothing new and hot' : min < 450 || min > 1410 ? 'night in Türkiye' : today >= MAX_WAKES ? `${MAX_WAKES} wakes today already`
-  : wakes.length && now - Date.parse(wakes.at(-1)) < GAP_MIN * 6e4 ? 'woken a short while ago' : !process.env.NEWS_WAKE_URL || !process.env.NEWS_WAKE_TOKEN ? 'waking is not set up' : '';
+  : wakes.length && now - Date.parse(wakes.at(-1)) < GAP_MIN * 6e4 ? 'woken a short while ago' : '';
 if (!why) {
-  const r = await fetch(process.env.NEWS_WAKE_URL, { method: 'POST', headers: { authorization: `Bearer ${process.env.NEWS_WAKE_TOKEN}`, 'anthropic-version': '2026-10-21', 'content-type': 'application/json' }, body: JSON.stringify({ text: 'The radar found something new. Read radar.json on the branch radar.' }) });
-  console.log(`Woke the news desk: HTTP ${r.status}`);
-  if (r.ok) { wakes.push(new Date(now).toISOString()); for (const l of fresh) told.add(l.title); } else process.exitCode = 1;
+  // radar.yml turns this into a release "news-..." and that release starts the Claude task "Doksanland gündem alarmı". No key anywhere.
+  if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, 'wake=true\n');
+  console.log(`Waking the news desk for: ${fresh.map((l) => l.title).join(' | ')}`); wakes.push(new Date(now).toISOString()); for (const l of fresh) told.add(l.title);
 } else console.log(`News desk not woken: ${why}`);
 writeFileSync('radar.json', JSON.stringify({ at: new Date(now).toISOString(), health, wakes, told: [...told].slice(-200), leads }, null, 1));
 console.log(JSON.stringify(health)); for (const l of leads.slice(0, 30)) console.log(l.hot ? 'HOT' : '   ', l.searches || '', l.sources.join('+'), '|', l.title, l.about ? `(${l.about})` : '');

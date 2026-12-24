@@ -13,15 +13,13 @@ jobs:
   radar:
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    env:
-      NEWS_WAKE_URL: ${{ secrets.NEWS_WAKE_URL }}
-      NEWS_WAKE_TOKEN: ${{ secrets.NEWS_WAKE_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: git fetch -q origin radar && git show FETCH_HEAD:radar.json > radar-old.json || rm -f radar-old.json
-      - run: node tools/radar.mjs
+      - id: radar
+        run: node tools/radar.mjs
       - name: Put it on the branch radar
         if: always()
         run: |
@@ -29,3 +27,10 @@ jobs:
           mkdir /tmp/r && cp radar.json /tmp/r/ && cd /tmp/r && git init -q -b radar && git add -A
           git -c user.name=doksanland-radar -c user.email=radar@users.noreply.github.com commit -qm "radar"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" radar
+      - name: Something hot, wake the news desk (Claude task "Doksanland gündem alarmı" starts on a published release)
+        if: steps.radar.outputs.wake == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for T in $(gh api "repos/$GITHUB_REPOSITORY/releases" --jq '.[]|select(.tag_name|startswith("news-"))|.tag_name'); do gh release delete "$T" -R "$GITHUB_REPOSITORY" --cleanup-tag -y || true; done
+          gh release create "news-$(date +%s)" -R "$GITHUB_REPOSITORY" --prerelease --title "News radar" --notes "Something new is hot. Details: radar.json on the branch radar."
