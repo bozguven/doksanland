@@ -1,0 +1,21 @@
+# Checks that Instagram accepts our Reels with their songs. Uploads, waits, never publishes.
+name: try-audio
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { description: 'post ids, separated by spaces (empty = all approved Reels with a song)', default: '' }
+permissions:
+  contents: read
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW }}
+      IDS: ${{ github.event.inputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: mkdir -p out/doksanland && git fetch -q origin publish-media && git archive FETCH_HEAD | tar -x -C out/doksanland
+      - run: node tools/publish/meta.mjs try-audio $IDS

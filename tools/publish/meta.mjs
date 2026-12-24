@@ -100,6 +100,7 @@ function blockers(i) {
   for (const x of i.blocked_by || []) b.push(`blocked: ${x}`);
   for (const x of i.needs || []) b.push(`needs: ${x}`);
   if (i.after && c.items.find((x) => x.id === i.after)?.status !== 'published') b.push(`waits for ${i.after}`);
+  if (i.format === 'reel' && !i.audio?.id && !i.own_sound) b.push('no sound chosen (audio or own_sound, see .claude/skills/ses)');
   if (!targets(i).length) b.push('no Instagram/Facebook target or no media');
   for (const t of targets(i)) for (const f of t.files || [t.file]) if (!fs.existsSync(path.join(OUT, f))) b.push(`missing file ${f}`);
   return [...new Set(b)];
@@ -152,9 +153,14 @@ async function publishInstagram(i, t) {
   } else if (isVideo) {
     const params = { media_type: t.kind === 'reel' ? 'REELS' : 'STORIES', upload_type: 'resumable' };
     if (t.kind === 'reel') { params.caption = caption(i); params.share_to_feed = true;
+      if (i.audio?.id) params.audio_configuration = { audio_id: String(i.audio.id), audio_volume: i.audio.volume || 100, video_volume: i.audio.video_volume || 1 };
       const collab = (i.collaborators || []).filter((x) => /^@?[\w.]+$/.test(x)).map((x) => x.replace('@', ''));
       if (collab.length) params.collaborators = collab; }
     container = await api('POST', `${ig}/media`, params).then((r) => r.id).catch(async (e) => {
+      if (params.audio_configuration && i.audio.alt && /audio|music|sound/i.test(e.message)) {   // the song left the library: take the second choice
+        log(`song ${i.audio.id} refused (${e.message}); trying ${i.audio.alt}`); params.audio_configuration.audio_id = String(i.audio.alt);
+        return (await api('POST', `${ig}/media`, params)).id;
+      }
       if (!params.collaborators || !/not visible|collaborat/i.test(e.message)) throw e;
       log(`collaborators refused (${e.message}); posting without them`);
       delete params.collaborators;
@@ -227,6 +233,17 @@ if (cmd === 'plan') {
   const lim = await api('GET', `${x.ig}/content_publishing_limit`, { fields: 'quota_usage,config' }).catch((e) => ({ error: e.message }));
   log(`OK · Page "${x.name}" (${x.page}) · Instagram @${x.username} (${x.ig}) · publishing limit: ${JSON.stringify(lim.data?.[0] || lim)}`);
   log(`Mode: ${LIVE ? 'LIVE' : 'dry run'}`);
+} else if (cmd === 'try-audio') {
+  // Uploads each approved Reel with its song and waits until Instagram accepts it. Never publishes: the container just expires after 24 hours.
+  const { ig } = await ids();
+  for (const i of c.items.filter((x) => x.format === 'reel' && x.audio?.id && (args.length ? args.includes(x.id) : x.status === 'approved'))) {
+    try {
+      const k = (await api('POST', `${ig}/media`, { media_type: 'REELS', upload_type: 'resumable', caption: 'test', audio_configuration: { audio_id: String(i.audio.id), audio_volume: i.audio.volume || 100, video_volume: i.audio.video_volume || 1 } })).id;
+      const data = bytes(targets(i)[0].file);
+      await api('POST', `https://rupload.facebook.com/ig-api-upload/${V}/${k}`, {}, { offset: '0', file_size: String(data.length), 'Content-Type': 'application/octet-stream' }, data);
+      await igWait(k); log(`OK   ${i.id} "${i.audio.title}" accepted (not published)`);
+    } catch (e) { log(`FAIL ${i.id} "${i.audio.title}": ${e.message}`); process.exitCode = 1; }
+  }
 } else if (cmd === 'token') {
   // What can this token do? Prints permissions and expiry, never the token, and no comment text or names.
   if (!TOKEN) { log('No token set.'); process.exit(1); }
