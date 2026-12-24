@@ -55,7 +55,7 @@ nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid
 #v aside{padding:22px;display:flex;flex-direction:column;gap:14px}#v h2{font-size:24px}#v .cap{white-space:pre-line}#v .pg{display:flex;gap:8px;align-items:center}#v .pg span{flex:1;text-align:center;font-weight:700}#x{align-self:flex-end}
 @media(max-width:720px){#v{border-radius:0;height:100dvh}#v .q{grid-template-columns:1fr}#v .st img,#v video{max-height:62dvh}#x{position:sticky;top:0}}
 </style>
-<dialog id="v" aria-labelledby="vh"><div class="q"><div id="vm"></div><aside><button id="x">Close</button><h2 id="vh"></h2><div class="m" id="vw"></div><div class="pg" id="vp"><button data-go="-1">Back</button><span id="vn"></span><button data-go="1">Next</button></div><p class="cap" id="vc"></p><p class="m" id="vs"></p></aside></div></dialog>
+<dialog id="v" aria-labelledby="vh"><div class="q"><div id="vm"></div><aside><button id="x">Close</button><h2 id="vh"></h2><div class="m" id="vw"></div><div class="pg" id="vp"><button data-go="-1">Back</button><span id="vn"></span><button data-go="1">Next</button></div><p class="cap" id="vc"></p><p class="m" id="vs"></p><button id="sp" data-hold="">Stop this post</button></aside></div></dialog>
 <script>
 {
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
@@ -64,20 +64,20 @@ const IST=p=>new Date(p.date+'T'+p.time+':00+03:00'),day=d=>d.toLocaleDateString
 const when=t=>new Date(t).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
 const img=p=>/^[\w-]+$/.test((p.imgs||[])[0]||'')?'p/'+p.imgs[0]+'.jpg':'';
 const name=id=>S.agents.find(a=>a.id===id)?.name||id;
-const stat=p=>p.status==='published'?'Live':p.status==='approved'?(IST(p)<Date.now()?'Sent, checking':'Approved'):p.status==='hold'?'On hold':'Needs your yes';
+const stat=p=>p.status==='published'?'Live':p.status==='approved'?(IST(p)<Date.now()?'Sent, checking':'Approved'):p.status==='hold'?'On hold':p.ask?'Needs your yes':'Being checked';
 const held=p=>S.notes.find(n=>n.post===p.id&&n.kind==='hold'&&n.state!=='done');
 function top(){
  const up=S.posts.filter(p=>p.status!=='retired'&&p.status!=='published'&&IST(p)>Date.now()-12*36e5).sort((a,b)=>IST(a)-IST(b)),n=up[0];
  if(n){const h=(IST(n)-Date.now())/36e5,ok=n.status==='approved';
-  $('nx').textContent=ok?(h>0?`Next post goes out in ${h<1?Math.max(1,Math.round(h*60))+' minutes':Math.round(h)+' hours'}.`:'The post is going out now.'):(h>0?'The next post still needs your yes.':'This post is late: it needs your yes.');
+  $('nx').textContent=ok?(h>0?`Next post goes out in ${h<1?Math.max(1,Math.round(h*60))+' minutes':Math.round(h)+' hours'}.`:'The post is going out now.'):(n.ask?'The next post needs your yes.':'The next post is still being checked.');
   $('nt').textContent=`${n.id}, ${name(n.desk)}: “${n.line.replace(/\n/g,' ')}” ${day(IST(n))}, ${n.time} Istanbul (${IST(n).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Paris'})} Paris).`;
   if(img(n)){$('ni').src=img(n);$('ni').alt=n.line;$('nb').hidden=false;$('nb').dataset.view=n.id}}
- else{$('nx').textContent=S.posts.length?'Nothing is planned after today.':'No posts yet.';$('nt').textContent='The morning shift fills the next two days.'}
- const f=S.meta.stats,w=S.posts.filter(p=>p.status==='draft'&&!held(p)).length;
+ else{$('nx').textContent=S.posts.length?'Nothing is planned after today.':'No posts yet.';$('nt').textContent='The morning shift fills the next four days.'}
+ const f=S.meta.stats,w=S.posts.filter(p=>p.status==='draft'&&p.ask&&!held(p)).length;
  $('fig').innerHTML=[[f?f.followers.toLocaleString('en-GB'):'–','followers'],[f?f.posts_count:'–','posts live'],[w,'waiting for you'],[S.agents.filter(a=>a.state!=='off').length,'desks set up']].map(([b,s])=>`<div><b>${E(b)}</b><span>${s}</span></div>`).join('')}
 function you(){
  $('todo').innerHTML=(S.meta.todo?.items||[]).map(t=>`<li><b>${E(t.title)}</b><br><span class="m">${E(t.why)}</span></li>`).join('')||'<li>No jobs for you besides the posts below.</li>';
- const L=S.posts.filter(p=>['draft','hold'].includes(p.status)).sort((a,b)=>IST(a)-IST(b));
+ const L=S.posts.filter(p=>p.status==='hold'||(p.status==='draft'&&p.ask)).sort((a,b)=>IST(a)-IST(b));
  for(const i of[...pick])if(!L.some(p=>p.id===i&&!held(p)))pick.delete(i);
  $('ap').innerHTML=L.map(p=>{const h=held(p);return`<article class="c"><div class="st" tabindex="0" aria-label="${E(p.id)} images">${(p.imgs||[]).filter(x=>/^[\w-]+$/.test(x)).map(x=>`<img src="p/${x}.jpg" alt="" loading="lazy">`).join('')}</div><h3>${E(p.id)} · ${E(p.line.replace(/\n/g,' '))}</h3><div class="m">${E(day(IST(p)))} ${E(p.time)} · ${E(name(p.desk))} · ${E(p.format)}${p.imgs?.length>1?` · ${p.imgs.length} ${p.format==='reel'?'shots':'slides, swipe'}`:''}</div><p class="cap">${E(p.caption)}</p>${p.ask?`<p class="hold">${E(p.ask)}</p>`:''}${h?`<p class="hold">You put this on hold.</p>`:''}<div class="b">${h?`<button data-un="${E(h.id)}">Take off hold</button>`:`<button data-ok="${E(p.id)}" aria-pressed="${pick.has(p.id)}">${pick.has(p.id)?'Ticked ✓':'Approve'}</button><button data-hold="${E(p.id)}">Hold</button>`}</div></article>`}).join('')||'<p>All planned posts have your answer. See them in the calendar below.</p>';bar()}
 function bar(){const a=[...pick].sort();$('bar').hidden=!a.length;$('bt').textContent='approve '+a.join(', ')}
@@ -99,7 +99,7 @@ let cur=0,n=0;
 function view(id){const p=S.posts.find(x=>x.id===id);if(!p)return;const I=(p.imgs||[]).filter(x=>/^[\w-]+$/.test(x)),vid=/^[\w-]+$/.test(p.video||'');cur=0;n=vid?1:I.length;
  $('vm').innerHTML=vid?`<video src="p/${p.video}.mp4" poster="p/${I[0]}.jpg" controls playsinline></video>`:`<div class="st" id="vt" tabindex="0" aria-label="Slides">${I.map((x,i)=>`<img src="p/${x}.jpg" alt="Slide ${i+1}">`).join('')}</div>`;
  $('vh').textContent=p.line.replace(/\n/g,' ');$('vw').textContent=`${p.id} · ${name(p.desk)} · ${p.format} · ${day(IST(p))}, ${p.time} Istanbul · ${held(p)?'On hold':stat(p)}`;$('vc').textContent=p.caption;
- $('vs').textContent=p.status==='approved'?`This goes out by itself at its time. To stop it right away, write “stop ${p.id}” to Claude in the chat.`:p.status==='draft'?`Not approved. To approve it, write “approve ${p.id}” to Claude in the chat.`:'';
+ $('vs').textContent=p.status==='approved'?held(p)?'You stopped this post. The next shift takes it out of the calendar.':`It passed the rights check and goes out by itself. Stop works at the next shift (07:52 or 14:37 Paris). Sooner than that: write “stop ${p.id}” to Claude in the chat.`:p.status==='draft'?(p.ask?`To approve it, write “approve ${p.id}” to Claude in the chat.`:'The rights desk is still checking this one.'):'';$('sp').hidden=!(p.status==='approved'&&!held(p));$('sp').dataset.hold=p.id;
  $('vp').hidden=n<2;$('vp').style.display=n<2?'none':'';$('vn').textContent='1 of '+n;$('vt')?.addEventListener('scroll',e=>{cur=Math.round(e.target.scrollLeft/e.target.clientWidth);$('vn').textContent=(cur+1)+' of '+n});$('v').showModal()}
 const go=k=>{const t=$('vt');if(t){cur=Math.max(0,Math.min(n-1,cur+k));t.scrollTo({left:cur*t.clientWidth,behavior:'instant'})}};
 $('v').addEventListener('click',e=>{if(e.target===$('v'))$('v').close()});$('v').addEventListener('close',()=>{$('vm').innerHTML=''});
@@ -109,7 +109,7 @@ const note=async o=>{const id='n'+Date.now();try{await db.doc('notes/'+id).set({
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.view)return view(d.view);if(b.id==='x')return $('v').close();if(d.go)return go(+d.go);
  if(d.ok){pick.has(d.ok)?pick.delete(d.ok):pick.add(d.ok);b.setAttribute('aria-pressed',pick.has(d.ok));b.textContent=pick.has(d.ok)?'Ticked ✓':'Approve';bar()}
- if(d.hold){pick.delete(d.hold);b.disabled=true;await note({agent:'yonetmen',post:d.hold,kind:'hold',text:'Hold '+d.hold})}
+ if(d.hold){pick.delete(d.hold);b.disabled=true;await note({agent:'yonetmen',post:d.hold,kind:'hold',text:'Hold '+d.hold});if(b.id==='sp'){b.disabled=false;$('v').close()}}
  if(d.un){b.disabled=true;try{await db.doc('notes/'+d.un).update({state:'done'})}catch{b.disabled=false}}
  if(d.send){const t=$('n-'+d.send).value.trim();if(!t)return;b.disabled=true;$('n-'+d.send).blur();draft[d.send]='';await note({agent:d.send,kind:'note',text:t});desks()}
  if(b.id==='cp'){const t=$('bt').textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied. Paste it to Claude'}catch{b.textContent='Select the text and copy it'}setTimeout(()=>b.textContent='Copy approval',4000)}});
