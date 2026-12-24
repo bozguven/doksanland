@@ -106,7 +106,9 @@ if (cmd === 'today') {
     if (!reel) {
       const base = vis.find((x) => x.id === i.visuals[0]); if (!base?.photo) continue;
       const { count, stamp, ...e } = base, p = JSON.parse(fs.readFileSync(path.join(ROOT, 'clients', CLIENT, 'photos.json'), 'utf8')).photos[e.photo]; visuals = [`${e.id}-s`];
-      e.by = `Fotoğraf${/temsili/i.test(i.caption_tr) ? ' temsili' : ''}: ${p.by}${p.source === 'pexels' ? ' / Pexels' : `, ${p.license}, kırpıldı`}`; if (i.format === 'carousel') e.sub = 'devamı gönderide';
+      // The post's caption names the photographer. The story says it again only when the licence asks for it; news keeps "temsili".
+      delete e.by; if (/^CC BY/.test(p.license)) e.by = `Foto: ${p.title ? `“${p.title}”, ` : ''}${p.by}, ${p.license}\nkırpıldı, yazı eklendi · creativecommons.org/licenses/by/${p.license.split(' ').pop()}`; else if (/temsili/i.test(i.caption_tr)) e.by = 'Fotoğraf temsili';
+      if (i.format === 'carousel') e.sub = 'devamı profilde';
       if (!vis.some((x) => x.id === visuals[0])) vis.push({ ...e, ...(i.story || {}), id: visuals[0], format: 'story' });
     }
     const seed = [...i.id].reduce((a, ch) => a * 31 + ch.charCodeAt(0), 7), t = new Date(`${i.date}T${i.time}:00Z`); t.setUTCMinutes(t.getUTCMinutes() + 23 + (seed % 71)); if (t.getUTCMinutes() % 15 === 0) t.setUTCMinutes(t.getUTCMinutes() + 4);

@@ -70,7 +70,7 @@ We take a mechanism from others, never the image, the drawing or the wording.
 | **Carousel** that escalates | 25% | people swipe, save and send |
 | **Single photo** with one line | 15% | only when the photo alone is enough |
 
-A slideshow of photos is not a Reel. Every photo and carousel also goes to our story about an hour later, with the photographer named on it (`node tools/campaign.mjs stories`). Reels do not.
+A slideshow of photos is not a Reel. Every photo and carousel also goes to our story about an hour later, without the credit, which is in the post (CC BY and news excepted: tiny, at the bottom). It cannot be tapped, so it never says "gönderide" (`node tools/campaign.mjs stories`). Reels do not.
 
 ## Stories
 
@@ -121,7 +121,7 @@ Sound: small life, grand music, from Instagram's own cleared library through its
 3. **Sent by followers:** "arşivini gönder". The sender owns it and agrees we may post it. No children's faces.
 4. **Ours:** photos Bertuğ takes.
 
-Credit the photographer in the caption every time, even when the licence does not ask for it. A credit is not a
+Credit the photographer in the post's caption every time, even when the licence does not ask for it. A credit is not a
 permission: a photo found on Instagram, X or in the press is not used until the owner says yes.
 AI-made images are never passed off as real photos. A stock photo on a news post is called "temsili" in the caption.
 No TV stills, film frames, ad clips or commercial music. A brand visible in a street photo is fine; a logo as decoration is not.

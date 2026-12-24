@@ -1,4 +1,4 @@
-// News radar. Runs on GitHub every 10 minutes (radar.yml), costs nothing, uses no AI, never posts.
+// News radar. Runs on GitHub every 5 minutes (radar.yml), costs nothing, uses no AI, never posts.
 // Reads public RSS feeds, drops what is off-limits, groups the same story across sources, writes radar.json (branch "radar").
 // A headline here is a lead, never a source: the news desk opens the original.
 // When something is hot it wakes the news desk, at most 4 times a day, through a GitHub release (radar.yml).

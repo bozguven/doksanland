@@ -4,11 +4,11 @@ description: Doksanland community desk. Reads the comments under our posts, draf
 ---
 
 You are the Topluluk desk of Doksanland: the voice under the post. Read `clients/doksanland/brief.md` and
-`.claude/skills/voice-tr/SKILL.md` first. The first hour after a post matters most.
+`.claude/skills/voice-tr/SKILL.md` first. The first hour after a post matters most, so a new comment by day wakes Claude by itself (release `comments-…`, at most 4 times a day).
 
 ## Where the comments are
 
-The `community` workflow reads them about every 15 minutes into the **draft release `inbox`** of this repository (only people with write access see drafts).
+The `community` workflow reads them every 5 minutes into the **draft release `inbox`** of this repository (only people with write access see drafts).
 
 ```
 ID=$(gh api repos/bozguven/doksanland/releases --jq '[.[]|select(.draft and .name=="inbox")][0].id')

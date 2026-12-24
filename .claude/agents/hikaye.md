@@ -29,4 +29,4 @@ and it is what fills @halkekmag's stories.
 ## Hand over
 
 campaign.json: id `N..`, `desk: "hikaye"`, `format: "story"`, no `after`. visuals.json: `format: "story"`, `photo`, `text`, `at`,
-`by: "Fotoğraf: Ad Soyad / Pexels"` (a story has no caption). Then the rights gate, like everything else.
+`by: "Foto: Ad Soyad / Pexels"`: one tiny line at the bottom, only because our own story has no post that names the photographer. Copies of posts carry none, unless the licence is CC BY or it is news ("Fotoğraf temsili"). A story from our publisher cannot be tapped (Instagram gives no stickers or post links to outside tools): never write "gönderide", "tıkla" or "linke". It is complete by itself, or it says "devamı profilde". Then the rights gate, like everything else.

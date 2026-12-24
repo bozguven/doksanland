@@ -13,8 +13,7 @@ render.mjs injects one entry of visuals.json as window.CARD and screenshots .car
   count   "2/5" on carousels
   credit  "@handle" for reposted material: always printed on the image
   blur    [[x,y,w,h], ...] in % of the card: softens a phone number, a plate, a private name in the photo
-  by      small credit under the wordmark (stories have no caption, so the photographer is named on the image)
-  by_top  optional: the credit's distance from the top in px, when its usual place covers the joke
+  by      stories only, one tiny line at the bottom: when the licence asks for a name (CC BY), when no post of ours names the photographer, or "Fotoğraf temsili" on news
   layer   "photo" | "text": used by the Reel tool to get the two layers apart
 -->
 <html lang="tr"><head><meta charset="utf-8"><style>
@@ -52,7 +51,7 @@ render.mjs injects one entry of visuals.json as window.CARD and screenshots .car
 .st{position:absolute;right:70px;bottom:70px;font:400 34px/1 Seg;color:#ff8a1e;text-shadow:0 0 14px #ff5a00aa}
 .story .st{bottom:432px}
 .story .t{white-space:pre}.story.at-bottom .tx,.story.at-top .tx{right:96px}
-.by{white-space:pre-line;position:absolute;left:80px;right:96px;bottom:372px;font:700 25px/1.35 Archivo;opacity:.85;text-shadow:0 1px 10px #000a}.story.at-top .by{bottom:380px;right:auto;opacity:1;background:#000b;padding:12px 18px;border-radius:12px;left:70px}
+.by{white-space:pre-line;position:absolute;left:80px;right:96px;bottom:372px;font:700 25px/1.35 Archivo;opacity:.85;text-shadow:0 1px 10px #000a}.story .by{bottom:236px;font:600 19px/1.35 Archivo;opacity:.8;text-shadow:0 1px 6px #000c,0 0 2px #0009}
 .clip.at-bottom .tx{bottom:745px}.clip.at-bottom .ft{bottom:672px}.clip.at-bottom .sh{background:linear-gradient(180deg,#0000 34%,#0008 62%,#0009)}
 .clip.at-top .tx{top:334px}.clip.at-top .ft{top:282px}
 .L-text{background:none}.L-text .ph,.L-text .bl,.L-photo .sh,.L-photo .tx,.L-photo .ft,.L-photo .st{display:none}
@@ -64,7 +63,7 @@ document.body.innerHTML=`<div class="card ${c.format||'post'} at-${c.at||'bottom
 <img class="ph" src="${e(c.photo_url)}" style="object-position:${e(c.focus||'50% 50%')};transform:scale(${+c.zoom||1});transform-origin:${e(c.focus||'50% 50%')}">
 ${(c.blur||[]).map(([x,y,w,h])=>`<div class="bl" style="left:${+x}%;top:${+y}%;width:${+w}%;height:${+h}%"></div>`).join('')}<div class="sh"></div>${c.text?`<div class="tx"><div class="t">${e(c.text)}</div>${c.sub?`<div class="sub">${e(c.sub)}</div>`:''}</div>`:''}
 <div class="ft"><i></i>DOKSANLAND${c.credit?`<span class="r">Kaynak: ${e(c.credit)}</span>`:c.count&&!c.stamp?`<span class="r">${e(c.count)}</span>`:''}</div>
-${c.by?`<div class="by"${c.by_top?` style="top:${+c.by_top}px;bottom:auto"`:''}>${e(c.by)}</div>`:''}
+${c.by?`<div class="by">${e(c.by)}</div>`:''}
 ${c.stamp&&!c.credit?`<div class="st">${e(c.stamp)}</div>`:''}</div>`;
 const im=document.querySelector('.ph');
 Promise.all([document.fonts.ready,c.layer==='text'?0:im.decode()]).then(()=>{

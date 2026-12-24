@@ -1,4 +1,4 @@
-# News radar, every 10 minutes (publish.yml starts it). Public RSS feeds -> one small file on the branch "radar". No AI, never posts.
+# News radar, every 5 minutes (publish.yml starts it). Public RSS feeds -> one small file on the branch "radar". No AI, never posts.
 name: radar
 on:
   workflow_dispatch:

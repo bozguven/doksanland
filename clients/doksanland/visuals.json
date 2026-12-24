@@ -275,16 +275,14 @@
     42,
     34
    ]
-  ],
-  "by": "Fotoğraf: Eyüpcan Timur / Pexels"
+  ]
  },
  {
   "id": "n03-1-s",
   "format": "story",
   "photo": "telefon-dantel",
   "text": "Ev telefonu çalınca\nevde yaşananlar",
-  "by": "Fotoğraf: Eda Yurtkuran / Pexels",
-  "sub": "devamı gönderide"
+  "sub": "devamı profilde"
  },
  {
   "id": "n05-1-s",
@@ -293,7 +291,7 @@
   "text": "Teknik arıza",
   "type": "dar",
   "at": "top",
-  "by": "Fotoğraf: “Noname blank compact cassette, loose tape”\nTim Reckmann, CC BY 2.0, kırpıldı, yazı eklendi\ncreativecommons.org/licenses/by/2.0"
+  "by": "Foto: “Noname blank compact cassette, loose tape”, Tim Reckmann, CC BY 2.0\nkırpıldı, yazı eklendi · creativecommons.org/licenses/by/2.0"
  },
  {
   "id": "n07-1-s",
@@ -314,7 +312,6 @@
     5
    ]
   ],
-  "by": "Fotoğraf: Ayşe Köroğlu / Pexels",
   "at": "bottom"
  },
  {
@@ -322,32 +319,28 @@
   "format": "story",
   "photo": "soba",
   "text": "Evin ilk\nakıllı cihazı",
-  "at": "bottom",
-  "by": "Fotoğraf: Lokman Sevim / Pexels"
+  "at": "bottom"
  },
  {
   "id": "n09-1-s",
   "format": "story",
   "photo": "mandalina",
   "text": "Kalorifer üstüne koy.\n90'ların oda parfümü hazır.",
-  "at": "bottom",
-  "by": "Fotoğraf: giang pham / Pexels"
+  "at": "bottom"
  },
  {
   "id": "n10-1-s",
   "format": "story",
   "photo": "kaplumbaga",
   "text": "“Yılbaşından sonra\nbakarız.”",
-  "at": "top",
-  "by": "Fotoğraf: Doğan Alpaslan Demir / Pexels"
+  "at": "top"
  },
  {
   "id": "n11-1-s",
   "format": "story",
   "photo": "marti-bakis",
   "text": "“Müsaitsen iki dakika\narayayım mı?”",
-  "at": "bottom",
-  "by": "Fotoğraf: Sami Aksu / Pexels"
+  "at": "bottom"
  },
  {
   "id": "n12-1-s",
@@ -355,8 +348,7 @@
   "photo": "kedi-laptop-oturan",
   "text": "Ofis kedilerinin\n2026 özeti",
   "at": "bottom",
-  "by": "Fotoğraf: João Jesus / Pexels",
-  "sub": "devamı gönderide"
+  "sub": "devamı profilde"
  },
  {
   "id": "n04-1-text",
@@ -373,9 +365,8 @@
   "photo": "kedi-bavul",
   "text": "Cuma, 16:41.\nBen çıktım sayılır.",
   "at": "top",
-  "by": "Fotoğraf: Svetlana Bützberger / Pexels",
-  "focus": "22% 50%",
-  "by_top": 500
+  "by": "Foto: Svetlana Bützberger / Pexels",
+  "focus": "22% 50%"
  },
  {
   "id": "n19-1",
@@ -383,7 +374,7 @@
   "photo": "kahvalti-sofra",
   "text": "Cumartesi, 13:24.\nKahvaltı devam ediyor.",
   "at": "bottom",
-  "by": "Fotoğraf: Cuneyt Palta / Pexels"
+  "by": "Foto: Cuneyt Palta / Pexels"
  },
  {
   "id": "n20-1",
@@ -391,7 +382,7 @@
   "photo": "pencereler-aksam",
   "text": "Pazar, 19:43.\n“Anne, yarına karton\nlazımmış.”",
   "at": "bottom",
-  "by": "Fotoğraf: Enes Bayraktar / Pexels"
+  "by": "Foto: Enes Bayraktar / Pexels"
  },
  {
   "id": "n21-1",
@@ -399,9 +390,8 @@
   "photo": "kedi-masa",
   "text": "Pazartesi, 12:19.\nHafta çok yoğun geçti.",
   "at": "top",
-  "by": "Fotoğraf: Beyzaa / Pexels",
+  "by": "Foto: Beyzaa / Pexels",
   "focus": "92% 100%",
-  "zoom": 1.55,
-  "by_top": 490
+  "zoom": 1.55
  }
 ]

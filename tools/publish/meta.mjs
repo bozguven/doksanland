@@ -92,6 +92,8 @@ function caption(i) {
   if (i.hashtags) s += `\n\n${i.hashtags}`;
   return s.trim();
 }
+const rj = (f, d) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'clients', CLIENT, f), 'utf8')); } catch { return d; } };
+const VIS = Object.fromEntries(rj('visuals.json', []).map((v) => [v.id, v])), PHO = rj('photos.json', {}).photos || {};
 function blockers(i) {
   const b = [];
   if (i.status !== 'approved') b.push(`status ${i.status}`);
@@ -101,6 +103,11 @@ function blockers(i) {
   for (const x of i.needs || []) b.push(`needs: ${x}`);
   if (i.after && c.items.find((x) => x.id === i.after)?.status !== 'published') b.push(`waits for ${i.after}`);
   if (i.format === 'reel' && !i.audio?.id && !i.own_sound) b.push('no sound chosen (audio or own_sound, see .claude/skills/ses)');
+  // Instagram's API cannot put anything tappable on a story, so a story never asks for a tap; a CC licence needs the name on the picture
+  if (i.format === 'story') for (const x of (i.visuals || []).map((q) => VIS[q]).filter(Boolean)) {
+    if (/gönderide|tıkla|yukarı kaydır|linke|bağlantıya|ankete|oy ver/i.test(`${x.text} ${x.sub || ''}`)) b.push(`${x.id}: the story asks for a tap that is not possible`);
+    if (/^CC BY/.test(PHO[x.photo]?.license || '') && !/CC BY/.test(x.by || '')) b.push(`${x.id}: the licence asks for the photographer's name on the story`);
+  }
   if (!targets(i).length) b.push('no Instagram/Facebook target or no media');
   for (const t of targets(i)) for (const f of t.files || [t.file]) if (!fs.existsSync(path.join(OUT, f))) b.push(`missing file ${f}`);
   return [...new Set(b)];
@@ -295,7 +302,18 @@ if (cmd === 'plan') {
   }
   if (changed) save(c);
   if (failures) process.exitCode = 1;
+} else if (cmd === 'problems') {
+  // What would stop an approved item, two posts too close together, and things that went wrong. Free, every 5 minutes, shown in the control room.
+  const P = c.items.filter((i) => i.status === 'approved').map((i) => ({ i, t: +parisToDate(i.date, i.time) })).sort((a, b) => a.t - b.t), out = [];
+  for (const { i } of P) for (const b of blockers(i)) if (!/^waits for|^mode/.test(b)) out.push({ id: i.id, text: b });
+  for (const { i } of P) if (i.after && !c.items.some((x) => x.id === i.after)) out.push({ id: i.id, text: `its post ${i.after} does not exist` });
+  const F = P.filter(({ i }) => i.format !== 'story'); F.forEach((x, k) => { if (k && x.t - F[k - 1].t < 60 * 6e4) out.push({ id: x.i.id, text: `less than an hour after ${F[k - 1].i.id}` }); });
+  for (const i of c.items) if (['failed', 'missed'].includes(i.status) && now - parisToDate(i.date, i.time) < 3 * 864e5) out.push({ id: i.id, text: 'did not go out' });
+  const a = path.join(ROOT, 'out', 'control'); fs.mkdirSync(a, { recursive: true }); fs.writeFileSync(path.join(a, 'problems.json'), JSON.stringify(out));
+  log(out.length ? out.map((x) => `PROBLEM ${x.id}: ${x.text}`).join('\n') : `no problems in ${P.length} approved items`);
 } else if (cmd === 'stats') {
+  // --light: every 5 minutes, few calls, not committed: only posts of the last 48 hours are asked again, the rest comes from the last full count
+  const LIGHT = process.argv.includes('--light');
   // Numbers only (no names, no comment text: this repo is public). Followers once a day, likes and comments per post.
   const x = await ids();
   const me = await api('GET', x.ig, { fields: 'followers_count,media_count' });
@@ -310,16 +328,16 @@ if (cmd === 'plan') {
     const r = await api('GET', `${id}/insights`, { metric: 'reach,views,shares,saved' }).catch((e) => (log(`no insights for ${byId[id] || id}: ${e.message}`), { data: [] }));
     return Object.fromEntries(r.data.map((q) => [q.name === 'saved' ? 'saves' : q.name, q.values?.[0]?.value ?? q.total_value?.value ?? 0]));
   };
-  const posts = [];
-  for (const p of m.data) posts.push({ item: byId[p.id] || null, permalink: p.permalink, type: p.media_type, at: p.timestamp, likes: p.like_count, comments: p.comments_count, ...(await insight(p.id)) });
+  const T1 = now.getTime(), had = Object.fromEntries((old.posts || []).filter((p) => p.reach != null).map(({ permalink, reach, views, shares, saves }) => [permalink, { reach, views, shares, saves }])), posts = [];
+  for (const p of m.data) posts.push({ item: byId[p.id] || null, permalink: p.permalink, type: p.media_type, at: p.timestamp, likes: p.like_count, comments: p.comments_count, ...(LIGHT && T1 - Date.parse(p.timestamp) > 48 * 36e5 && had[p.permalink] || await insight(p.id)) });
   // The account's own dashboard, like the one in the app. Meta gives daily curves only for reach, so today and yesterday are asked each time and kept.
   const acc = async (from, to, extra = {}) => { const o = {};
     const r = await api('GET', `${x.ig}/insights`, { metric: 'views,reach,accounts_engaged,total_interactions,profile_views,shares,saves', metric_type: 'total_value', period: 'day', since: String(Math.floor(from / 1e3)), until: String(Math.floor(to / 1e3)), ...extra }).catch((e) => (log(`no account numbers: ${e.message}`), { data: [] }));
     for (const q of r.data) { const b = q.total_value?.breakdowns?.[0]?.results; o[q.name] = b ? Object.fromEntries(b.map((z) => [z.dimension_values[0], z.value])) : q.total_value?.value ?? 0; } return o; };
   const T0 = now.getTime(), D = 864e5, mid = Math.floor((T0 + 3 * 36e5) / D) * D - 3 * 36e5; // midnight in Türkiye
   const put = (d, v) => { const h = history.find((q) => q.day === d); if (h && Object.keys(v).length) Object.assign(h, { views: v.views, reach: v.reach, interactions: v.total_interactions, visits: v.profile_views }); };
-  put(day, await acc(mid, T0)); put(new Date(mid - 21 * 36e5).toISOString().slice(0, 10), await acc(mid - D, mid));
-  const account = { d7: await acc(T0 - 7 * D, T0), d30: await acc(T0 - 30 * D, T0), who: await acc(T0 - 30 * D, T0, { metric: 'views,reach', breakdown: 'follow_type' }) };
+  put(day, await acc(mid, T0)); if (!LIGHT) put(new Date(mid - 21 * 36e5).toISOString().slice(0, 10), await acc(mid - D, mid));
+  const account = { d7: await acc(T0 - 7 * D, T0), d30: LIGHT && old.account?.d30 || await acc(T0 - 30 * D, T0), who: LIGHT && old.account?.who || await acc(T0 - 30 * D, T0, { metric: 'views,reach', breakdown: 'follow_type' }) };
   // Stories live 24 hours, so their numbers are kept once seen
   const stories = { ...(old.stories || {}) };
   for (const st of (await api('GET', `${x.ig}/stories`, { fields: 'id,timestamp' }).catch(() => ({ data: [] }))).data) {
@@ -328,13 +346,14 @@ if (cmd === 'plan') {
   }
   // The big pages we compare with, once a day: public totals only
   let peers = old.peers;
-  if (!peers || peers.day !== day) { peers = { day, before: old.peers?.list ? Object.fromEntries(old.peers.list.map((p) => [p.page, p.followers])) : {}, list: [] };
+  if (!LIGHT && (!peers || peers.day !== day)) { peers = { day, before: old.peers?.list ? Object.fromEntries(old.peers.list.map((p) => [p.page, p.followers])) : {}, list: [] };
     for (const h of ['halkekmag', 'onediocom', 'aylakanimasyon', 'unfilteredcorporate', 'listelistcom', 'catsofistanbul']) try {
       const b = (await api('GET', x.ig, { fields: `business_discovery.username(${h}){followers_count,media.limit(25){timestamp,like_count}}` })).business_discovery, L = b.media.data.map((q) => q.like_count ?? 0).sort((p, q) => p - q);
       const W = b.media.data.map((q) => Date.parse(q.timestamp)).sort((p, q) => q - p).slice(0, 15), span = (W[0] - W.at(-1)) / D; // pinned old posts fall out
       peers.list.push({ page: h, followers: b.followers_count, likes: L[L.length >> 1], per_day: +(W.length / Math.max(span, 1)).toFixed(1) });
     } catch (e) { log(`${h}: ${e.message}`); } }
-  fs.writeFileSync(f, JSON.stringify({ at: now.toISOString(), followers: me.followers_count, posts_count: me.media_count, account, history, posts, stories, peers }, null, 1) + '\n');
+  const to = LIGHT ? path.join(ROOT, 'out', 'control', 'stats.json') : f; fs.mkdirSync(path.dirname(to), { recursive: true });
+  fs.writeFileSync(to, JSON.stringify({ at: now.toISOString(), followers: me.followers_count, posts_count: me.media_count, account, history, posts, stories, peers }, null, 1) + '\n');
   log(`stats: ${me.followers_count} followers, ${me.media_count} posts`);
 } else {
   log('Commands: plan | media | check | token | stats | run [--now <id>]');

@@ -1,5 +1,5 @@
 # Comments: reads them into the draft release "inbox" (private to people with write access) and sends the replies written there.
-# Started about every 15 minutes by the publisher. PUBLISH_ENABLED=false also stops the replies.
+# Started every 5 minutes by the publisher. PUBLISH_ENABLED=false also stops the replies.
 name: community
 on:
   workflow_dispatch:

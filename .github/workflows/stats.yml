@@ -29,7 +29,3 @@ jobs:
           git diff --cached --quiet && exit 0
           git -c user.name=doksanland-stats -c user.email=stats@users.noreply.github.com commit -qm "stats [skip ci]"
           for n in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 4; done
-      - name: Fresh data for the control room and the widget (branch live)
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: bash tools/live.sh

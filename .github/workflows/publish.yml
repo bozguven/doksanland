@@ -75,14 +75,18 @@ jobs:
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
-        run: git pull -q --rebase || true; bash tools/live.sh
-      - name: Look at the comments every 15 minutes, read the news radar every 10, count the numbers every half hour
+        run: |
+          git pull -q --rebase || true
+          node tools/publish/meta.mjs stats --light || true
+          node tools/publish/meta.mjs problems || true
+          bash tools/live.sh
+      - name: Read the comments and the news radar, and count everything every half hour
         if: always()
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           M=$((10#$(date +%M)))
-          if [ $((M % 15)) -lt 5 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/community.yml/dispatches" -f ref=main; fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/community.yml/dispatches" -f ref=main
           if [ $(((M + 20) % 30)) -lt 5 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/stats.yml/dispatches" -f ref=main; fi
-          if [ $((M % 10)) -lt 5 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/radar.yml/dispatches" -f ref=main; fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/radar.yml/dispatches" -f ref=main

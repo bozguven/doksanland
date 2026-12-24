@@ -1,6 +1,7 @@
 // Comments: reads them and sends the replies that were written for them. No AI here, no comment text in the logs.
 // Everything lives in the DRAFT release "inbox": drafts are visible only to people with write access to this repository.
 //   asset comments.json   what people wrote (last 14 days)     body   {"replies":[...]}: what we answered
+// A new comment by day wakes Claude (task "Doksanland gündem alarmı") through a release, at most 4 times a day, an hour apart. No text in it.
 // New replies come in as the workflow input "replies": [{"comment_id":"...","message":"..."}]
 import fs from 'node:fs';
 const T = process.env.META_PAGE_TOKEN, R = process.env.GITHUB_REPOSITORY, GH = process.env.GH_TOKEN, G = 'https://graph.facebook.com/v25.0';
@@ -34,6 +35,15 @@ for (const r of q.replies.filter((x) => !x.sent && !x.skip)) {
   }
 }
 q.replies = q.replies.slice(-300);
+// 3. wake Claude for comments nobody has looked at yet
+const now = Date.now(), min = new Date(now + 3 * 36e5).toISOString().slice(11, 16), told = new Set(q.told || []), news = open.filter((x) => !told.has(x.id) && !q.replies.some((r) => r.comment_id === x.id));
+q.woke = (q.woke || []).filter((t) => now - t < 864e5);
+if (news.length && min > '08:30' && min < '23:45' && q.woke.length < 4 && now - (q.woke.at(-1) || 0) > 36e5) {
+  for (const r of (await gh('GET', 'releases?per_page=30')).filter((x) => x.tag_name.startsWith('comments-'))) { await gh('DELETE', `releases/${r.id}`); await gh('DELETE', `git/refs/tags/${r.tag_name}`).catch(() => 0); }
+  await gh('POST', 'releases', JSON.stringify({ tag_name: `comments-${Math.floor(now / 1e3)}`, target_commitish: 'main', name: 'Comments', prerelease: true, body: 'New comments are waiting in the inbox.' }));
+  q.woke.push(now); for (const x of open) told.add(x.id); console.log(`waking Claude for ${news.length} new comments`);
+}
+q.told = [...told].slice(-500);
 await gh('PATCH', `releases/${rel.id}`, JSON.stringify({ body: JSON.stringify(q) }));
 const old = rel.assets?.find((a) => a.name === 'comments.json'); if (old) await gh('DELETE', `releases/assets/${old.id}`);
 await gh('POST', `https://uploads.github.com/repos/${R}/releases/${rel.id}/assets?name=comments.json`, JSON.stringify({ at: new Date().toISOString(), posts }));

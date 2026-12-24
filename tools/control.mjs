@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 const D = 'clients/doksanland/', J = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
-const c = J(D + 'campaign.json').items, vis = Object.fromEntries(J(D + 'visuals.json').map((v) => [v.id, v])), stats = J(D + 'stats.json', {}), room = J(D + 'room.json', {});
+const c = J(D + 'campaign.json').items, vis = Object.fromEntries(J(D + 'visuals.json').map((v) => [v.id, v])), full = J(D + 'stats.json', {}), light = J('out/control/stats.json', {}), stats = (light.at || '') > (full.at || '') ? light : full, room = J(D + 'room.json', {});
 let radar = {}; try { execFileSync('git', ['fetch', '-q', 'origin', 'radar']); radar = JSON.parse(execFileSync('git', ['show', 'FETCH_HEAD:radar.json'], { encoding: 'utf8', maxBuffer: 1e8 })); } catch {}
 const have = (f) => fs.existsSync('control-room/p/' + f), missing = new Set(), by = Object.fromEntries((stats.posts || []).map((p) => [p.item, p]));
 const posts = c.filter((i) => i.status !== 'retired' && /^\d{4}-/.test(i.date)).map((i) => {
@@ -19,7 +19,7 @@ const posts = c.filter((i) => i.status !== 'retired' && /^\d{4}-/.test(i.date)).
 const md = fs.readFileSync(D + 'lessons.md', 'utf8').split(/^## /m).slice(1).map((s) => { const [h, ...r] = s.split('\n'); return { from: h.replace(/\s*\(.*/, ''), items: r.filter((l) => l.startsWith('- ')).map((l) => l.slice(2)) }; });
 const live = { at: new Date().toISOString(), counted: stats.at, followers: stats.followers, account: stats.account, history: stats.history, peers: stats.peers, posts,
   radar: { at: radar.at, feeds: Object.keys(radar.health || {}).length, failed: Object.values(radar.health || {}).filter((h) => /failed|HTTP/.test(h)).length, wakes: radar.wakes || [], leads: (radar.leads || []).slice(0, 8).map(({ title, about, link, sources, searches, hot, at }) => ({ title, about, link, sources, searches, hot, at })) },
-  lessons: md, ...room };
+  lessons: md, problems: J('out/control/problems.json', []), ...room };
 delete live._; fs.mkdirSync('out/control', { recursive: true }); fs.writeFileSync('out/control/live.json', JSON.stringify(live));
 console.log(`live.json: ${posts.length} posts, ${(JSON.stringify(live).length / 1024).toFixed(0)} KB. Counted ${stats.at}, radar ${radar.at}.`);
 console.log(missing.size ? `Pictures the control room still needs (720 px wide): ${[...missing].join(' ')}` : 'All pictures are there.');
