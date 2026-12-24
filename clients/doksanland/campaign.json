@@ -1482,7 +1482,7 @@
       ],
       "after": "N05",
       "needs": [
-        "rights gate: check the new licence line on the story image"
+        "rights gate: a checker who did not make it opens the Commons page and confirms title, author and CC BY 2.0"
       ],
       "status": "ready",
       "approval": null
@@ -1656,8 +1656,17 @@
         "n18-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-24T19:16:00+03:00"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-24T19:16:00+03:00",
+        "note": "second round: credit off the face, weekday, time, licence checked"
+      }
     },
     {
       "id": "N19",
@@ -1672,8 +1681,17 @@
         "n19-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-24T19:16:00+03:00"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-24T19:16:00+03:00",
+        "note": "weekday, time, licence checked; red drink in tumblers, no sign of alcohol"
+      }
     },
     {
       "id": "N20",
@@ -1688,8 +1706,17 @@
         "n20-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-24T19:16:00+03:00"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-24T19:16:00+03:00",
+        "note": "weekday, time, licence checked; no person or private detail in the windows"
+      }
     },
     {
       "id": "N21",
@@ -1704,8 +1731,17 @@
         "n21-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-24T19:16:00+03:00"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-24T19:16:00+03:00",
+        "note": "second round: photographer name corrected, weekday, time, licence checked"
+      }
     }
   ]
 }
