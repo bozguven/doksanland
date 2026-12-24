@@ -31,6 +31,6 @@ One real clip, one line, 7 to 10 seconds. The clip already does something (walks
 ## Rules
 
 - Sound: only as `.claude/skills/ses` says. Never a Spotify or YouTube download.
-- Footage: owned, AI-generated, licensed stock, or curated clips with `credit` shown on screen the whole time.
+- Footage: owned, AI-generated, licensed stock, or curated clips with `credit` on screen only when the licence or the owner asks for it (never for Pexels).
 - The line is there from the first frame; Reels between 7 and 12 seconds unless the story needs more.
 - Encode with `-preset veryfast` unless asked for best quality.
