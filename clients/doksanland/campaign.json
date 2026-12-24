@@ -1,7 +1,7 @@
 {
   "client": "doksanland",
   "timezone": "Europe/Istanbul",
-  "updated": "2026-11-19",
+  "updated": "2026-12-24",
   "note": "Restart 24 Dec 2026 with real photos. D-items are retired. N-items are the launch set; nothing publishes unless status is 'approved'.",
   "items": [
     {
@@ -973,9 +973,9 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "approval": {
-        "bertug": null
+        "bertug": "2026-12-24"
       },
       "sources": [
         "https://openai.com/index/surprising-agent-behavior-in-eim1/",
@@ -997,9 +997,9 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "approval": {
-        "bertug": null
+        "bertug": "2026-12-24"
       }
     },
     {
@@ -1020,9 +1020,9 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "approval": {
-        "bertug": null
+        "bertug": "2026-12-24"
       }
     },
     {
@@ -1042,9 +1042,9 @@
       "needs": [
         "Check the Istanbul weather that morning: if it snows, swap the line"
       ],
-      "status": "draft",
+      "status": "approved",
       "approval": {
-        "bertug": null
+        "bertug": "2026-12-24"
       }
     },
     {
@@ -1062,9 +1062,9 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "approval": {
-        "bertug": null
+        "bertug": "2026-12-24"
       }
     },
     {
@@ -1082,9 +1082,9 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "approval": {
-        "bertug": null
+        "bertug": "2026-12-24"
       }
     },
     {
@@ -1102,9 +1102,9 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "approval": {
-        "bertug": null
+        "bertug": "2026-12-24"
       }
     },
     {
@@ -1122,9 +1122,9 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "approval": {
-        "bertug": null
+        "bertug": "2026-12-24"
       }
     },
     {
@@ -1142,9 +1142,9 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "approval": {
-        "bertug": null
+        "bertug": "2026-12-24"
       }
     }
   ]
