@@ -1571,11 +1571,18 @@
         "n05-1-s"
       ],
       "after": "N05",
-      "needs": [
-        "rights gate: a checker who did not make it opens the Commons page and confirms title, author and CC BY 2.0"
-      ],
-      "status": "ready",
-      "approval": null
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-24T18:19:40Z"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-24T18:19:40Z",
+        "note": "Author and CC BY 2.0 read at the Commons page by tools/licence.mjs (run 51642321298); tiny credit complete"
+      }
     },
     {
       "id": "N07S",
