@@ -13,8 +13,8 @@ One real clip, one line, 7 to 10 seconds. The clip already does something (walks
 2. Line in `clips.json`, push. Look at the contact sheet on the branch `clip-look`: no children, no recognisable faces as the joke, no brands.
 3. Text: `visuals.json` entry `{"id":"n20-1-text","format":"story","clip":"<key>","text":"...","at":"top|bottom","type":"duz","layer":"text"}`.
    Put it where the subject is not.
-4. Recipe `videos/recipes/<id>.json` (fields at the top of `tools/video/clip_reel.py`): start where something happens. `tune` 0-3 is our own
-   plucked tune, `clip_audio` the clip's sound; nature and city sound alone is often better.
+4. Recipe `videos/recipes/<id>.json` (fields at the top of `tools/video/clip_reel.py`): start where something happens. Music first:
+   `.claude/skills/ses/SKILL.md`, then the recipe. No `tune`, no `sound`.
 5. In `campaign.json`: `format: reel`, `visuals: ["video:reel-<id>"]`, credit in the caption: `Video: Ad / Pexels`.
 6. After the render, look at 6 frames and listen to the levels. A slideshow of photos (`photo_reel.py`) is the last resort.
 
@@ -30,7 +30,7 @@ One real clip, one line, 7 to 10 seconds. The clip already does something (walks
 
 ## Rules
 
-- Sound: royalty-free or original only. Never a commercial track, never a Spotify or YouTube download.
+- Sound: only as `.claude/skills/ses` says. Never a Spotify or YouTube download.
 - Footage: owned, AI-generated, licensed stock, or curated clips with `credit` shown on screen the whole time.
 - The line is there from the first frame; Reels between 7 and 12 seconds unless the story needs more.
 - Encode with `-preset veryfast` unless asked for best quality.

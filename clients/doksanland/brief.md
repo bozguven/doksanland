@@ -113,7 +113,7 @@ Plus **Fotoğraf** (photos and clips for everyone), **Tasarım**, **Video**, **H
 Every post starts with a real photo or real footage. Drawn graphics only for chart jokes.
 Every photo is a line in `photos.json`, every clip a line in `clips.json`, with source, licence and author. No line, no render.
 Clips: Pexels videos need no key. Find the page with a web search, put the id in `clips.json`, push, and look at the contact sheet on the branch `clip-look`.
-Sound: the clip's own, or our own plucked tune (`tools/video/pizz.py`). Never someone's song.
+Sound: small life, grand music, from Instagram's own cleared library through its Audio API (`.claude/skills/ses`). Never a song from anywhere else, never a synthesised tune.
 
 1. **Free licence:** Pexels, Unsplash, Pixabay; Wikimedia Commons and Openverse with CC0, public domain or CC BY.
    Not CC BY-SA (we would have to share our post under it), not NC, not ND.

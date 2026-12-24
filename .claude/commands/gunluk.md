@@ -16,6 +16,7 @@ Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 
    contact sheet (`clip-look`), then recipe + `visuals.json`, push. `render` puts everything on `previews`. Open **every** image and several frames of
    every Reel at a readable size. Text on a face or on the joke, a broken line, a child, a phone number, a plate: fix it.
    **Hikâye:** one "Şu an" story for each of the next days (`.claude/agents/hikaye.md`).
+   **Reels:** music from `.claude/skills/ses`, then `try-audio` must say OK.
 6. **Times:** its own minute, from what it is about (brief, "Times"). Never a round one.
 7. `node tools/campaign.mjs status ready <ids>` → `node tools/campaign.mjs stories` → push, look at the stories. Then **Haklar ve Güvenlik**, posts and stories: a separate subagent (`haklar-guvenlik`) that did not make the item. Write its verdict into `gate`. No PASS → `draft` with `needs`.
    If no subagent can be started in this session, items stay `ready` without a gate and Bertuğ is asked.

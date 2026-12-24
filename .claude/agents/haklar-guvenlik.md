@@ -13,7 +13,7 @@ Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.md`.
    **Real-life wording counts as a fact.** Anything the audience has heard or read themselves (machine messages, announcements, signs,
    games, sayings, how an object was used) must match word for word. Search it, name the source, or FAIL.
 3. **Rights:** every photo is in `photos.json` with a licence that allows commercial use and changes, or a written permission. Open the
-   photo's page and compare. Credit in the caption. No CC BY-SA, NC or ND. No TV stills, ad clips, commercial music, real children.
+   photo's page and compare. Credit in the caption. No CC BY-SA, NC or ND. No TV stills, ad clips, real children. Music only as `audio` from Instagram's Audio API with a `try-audio` OK, never a user's upload of a known song.
    No recognisable stock model presented as the person in the news; representative photos are called "temsili".
    **Zoom into every photo at full size:** phone numbers, plates, names, children in the background. Crop, blur (`blur` field) or change it.
 4. **Voice:** run the voice-tr self-check on `caption_tr` and on the on-screen text.

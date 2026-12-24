@@ -1,0 +1,56 @@
+---
+name: ses
+description: Doksanland's sound. Which music goes under which kind of Reel, how to find it in Instagram's own library and how to put the line on the right note. Use for EVERY Reel, before the recipe is written.
+---
+
+# Ses: small life, grand music
+
+Our sound is a real orchestra playing something famous and serious under something tiny and silly. The music never winks. The joke is that it takes the
+tea, the penguins and the cat completely seriously. People should know it is us with their eyes closed.
+
+## What the numbers say (Dec 2026)
+
+- Comedy videos against the same account's usual views (Blossom, 4,060 videos on TikTok and Instagram, medians, a link and not a proof):
+  trending sound 14.5x · **slow or emotional music 12.3x** · upbeat music 4.1x · talking 2.6x · the scene's own noise 1.5x · **generic stock music 1.5x**.
+- So: never a "funny" stock tune, never music we synthesise ourselves (Bertuğ on 24 Dec 2026: "really bad", and he was right), never a Reel without sound.
+
+## Where it comes from
+
+Only **Instagram's Audio API** (Meta's own, songs cleared for apps like ours). The song is attached when the Reel goes out; it is never inside our file.
+`gh api -X POST repos/bozguven/doksanland/actions/workflows/audio.yml/dispatches -f ref=main -f 'inputs[queries]=mozart|swan lake'`, then read the run's log.
+Empty query = what is trending in that library. `id:<audio id>` = loudness every 0.2 s.
+It is Instagram's cleared library, not the chart. Chart songs are not in it.
+**Not allowed:** `original_sound` results that are somebody's upload of a known song (a remix, a cover, a film line); a song downloaded from anywhere;
+Spotify, YouTube.
+
+## Which music for which Reel
+
+| The Reel | Mood | Start with (audio id) |
+| --- | --- | --- |
+| Two people, a small battle: guests, tea, the bill, "son lokma" | fate knocks | Beethoven 5, 10 s cut (1679656679152719): motif at 0.0 and 2.4 s |
+| A group on the way: lunch, commute, the queue | march | March of the Toy Soldiers (1951570361813593) |
+| Small ones, late ones, confused ones | tiptoe | Dance of the Swans (1404312610977270) |
+| Somebody grand who isn't: a cat, a guest's glass, a boss | court | Eine kleine Nachtmusik (1430515457327745), Waltz of the Flowers (2124222354497919) |
+| Attack, chaos, everybody at once | gallop | Trepak (1767024680073772), William Tell (452136139871082, quiet start), Can Can (830902541258912, quiet start) |
+| Rain, snow, longing, Sunday evening | slow | Vivaldi Winter 2 (599254820508511), Satie Gymnopédie (271420880465004, very quiet), Clair de Lune (1214305965663814, very quiet) |
+| A plan, a crime, sneaking to the fridge | sneaking | Mountain King (647628397410806, starts after 3.4 s), Barber of Seville (671461094197409, quiet) |
+| A big entrance, a victory over nothing | ballroom | Blue Danube (4650417888346814), Vivaldi Allegro (247227693060059) |
+| Animals' own noise is the joke | none | `own_sound: true` in campaign.json, `clip_audio` in the recipe |
+
+When a trending song in the library fits the joke by itself, take it: that is the only thing that beats this table.
+
+## How
+
+1. Choose the music **before** the recipe. It always starts at its first second, so only its first 10 seconds exist for us.
+2. Measure: `starts_at` under 0.5 s and louder than about -30 dB in the first 3 s. A quiet start is a silent Reel.
+3. Two lines: the second line comes **on** the musical answer (`id:` shows where). One line: from the first frame.
+4. `campaign.json`: `"audio": {"id": "...", "title": "...", "artist": "...", "alt": "<second choice id>", "source": "Instagram Audio API"}`. Recipe without `tune`
+   and `sound`. The publisher refuses a Reel with neither `audio` nor `own_sound`.
+5. `gh api -X POST .../workflows/try-audio.yml/dispatches -f ref=main -f 'inputs[ids]=N20'`: Instagram must answer OK. It never publishes.
+6. Not the same piece twice within 10 Reels. A piece whose Reels get many sends comes back sooner.
+7. We measure but can't hear. For a piece not in this table, give Bertuğ the link `https://www.instagram.com/reels/audio/<id>/` in the shift's last message.
+   His ear wins: write what he says here.
+
+## His ear so far
+
+- Plucked, synthesised tune: "really bad". Gone for good.

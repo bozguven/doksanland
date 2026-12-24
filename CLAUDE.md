@@ -11,7 +11,8 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
 1. Read `clients/doksanland/brief.md`: the source of truth (audience, sourcing and rights, off-limits,
    facts rule, approval rules).
 2. Read `clients/doksanland/campaign.json` (or `node tools/campaign.mjs list`): every slot, its desk, status.
-3. **All Turkish copy follows `.claude/skills/voice-tr/SKILL.md`** and passes its self-check.
+3. **Every Reel gets its music from `.claude/skills/ses/SKILL.md`** (Instagram's own library, attached when it goes out).
+   **All Turkish copy follows `.claude/skills/voice-tr/SKILL.md`** and passes its self-check.
 4. Bertuğ follows the work in the control room: `clients/doksanland/control-room.md`. Log what each desk really did.
 5. The newsroom is in `.claude/agents/`; the daily run is `.claude/commands/gunluk.md`.
 
@@ -22,7 +23,7 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
   Others' work without a licence, deals, ads, named private people and borderline topics always need his yes. Any stop from him wins.
 - **Never invent facts.** Unconfirmed → `[DOĞRULANACAK]`; the publisher refuses text that holds it.
 - **Photos:** real photos first. Each one is in `photos.json` with source, licence and author, or it does not render. Found on social
-  media = permission first; a credit is not a permission. No TV stills, ad clips, commercial music or real children.
+  media = permission first; a credit is not a permission. No TV stills, ad clips or real children. Music only through Instagram's Audio API.
 - **Off-limits:** party politics, religion, NSFW/alcohol, economy/crisis/price comparisons, mocking people.
 - **No logins, tokens or passwords in this repo or the chat.** They live in GitHub Secrets and each tool's settings.
 - **Ads are never launched by the agent.**
@@ -41,19 +42,19 @@ clients/doksanland/
 .claude/agents/     genel-yayin-yonetmeni (editor) · gundem · teneffus · nostalji · ekran · yasam · repost · hikaye (stories)
                     · fotograf (photo editor) · tasarim (design) · video · haklar-guvenlik (rights gate) · analitik
 .claude/commands/   gunluk (daily newsroom run)
-.claude/skills/     voice-tr · hyperframes · hyperframes-cli · social
+.claude/skills/     voice-tr · ses (sound) · hyperframes · hyperframes-cli · social
 templates/photo.html the house look: real photo + one line
 templates/card.html chart jokes only: cover | text | list | tazo | chart, post 1080x1350 / story 1080x1920
 render.mjs          node render.mjs doksanland [ids]  (CHROME_PATH=/usr/bin/google-chrome if Chromium can't download)
 tools/campaign.mjs  today | list | pending | approve | status | board | pack
-tools/video/        clip_reel.py (main format: one real clip, one line), pizz.py (our own tune), photo_reel.py,
+tools/video/        clip_reel.py (main format: one real clip, one line), photo_reel.py,
                     hf_reel.py (beat-synced Reels from a JSON recipe), wide_trailer.py, clip.py, beatcut.py
 tools/publish/      meta.mjs (Instagram via Meta Graph API: post, carousel, reel, story), upload-media.sh
 .github/workflows/  render.yml: renders on GitHub to the branch previews · photo-search.yml: licensed photo search ·
                     publish.yml: publishes approved items that are due (triggered every 5 min by cron-job.org) ·
                     community.yml: reads comments into the private draft release `inbox`, sends the replies written there ·
                     clip-look.yml: contact sheets of new clips · stats.yml · peers.yml: how the big pages post ·
-                    radar.yml: news radar, public feeds every 10 minutes, no AI (branch radar)
+                    audio.yml: search Instagram's music · try-audio.yml: does Instagram accept Reel + song · radar.yml: news radar, public feeds every 10 minutes, no AI (branch radar)
 out/doksanland/     renders (not in git); approved media go to the orphan branch publish-media
 ```
 
@@ -67,5 +68,5 @@ out/doksanland/     renders (not in git); approved media go to the orphan branch
 Only `approved` + `mode: auto` items with every file present, no open `needs` and no `[DOĞRULANACAK]`, at the exact minute in the calendar. Images are fetched by
 Instagram from the public `publish-media` branch (JPEG); Reels and video stories are uploaded directly.
 `PUBLISH_ENABLED=true` (GitHub variable) is the master switch; anything else is a dry run.
-Instagram's API cannot add stickers (link, poll, countdown), trending music or edit the bio.
+Instagram's API cannot add stickers (link, poll, countdown) or edit the bio. Since June 2026 it can add music (Audio API).
 Comment text and names never go into a file or a log here: this repository is public. They stay in the draft release `inbox`.
