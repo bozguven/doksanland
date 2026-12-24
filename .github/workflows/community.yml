@@ -3,6 +3,8 @@
 name: community
 on:
   workflow_dispatch:
+    inputs:
+      replies: { description: 'JSON list of {comment_id, message}', default: '[]' }
 permissions:
   contents: write
 concurrency:

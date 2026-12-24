@@ -1,6 +1,7 @@
 // Comments: reads them and sends the replies that were written for them. No AI here, no comment text in the logs.
 // Everything lives in the DRAFT release "inbox": drafts are visible only to people with write access to this repository.
-//   asset comments.json   what people wrote (last 14 days)     body   {"replies":[{comment_id, message, sent?}]}
+//   asset comments.json   what people wrote (last 14 days)     body   {"replies":[...]}: what we answered
+// New replies come in as the workflow input "replies": [{"comment_id":"...","message":"..."}]
 import fs from 'node:fs';
 const T = process.env.META_PAGE_TOKEN, R = process.env.GITHUB_REPOSITORY, GH = process.env.GH_TOKEN, G = 'https://graph.facebook.com/v25.0';
 const LIVE = process.env.PUBLISH_ENABLED === 'true', MAX = 6;
@@ -20,6 +21,8 @@ const all = posts.flatMap((p) => p.comments), open = all.filter((x) => x.usernam
 console.log(`${all.length} comments on ${posts.length} posts, ${open.length} without an answer from us`);
 // 2. send what is waiting
 let q; try { q = JSON.parse(rel.body || '{}'); } catch { q = {}; } q.replies ||= [];
+let add = []; try { add = JSON.parse(JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8')).inputs?.replies || '[]'); } catch { console.log('the input "replies" is not valid JSON: ignored'); }
+for (const r of Array.isArray(add) ? add.slice(0, 20) : []) if (r.comment_id && !q.replies.some((x) => x.comment_id === r.comment_id)) q.replies.push({ comment_id: String(r.comment_id), message: String(r.message || '') });
 let n = 0;
 for (const r of q.replies.filter((x) => !x.sent && !x.skip)) {
   const t = (r.message || '').trim();

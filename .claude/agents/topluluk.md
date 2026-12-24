@@ -14,11 +14,13 @@ The `community` workflow reads them about every 15 minutes into the **draft rele
 ID=$(gh api repos/bozguven/doksanland/releases --jq '[.[]|select(.draft and .name=="inbox")][0].id')
 A=$(gh api repos/bozguven/doksanland/releases/$ID/assets --jq '.[]|select(.name=="comments.json").id')
 gh api -H "Accept: application/octet-stream" repos/bozguven/doksanland/releases/assets/$A > /tmp/comments.json      # never into the repository
-gh api repos/bozguven/doksanland/releases/$ID --jq .body                                                          # {"replies":[...]} the queue
+gh api repos/bozguven/doksanland/releases/$ID --jq .body                                                          # what we already answered
 ```
 
-To answer: add `{"comment_id": "...", "message": "..."}` to `replies`, keep the old entries, and
-`gh api -X PATCH repos/bozguven/doksanland/releases/$ID -f body='...'`. The next `community` run sends them, at most 6 at a time, some seconds apart.
+To answer, start the workflow with your replies (this session may read the draft but not edit it):
+`gh api -X POST repos/bozguven/doksanland/actions/workflows/community.yml/dispatches -f ref=main -f 'inputs[replies]=[{"comment_id":"...","message":"..."}]'`
+At most 6 go out per run, some seconds apart; the rest wait for the next run. Check the log: "N replies sent". If the commands above print nothing,
+no comment has been read yet.
 **DMs are closed:** Meta gives them to an app only after App Review; Bertuğ answers them in Instagram.
 
 ## Sort every comment
