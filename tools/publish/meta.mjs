@@ -224,6 +224,20 @@ if (cmd === 'plan') {
   const lim = await api('GET', `${x.ig}/content_publishing_limit`, { fields: 'quota_usage,config' }).catch((e) => ({ error: e.message }));
   log(`OK · Page "${x.name}" (${x.page}) · Instagram @${x.username} (${x.ig}) · publishing limit: ${JSON.stringify(lim.data?.[0] || lim)}`);
   log(`Mode: ${LIVE ? 'LIVE' : 'dry run'}`);
+} else if (cmd === 'token') {
+  // What can this token do? Prints permissions and expiry, never the token, and no comment text or names.
+  if (!TOKEN) { log('No token set.'); process.exit(1); }
+  const need = ['instagram_basic', 'instagram_content_publish', 'instagram_manage_comments', 'instagram_manage_insights', 'pages_show_list', 'pages_read_engagement'];
+  const d = (await api('GET', 'debug_token', { input_token: TOKEN })).data;
+  const missing = need.filter((p) => !(d.scopes || []).includes(p));
+  log(`type ${d.type} · valid ${d.is_valid} · app ${d.application} · expires ${d.expires_at ? new Date(d.expires_at * 1000).toISOString() : 'never'} · data access until ${d.data_access_expires_at ? new Date(d.data_access_expires_at * 1000).toISOString() : 'n/a'}`);
+  log(`permissions: ${(d.scopes || []).join(', ')}`);
+  log(missing.length ? `MISSING: ${missing.join(', ')}` : 'all needed permissions are there');
+  const x = await ids();
+  log(`Page "${x.name}" · Instagram @${x.username}`);
+  const ins = await api('GET', `${x.ig}/insights`, { metric: 'reach', period: 'day' }).then(() => 'works', (e) => `fails: ${e.message}`);
+  log(`insights: ${ins}`);
+  if (missing.length || d.type !== 'PAGE' || x.username !== 'doksanland' || d.expires_at || ins !== 'works') process.exitCode = 1;
 } else if (cmd === 'run') {
   const only = args[0] === '--now' ? args[1] : null;
   if (LIVE && !TOKEN) { log('PUBLISH_ENABLED is true but META_PAGE_TOKEN is missing.'); process.exit(1); }
@@ -273,5 +287,5 @@ if (cmd === 'plan') {
   fs.writeFileSync(f, JSON.stringify({ at: now.toISOString(), followers: me.followers_count, posts_count: me.media_count, history, posts }, null, 1) + '\n');
   log(`stats: ${me.followers_count} followers, ${me.media_count} posts`);
 } else {
-  log('Commands: plan | media | check | stats | run [--now <id>]');
+  log('Commands: plan | media | check | token | stats | run [--now <id>]');
 }

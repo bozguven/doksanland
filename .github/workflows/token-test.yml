@@ -1,0 +1,18 @@
+# Checks a new Meta token before anything uses it. Reads only. It never prints the token.
+# Save the new token as the secret META_PAGE_TOKEN_NEW, then run this.
+name: token-test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node tools/publish/meta.mjs token
