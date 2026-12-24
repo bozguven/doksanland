@@ -1,5 +1,13 @@
 # Follow list for @doksanland
 
+**Followed on 24 Dec 2026 (15), each profile opened first:** @halkekmag @onediocom @listelistcom @emrahablak @nuri.cetin
+@edasayiinn @aylakanimasyon @uberkuloz @efruzaydin @kaangungoor @catsofistanbul @everydayturkey @unfilteredcorporate
+@daveyboyyyyyy @elisgunesustun
+
+Opened and not followed: @swift.hoteltr (advertises a game) · @halilibrahimgoker (now mostly fashion and acting) ·
+@serdargokalp (not our tone) · @2000ler.nostalji (page no longer exists) · @sehirhatlari (empty account, not the ferry company).
+@edasayiinn says in the bio not to put a logo on the videos: respect that. Following is not a permission to repost.
+
 Following is low-risk — it is not a repost. Each line says why, so the list stays a working tool.
 
 **Rights status for every creator below is `unknown`:** handles come from named published sources
