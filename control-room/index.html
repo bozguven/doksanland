@@ -18,11 +18,11 @@ button.p{background:var(--ink);color:var(--bg)}button:focus-visible,select:focus
 .top{background:var(--y);color:#161311}.top .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:32px;padding-block:26px 0;align-items:end}
 .top h1{font:900 17px/1.2 Archivo,sans-serif}.nx{font:900 clamp(32px,5.4vw,58px)/1.02 Archivo,sans-serif;letter-spacing:-.03em;margin:22px 0 12px;text-wrap:balance}
 .top p{font-weight:600;max-width:52ch}.f{display:flex;flex-wrap:wrap;gap:10px 34px;margin:26px 0 28px}.f b{display:block;font:900 32px/1.05 Archivo,sans-serif}.f span{font-size:14px;font-weight:600}
-.top img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+#nb{padding:0;border:0;border-radius:0;background:none;display:block;width:100%}#nb[hidden]{display:none}.top img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}nav .w{display:flex;gap:24px;overflow-x:auto}nav a{flex:none;padding:14px 0;color:inherit;font-weight:700;text-decoration:none;font-size:15px}
 @media(max-width:640px){.top .w{grid-template-columns:1fr;gap:0;padding-top:20px}.top img{aspect-ratio:1;object-position:50% 100%}.nx{margin-top:14px}}
 </style>
-<header class="top"><div class="w"><div><h1>Doksanland control room</h1><div class="nx" id="nx">Opening the newsroom…</div><p id="nt"></p><div class="f" id="fig"></div></div><img id="ni" alt="" hidden></div></header>
+<header class="top"><div class="w"><div><h1>Doksanland control room</h1><div class="nx" id="nx">Opening the newsroom…</div><p id="nt"></p><div class="f" id="fig"></div></div><button id="nb" aria-label="Open the next post" hidden><img id="ni" alt=""></button></div></header>
 <nav aria-label="Sections"><div class="w"><a href="#you">Waiting for you</a><a href="#desks">Departments</a><a href="#log">What they did</a><a href="#cal">Calendar</a><a href="#grow">Growth</a></div></nav>
 <main class="w">
 <style>
@@ -44,11 +44,18 @@ nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid
 <section id="desks"><h2>Departments</h2><p class="m">Open a desk to see its job and history, or to leave it a note. Notes are read at the start of the next shift.</p><div class="d" id="dk"></div></section>
 <style>.l{list-style:none;margin:16px 0 0;padding:0}.l li{display:grid;grid-template-columns:104px minmax(0,170px) minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid var(--line)}.l b{font-weight:700}.l time{color:var(--mut);font-size:14px}#lf{min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);margin-top:14px;font-size:16px}@media(max-width:700px){.l li{grid-template-columns:96px minmax(0,1fr)}.l p{grid-column:1/3}}</style>
 <section id="log"><h2>What they did</h2><select id="lf" aria-label="Filter by department"><option value="">All departments</option></select><ul class="l" id="lg"></ul></section>
-<style>.k{margin-top:16px;border-top:2px solid var(--ink)}.k div{display:grid;grid-template-columns:44px minmax(0,150px) minmax(0,1fr) auto;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.k img{width:44px;height:55px;object-fit:cover}.k em{font-style:normal;font-weight:700;font-size:14px}@media(max-width:700px){.k div{grid-template-columns:44px minmax(0,1fr) auto}.k .t{grid-column:2/4;grid-row:2;margin-top:-10px}}</style>
-<section id="cal"><h2>Calendar</h2><p class="m">Istanbul time. Paris is two hours earlier.</p><div class="k" id="kl"></div></section>
+<style>.k{margin-top:16px;border-top:2px solid var(--ink)}.k .row{width:100%;text-align:left;border:0;border-radius:0;font-weight:400;font-size:16px;display:grid;grid-template-columns:44px minmax(0,150px) minmax(0,1fr) auto;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.k img{width:44px;height:55px;object-fit:cover}.k .row:hover{background:var(--soft)}.k em{font-style:normal;font-weight:700;font-size:14px}@media(max-width:700px){.k .row{grid-template-columns:44px minmax(0,1fr) auto}.k .t{grid-column:2/4;grid-row:2;margin-top:-10px}}</style>
+<section id="cal"><h2>Calendar</h2><p class="m">Istanbul time. Paris is two hours earlier. Click a post to see all of it.</p><div class="k" id="kl"></div></section>
 <style>.gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;margin-top:18px;padding-bottom:70px}.gr svg{width:100%;height:190px;display:block}.gr ol{margin:8px 0 0;padding-left:20px}.gr li{margin-bottom:6px}.big{font:900 60px/1 Archivo,sans-serif}</style>
 <section id="grow"><h2>Growth</h2><div class="gr"><div><div class="big" id="fo">–</div><p id="fn"></p><svg id="ch" role="img" aria-label="Followers per day"></svg></div><div><h3>Best posts</h3><ol id="best"></ol></div><div><h3>What we are testing</h3><ol id="ex"></ol></div></div></section>
 </main>
+<style>
+#v{width:min(980px,100vw);max-width:none;max-height:100dvh;padding:0;border:0;background:var(--bg);color:var(--ink);border-radius:14px}#v::backdrop{background:#000b}
+#v .q{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px)}#v .st{height:100%;background:#111;align-items:center}#v .st img,#v video{width:100%;max-height:86dvh;object-fit:contain;display:block;background:#111}
+#v aside{padding:22px;display:flex;flex-direction:column;gap:14px}#v h2{font-size:24px}#v .cap{white-space:pre-line}#v .pg{display:flex;gap:8px;align-items:center}#v .pg span{flex:1;text-align:center;font-weight:700}#x{align-self:flex-end}
+@media(max-width:720px){#v{border-radius:0;height:100dvh}#v .q{grid-template-columns:1fr}#v .st img,#v video{max-height:62dvh}#x{position:sticky;top:0}}
+</style>
+<dialog id="v" aria-labelledby="vh"><div class="q"><div id="vm"></div><aside><button id="x">Close</button><h2 id="vh"></h2><div class="m" id="vw"></div><div class="pg" id="vp"><button data-go="-1">Back</button><span id="vn"></span><button data-go="1">Next</button></div><p class="cap" id="vc"></p><p class="m" id="vs"></p></aside></div></dialog>
 <script>
 {
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
@@ -64,7 +71,7 @@ function top(){
  if(n){const h=(IST(n)-Date.now())/36e5,ok=n.status==='approved';
   $('nx').textContent=ok?(h>0?`Next post goes out in ${h<1?Math.max(1,Math.round(h*60))+' minutes':Math.round(h)+' hours'}.`:'The post is going out now.'):(h>0?'The next post still needs your yes.':'This post is late: it needs your yes.');
   $('nt').textContent=`${n.id}, ${name(n.desk)}: “${n.line.replace(/\n/g,' ')}” ${day(IST(n))}, ${n.time} Istanbul (${IST(n).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Paris'})} Paris).`;
-  if(img(n)){$('ni').src=img(n);$('ni').alt=n.line;$('ni').hidden=false}}
+  if(img(n)){$('ni').src=img(n);$('ni').alt=n.line;$('nb').hidden=false;$('nb').dataset.view=n.id}}
  else{$('nx').textContent=S.posts.length?'Nothing is planned after today.':'No posts yet.';$('nt').textContent='The morning shift fills the next two days.'}
  const f=S.meta.stats,w=S.posts.filter(p=>p.status==='draft'&&!held(p)).length;
  $('fig').innerHTML=[[f?f.followers.toLocaleString('en-GB'):'–','followers'],[f?f.posts_count:'–','posts live'],[w,'waiting for you'],[S.agents.filter(a=>a.state!=='off').length,'desks set up']].map(([b,s])=>`<div><b>${E(b)}</b><span>${s}</span></div>`).join('')}
@@ -72,14 +79,14 @@ function you(){
  $('todo').innerHTML=(S.meta.todo?.items||[]).map(t=>`<li><b>${E(t.title)}</b><br><span class="m">${E(t.why)}</span></li>`).join('')||'<li>No jobs for you besides the posts below.</li>';
  const L=S.posts.filter(p=>['draft','hold'].includes(p.status)).sort((a,b)=>IST(a)-IST(b));
  for(const i of[...pick])if(!L.some(p=>p.id===i&&!held(p)))pick.delete(i);
- $('ap').innerHTML=L.map(p=>{const h=held(p);return`<article class="c"><div class="st" tabindex="0" aria-label="${E(p.id)} images">${(p.imgs||[]).filter(x=>/^[\w-]+$/.test(x)).map(x=>`<img src="p/${x}.jpg" alt="" loading="lazy">`).join('')}</div><h3>${E(p.id)} · ${E(p.line.replace(/\n/g,' '))}</h3><div class="m">${E(day(IST(p)))} ${E(p.time)} · ${E(name(p.desk))} · ${E(p.format)}${p.imgs?.length>1?` · ${p.imgs.length} ${p.format==='reel'?'shots':'slides, swipe'}`:''}</div><p class="cap">${E(p.caption)}</p>${p.ask?`<p class="hold">${E(p.ask)}</p>`:''}${h?`<p class="hold">You put this on hold.</p>`:''}<div class="b">${h?`<button data-un="${E(h.id)}">Take off hold</button>`:`<button data-ok="${E(p.id)}" aria-pressed="${pick.has(p.id)}">${pick.has(p.id)?'Ticked ✓':'Approve'}</button><button data-hold="${E(p.id)}">Hold</button>`}</div></article>`}).join('')||'<p>All planned posts have your answer.</p>';bar()}
+ $('ap').innerHTML=L.map(p=>{const h=held(p);return`<article class="c"><div class="st" tabindex="0" aria-label="${E(p.id)} images">${(p.imgs||[]).filter(x=>/^[\w-]+$/.test(x)).map(x=>`<img src="p/${x}.jpg" alt="" loading="lazy">`).join('')}</div><h3>${E(p.id)} · ${E(p.line.replace(/\n/g,' '))}</h3><div class="m">${E(day(IST(p)))} ${E(p.time)} · ${E(name(p.desk))} · ${E(p.format)}${p.imgs?.length>1?` · ${p.imgs.length} ${p.format==='reel'?'shots':'slides, swipe'}`:''}</div><p class="cap">${E(p.caption)}</p>${p.ask?`<p class="hold">${E(p.ask)}</p>`:''}${h?`<p class="hold">You put this on hold.</p>`:''}<div class="b">${h?`<button data-un="${E(h.id)}">Take off hold</button>`:`<button data-ok="${E(p.id)}" aria-pressed="${pick.has(p.id)}">${pick.has(p.id)?'Ticked ✓':'Approve'}</button><button data-hold="${E(p.id)}">Hold</button>`}</div></article>`}).join('')||'<p>All planned posts have your answer. See them in the calendar below.</p>';bar()}
 function bar(){const a=[...pick].sort();$('bar').hidden=!a.length;$('bt').textContent='approve '+a.join(', ')}
 function desks(){
  if(document.activeElement?.tagName==='TEXTAREA')return;
  $('dk').innerHTML=[...S.agents].sort((a,b)=>a.order-b.order).map(a=>{const L=S.log.filter(l=>l.agent===a.id).slice(0,5),N=S.notes.filter(n=>n.agent===a.id&&n.state!=='done');return`<details data-a="${E(a.id)}"${open.has(a.id)?' open':''}><summary><i class="${a.state==='on'?'on':a.state==='wait'?'wait':a.state==='off'?'off':''}"></i><b>${E(a.name)}</b><span class="now">${E(a.now)}</span><span class="m">${N.length?N.length+' note'+(N.length>1?'s':''):''}</span></summary><div class="in"><p>${E(a.job)}</p>${L.length?`<ul>${L.map(l=>`<li>${E(l.text)} <span class="m">${E(when(l.at))}</span></li>`).join('')}</ul>`:'<p class="m">Nothing logged yet.</p>'}${N.map(n=>`<div class="nt">Your note: ${E(n.text)}</div>`).join('')}<label class="m" for="n-${E(a.id)}">Note for ${E(a.name)}</label><textarea id="n-${E(a.id)}" data-t="${E(a.id)}">${E(draft[a.id])}</textarea><div><button class="p" data-send="${E(a.id)}">Leave note</button></div></div></details>`}).join('')}
 function log(){const f=$('lf').value;$('lg').innerHTML=S.log.filter(l=>!f||l.agent===f).slice(0,60).map(l=>`<li><time>${E(when(l.at))}</time><b>${E(name(l.agent))}</b><p>${E(l.text)}</p></li>`).join('')||'<li>Nothing here yet.</li>'}
 function opts(){const v=$('lf').value;$('lf').innerHTML='<option value="">All departments</option>'+S.agents.map(a=>`<option value="${E(a.id)}">${E(a.name)}</option>`).join('');$('lf').value=v}
-function cal(){$('kl').innerHTML=S.posts.filter(p=>p.status!=='retired').sort((a,b)=>IST(a)-IST(b)).map(p=>`<div>${img(p)?`<img src="${img(p)}" alt="">`:'<span></span>'}<span>${E(day(IST(p)))}, ${E(p.time)}</span><span class="t">${E(p.id)} · ${E(p.line.replace(/\n/g,' '))} <span class="m">${E(name(p.desk))}</span></span><em>${held(p)?'On hold':stat(p)}</em></div>`).join('')||'<p>Empty calendar.</p>'}
+function cal(){$('kl').innerHTML=S.posts.filter(p=>p.status!=='retired').sort((a,b)=>IST(a)-IST(b)).map(p=>`<button class="row" data-view="${E(p.id)}">${img(p)?`<img src="${img(p)}" alt="">`:'<span></span>'}<span>${E(day(IST(p)))}, ${E(p.time)}</span><span class="t">${E(p.id)} · ${E(p.line.replace(/\n/g,' '))} <span class="m">${E(name(p.desk))}</span></span><em>${held(p)?'On hold':stat(p)}</em></button>`).join('')||'<p>Empty calendar.</p>'}
 function grow(){const f=S.meta.stats;if(!f)return;const n=f.followers,g=[100,1e3,1e4,5e4,1e5,5e5,1e6].find(x=>x>n);
  $('fo').textContent=n.toLocaleString('en-GB');$('fn').textContent=`followers on ${when(f.at)}. Next milestone: ${g.toLocaleString('en-GB')}.`;
  $('best').innerHTML=(f.posts||[]).slice().sort((a,b)=>b.likes+3*b.comments-a.likes-3*a.comments).slice(0,5).map(p=>`<li>${E(p.item||p.type)}: ${+p.likes} likes, ${+p.comments} comments</li>`).join('')||'<li>Nothing is live yet. This fills after the first post.</li>';
@@ -87,9 +94,19 @@ function grow(){const f=S.meta.stats;if(!f)return;const n=f.followers,g=[100,1e3
  const h=f.history||[],w=$('ch').clientWidth||300;if(h.length<2){$('ch').innerHTML=`<line x1="0" x2="${w}" y1="150" y2="150" stroke="var(--line)"/><text x="0" y="178" fill="var(--mut)" font-size="14">The curve starts with the second daily count.</text>`;return}
  const M=Math.max(...h.map(x=>x.followers),1),X=i=>6+i*(w-12)/(h.length-1),Y=v=>150-v/M*130;
  $('ch').innerHTML=`<polyline fill="none" stroke="var(--ink)" stroke-width="3" points="${h.map((x,i)=>X(i)+','+Y(x.followers)).join(' ')}"/><circle cx="${X(h.length-1)}" cy="${Y(h.at(-1).followers)}" r="6" fill="#ffd23f" stroke="var(--ink)" stroke-width="2"/><text x="0" y="178" fill="var(--mut)" font-size="14">${E(h[0].day)}</text><text x="${w}" y="178" text-anchor="end" fill="var(--mut)" font-size="14">${E(h.at(-1).day)}</text>`}
+let cur=0,n=0;
+function view(id){const p=S.posts.find(x=>x.id===id);if(!p)return;const I=(p.imgs||[]).filter(x=>/^[\w-]+$/.test(x)),vid=/^[\w-]+$/.test(p.video||'');cur=0;n=vid?1:I.length;
+ $('vm').innerHTML=vid?`<video src="p/${p.video}.mp4" poster="p/${I[0]}.jpg" controls playsinline></video>`:`<div class="st" id="vt" tabindex="0" aria-label="Slides">${I.map((x,i)=>`<img src="p/${x}.jpg" alt="Slide ${i+1}">`).join('')}</div>`;
+ $('vh').textContent=p.line.replace(/\n/g,' ');$('vw').textContent=`${p.id} · ${name(p.desk)} · ${p.format} · ${day(IST(p))}, ${p.time} Istanbul · ${held(p)?'On hold':stat(p)}`;$('vc').textContent=p.caption;
+ $('vs').textContent=p.status==='approved'?`This goes out by itself at its time. To stop it right away, write “stop ${p.id}” to Claude in the chat.`:p.status==='draft'?`Not approved. To approve it, write “approve ${p.id}” to Claude in the chat.`:'';
+ $('vp').hidden=n<2;$('vp').style.display=n<2?'none':'';$('vn').textContent='1 of '+n;$('vt')?.addEventListener('scroll',e=>{cur=Math.round(e.target.scrollLeft/e.target.clientWidth);$('vn').textContent=(cur+1)+' of '+n});$('v').showModal()}
+const go=k=>{const t=$('vt');if(t){cur=Math.max(0,Math.min(n-1,cur+k));t.scrollTo({left:cur*t.clientWidth,behavior:'instant'})}};
+$('v').addEventListener('click',e=>{if(e.target===$('v'))$('v').close()});$('v').addEventListener('close',()=>{$('vm').innerHTML=''});
+$('v').addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
 const all=()=>{top();you();desks();log();cal();grow()};
 const note=async o=>{const id='n'+Date.now();try{await db.doc('notes/'+id).set({...o,state:'new',at:new Date().toISOString()})}catch(e){$('nt').textContent='That did not save. Try again, or tell Claude in the chat.'}};
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.view)return view(d.view);if(b.id==='x')return $('v').close();if(d.go)return go(+d.go);
  if(d.ok){pick.has(d.ok)?pick.delete(d.ok):pick.add(d.ok);b.setAttribute('aria-pressed',pick.has(d.ok));b.textContent=pick.has(d.ok)?'Ticked ✓':'Approve';bar()}
  if(d.hold){pick.delete(d.hold);b.disabled=true;await note({agent:'yonetmen',post:d.hold,kind:'hold',text:'Hold '+d.hold})}
  if(d.un){b.disabled=true;try{await db.doc('notes/'+d.un).update({state:'done'})}catch{b.disabled=false}}
