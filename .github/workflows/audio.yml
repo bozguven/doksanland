@@ -1,0 +1,22 @@
+# Finds Instagram music for our Reels (official Audio API). Reads only, never posts.
+name: audio
+on:
+  workflow_dispatch:
+    inputs:
+      queries: { description: 'searches, separated by |  (empty = trending)', default: '' }
+permissions:
+  contents: read
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW }}
+      Q: ${{ github.event.inputs.queries }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - run: |
+          if [ -z "$Q" ]; then node tools/publish/audio.mjs; else IFS='|' read -ra A <<< "$Q"; node tools/publish/audio.mjs "${A[@]}"; fi
