@@ -16,6 +16,7 @@ const FEEDS = [
   ['upi-odd', 'https://rss.upi.com/news/odd_news.rss'],
   ['goodnews', 'https://www.goodnewsnetwork.org/feed/'],
 ];
+const TECH = new Set(['webtekno', 'shiftdelete', 'webrazzi']); // three tech sites with the same phone rumour are one voice
 const HOT_SEARCHES = 2000, MAX_WAKES = 4, GAP_MIN = 90;
 // The brief's off-limits list plus what never suits us. Beginnings of words; "=word" means exactly that word.
 const OFF = ('siyas seçim parti =chp =akp =mhp =dem erdoğan imamoğlu bakan cumhurbaş milletvek meclis belediye trump putin netanyahu israil gazze filistin ukrayna rusya ' +
@@ -58,7 +59,7 @@ for (const i of items) {
 const old = existsSync('radar-old.json') ? JSON.parse(readFileSync('radar-old.json', 'utf8')) : {};
 const leads = groups.map((g) => {
   const { k, ...top } = g[0], sources = [...new Set(g.map((i) => i.src))], searches = Math.max(...g.map((i) => i.searches || 0));
-  return { ...top, sources, searches, hot: searches >= HOT_SEARCHES || sources.length >= 2, also: g.slice(1, 4).map((i) => `${i.src}: ${i.title}`) };
+  return { ...top, sources, searches, hot: searches >= HOT_SEARCHES || new Set(sources.map((x) => TECH.has(x) ? 'tech' : x.split('-')[0])).size >= 2, also: g.slice(1, 4).map((i) => `${i.src}: ${i.title}`) };
 }).sort((a, b) => b.hot - a.hot || b.sources.length - a.sources.length || b.searches - a.searches || b.at.localeCompare(a.at)).slice(0, 60);
 
 // Wake the news desk? Only for a hot lead it has not been told about, by day in Türkiye, with room between two wakes.
