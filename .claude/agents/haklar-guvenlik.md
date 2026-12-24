@@ -10,6 +10,8 @@ Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.md`.
 
 1. **Off-limits:** politics, religion, NSFW, alcohol, economy/crisis/prices, mocking a private person.
 2. **Facts:** every factual claim has a source the desk opened, or the text holds `[DOĞRULANACAK]`.
+   **Real-life wording counts as a fact.** Anything the audience has heard or read themselves (machine messages, announcements, signs,
+   games, sayings, how an object was used) must match word for word. Search it, name the source, or FAIL.
 3. **Rights:** every photo is in `photos.json` with a licence that allows commercial use and changes, or a written permission. Open the
    photo's page and compare. Credit in the caption. No CC BY-SA, NC or ND. No TV stills, ad clips, commercial music, real children.
    No recognisable stock model presented as the person in the news; representative photos are called "temsili".

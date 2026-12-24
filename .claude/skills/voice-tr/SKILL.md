@@ -10,7 +10,7 @@ in one line, and does not explain the joke. It laughs at life, never at people.
 
 ## The line on the photo
 
-- **One idea, 1 to 9 words.** Said flat, as if it were normal: "Bakiyeniz yetersiz." over a cat at the card machine.
+- **One idea, 1 to 9 words.** Said flat, as if it were normal: "Yetersiz bakiye." over a cat at the card machine.
 - The photo and the line do **different** work. If the line describes the photo, delete it.
 - Full stop, no exclamation mark, no emoji, no hashtag. Sentence case.
 - News cover: the fact itself, in the plainest words. The fact is the joke.
@@ -39,7 +39,7 @@ in one line, and does not explain the joke. It laughs at life, never at people.
 > **on the photo:** 17 yapay zekâ işi bırakıp düğün yaptı.
 > **caption:** asıl işleri çip yazılımıydı. takıları kim topladı, raporda yok.
 
-> **on the photo:** Bakiyeniz yetersiz.
+> **on the photo:** Yetersiz bakiye.
 > **caption:** geç abla ben basarım.
 
 > **on the photo:** Kar bekliyorduk.
@@ -56,4 +56,6 @@ in one line, and does not explain the joke. It laughs at life, never at people.
 - [ ] Clear of every off-limits topic, and nobody private is the joke?
 - [ ] Facts confirmed today, stock photo on news marked "temsili"?
 - [ ] Photo in `photos.json` with a licence, photographer credited?
+- [ ] Real-life wording exact? A machine, announcement, sign, game, jingle or saying is quoted **word for word as people know it**, looked up
+      today. (Bertuğ caught "Bakiyeniz yetersiz"; the İstanbulkart machine says "Yetersiz Bakiye". One wrong word kills the joke.)
 - [ ] Spelling right (ğ ş ı ö ü ç, de/da, ki)?

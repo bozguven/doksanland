@@ -74,6 +74,9 @@ mocking private people.
 Nothing invented. News needs the original source or two independent ones, opened that day. Unconfirmed text carries
 `[DOĞRULANACAK]` and the publisher refuses it. The orange camera date is always the posting date, never a fake old one.
 
+Real-life wording is a fact too: what the machine says, what the announcement says, what mothers say. Look it up and quote it word for
+word. Our readers know it by heart, and one wrong word ends the joke.
+
 ## Approval and stop
 
 - Bertuğ approves every item until he says otherwise. Gündem and Repost always need his yes.
