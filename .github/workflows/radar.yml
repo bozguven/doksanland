@@ -1,0 +1,31 @@
+# News radar, every 10 minutes (publish.yml starts it). Public RSS feeds -> one small file on the branch "radar". No AI, never posts.
+name: radar
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/radar.mjs', '.github/workflows/radar.yml']
+permissions:
+  contents: write
+concurrency:
+  group: radar
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      NEWS_WAKE_URL: ${{ secrets.NEWS_WAKE_URL }}
+      NEWS_WAKE_TOKEN: ${{ secrets.NEWS_WAKE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: git fetch -q origin radar && git show FETCH_HEAD:radar.json > radar-old.json || rm -f radar-old.json
+      - run: node tools/radar.mjs
+      - name: Put it on the branch radar
+        if: always()
+        run: |
+          test -f radar.json || exit 0
+          mkdir /tmp/r && cp radar.json /tmp/r/ && cd /tmp/r && git init -q -b radar && git add -A
+          git -c user.name=doksanland-radar -c user.email=radar@users.noreply.github.com commit -qm "radar"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" radar
