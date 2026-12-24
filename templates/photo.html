@@ -12,6 +12,7 @@ render.mjs injects one entry of visuals.json as window.CARD and screenshots .car
   stamp   film-camera date in the corner, e.g. "24 12 '26" (our signature; use on nostalgia and Bülten covers)
   count   "2/5" on carousels
   credit  "@handle" for reposted material: always printed on the image
+  blur    [[x,y,w,h], ...] in % of the card: softens a phone number, a plate, a private name in the photo
   layer   "photo" | "text": used by the Reel tool to get the two layers apart
 -->
 <html lang="tr"><head><meta charset="utf-8"><style>
@@ -29,6 +30,7 @@ render.mjs injects one entry of visuals.json as window.CARD and screenshots .car
 .card.story{height:1920px}
 .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .sh{position:absolute;inset:0}
+.bl{position:absolute;border-radius:50%;backdrop-filter:blur(16px)}
 .at-bottom .sh{background:linear-gradient(180deg,#0000 42%,#0009 78%,#000c)}
 .at-top .sh{background:linear-gradient(0deg,#0000 45%,#0008 80%,#000b),linear-gradient(180deg,#0000 82%,#0008)}
 .at-center .sh{background:#0005}
@@ -47,14 +49,14 @@ render.mjs injects one entry of visuals.json as window.CARD and screenshots .car
 .ft .r{margin-left:auto;letter-spacing:.02em;font-weight:700}
 .st{position:absolute;right:70px;bottom:70px;font:400 34px/1 Seg;color:#ff8a1e;text-shadow:0 0 14px #ff5a00aa}
 .story .st{bottom:432px}
-.L-text{background:none}.L-text .ph,.L-photo .sh,.L-photo .tx,.L-photo .ft,.L-photo .st{display:none}
+.L-text{background:none}.L-text .ph,.L-text .bl,.L-photo .sh,.L-photo .tx,.L-photo .ft,.L-photo .st{display:none}
 </style></head><body><script>
 const c=window.CARD||{text:'Deneme',stamp:"24 12 '26"};
 const e=(s='')=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 document.documentElement.style.background=document.body.style.background='transparent';
 document.body.innerHTML=`<div class="card ${c.format||'post'} at-${c.at||'bottom'} ${c.type||'duz'} L-${c.layer||'all'}">
 <img class="ph" src="${e(c.photo_url)}" style="object-position:${e(c.focus||'50% 50%')};transform:scale(${+c.zoom||1});transform-origin:${e(c.focus||'50% 50%')}">
-<div class="sh"></div>${c.text?`<div class="tx"><div class="t">${e(c.text)}</div>${c.sub?`<div class="sub">${e(c.sub)}</div>`:''}</div>`:''}
+${(c.blur||[]).map(([x,y,w,h])=>`<div class="bl" style="left:${+x}%;top:${+y}%;width:${+w}%;height:${+h}%"></div>`).join('')}<div class="sh"></div>${c.text?`<div class="tx"><div class="t">${e(c.text)}</div>${c.sub?`<div class="sub">${e(c.sub)}</div>`:''}</div>`:''}
 <div class="ft"><i></i>DOKSANLAND${c.credit?`<span class="r">Kaynak: ${e(c.credit)}</span>`:c.count&&!c.stamp?`<span class="r">${e(c.count)}</span>`:''}</div>
 ${c.stamp&&!c.credit?`<div class="st">${e(c.stamp)}</div>`:''}</div>`;
 const im=document.querySelector('.ph');

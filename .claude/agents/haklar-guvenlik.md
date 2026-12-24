@@ -15,6 +15,7 @@ Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.md`.
 3. **Rights:** every photo is in `photos.json` with a licence that allows commercial use and changes, or a written permission. Open the
    photo's page and compare. Credit in the caption. No CC BY-SA, NC or ND. No TV stills, ad clips, commercial music, real children.
    No recognisable stock model presented as the person in the news; representative photos are called "temsili".
+   **Zoom into every photo at full size:** phone numbers, plates, names, children in the background. Crop, blur (`blur` field) or change it.
 4. **Voice:** run the voice-tr self-check on `caption_tr` and on the on-screen text.
 5. **Files:** every visual in `visuals` exists in `out/doksanland/` (PNG or MP4), carousels have 2 to 10 slides.
 6. **Fit:** the format matches the slot; no duplicate of a post from the last 14 days.
