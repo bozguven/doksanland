@@ -373,7 +373,8 @@
   "photo": "kedi-bavul",
   "text": "Cuma, 16:41.\nBen çıktım sayılır.",
   "at": "top",
-  "by": "Fotoğraf: Svetlana Bützberger / Pexels"
+  "by": "Fotoğraf: Svetlana Bützberger / Pexels",
+  "focus": "22% 50%"
  },
  {
   "id": "n19-1",
@@ -396,7 +397,9 @@
   "format": "story",
   "photo": "kedi-masa",
   "text": "Pazartesi, 12:19.\nHafta çok yoğun geçti.",
-  "at": "bottom",
-  "by": "Fotoğraf: Beyzaa Yurtkuran / Pexels"
+  "at": "top",
+  "by": "Fotoğraf: Beyzaa Yurtkuran / Pexels",
+  "focus": "92% 100%",
+  "zoom": 1.55
  }
 ]
