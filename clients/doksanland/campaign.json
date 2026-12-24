@@ -973,7 +973,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "bertug": "2026-12-24"
       },
@@ -984,6 +984,15 @@
       "story": {
         "at": "top",
         "by": "Fotoğraf temsili: Samet Tecimen / Pexels\nKaynak: OpenAI raporu, 23 Aralık 2026"
+      },
+      "attempts": {
+        "instagram_carousel": 1
+      },
+      "published": {
+        "instagram_carousel": {
+          "id": "18039919439857277",
+          "at": "2026-12-24T16:36:54.224Z"
+        }
       }
     },
     {
