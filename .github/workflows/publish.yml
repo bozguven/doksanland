@@ -70,9 +70,12 @@ jobs:
             git commit -m "publisher: record published items [skip ci]"
             for n in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
           fi
-      - name: Every 15 minutes, look at the comments (community.yml)
+      - name: Look at the comments every 15 minutes, count the numbers every hour
         if: always()
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
-        run: if [ $((10#$(date +%M) % 15)) -lt 5 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/community.yml/dispatches" -f ref=main; fi
+        run: |
+          M=$((10#$(date +%M)))
+          if [ $((M % 15)) -lt 5 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/community.yml/dispatches" -f ref=main; fi
+          if [ $M -ge 40 ] && [ $M -lt 45 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/stats.yml/dispatches" -f ref=main; fi

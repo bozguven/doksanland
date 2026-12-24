@@ -6,3 +6,11 @@ out
 videos/*/assets/media/*.mp4
 videos/*/assets/media/*.wav
 videos/*/.hyperframes/
+
+iphone-widget/sheet-*.png
+iphone-widget/preview.json
+iphone-widget/index.html
+iphone-widget/replies.json
+iphone-widget/start.js
+iphone-widget/review.json
+iphone-widget/look.json

@@ -1,16 +1,14 @@
-# Counts followers, likes, comments, reach, shares and saves twice a day into clients/doksanland/stats.json. Reads only, never posts.
+# Counts followers, likes, comments, reach, shares and saves every hour (the publisher starts it) into clients/doksanland/stats.json. Reads only, never posts.
 name: stats
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '35 5,19 * * *'
   push:
     branches: [main]
     paths: ['.github/workflows/stats.yml']
 permissions:
   contents: write
 concurrency:
-  group: publish
+  group: stats
   cancel-in-progress: false
 jobs:
   stats:

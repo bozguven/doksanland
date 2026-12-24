@@ -28,3 +28,9 @@ Desk ids: yonetmen, gundem, repost, teneffus, yasam, ekran, nostalji, fotograf, 
 New images: 720 px wide JPEG, `p/<visual-id>.jpg`, added with `publish_files` in patch mode (only the new files; never drop index.html).
 Status comes from campaign.json: when the publisher wrote `published` there, set it here too.
 English for the page's text, Turkish for the posts. No commenter names, no secrets.
+
+## iPhone widget
+
+Bertuğ has a widget (artifact https://claude.ai/artifact/HYPyvaqx9VZQFcUsEbsbG5, code in `iphone-widget/`). It reads `campaign.json`, `stats.json` and the pictures
+`control-room/p/<visual>.jpg` from `main`. So: every new post's picture is committed there **before or with** the calendar entry (Reels: `<id>-1.jpg`), and `title` in
+campaign.json is the post's line, at most 45 characters. Change the widget itself only when he asks.
