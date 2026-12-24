@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main, v2]
-    paths: ['clients/doksanland/photo-requests.txt', 'tools/photos.mjs', '.github/workflows/photo-search.yml']
+    paths: ['clients/doksanland/photo-requests.txt', 'clients/doksanland/photos.json', 'tools/photos.mjs', 'tools/licence.mjs', '.github/workflows/photo-search.yml']
 permissions:
   contents: read
 jobs:
@@ -16,5 +16,8 @@ jobs:
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
     steps:
       - uses: actions/checkout@v4
-      - run: |
+      - name: Author and licence of our Wikimedia photos, read at the source
+        run: node tools/licence.mjs
+      - if: always()
+        run: |
           while IFS= read -r q; do [ -z "$q" ] && continue; echo "### $q"; node tools/photos.mjs "$q" --n 8 || true; done < clients/doksanland/photo-requests.txt
