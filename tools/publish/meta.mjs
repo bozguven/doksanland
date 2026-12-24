@@ -303,7 +303,7 @@ if (cmd === 'plan') {
   const f = path.join(ROOT, 'clients', CLIENT, 'stats.json');
   const old = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : { history: [] };
   const day = now.toLocaleDateString('sv-SE', { timeZone: TZ });
-  const history = [...old.history.filter((h) => h.day !== day), { day, followers: me.followers_count, posts: me.media_count }];
+  const history = [...old.history.filter((h) => h.day !== day), { ...old.history.find((h) => h.day === day), day, followers: me.followers_count, posts: me.media_count }];
   const byId = Object.fromEntries((c.items || []).flatMap((i) => Object.values(i.published || {}).map((p) => [p.id, i.id])));
   // reach, views, shares and saves need instagram_manage_insights; a post too new or a missing permission just leaves them out
   const insight = async (id) => {
@@ -312,7 +312,28 @@ if (cmd === 'plan') {
   };
   const posts = [];
   for (const p of m.data) posts.push({ item: byId[p.id] || null, permalink: p.permalink, type: p.media_type, at: p.timestamp, likes: p.like_count, comments: p.comments_count, ...(await insight(p.id)) });
-  fs.writeFileSync(f, JSON.stringify({ at: now.toISOString(), followers: me.followers_count, posts_count: me.media_count, history, posts }, null, 1) + '\n');
+  // The account's own dashboard, like the one in the app. Meta gives daily curves only for reach, so today and yesterday are asked each time and kept.
+  const acc = async (from, to, extra = {}) => { const o = {};
+    const r = await api('GET', `${x.ig}/insights`, { metric: 'views,reach,accounts_engaged,total_interactions,profile_views,shares,saves', metric_type: 'total_value', period: 'day', since: String(Math.floor(from / 1e3)), until: String(Math.floor(to / 1e3)), ...extra }).catch((e) => (log(`no account numbers: ${e.message}`), { data: [] }));
+    for (const q of r.data) { const b = q.total_value?.breakdowns?.[0]?.results; o[q.name] = b ? Object.fromEntries(b.map((z) => [z.dimension_values[0], z.value])) : q.total_value?.value ?? 0; } return o; };
+  const T0 = now.getTime(), D = 864e5, mid = Math.floor((T0 + 3 * 36e5) / D) * D - 3 * 36e5; // midnight in Türkiye
+  const put = (d, v) => { const h = history.find((q) => q.day === d); if (h && Object.keys(v).length) Object.assign(h, { views: v.views, reach: v.reach, interactions: v.total_interactions, visits: v.profile_views }); };
+  put(day, await acc(mid, T0)); put(new Date(mid - 21 * 36e5).toISOString().slice(0, 10), await acc(mid - D, mid));
+  const account = { d7: await acc(T0 - 7 * D, T0), d30: await acc(T0 - 30 * D, T0), who: await acc(T0 - 30 * D, T0, { metric: 'views,reach', breakdown: 'follow_type' }) };
+  // Stories live 24 hours, so their numbers are kept once seen
+  const stories = { ...(old.stories || {}) };
+  for (const st of (await api('GET', `${x.ig}/stories`, { fields: 'id,timestamp' }).catch(() => ({ data: [] }))).data) {
+    const r = await api('GET', `${st.id}/insights`, { metric: 'reach,views,shares,replies' }).catch((e) => (log(`story: ${e.message}`), { data: [] }));
+    if (byId[st.id] && r.data.length) stories[byId[st.id]] = { at: st.timestamp, ...Object.fromEntries(r.data.map((q) => [q.name, q.values?.[0]?.value ?? q.total_value?.value ?? 0])) };
+  }
+  // The big pages we compare with, once a day: public totals only
+  let peers = old.peers;
+  if (!peers || peers.day !== day) { peers = { day, before: old.peers?.list ? Object.fromEntries(old.peers.list.map((p) => [p.page, p.followers])) : {}, list: [] };
+    for (const h of ['halkekmag', 'onediocom', 'aylakanimasyon', 'unfilteredcorporate', 'listelistcom', 'catsofistanbul']) try {
+      const b = (await api('GET', x.ig, { fields: `business_discovery.username(${h}){followers_count,media.limit(25){timestamp,like_count}}` })).business_discovery, L = b.media.data.map((q) => q.like_count ?? 0).sort((p, q) => p - q);
+      const span = (Date.parse(b.media.data[0].timestamp) - Date.parse(b.media.data.at(-1).timestamp)) / D; peers.list.push({ page: h, followers: b.followers_count, likes: L[L.length >> 1], per_day: +(b.media.data.length / Math.max(span, 1)).toFixed(1) });
+    } catch (e) { log(`${h}: ${e.message}`); } }
+  fs.writeFileSync(f, JSON.stringify({ at: now.toISOString(), followers: me.followers_count, posts_count: me.media_count, account, history, posts, stories, peers }, null, 1) + '\n');
   log(`stats: ${me.followers_count} followers, ${me.media_count} posts`);
 } else {
   log('Commands: plan | media | check | token | stats | run [--now <id>]');
