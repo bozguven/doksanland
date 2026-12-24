@@ -4,6 +4,7 @@ description: Daily Doksanland newsroom run - check the news, draft the next open
 
 Run the Doksanland newsroom for $ARGUMENTS (default: every open slot, 13:00 and 20:30 Istanbul, in the next 2 days).
 
+0. **Control room:** follow `clients/doksanland/control-room.md`: read Bertuğ's new notes first, update desks, log, posts and numbers last.
 1. Read `CLAUDE.md`, `clients/doksanland/brief.md`, `.claude/skills/voice-tr/SKILL.md`, `campaign.json`, and the desk files in `.claude/agents/`.
    Work through the desks yourself, one after another, or with subagents when the session allows it.
 2. **Gündem first, every time.** Then the desk the mix needs most (see the shares in the brief; Nostalji at most 2 in 10).

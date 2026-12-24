@@ -12,7 +12,8 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
    facts rule, approval rules).
 2. Read `clients/doksanland/campaign.json` (or `node tools/campaign.mjs list`): every slot, its desk, status.
 3. **All Turkish copy follows `.claude/skills/voice-tr/SKILL.md`** and passes its self-check.
-4. The newsroom is in `.claude/agents/`; the daily run is `.claude/commands/gunluk.md`.
+4. Bertuğ follows the work in the control room: `clients/doksanland/control-room.md`. Log what each desk really did.
+5. The newsroom is in `.claude/agents/`; the daily run is `.claude/commands/gunluk.md`.
 
 ## Rules (never break these)
 
