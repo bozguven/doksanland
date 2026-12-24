@@ -366,7 +366,6 @@
   "photo": "kedi-bavul",
   "text": "Cuma, 16:41.\nBen çıktım sayılır.",
   "at": "top",
-  "by": "Foto: Svetlana Bützberger / Pexels",
   "focus": "22% 50%"
  },
  {
@@ -374,16 +373,14 @@
   "format": "story",
   "photo": "kahvalti-sofra",
   "text": "Cumartesi, 13:24.\nKahvaltı devam ediyor.",
-  "at": "bottom",
-  "by": "Foto: Cuneyt Palta / Pexels"
+  "at": "bottom"
  },
  {
   "id": "n20-1",
   "format": "story",
   "photo": "pencereler-aksam",
   "text": "Pazar, 19:43.\n“Anne, yarına karton\nlazımmış.”",
-  "at": "bottom",
-  "by": "Foto: Enes Bayraktar / Pexels"
+  "at": "bottom"
  },
  {
   "id": "n21-1",
@@ -391,7 +388,6 @@
   "photo": "kedi-masa",
   "text": "Pazartesi, 12:19.\nHafta çok yoğun geçti.",
   "at": "top",
-  "by": "Foto: Beyzaa / Pexels",
   "focus": "92% 100%",
   "zoom": 1.55
  }

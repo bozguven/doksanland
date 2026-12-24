@@ -11,6 +11,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 - 24 Dec 2026: a story said "devamı gönderide" but "you cant click on it". The API allows nothing tappable: a story is complete by itself or says "devamı profilde".
 - 24 Dec 2026: the credit box on the story: "its already on the description of the post… put it smaller and at the bottom". Tiny, at the bottom, and only where it is needed.
+- 24 Dec 2026, again: "I still see credits… no other posts will have it if not necessary". NO name on any picture unless the licence demands it (CC BY). Pexels never does. This includes our own stories.
 - 24 Dec 2026: the synthesised background tune was "really bad". Music only as in `.claude/skills/ses`.
 - 24 Dec 2026: posting at 8:30 or 13:00 is "robotic". Every post has its own minute.
 - 24 Dec 2026: the İstanbulkart machine says "Yetersiz Bakiye". Real-life wording is looked up, always.

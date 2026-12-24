@@ -107,6 +107,7 @@ function blockers(i) {
   if (i.format === 'story') for (const x of (i.visuals || []).map((q) => VIS[q]).filter(Boolean)) {
     if (/gönderide|tıkla|yukarı kaydır|linke|bağlantıya|ankete|oy ver/i.test(`${x.text} ${x.sub || ''}`)) b.push(`${x.id}: the story asks for a tap that is not possible`);
     if (/^CC BY/.test(PHO[x.photo]?.license || '') && !/CC BY/.test(x.by || '')) b.push(`${x.id}: the licence asks for the photographer's name on the story`);
+    if (x.by && !/^CC BY/.test(PHO[x.photo]?.license || '') && x.by.trim() !== 'Fotoğraf temsili') b.push(`${x.id}: a credit on the picture that no licence asks for`);
   }
   if (!targets(i).length) b.push('no Instagram/Facebook target or no media');
   for (const t of targets(i)) for (const f of t.files || [t.file]) if (!fs.existsSync(path.join(OUT, f))) b.push(`missing file ${f}`);
