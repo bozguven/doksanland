@@ -259,6 +259,19 @@ if (cmd === 'plan') {
   }
   if (changed) save(c);
   if (failures) process.exitCode = 1;
+} else if (cmd === 'stats') {
+  // Numbers only (no names, no comment text: this repo is public). Followers once a day, likes and comments per post.
+  const x = await ids();
+  const me = await api('GET', x.ig, { fields: 'followers_count,media_count' });
+  const m = await api('GET', `${x.ig}/media`, { fields: 'id,permalink,media_type,timestamp,like_count,comments_count', limit: '50' });
+  const f = path.join(ROOT, 'clients', CLIENT, 'stats.json');
+  const old = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : { history: [] };
+  const day = now.toLocaleDateString('sv-SE', { timeZone: TZ });
+  const history = [...old.history.filter((h) => h.day !== day), { day, followers: me.followers_count, posts: me.media_count }];
+  const byId = Object.fromEntries((c.items || []).flatMap((i) => Object.values(i.published || {}).map((p) => [p.id, i.id])));
+  const posts = m.data.map((p) => ({ item: byId[p.id] || null, permalink: p.permalink, type: p.media_type, at: p.timestamp, likes: p.like_count, comments: p.comments_count }));
+  fs.writeFileSync(f, JSON.stringify({ at: now.toISOString(), followers: me.followers_count, posts_count: me.media_count, history, posts }, null, 1) + '\n');
+  log(`stats: ${me.followers_count} followers, ${me.media_count} posts`);
 } else {
-  log('Commands: plan | media | check | run [--now <id>]');
+  log('Commands: plan | media | check | stats | run [--now <id>]');
 }

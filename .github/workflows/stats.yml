@@ -1,0 +1,32 @@
+# Counts followers, likes and comments twice a day into clients/doksanland/stats.json. Reads only, never posts.
+name: stats
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 5,19 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/stats.yml']
+permissions:
+  contents: write
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      META_PAGE_ID: ${{ vars.META_PAGE_ID }}
+      META_IG_USER_ID: ${{ vars.META_IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node tools/publish/meta.mjs stats
+      - run: |
+          git add clients/doksanland/stats.json
+          git diff --cached --quiet && exit 0
+          git -c user.name=doksanland-stats -c user.email=stats@users.noreply.github.com commit -qm "stats [skip ci]"
+          for n in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 4; done
