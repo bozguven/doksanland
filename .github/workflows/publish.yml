@@ -70,7 +70,13 @@ jobs:
             git commit -m "publisher: record published items [skip ci]"
             for n in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
           fi
-      - name: Look at the comments every 15 minutes, read the news radar every 10, count the numbers every hour
+      - name: Fresh data for the control room and the widget (branch live)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git pull -q --rebase || true; bash tools/live.sh
+      - name: Look at the comments every 15 minutes, read the news radar every 10, count the numbers every half hour
         if: always()
         continue-on-error: true
         env:
@@ -78,5 +84,5 @@ jobs:
         run: |
           M=$((10#$(date +%M)))
           if [ $((M % 15)) -lt 5 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/community.yml/dispatches" -f ref=main; fi
-          if [ $M -ge 40 ] && [ $M -lt 45 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/stats.yml/dispatches" -f ref=main; fi
+          if [ $(((M + 20) % 30)) -lt 5 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/stats.yml/dispatches" -f ref=main; fi
           if [ $((M % 10)) -lt 5 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/radar.yml/dispatches" -f ref=main; fi
