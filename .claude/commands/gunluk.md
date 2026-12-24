@@ -17,3 +17,8 @@ Run the Doksanland newsroom for $ARGUMENTS (default: every open slot, 13:00 and 
 6. Commit and push `campaign.json`. Send Bertuğ the images and, per item: id · time · desk · the line · caption · photo credit · source · what he decides.
 7. Never approve anything yourself. After his yes in the conversation: `node tools/campaign.mjs approve <ids>` →
    `bash tools/publish/upload-media.sh` → commit and push. The publisher posts at the time in the calendar.
+
+## Dates to remember
+
+- **From 10 March 2027:** remind Bertuğ every shift to renew the Meta token. Its data access ends on 24 March 2027 (the token itself
+  never expires). Same steps as on 24 December 2026; `token-test` checks the new one.

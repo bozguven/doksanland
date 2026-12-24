@@ -87,9 +87,10 @@ function desks(){
 function log(){const f=$('lf').value;$('lg').innerHTML=S.log.filter(l=>!f||l.agent===f).slice(0,60).map(l=>`<li><time>${E(when(l.at))}</time><b>${E(name(l.agent))}</b><p>${E(l.text)}</p></li>`).join('')||'<li>Nothing here yet.</li>'}
 function opts(){const v=$('lf').value;$('lf').innerHTML='<option value="">All departments</option>'+S.agents.map(a=>`<option value="${E(a.id)}">${E(a.name)}</option>`).join('');$('lf').value=v}
 function cal(){$('kl').innerHTML=S.posts.filter(p=>p.status!=='retired').sort((a,b)=>IST(a)-IST(b)).map(p=>`<button class="row" data-view="${E(p.id)}">${img(p)?`<img src="${img(p)}" alt="">`:'<span></span>'}<span>${E(day(IST(p)))}, ${E(p.time)}</span><span class="t">${E(p.id)} · ${E(p.line.replace(/\n/g,' '))} <span class="m">${E(name(p.desk))}</span></span><em>${held(p)?'On hold':stat(p)}</em></button>`).join('')||'<p>Empty calendar.</p>'}
+const V=p=>5*(+p.shares||0)+3*(+p.saves||0)+3*(+p.comments||0)+(+p.likes||0);
 function grow(){const f=S.meta.stats;if(!f)return;const n=f.followers,g=[100,1e3,1e4,5e4,1e5,5e5,1e6].find(x=>x>n);
  $('fo').textContent=n.toLocaleString('en-GB');$('fn').textContent=`followers on ${when(f.at)}. Next milestone: ${g.toLocaleString('en-GB')}.`;
- $('best').innerHTML=(f.posts||[]).slice().sort((a,b)=>b.likes+3*b.comments-a.likes-3*a.comments).slice(0,5).map(p=>`<li>${E(p.item||p.type)}: ${+p.likes} likes, ${+p.comments} comments</li>`).join('')||'<li>Nothing is live yet. This fills after the first post.</li>';
+ $('best').innerHTML=(f.posts||[]).slice().sort((a,b)=>V(b)-V(a)).slice(0,5).map(p=>`<li>${E(p.item||p.type)}: ${p.shares==null?'':`${+p.shares} shares, `}${+p.likes} likes, ${+p.comments} comments${p.reach==null?'':`, seen by ${(+p.reach).toLocaleString('en-GB')}`}</li>`).join('')||'<li>Nothing is live yet. This fills after the first post.</li>';
  $('ex').innerHTML=(S.meta.tests?.items||[]).map(x=>`<li>${E(x)}</li>`).join('');
  const h=f.history||[],w=$('ch').clientWidth||300;if(h.length<2){$('ch').innerHTML=`<line x1="0" x2="${w}" y1="150" y2="150" stroke="var(--line)"/><text x="0" y="178" fill="var(--mut)" font-size="14">The curve starts with the second daily count.</text>`;return}
  const M=Math.max(...h.map(x=>x.followers),1),X=i=>6+i*(w-12)/(h.length-1),Y=v=>150-v/M*130;
