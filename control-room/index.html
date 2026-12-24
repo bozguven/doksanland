@@ -14,7 +14,7 @@ button,select,textarea{font:600 15px/1.25 Archivo,sans-serif;color:inherit}butto
 .seg{display:inline-flex;border:1.5px solid var(--line);border-radius:10px;padding:3px;gap:2px}.seg button{border:0;min-height:38px;padding:6px 13px;border-radius:7px}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .hd{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin-bottom:14px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
+.frs{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:10px}.frs .btn{flex:none}</style></head><body>
 <style>
 #app{display:grid;grid-template-columns:212px minmax(0,1fr);min-height:100%;background:linear-gradient(var(--y),var(--y)) 0 0/212px 100% no-repeat}
 #side{background:var(--y);color:var(--k);padding:22px 14px;position:sticky;top:0;height:100dvh;display:flex;flex-direction:column;gap:22px}#side h1{font:900 19px/1.1 Archivo,sans-serif;padding-inline:10px}
@@ -39,7 +39,7 @@ main{padding:26px clamp(16px,3vw,40px) 70px;max-width:1240px;width:100%}main>sec
 </style>
 <section id="home"><div class="next"><div><p id="nk">Opening the newsroom…</p><b id="nx"></b><p id="nt"></p><button id="nb" hidden>See the post</button></div><img id="ni" alt="" hidden></div>
 <div class="blk"><div class="hd"><h2>How the work moves</h2></div><div class="flow" id="flow"></div></div>
-<div class="blk"><div class="hd"><h2>Your page</h2><div class="seg" role="group" aria-label="Period"><button data-pd="d7">7 days</button><button data-pd="d30">30 days</button></div></div><div class="tiles" id="tiles"></div><p class="m" id="cnt" style="margin-top:10px"></p></div>
+<div class="blk"><div class="hd"><h2>Your page</h2><div class="seg" role="group" aria-label="Period"><button data-pd="d7">7 days</button><button data-pd="d30">30 days</button></div></div><div class="tiles" id="tiles"></div><div class="frs"><p class="m" id="cnt"></p><button class="btn" id="rf" hidden>Refresh</button></div></div>
 <div class="blk two"><div><div class="hd"><h2>Today</h2></div><ul class="tl" id="today"></ul></div><div><div class="hd"><h2>Needs you</h2></div><ul class="you" id="you"></ul><div class="hd" style="margin-top:28px"><h2>Just done</h2></div><ul class="feed" id="feed"></ul></div></div></section>
 <style>
 .wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}.wk>div{border-top:3px solid var(--line);padding-top:8px;display:grid;gap:8px;align-content:start}.wk>.now{border-color:var(--y)}.wk h3{display:flex;justify-content:space-between;gap:6px}.wk h3 span{color:var(--mut);font-weight:400}
@@ -83,7 +83,7 @@ const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'
 const S={agents:[],log:[],notes:[],meta:{}};let db,heard=0,U={tz:'p',pd:'d7',mt:'views',fl:'all',wk:0};
 try{U={...U,...JSON.parse(localStorage.getItem('room')||'{}'),wk:0}}catch{}
 const keep=()=>{try{localStorage.setItem('room',JSON.stringify(U))}catch{}};
-const TZ=()=>U.tz==='p'?'Europe/Paris':'Europe/Istanbul',city=()=>U.tz==='p'?'Paris':'Istanbul',L=()=>S.meta.live||{},P=()=>L().posts||[];
+const TZ=()=>U.tz==='p'?'Europe/Paris':'Europe/Istanbul',city=()=>U.tz==='p'?'Paris':'Istanbul',L=()=>{const a=S.fresh,b=S.meta.live;return a&&(!b||a.at>=b.at)?a:b||{}},P=()=>L().posts||[];
 const T=p=>new Date(p.date+'T'+p.time+':00+03:00'),hm=d=>new Date(d).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:TZ()}),key=d=>new Date(d).toLocaleDateString('sv-SE',{timeZone:TZ()}),dd=(d,o={weekday:'short',day:'numeric',month:'short'})=>new Date(d).toLocaleDateString('en-GB',{...o,timeZone:TZ()});
 const ago=t=>{const m=Math.round((Date.now()-new Date(t))/6e4);return m<2?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':dd(t)};
 const one=s=>String(s||'').replace(/\s*\n\s*/g,' '),ok=x=>/^[\w-]+$/.test(x||''),img=p=>ok(p.imgs?.[0])?'p/'+p.imgs[0]+'.jpg':'',nm=id=>S.agents.find(a=>a.id===id)?.name||id,held=p=>S.notes.find(n=>n.post===p.id&&n.kind==='hold'&&n.state!=='done');
@@ -100,7 +100,7 @@ function row(p){return`<li><button data-view="${E(p.id)}"><time>${hm(T(p))}</tim
 function home(){
  const A=P().slice().sort((a,b)=>T(a)-T(b)),n=A.find(p=>p.status==='approved'&&!held(p)&&T(p)>Date.now()-6e5);
  if(n){const m=Math.round((T(n)-Date.now())/6e4);$('nk').textContent=`Next: ${kind(n.format).toLowerCase()}, ${m<1?'going out now':'in '+(m<60?m+' min':m<1440?Math.round(m/60)+' h':Math.round(m/1440)+' days')}`;$('nx').textContent=one(n.line);$('nt').textContent=`${dd(T(n))} at ${hm(T(n))} ${city()} time`;$('nb').hidden=false;$('nb').dataset.view=n.id;$('ni').hidden=!img(n);if(img(n))$('ni').src=img(n)}
- else if(S.meta.live){$('nk').textContent='Next post';$('nx').textContent='Nothing is scheduled.';$('nt').textContent='The morning meeting at 07:52 Paris fills the next four days.';$('nb').hidden=$('ni').hidden=true}
+ else if(L().posts){$('nk').textContent='Next post';$('nx').textContent='Nothing is scheduled.';$('nt').textContent='The morning meeting at 07:52 Paris fills the next four days.';$('nb').hidden=$('ni').hidden=true}
  const r=L().radar||{},c=f=>A.filter(f).length,les=(L().lessons||[]).reduce((a,x)=>a+x.items.filter(i=>!/^None yet/.test(i)).length,0);
  $('flow').innerHTML=[[r.leads?.length||0,'Ideas','news leads now','team'],[c(p=>p.status==='planned'||p.status==='draft'&&!p.needs),'Being made','photo, line, film','team'],[c(p=>p.status==='ready'||p.status==='draft'&&p.needs),'In check','rights and facts','planner'],[c(p=>p.status==='approved'&&T(p)>Date.now()-6e5),'Scheduled','checked, ready','planner'],[c(p=>p.status==='published'),'Live','on Instagram','insights'],[les,'Lessons','every desk reads them','insights']].map(([a,b,d,h])=>`<button data-tab="${h}"><b>${N(a)}</b><span>${b}</span><small>${d}</small></button>`).join('');
  const t=key(Date.now());$('today').innerHTML=A.filter(p=>key(T(p))===t).map(row).join('')||'<li class="m" style="padding:12px 0">No posts today.</li>';
@@ -109,7 +109,11 @@ function home(){
  $('feed').innerHTML=S.log.slice(0,5).map(l=>`<li><span class="m">${E(nm(l.agent))}, ${ago(l.at)}</span><span>${E(l.text)}</span></li>`).join('')||'<li class="m">Nothing logged yet.</li>'}
 function tiles(){const l=L(),a=l.account?.[U.pd]||{},h=l.history||[],d=U.pd==='d7'?7:30,from=key(Date.now()-d*864e5),b=h.filter(x=>x.day<=from).at(-1)||{followers:0},net=l.followers==null?null:l.followers-b.followers;
  const x=[[N(a.views),'Views',''],[N(l.followers),'Followers',''],[net==null?'–':(net>0?'+':'')+N(net),'New followers','net, after unfollows'],[N(a.reach),'People reached',''],[N(a.shares),'Sent to a friend','the number that decides'],[N(a.total_interactions),'Interactions','likes, sends, saves, comments'],[N(a.profile_views),'Profile visits',''],[N(P().filter(p=>p.status==='published').length),'Posts and stories live','since 24 Dec']],h2=y=>y.map(([v,n,s])=>`<div class="tile"><b>${v}</b><span>${n}</span>${s?`<small class="m">${s}</small>`:''}</div>`).join('');
- $('tiles').innerHTML=h2(x.slice(0,4));$('til2').innerHTML=h2(x);$('cnt').textContent=l.counted?`Counted ${ago(l.counted)}. This page is refreshed at every shift; your phone widget shows followers every hour.`:''}
+ $('tiles').innerHTML=h2(x.slice(0,4));$('til2').innerHTML=h2(x);said()}
+let busy=0,off='';
+function said(){const l=L();$('rf').hidden=!mcp||off==='no';$('rf').disabled=!!busy;$('rf').textContent=busy?'Loading':off==='ask'?'Try again':'Refresh';$('cnt').textContent=(l.counted?`Instagram numbers counted ${ago(l.counted)}. `:'')+(off==='ask'?'For live data, allow Vercel when Claude asks. Until then this page changes at every shift.':off?'Live data did not load, so this is from the last shift.':S.fresh?`Calendar read ${ago(S.fresh.at)}.`:busy?'Getting the latest.':'')}
+async function pull(){if(!mcp||busy)return;busy=1;said();try{const r=await mcp.callTool('Vercel','web_fetch_vercel_url',{url:'https://doksanland-live-bozguven.vercel.app/live.json'},{cache:false});let p=r.payload;if(typeof p==='string')p=JSON.parse(p);p=p?.result||p;const d=typeof p?.text==='string'?JSON.parse(p.text):p?.text;if(!Array.isArray(d?.posts))throw{code:'shape'};S.fresh=d;off='';heard=1;clearTimeout(late);last=Date.now()}catch(e){off=/approval|consent|granted|reauth|selection|cancelled/.test(e?.code||'')?'ask':/not_connected|blocked/.test(e?.code||'')?'no':'err'}busy=0;all()}
+let mcp=null,last=0;
 function plan(){const n=new Date(),d0=new Date(key(n)+'T12:00:00Z'),mon=new Date(d0-((d0.getUTCDay()+6)%7)*864e5+U.wk*6048e5),D=[...Array(7)].map((_,i)=>new Date(+mon+i*864e5).toISOString().slice(0,10)),t=key(n),f=p=>U.fl==='all'||(U.fl==='post'?['post','carousel'].includes(p.format):p.format===U.fl),A=P().filter(f).sort((a,b)=>T(a)-T(b)),W=A.filter(p=>D.includes(key(T(p))));
  const s=(x,o)=>new Date(x+'T12:00:00Z').toLocaleDateString('en-GB',{...o,timeZone:'UTC'});$('wt').textContent=`${s(D[0],{day:'numeric',month:'short'})} to ${s(D[6],{day:'numeric',month:'short'})}`;const c=k=>W.filter(p=>k.includes(p.format)).length;$('wc').textContent=`${c(['reel'])} Reels, ${c(['post','carousel'])} posts, ${c(['story'])} stories. ${city()} time.`;
  $('wk').innerHTML=D.map(d=>{const X=A.filter(p=>key(T(p))===d),feed=P().filter(p=>p.format!=='story'&&key(T(p))===d).length;if(innerWidth<=1000&&d<t&&!X.length)return'';return`<div class="${d===t?'now':''}"><h3>${s(d,{weekday:'short'})} ${+d.slice(8)}<span>${d===t?'Today':''}</span></h3>${X.map(p=>`<button class="pc ${p.format==='story'?'sto':''}" data-view="${E(p.id)}">${img(p)?`<img src="${img(p)}" alt="" loading="lazy">`:'<i></i>'}<div><span class="m">${hm(T(p))}, ${kind(p.format)}</span><span class="t">${E(one(p.line))}</span>${pill(p)}</div></button>`).join('')}${d>=t&&feed<3&&U.fl!=='story'?`<div class="slot">${feed<1?'To be filled by the morning meeting':'Kept open for today’s talk'}</div>`:''}</div>`}).join('')}
@@ -153,6 +157,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button');i
  if('x'in d)return b.closest('dialog').close();if(d.view)return view(d.view);if(d.desk)return openDesk(d.desk);if(d.go)return go(+d.go);if(d.tab){location.hash=d.tab;return}
  for(const k of['tz','pd','mt','fl'])if(d[k]){U[k]=d[k];keep();return all()}
  if(d.wk!=null){U.wk=d.wk==='0'?0:U.wk+ +d.wk;return plan()}
+ if(b.id==='rf')return pull();
  if(b.id==='sp'){b.disabled=true;const r=await note({agent:'yonetmen',post:d.hold,kind:'hold',text:'Hold '+d.hold});b.disabled=false;r?$('v').close():$('vi').textContent=`That did not save. Write “stop ${d.hold}” to Claude.`}
  if(b.id==='as'){const t=$('an').value.trim();if(!t)return;b.disabled=true;const r=await note({agent:desk,kind:'note',text:t});b.disabled=false;$('am').textContent=r?'Saved. It is read at the next shift.':'That did not save. Tell Claude in the chat.';if(r){$('an').value='';draft[desk]=''}}});
 for(const i of['v','a'])$(i).addEventListener('click',e=>{if(e.target===$(i))$(i).close()});$('v').addEventListener('close',()=>{$('vm').innerHTML=''});$('v').addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
@@ -160,6 +165,8 @@ const ro=new ResizeObserver(()=>chart());ro.observe($('ch'));setInterval(()=>{cl
 const start=d=>{draft=d?.draft||{};tab();clock();seg()};window.claude?.hot?.snapshot?.(()=>({draft}));window.claude?.hot?.ready?window.claude.hot.ready(start):start({});
 const late=setTimeout(()=>{if(!heard){$('nk').textContent='The newsroom data did not load.';$('nt').textContent='Open this page while signed in to Claude, then reload.'}},12000);
 window.ROOM=d=>{Object.assign(S,d);heard=1;clearTimeout(late);all()};
+(async()=>{mcp=await window.claude?.use?.('mcp');if(!mcp)return;pull();setInterval(()=>{if(!document.hidden&&!off)pull()},3e5);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!off&&Date.now()-last>6e4)pull()})})();
+document.addEventListener('error',e=>{if(e.target.tagName==='IMG')e.target.style.visibility='hidden'},true);document.addEventListener('load',e=>{if(e.target.tagName==='IMG')e.target.style.visibility=''},true);
 (async()=>{db=await window.claude?.use?.('db');if(!db)return;const on=(q,k)=>q.onSnapshot(s=>{heard=1;clearTimeout(late);S[k]=k==='meta'?Object.fromEntries(s.docs.map(x=>[x.id,x.data()])):s.docs.map(x=>({...x.data(),id:x.id}));all()},()=>{});
  on(db.collection('agents').limit(50),'agents');on(db.collection('notes').limit(200),'notes');on(db.collection('log').orderBy('at','desc').limit(150),'log');on(db.collection('meta'),'meta')})();
 }

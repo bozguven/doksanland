@@ -4,6 +4,10 @@ Bertuğ runs the page from one private page: https://claude.ai/artifact/RcFmhxkn
 Four tabs, made for his phone: **Home** (next post, how the work moves, numbers, today, what needs him) · **Planner** (week board) · **Team** (who works when, every desk) ·
 **Insights** (the numbers of Instagram's own dashboard, best posts, big pages, lessons). **Every shift reads it first and updates it last**, with the claude-artifacts tools.
 
+The calendar, numbers, radar and lessons are **live**: `publish.yml` (every 5 min) and `stats.yml` (every half hour) run `tools/live.sh`, which puts live.json on the branch `live`. When Bertuğ opens the page it reads
+https://doksanland-live-bozguven.vercel.app/live.json (Vercel project `doksanland-live`: one rewrite to that file, nothing else) through his own Vercel connector. The iPhone widget reads the branch directly.
+`meta/live` is the copy it shows when that does not work, so the sync below stays. New pictures still have to be added by the shift.
+
 ## At the start of a shift
 
 `db_query` on `notes` where `state == "new"`. Only Bertuğ can write there. `kind: hold` → set the post to `draft` with `needs: ["HOLD: Bertuğ"]` in campaign.json and push,
