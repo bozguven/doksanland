@@ -18,6 +18,17 @@ then follow us? The model is @halkekmag (852K followers on 24 Dec 2026). We copy
 | 50K → 100K | we are first on the day's story | a third shift, 3 to 4 posts a day |
 | 100K → 1M | we are a name | own recurring formats, followers' photos, events, partners: a new plan, written with our own numbers |
 
+**The bet for 0 to 10K (24 Dec 2026):** be the page that says the funniest true thing about **what everybody talks about today**. In @halkekmag's last
+150 posts, about half of the 30 most liked hang on that day: the cold, Wrapped, Microsoft down, Pantone's colour, the derby, the zoo, a public holiday. That is
+"gündem" for us. It is mostly **not a news story**: it is the thing people already have in their heads, plus one line. The other half, two of the top three
+included, is timeless and warm (the pomegranate). So:
+
+1. **Today's talk first.** One slot a day stays open for it, best 17:00 to 23:00 Istanbul. A ready timeless post moves aside for it, never the other way round.
+2. **As a Reel when it can be one,** because Reels reach people who don't follow us; a photo with a line when that is faster. Fast beats pretty.
+3. **Timeless posts are the stock,** always 4 days of it, so the page never goes quiet on a day with nothing to say.
+4. **Skip about a sixth of what works for them:** politics and tragedy are in their top 30. Not ours.
+5. **One number decides:** sends per person reached. After 30 posts the best two series get half of the calendar.
+
 No date is promised. If a step stalls for 4 weeks, the plan is wrong, not the audience: change the format mix and write down why.
 
 ## What the numbers say (1,950 posts from 13 pages, read on 24 Dec 2026 with Meta's official API)
@@ -87,11 +98,11 @@ The table above is where we start. After 30 posts `analitik` moves it to when *o
 
 | Desk | Job | Share |
 | --- | --- | --- |
-| **Teneffüs** | Pure humor: animals with human jobs, **Mesai** (office), **Kardeş** (siblings), wrapped, fake charts | 35% |
-| **Yaşam** | Home, guests, tea, city, ferry, weather: the small true thing | 25% |
-| **Gündem** | Today's strange or warm story, told dryly with a real photo | 20% |
-| **Nostalji** | 90s and 2000s objects and habits | 10% |
-| **Ekran** | Series, films, music, games, internet | 5% |
+| **Gündem** | What everybody talks about today: weather, outages, Wrapped, a viral thing, a strange or warm story. One dry line, the same day | 40% |
+| **Teneffüs** | Pure humor: animals with human jobs, **Mesai** (office), **Kardeş** (siblings), wrapped, fake charts | 25% |
+| **Yaşam** | Home, guests, tea, city, ferry, weather: the small true thing | 15% |
+| **Nostalji** | 90s and 2000s objects and habits | 8% |
+| **Ekran** | Series, films, music, games, internet: feeds Gündem | 7% |
 | **Hikâye** | The page's own stories, "Şu an" | stories only |
 | **Repost** | Great photos and clips by others, with a licence or the author's yes | 5%, more when creators say yes |
 

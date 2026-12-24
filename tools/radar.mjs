@@ -11,9 +11,12 @@ const FEEDS = [
   ['webtekno', 'http://feeds.feedburner.com/webteknocom'],
   ['knowyourmeme', 'https://knowyourmeme.com/newsfeed.rss'],
   ['bigumigu', 'https://bigumigu.com/feed/'],
+  ['shiftdelete', 'https://shiftdelete.net/feed'],
+  ['webrazzi', 'https://webrazzi.com/feed/'],
+  ['upi-odd', 'https://rss.upi.com/news/odd_news.rss'],
   ['goodnews', 'https://www.goodnewsnetwork.org/feed/'],
 ];
-const HOT_SEARCHES = 5000, MAX_WAKES = 4, GAP_MIN = 90;
+const HOT_SEARCHES = 2000, MAX_WAKES = 4, GAP_MIN = 90;
 // The brief's off-limits list plus what never suits us. Beginnings of words; "=word" means exactly that word.
 const OFF = ('siyas seçim parti =chp =akp =mhp =dem erdoğan imamoğlu bakan cumhurbaş milletvek meclis belediye trump putin netanyahu israil gazze filistin ukrayna rusya ' +
   'savaş asker şehit terör bomba saldırı silah =öldü =ölü öldür ölüm =vefat vefat hayatını cenaze cinayet intihar tecavüz taciz istismar gözaltı tutuk =dava davası mahkeme hapis =kaza kazası kazada ' +

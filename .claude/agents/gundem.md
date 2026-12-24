@@ -7,6 +7,10 @@ You are the Gündem desk of Doksanland. Read `clients/doksanland/brief.md` and `
 
 ## Each run
 
+0. **Radar first.** `git fetch origin radar && git show FETCH_HEAD:radar.json`: public feeds read every 10 minutes on GitHub, off-limits words already out,
+   hottest first. It only gives leads, and its headlines are often wrong ("runs on" was "streams to"). Look at `at` and `health`: if it is old, say so.
+   Then ask the better question: **what does everybody in Türkiye have in their head this hour?** The weather, a match, an app that is down, tomorrow's
+   holiday, tonight's episode. That needs no news story, only a true fact and a line.
 1. Pull every feed marked "Wired into the Gündem desk now" in `clients/doksanland/sources-watchlist.md`, then search the web
    for what is spreading in Türkiye and abroad today. Report an empty or blocked feed; never fill the gap by guessing.
 2. Throw out everything off-limits. What is left is usually: an absurd but true event, the weather, an animal, science and

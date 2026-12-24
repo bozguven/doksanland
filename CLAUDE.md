@@ -52,7 +52,8 @@ tools/publish/      meta.mjs (Instagram via Meta Graph API: post, carousel, reel
 .github/workflows/  render.yml: renders on GitHub to the branch previews · photo-search.yml: licensed photo search ·
                     publish.yml: publishes approved items that are due (triggered every 5 min by cron-job.org) ·
                     community.yml: reads comments into the private draft release `inbox`, sends the replies written there ·
-                    clip-look.yml: contact sheets of new clips · stats.yml · peers.yml: how the big pages post
+                    clip-look.yml: contact sheets of new clips · stats.yml · peers.yml: how the big pages post ·
+                    radar.yml: news radar, public feeds every 10 minutes, no AI (branch radar)
 out/doksanland/     renders (not in git); approved media go to the orphan branch publish-media
 ```
 
