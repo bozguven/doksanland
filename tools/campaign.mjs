@@ -99,7 +99,7 @@ if (cmd === 'today') {
 } else if (cmd === 'stories') {
   const vf = path.join(ROOT, 'clients', CLIENT, 'visuals.json'), vis = JSON.parse(fs.readFileSync(vf, 'utf8'));
   for (const i of [...c.items]) {
-    if (!['ready', 'approved', 'published'].includes(i.status) || i.format === 'story' || i.no_story || c.items.some((x) => x.id === i.id + 'S')) continue;
+    if (!['ready', 'approved', 'published'].includes(i.status) || ['story', 'reel'].includes(i.format) || i.no_story || c.items.some((x) => x.id === i.id + 'S')) continue;
     const reel = (i.visuals || []).find((x) => x.startsWith('video:')); let visuals = [reel];
     if (!reel) {
       const base = vis.find((x) => x.id === i.visuals[0]); if (!base?.photo) continue;
@@ -107,7 +107,7 @@ if (cmd === 'today') {
       e.by = `Fotoğraf${/temsili/i.test(i.caption_tr) ? ' temsili' : ''}: ${p.by}${p.source === 'pexels' ? ' / Pexels' : `, ${p.license}, kırpıldı`}`; if (i.format === 'carousel') e.sub = 'devamı gönderide';
       if (!vis.some((x) => x.id === visuals[0])) vis.push({ ...e, ...(i.story || {}), id: visuals[0], format: 'story' });
     }
-    const seed = [...i.id].reduce((a, ch) => a * 31 + ch.charCodeAt(0), 7), t = new Date(`${i.date}T${i.time}:00Z`); t.setUTCMinutes(t.getUTCMinutes() + 23 + (seed % 71));
+    const seed = [...i.id].reduce((a, ch) => a * 31 + ch.charCodeAt(0), 7), t = new Date(`${i.date}T${i.time}:00Z`); t.setUTCMinutes(t.getUTCMinutes() + 23 + (seed % 71)); if (t.getUTCMinutes() % 15 === 0) t.setUTCMinutes(t.getUTCMinutes() + 4);
     c.items.push({ id: i.id + 'S', date: t.toISOString().slice(0, 10), time: t.toISOString().slice(11, 16), desk: i.desk, channel: 'instagram', format: 'story', mode: 'auto',
       title: `Story: ${i.title}`, visuals, after: i.id, sources: i.sources, needs: [], status: 'ready', approval: null });
     console.log(`${i.id}S ${t.toISOString().slice(0, 16)}`);

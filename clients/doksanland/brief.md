@@ -46,7 +46,7 @@ We take a mechanism from others, never the image, the drawing or the wording.
 | **Carousel** that escalates | 25% | people swipe, save and send |
 | **Single photo** with one line | 15% | only when the photo alone is enough |
 
-A slideshow of photos is not a Reel. Every feed post also goes to our story about an hour later (`node tools/campaign.mjs stories`).
+A slideshow of photos is not a Reel. Every photo and carousel also goes to our story about an hour later, with the photographer named on it (`node tools/campaign.mjs stories`). Reels do not.
 
 ## Times: nobody posts at 13:00 sharp
 
