@@ -29,6 +29,6 @@ English for the page's text, Turkish for the posts. No commenter names, no secre
 
 ## iPhone widget
 
-Bertuğ has a widget (artifact https://claude.ai/artifact/HYPyvaqx9VZQFcUsEbsbG5, code in `iphone-widget/`). It reads `campaign.json`, `stats.json` and the pictures
-`control-room/p/<visual>.jpg` from `main`. So: every new post's picture is committed there **before or with** the calendar entry (Reels: `<id>-1.jpg`), and `title` in
-campaign.json is the post's line, at most 45 characters. Change the widget itself only when he asks.
+Bertuğ has a widget in the look of this page (artifact https://claude.ai/artifact/HYPyvaqx9VZQFcUsEbsbG5, code in `iphone-widget/`). It reads live.json from the branch `live` and the pictures
+`control-room/p/<visual>.jpg` from `main`; a tap on a post or a number opens the control room. So: every new post's picture is committed there **before or with** the calendar entry (Reels: `<id>-1.jpg`),
+and the line on the photo is at most 50 characters. Change the widget itself only when he asks.

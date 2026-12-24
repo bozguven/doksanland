@@ -1,1 +1,34 @@
-{"skill": "e73a1e9e.d12cc91a", "harness": "1.1", "name": "Doksanland", "prompt": "create a widget for my iphone to follow everything of my Instagram page Doksanland: followers on the way to 10K, the next posts and when they go out, how the last post did", "look": {"level": 3, "style": "Shop counter", "idea": "How big the page is and what comes next", "hero": "The follower count on a yellow counter with a bar to the goal", "archetype": "level", "palette": "sun yellow, warm black, white", "type": "default"}, "hosts": ["raw.githubusercontent.com"], "location": false, "input": true, "settings": [], "connector": null, "updates": [{"kind": "poll", "origin": "inferred", "minutes": 30}, {"kind": "clock", "origin": "inferred", "every": 1440}]}
+{
+ "skill": "e73a1e9e.0d32b364",
+ "harness": "1.1",
+ "name": "Doksanland",
+ "prompt": "a widget for my iphone to follow everything of my Instagram page Doksanland, made like its control room page: the next post on a yellow card with its photo, followers, views and people reached, how the work moves from ideas to live, and the posts of today and next; a tap opens the control room with recent data",
+ "look": {
+  "level": 3,
+  "style": "Control room home",
+  "idea": "What goes out next and how the page grows",
+  "hero": "The next post on the yellow card, with its photo and time",
+  "archetype": "picture",
+  "palette": "sun yellow, warm black, beige, white",
+  "type": "default"
+ },
+ "hosts": [
+  "raw.githubusercontent.com"
+ ],
+ "location": false,
+ "input": true,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 30
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
