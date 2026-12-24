@@ -31,6 +31,7 @@ const V = 'v25.0';
 const G = `https://graph.facebook.com/${V}`;
 const LATE_MS = 12 * 3600e3;
 const MAX_TRIES = 3;
+const AHEAD_MS = 4.7 * 60e3; // runs come every 5 minutes: take what is due before the next one and wait for its minute
 const RAW = process.env.MEDIA_RAW_BASE || 'https://raw.githubusercontent.com/bozguven/doksanland/publish-media';
 
 const TZ = process.env.LOCAL_TZ || 'Europe/Istanbul';
@@ -97,6 +98,8 @@ function blockers(i) {
   if (i.mode !== 'auto') b.push(`mode ${i.mode} (not for the API)`);
   if (/À CONFIRMER|DOĞRULANACAK/i.test(JSON.stringify([i.caption_fr, i.caption_tr, i.title_text, i.hashtags]))) b.push('[DOĞRULANACAK] in the text');
   for (const x of i.blocked_by || []) b.push(`blocked: ${x}`);
+  for (const x of i.needs || []) b.push(`needs: ${x}`);
+  if (i.after && c.items.find((x) => x.id === i.after)?.status !== 'published') b.push(`waits for ${i.after}`);
   if (!targets(i).length) b.push('no Instagram/Facebook target or no media');
   for (const t of targets(i)) for (const f of t.files || [t.file]) if (!fs.existsSync(path.join(OUT, f))) b.push(`missing file ${f}`);
   return [...new Set(b)];
@@ -243,7 +246,7 @@ if (cmd === 'plan') {
   if (LIVE && !TOKEN) { log('PUBLISH_ENABLED is true but META_PAGE_TOKEN is missing.'); process.exit(1); }
   let changed = false, failures = 0;
   for (const { i, due } of queue) {
-    if (only ? i.id !== only : (due > now)) continue;
+    if (only ? i.id !== only : (due - now > AHEAD_MS)) continue;
     if (i.status === 'draft') continue;
     const b = blockers(i).filter((x) => !x.startsWith('status publishing'));
     if (b.length) { log(`skip ${i.id}: ${b.join('; ')}`); continue; }
@@ -251,6 +254,8 @@ if (cmd === 'plan') {
       if (LIVE && i.status !== 'missed') { i.status = 'missed'; i.notes = `${i.notes || ''} [publisher: more than 12 h late, not posted]`.trim(); changed = true; }
       log(`missed ${i.id} (due ${due.toISOString()})`); continue;
     }
+    // the exact minute of the calendar, plus a few seconds: a person does not post on the dot
+    if (LIVE && !only && due > new Date()) { const w = due - new Date() + Math.random() * 40e3; log(`${i.id}: waiting ${Math.round(w / 1e3)} s`); await sleep(w); }
     for (const t of targets(i)) {
       if (done(i, t)) continue;
       const key = `${t.net}_${t.kind}`;

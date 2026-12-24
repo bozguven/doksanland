@@ -23,6 +23,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: publish
@@ -69,3 +70,9 @@ jobs:
             git commit -m "publisher: record published items [skip ci]"
             for n in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
           fi
+      - name: Every 15 minutes, look at the comments (community.yml)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: if [ $((10#$(date +%M) % 15)) -lt 5 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/community.yml/dispatches" -f ref=main; fi

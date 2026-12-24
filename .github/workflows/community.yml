@@ -1,0 +1,23 @@
+# Comments: reads them into the draft release "inbox" (private to people with write access) and sends the replies written there.
+# Started about every 15 minutes by the publisher. PUBLISH_ENABLED=false also stops the replies.
+name: community
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: community
+  cancel-in-progress: false
+jobs:
+  comments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW }}
+      PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED || secrets.PUBLISH_ENABLED }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node tools/publish/inbox.mjs

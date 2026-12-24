@@ -259,7 +259,7 @@
   "format": "story",
   "clip": "kedi-kristal",
   "text": "Misafir bardağından\nsu içebilen tek kişi",
-  "at": "top",
+  "at": "bottom",
   "type": "duz",
   "layer": "text"
  },
@@ -295,7 +295,7 @@
   "format": "story",
   "clip": "ordek-yavru",
   "text": "“Kaç kişisiniz?”",
-  "at": "top",
+  "at": "bottom",
   "type": "duz",
   "layer": "text"
  },
@@ -304,8 +304,85 @@
   "format": "story",
   "clip": "ordek-yavru",
   "text": "“Dört kişiyiz,\niki kişi yolda.”",
-  "at": "top",
+  "at": "bottom",
   "type": "duz",
   "layer": "text"
+ },
+ {
+  "id": "n01-1-s",
+  "format": "story",
+  "photo": "dugun-dans",
+  "text": "17 yapay zekâ\nişi bırakıp\ndüğün yaptı.",
+  "focus": "50% 100%",
+  "zoom": 1.12
+ },
+ {
+  "id": "n02-1-s",
+  "format": "story",
+  "photo": "kedi-istanbulkart",
+  "text": "Yetersiz bakiye.",
+  "at": "bottom"
+ },
+ {
+  "id": "n03-1-s",
+  "format": "story",
+  "photo": "telefon-dantel",
+  "text": "Ev telefonu çalınca\nevde yaşananlar"
+ },
+ {
+  "id": "n04-1-s",
+  "format": "story",
+  "photo": "yagmur",
+  "text": "Kar bekliyorduk.",
+  "type": "serif"
+ },
+ {
+  "id": "n05-1-s",
+  "format": "story",
+  "photo": "kaset-bant",
+  "text": "Teknik arıza",
+  "type": "dar",
+  "at": "top"
+ },
+ {
+  "id": "n07-1-s",
+  "format": "story",
+  "photo": "tv-hali",
+  "text": "Evin en hızlı koşusu:\nreklam arası"
+ },
+ {
+  "id": "n08-1-s",
+  "format": "story",
+  "photo": "soba",
+  "text": "Evin ilk\nakıllı cihazı",
+  "at": "bottom"
+ },
+ {
+  "id": "n09-1-s",
+  "format": "story",
+  "photo": "mandalina",
+  "text": "Kalorifer üstüne koy.\n90'ların oda parfümü hazır.",
+  "at": "bottom"
+ },
+ {
+  "id": "n10-1-s",
+  "format": "story",
+  "photo": "kaplumbaga",
+  "text": "“Yılbaşından sonra\nbakarız.”",
+  "at": "top"
+ },
+ {
+  "id": "n11-1-s",
+  "format": "story",
+  "photo": "marti-bakis",
+  "text": "“Müsaitsen iki dakika\narayayım mı?”",
+  "at": "bottom"
+ },
+ {
+  "id": "n12-1-s",
+  "format": "story",
+  "photo": "kedi-laptop-oturan",
+  "text": "Ofis kedilerinin\n2026 özeti",
+  "at": "bottom"
  }
 ]

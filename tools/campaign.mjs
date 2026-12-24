@@ -5,6 +5,8 @@
 //   node tools/campaign.mjs list [from] [to]          one line per item
 //   node tools/campaign.mjs pending                   drafts waiting for approval
 //   node tools/campaign.mjs approve <ids...>          ONLY after Bertuğ says yes in the conversation
+//   node tools/campaign.mjs autopilot <ids...>        Bertuğ's standing approval (24 Dec 2026): only items that passed the rights gate
+//   node tools/campaign.mjs stories                   makes the page's own story for every approved post that has none
 //   node tools/campaign.mjs status <status> <ids...>  scheduled | done | created-paused | retired ...
 //   node tools/campaign.mjs board                     builds out/<client>/board/index.html (+ img/)
 //   node tools/campaign.mjs pack <ids...>             upload packs for Meta Business Suite / Buffer / phone (approved items)
@@ -78,6 +80,38 @@ if (cmd === 'today') {
     console.log(`${id} -> ${status}`);
   }
   save(c);
+} else if (cmd === 'autopilot') {
+  // Standing approval, see "Autopilot" in brief.md. The desk that made the item never fills in its own gate.
+  for (const id of args.map((s) => s.toUpperCase())) {
+    const i = c.items.find((x) => x.id === id), no = [];
+    if (!i) { console.error(`unknown id ${id}`); process.exitCode = 1; continue; }
+    if (i.status !== 'ready') no.push(`status is ${i.status}, not ready`);
+    if (i.gate?.pass !== true || !i.gate.by || !i.gate.at || i.gate.by === i.desk) no.push('no pass from the rights gate');
+    if ((i.needs || []).length) no.push(`needs: ${i.needs.join('; ')}`);
+    if (/DOĞRULANACAK/.test(JSON.stringify(i))) no.push('[DOĞRULANACAK]');
+    if (i.desk === 'gundem' && (i.sources || []).length < 2) no.push('news needs two sources, the original one first');
+    if (i.desk === 'repost' && !i.permission && !i.licensed) no.push("someone else's work needs the author's yes or a licence");
+    if (i.mode !== 'auto') no.push(`mode ${i.mode}`);
+    if (no.length) { console.error(`${id} NOT approved: ${no.join(' · ')}`); process.exitCode = 1; continue; }
+    i.status = 'approved'; i.approval = { standing: '2026-12-24', gate: i.gate.at }; console.log(`${id} -> approved (standing)`);
+  }
+  save(c);
+} else if (cmd === 'stories') {
+  const vf = path.join(ROOT, 'clients', CLIENT, 'visuals.json'), vis = JSON.parse(fs.readFileSync(vf, 'utf8'));
+  for (const i of [...c.items]) {
+    if (!['approved', 'published'].includes(i.status) || i.format === 'story' || i.no_story || c.items.some((x) => x.id === i.id + 'S')) continue;
+    const reel = (i.visuals || []).find((x) => x.startsWith('video:')); let visuals = [reel];
+    if (!reel) {
+      const base = vis.find((x) => x.id === i.visuals[0]); if (!base?.photo) continue;
+      const { count, stamp, ...e } = base; visuals = [`${e.id}-s`];
+      if (!vis.some((x) => x.id === visuals[0])) vis.push({ ...e, ...(i.story || {}), id: visuals[0], format: 'story' });
+    }
+    const seed = [...i.id].reduce((a, ch) => a * 31 + ch.charCodeAt(0), 7), t = new Date(`${i.date}T${i.time}:00Z`); t.setUTCMinutes(t.getUTCMinutes() + 23 + (seed % 71));
+    c.items.push({ id: i.id + 'S', date: t.toISOString().slice(0, 10), time: t.toISOString().slice(11, 16), desk: i.desk, channel: 'instagram', format: 'story', mode: 'auto',
+      title: `Story: ${i.title}`, visuals, after: i.id, needs: [], status: 'approved', approval: { with: i.id } });
+    console.log(`${i.id}S ${t.toISOString().slice(0, 16)}`);
+  }
+  fs.writeFileSync(vf, JSON.stringify(vis, null, 1)); save(c);
 } else if (cmd === 'board') {
   buildBoard();
 } else if (cmd === 'pack') {

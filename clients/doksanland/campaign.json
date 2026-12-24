@@ -958,7 +958,7 @@
     {
       "id": "N01",
       "date": "2026-12-24",
-      "time": "20:30",
+      "time": "19:36",
       "desk": "gundem",
       "channel": "instagram",
       "format": "carousel",
@@ -985,7 +985,7 @@
     {
       "id": "N02",
       "date": "2026-12-25",
-      "time": "13:00",
+      "time": "08:43",
       "desk": "teneffus",
       "channel": "instagram",
       "format": "post",
@@ -1005,7 +1005,7 @@
     {
       "id": "N03",
       "date": "2026-12-25",
-      "time": "20:30",
+      "time": "21:26",
       "desk": "nostalji",
       "channel": "instagram",
       "format": "carousel",
@@ -1028,7 +1028,7 @@
     {
       "id": "N04",
       "date": "2026-12-26",
-      "time": "13:00",
+      "time": "10:52",
       "desk": "yasam",
       "channel": "instagram",
       "format": "post",
@@ -1039,18 +1039,17 @@
         "n04-1"
       ],
       "credit": null,
-      "needs": [
-        "Check the Istanbul weather that morning: if it snows, swap the line"
-      ],
+      "needs": [],
       "status": "approved",
       "approval": {
         "bertug": "2026-12-24"
-      }
+      },
+      "notes": "Istanbul forecast for 26 Dec checked on 24 Dec: rain, 7-9 C, no snow."
     },
     {
       "id": "N05",
       "date": "2026-12-26",
-      "time": "20:30",
+      "time": "19:14",
       "desk": "nostalji",
       "channel": "instagram",
       "format": "post",
@@ -1082,15 +1081,16 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "retired",
       "approval": {
         "bertug": "2026-12-24"
-      }
+      },
+      "notes": "Replaced by N15: real video of the ferry instead of photos with a slow zoom."
     },
     {
       "id": "N07",
       "date": "2026-12-27",
-      "time": "20:30",
+      "time": "21:08",
       "desk": "nostalji",
       "channel": "instagram",
       "format": "post",
@@ -1110,7 +1110,7 @@
     {
       "id": "N08",
       "date": "2026-12-28",
-      "time": "13:00",
+      "time": "09:34",
       "desk": "nostalji",
       "channel": "instagram",
       "format": "post",
@@ -1129,8 +1129,8 @@
     },
     {
       "id": "N09",
-      "date": "2026-12-28",
-      "time": "20:30",
+      "date": "2026-12-29",
+      "time": "20:53",
       "desk": "yasam",
       "channel": "instagram",
       "format": "post",
@@ -1150,7 +1150,7 @@
     {
       "id": "N10",
       "date": "2026-12-29",
-      "time": "13:00",
+      "time": "10:21",
       "desk": "teneffus",
       "channel": "instagram",
       "format": "post",
@@ -1169,8 +1169,8 @@
     },
     {
       "id": "N11",
-      "date": "2026-12-30",
-      "time": "13:00",
+      "date": "2026-12-28",
+      "time": "14:47",
       "desk": "teneffus",
       "channel": "instagram",
       "format": "post",
@@ -1190,7 +1190,7 @@
     {
       "id": "N12",
       "date": "2026-12-30",
-      "time": "20:30",
+      "time": "11:12",
       "desk": "teneffus",
       "channel": "instagram",
       "format": "carousel",
@@ -1208,6 +1208,305 @@
       "status": "approved",
       "approval": {
         "bertug": "2026-12-24"
+      }
+    },
+    {
+      "id": "N14",
+      "date": "2026-12-24",
+      "time": "22:41",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "Misafir bardağından su içebilen tek kişi",
+      "caption_tr": "annem gördü. ona bir şey demedi.\n\nVideo: cottonbro studio / Pexels",
+      "visuals": [
+        "video:reel-n14"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null
+    },
+    {
+      "id": "N13",
+      "date": "2026-12-25",
+      "time": "12:07",
+      "desk": "teneffus",
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "Öğle yemeğine çıkan ekip",
+      "caption_tr": "nereye gidileceği hâlâ belli değil.\n\nVideo: How Far From Home / Pexels",
+      "visuals": [
+        "video:reel-n13"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null
+    },
+    {
+      "id": "N15",
+      "date": "2026-12-27",
+      "time": "15:38",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "Vapurda simit çıkardıktan 4 saniye sonra",
+      "caption_tr": "hiçbiri teşekkür etmedi.\n\nVideo: Yunus KARA / Pexels",
+      "visuals": [
+        "video:reel-n15"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null
+    },
+    {
+      "id": "N16",
+      "date": "2026-12-28",
+      "time": "22:12",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "“Biz yavaştan kalkalım.” “Bir çay daha içersiniz.”",
+      "caption_tr": "saat 23.40. çay yeni demlendi.\n\nVideo: khezez / Pexels",
+      "visuals": [
+        "video:reel-n16"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null
+    },
+    {
+      "id": "N17",
+      "date": "2026-12-30",
+      "time": "18:58",
+      "desk": "teneffus",
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "“Dört kişiyiz, iki kişi yolda.”",
+      "caption_tr": "iki kişi henüz evden çıkmadı.\n\nVideo: KATRIN BOLOVTSOVA / Pexels",
+      "visuals": [
+        "video:reel-n17"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null
+    },
+    {
+      "id": "N01S",
+      "date": "2026-12-24",
+      "time": "20:37",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Story: 17 yapay zekâ işi bırakıp düğün yaptı",
+      "visuals": [
+        "n01-1-s"
+      ],
+      "after": "N01",
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "with": "N01"
+      }
+    },
+    {
+      "id": "N02S",
+      "date": "2026-12-25",
+      "time": "09:45",
+      "desk": "teneffus",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Story: Yetersiz bakiye (kedi)",
+      "visuals": [
+        "n02-1-s"
+      ],
+      "after": "N02",
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "with": "N02"
+      }
+    },
+    {
+      "id": "N03S",
+      "date": "2026-12-25",
+      "time": "22:29",
+      "desk": "nostalji",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Story: Ev telefonu çalınca evde yaşananlar",
+      "visuals": [
+        "n03-1-s"
+      ],
+      "after": "N03",
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "with": "N03"
+      }
+    },
+    {
+      "id": "N04S",
+      "date": "2026-12-26",
+      "time": "11:56",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Story: Kar bekliyorduk",
+      "visuals": [
+        "n04-1-s"
+      ],
+      "after": "N04",
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "with": "N04"
+      }
+    },
+    {
+      "id": "N05S",
+      "date": "2026-12-26",
+      "time": "20:19",
+      "desk": "nostalji",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Story: Teknik arıza (bandı çıkmış kaset)",
+      "visuals": [
+        "n05-1-s"
+      ],
+      "after": "N05",
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "with": "N05"
+      }
+    },
+    {
+      "id": "N07S",
+      "date": "2026-12-27",
+      "time": "22:15",
+      "desk": "nostalji",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Story: Evin en hızlı koşusu: reklam arası",
+      "visuals": [
+        "n07-1-s"
+      ],
+      "after": "N07",
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "with": "N07"
+      }
+    },
+    {
+      "id": "N08S",
+      "date": "2026-12-28",
+      "time": "10:42",
+      "desk": "nostalji",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Story: Evin ilk akıllı cihazı (soba)",
+      "visuals": [
+        "n08-1-s"
+      ],
+      "after": "N08",
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "with": "N08"
+      }
+    },
+    {
+      "id": "N09S",
+      "date": "2026-12-29",
+      "time": "22:02",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Story: 90'ların oda parfümü (mandalina)",
+      "visuals": [
+        "n09-1-s"
+      ],
+      "after": "N09",
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "with": "N09"
+      }
+    },
+    {
+      "id": "N10S",
+      "date": "2026-12-29",
+      "time": "11:52",
+      "desk": "teneffus",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Story: “Yılbaşından sonra bakarız.” (kaplumbağa)",
+      "visuals": [
+        "n10-1-s"
+      ],
+      "after": "N10",
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "with": "N10"
+      }
+    },
+    {
+      "id": "N11S",
+      "date": "2026-12-28",
+      "time": "16:19",
+      "desk": "teneffus",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Story: “Müsaitsen iki dakika arayayım mı?” (martı)",
+      "visuals": [
+        "n11-1-s"
+      ],
+      "after": "N11",
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "with": "N11"
+      }
+    },
+    {
+      "id": "N12S",
+      "date": "2026-12-30",
+      "time": "12:45",
+      "desk": "teneffus",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Story: Ofis kedilerinin 2026 özeti",
+      "visuals": [
+        "n12-1-s"
+      ],
+      "after": "N12",
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "with": "N12"
       }
     }
   ]
