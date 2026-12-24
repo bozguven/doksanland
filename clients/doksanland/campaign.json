@@ -1061,11 +1061,16 @@
         "n05-1"
       ],
       "credit": null,
-      "needs": [],
+      "needs": [
+        "HOLD: the photo shows a signed, framed artwork. The photographer's licence may not cover it. Find another cassette-and-pen photo."
+      ],
       "status": "draft",
       "approval": {
         "bertug": null
-      }
+      },
+      "blocked_by": [
+        "photo shows a signed artwork"
+      ]
     },
     {
       "id": "N06",
