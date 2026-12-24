@@ -17,7 +17,7 @@ jobs:
     env:
       META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW }}
       PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED || secrets.PUBLISH_ENABLED }}
-      COMMENTS_WAKE: ${{ vars.COMMENTS_WAKE }}   # true only when the Claude task knows what to do with a comments- release
+      COMMENTS_WAKE: 'true'   # a new comment by day wakes the Claude task; 'false' switches it off
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4

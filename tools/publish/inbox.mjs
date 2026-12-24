@@ -1,7 +1,7 @@
 // Comments: reads them and sends the replies that were written for them. No AI here, no comment text in the logs.
 // Everything lives in the DRAFT release "inbox": drafts are visible only to people with write access to this repository.
 //   asset comments.json   what people wrote (last 14 days)     body   {"replies":[...]}: what we answered
-// With the GitHub variable COMMENTS_WAKE=true a new comment by day wakes Claude (task "Doksanland gündem alarmı") through a release, at most 4 times a day, an hour apart. No text in it.
+// With COMMENTS_WAKE=true (community.yml) a new comment by day wakes Claude (task "Doksanland gündem alarmı") through a release, at most 4 times a day, an hour apart. No text in it.
 // New replies come in as the workflow input "replies": [{"comment_id":"...","message":"..."}]
 import fs from 'node:fs';
 const T = process.env.META_PAGE_TOKEN, R = process.env.GITHUB_REPOSITORY, GH = process.env.GH_TOKEN, G = 'https://graph.facebook.com/v25.0';
