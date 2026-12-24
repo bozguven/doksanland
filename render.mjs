@@ -1,5 +1,6 @@
-// Renders the visuals listed in clients/<client>/visuals.json to PNG files in out/<client>/.
-// Usage: node render.mjs [client] [visual-id ...]
+// Renders the visuals in clients/<client>/visuals.json to out/<client>/ (PNG, plus JPG for Instagram).
+//   node render.mjs [client] [visual-id ...]
+// An entry with "photo" uses templates/photo.html (real photo); an entry with "kind" uses templates/card.html (charts, lists).
 import { createRequire } from 'node:module';
 import { readFileSync, mkdirSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
@@ -9,22 +10,37 @@ const here = dirname(fileURLToPath(import.meta.url));
 const { chromium } = createRequire(import.meta.url)('playwright');
 const client = process.argv[2] || 'doksanland';
 const only = new Set(process.argv.slice(3));
-const visuals = JSON.parse(readFileSync(resolve(here, 'clients', client, 'visuals.json'), 'utf8'))
-  .filter((v) => only.size === 0 || only.has(v.id));
+const read = (f) => JSON.parse(readFileSync(resolve(here, 'clients', client, f), 'utf8'));
+const photos = read('photos.json').photos;
+const visuals = read('visuals.json').filter((v) => only.size === 0 || only.has(v.id));
 const outDir = resolve(here, 'out', client);
 mkdirSync(outDir, { recursive: true });
 
-const template = pathToFileURL(resolve(here, 'templates', 'card.html')).href;
-const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {}); // CHROME_PATH: use an installed Chrome
+export function photoUrl(key) {
+  const p = photos[key];
+  if (!p) throw new Error(`photo "${key}" is not in photos.json: every photo needs a source and a licence`);
+  if (!p.license) throw new Error(`photo "${key}" has no licence`);
+  if (p.file) return pathToFileURL(resolve(here, p.file)).href;
+  return process.env.PHOTO_PLACEHOLDER || p.url;
+}
+
+const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
+let failed = 0;
 for (const v of visuals) {
   const height = v.format === 'story' ? 1920 : 1350;
   const page = await browser.newPage({ viewport: { width: 1080, height }, deviceScaleFactor: 1 });
-  await page.addInitScript((card) => { window.CARD = card; }, v);
-  await page.goto(template);
-  await page.waitForSelector('body[data-ready="1"]');
-  await page.waitForFunction(() => [...document.images].every((i) => i.complete));
-  await page.locator('.card').screenshot({ path: resolve(outDir, `${v.id}.png`), omitBackground: !!v.transparent });
+  try {
+    const card = v.photo ? { ...v, photo_url: photoUrl(v.photo) } : v;
+    await page.addInitScript((c) => { window.CARD = c; }, card);
+    await page.goto(pathToFileURL(resolve(here, 'templates', v.photo ? 'photo.html' : 'card.html')).href);
+    await page.waitForSelector('body[data-ready]', { timeout: 45000, state: 'attached' });
+    if (await page.evaluate(() => document.body.dataset.ready) !== '1') throw new Error('photo did not load');
+    const el = page.locator('.card');
+    await el.screenshot({ path: resolve(outDir, `${v.id}.png`), omitBackground: v.layer === 'text' || !!v.transparent });
+    if (!v.layer) await el.screenshot({ path: resolve(outDir, `${v.id}.jpg`), type: 'jpeg', quality: 93 });
+    console.log('rendered', v.id);
+  } catch (e) { failed++; console.error('FAILED', v.id, e.message); }
   await page.close();
-  console.log('rendered', v.id);
 }
 await browser.close();
+if (failed) process.exitCode = 1;

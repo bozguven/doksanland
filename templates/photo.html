@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!--
+Doksanland photo template: a real photo, full bleed, with one line on it. This is the house look.
+render.mjs injects one entry of visuals.json as window.CARD and screenshots .card (1080x1350, story 1080x1920).
+
+  photo   key in clients/doksanland/photos.json (render.mjs turns it into photo_url)
+  text    the line. "\n" breaks a line. Empty = photo only
+  sub     optional smaller line
+  type    "duz" (grotesk, default) | "dar" (condensed caps) | "serif" (dramatic) | "altyazi" (subtitle)
+  at      "bottom" (default) | "top" | "center"
+  focus   CSS object-position, default "50% 50%"; zoom: scale, default 1
+  stamp   film-camera date in the corner, e.g. "24 12 '26" (our signature; use on nostalgia and Bülten covers)
+  count   "2/5" on carousels
+  credit  "@handle" for reposted material: always printed on the image
+  layer   "photo" | "text": used by the Reel tool to get the two layers apart
+-->
+<html lang="tr"><head><meta charset="utf-8"><style>
+@font-face{font-family:Archivo;font-weight:700;src:url(fonts/archivo-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD}
+@font-face{font-family:Archivo;font-weight:700;src:url(fonts/archivo-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Archivo;font-weight:900;src:url(fonts/archivo-latin-900-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD}
+@font-face{font-family:Archivo;font-weight:900;src:url(fonts/archivo-latin-ext-900-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Anton;font-weight:400;src:url(fonts/anton-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD}
+@font-face{font-family:Anton;font-weight:400;src:url(fonts/anton-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:DMSerif;font-weight:400;src:url(fonts/dm-serif-display-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD}
+@font-face{font-family:DMSerif;font-weight:400;src:url(fonts/dm-serif-display-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Seg;src:url(fonts/DSEG7Classic-Bold.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden;background:#111;color:#fff;font-family:Archivo}
+.card.story{height:1920px}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sh{position:absolute;inset:0}
+.at-bottom .sh{background:linear-gradient(180deg,#0000 42%,#0009 78%,#000c)}
+.at-top .sh{background:linear-gradient(0deg,#0000 45%,#0008 80%,#000b),linear-gradient(180deg,#0000 82%,#0008)}
+.at-center .sh{background:#0005}
+.tx{position:absolute;left:72px;right:72px;display:flex;flex-direction:column;gap:22px;white-space:pre-line;text-shadow:0 2px 22px #0007}
+.at-bottom .tx{bottom:158px}.at-top .tx{top:92px}.at-center .tx{top:0;bottom:0;justify-content:center;text-align:center}
+.story.at-bottom .tx{bottom:520px;right:150px}.story.at-top .tx{top:290px}.story .tx{left:80px}
+.t{text-wrap:balance}
+.duz .t{font:900 84px/1.06 Archivo;letter-spacing:-.025em}
+.dar .t{font:400 128px/1.1 Anton;text-transform:uppercase}
+.serif .t{font:400 100px/1.08 DMSerif;letter-spacing:-.01em}
+.altyazi .t{font:700 54px/1.25 Archivo}
+.sub{font:700 38px/1.3 Archivo;opacity:.92;text-wrap:pretty}
+.ft{position:absolute;left:72px;right:72px;bottom:66px;display:flex;align-items:center;font:900 27px/1 Archivo;letter-spacing:.2em}
+.story .ft{bottom:430px}
+.ft i{width:20px;height:20px;border-radius:50%;background:#ffd23f;margin-right:14px}
+.ft .r{margin-left:auto;letter-spacing:.02em;font-weight:700}
+.st{position:absolute;right:70px;bottom:70px;font:400 34px/1 Seg;color:#ff8a1e;text-shadow:0 0 14px #ff5a00aa}
+.story .st{bottom:432px}
+.L-text{background:none}.L-text .ph,.L-photo .sh,.L-photo .tx,.L-photo .ft,.L-photo .st{display:none}
+</style></head><body><script>
+const c=window.CARD||{text:'Deneme',stamp:"24 12 '26"};
+const e=(s='')=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+document.documentElement.style.background=document.body.style.background='transparent';
+document.body.innerHTML=`<div class="card ${c.format||'post'} at-${c.at||'bottom'} ${c.type||'duz'} L-${c.layer||'all'}">
+<img class="ph" src="${e(c.photo_url)}" style="object-position:${e(c.focus||'50% 50%')};transform:scale(${+c.zoom||1});transform-origin:${e(c.focus||'50% 50%')}">
+<div class="sh"></div>${c.text?`<div class="tx"><div class="t">${e(c.text)}</div>${c.sub?`<div class="sub">${e(c.sub)}</div>`:''}</div>`:''}
+<div class="ft"><i></i>DOKSANLAND${c.credit?`<span class="r">Kaynak: ${e(c.credit)}</span>`:c.count&&!c.stamp?`<span class="r">${e(c.count)}</span>`:''}</div>
+${c.stamp&&!c.credit?`<div class="st">${e(c.stamp)}</div>`:''}</div>`;
+const im=document.querySelector('.ph');
+Promise.all([document.fonts.ready,c.layer==='text'?0:im.decode()]).then(()=>{
+  const t=document.querySelector('.t'),x=document.querySelector('.tx');
+  if(t){let s=parseFloat(getComputedStyle(t).fontSize);const H=document.querySelector('.card').clientHeight*.5;
+    while(s>40&&(t.scrollWidth>x.clientWidth+1||t.offsetHeight>H)){s-=3;t.style.fontSize=s+'px'}}
+  document.body.dataset.ready='1'}).catch(()=>{document.body.dataset.ready='photo-failed'});
+</script></body></html>

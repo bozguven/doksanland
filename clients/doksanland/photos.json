@@ -1,0 +1,203 @@
+{
+ "_": "Every photo we use: where it is from, its licence, who took it. render.mjs refuses a photo without a licence.",
+ "photos": {
+  "dugun-dans": {
+   "source": "pexels",
+   "id": 38551353,
+   "by": "Samet Tecimen",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/38551353/",
+   "url": "https://images.pexels.com/photos/38551353/pexels-photo-38551353.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "wedding dance, motion blur, Antalya",
+   "people": "adults, posed",
+   "checked": "2026-12-24"
+  },
+  "dugun-el": {
+   "source": "pexels",
+   "id": 18220880,
+   "by": "Ayşenur",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/18220880/",
+   "url": "https://images.pexels.com/photos/18220880/pexels-photo-18220880.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "couple's first dance at night",
+   "people": "adults, posed",
+   "checked": "2026-12-24"
+  },
+  "dugun-siluet": {
+   "source": "pexels",
+   "id": 18220882,
+   "by": "Ayşenur",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/18220882/",
+   "url": "https://images.pexels.com/photos/18220882/pexels-photo-18220882.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "couple in silhouette",
+   "people": "adults, silhouette",
+   "checked": "2026-12-24"
+  },
+  "dugun-oyun": {
+   "source": "pexels",
+   "id": 36548788,
+   "by": "Enes Ersahin",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/36548788/",
+   "url": "https://images.pexels.com/photos/36548788/pexels-photo-36548788.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "man dancing in a skirt, from behind",
+   "people": "adult, from behind",
+   "checked": "2026-12-24"
+  },
+  "kedi-istanbulkart": {
+   "source": "pexels",
+   "id": 37578256,
+   "by": "Eyüpcan Timur",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/37578256/",
+   "url": "https://images.pexels.com/photos/37578256/pexels-photo-37578256.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "cat on an Istanbulkart kiosk",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "telefon-dantel": {
+   "source": "pexels",
+   "id": 16894519,
+   "by": "Eda Yurtkuran",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/16894519/",
+   "url": "https://images.pexels.com/photos/16894519/pexels-photo-16894519.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "green rotary phone on lace",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "telefon-ortu": {
+   "source": "pexels",
+   "id": 9839725,
+   "by": "Yeşim Dereci",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/9839725/",
+   "url": "https://images.pexels.com/photos/9839725/pexels-photo-9839725.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "rotary phones on a crochet cloth",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "telefon-duvar": {
+   "source": "pexels",
+   "id": 39130692,
+   "by": "Javier Balseiro",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/39130692/",
+   "url": "https://images.pexels.com/photos/39130692/pexels-photo-39130692.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "phone on a pink wall",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "telefon-acik": {
+   "source": "pexels",
+   "id": 39131861,
+   "by": "Javier Balseiro",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/39131861/",
+   "url": "https://images.pexels.com/photos/39131861/pexels-photo-39131861.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "phone off the hook",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "yagmur": {
+   "source": "pexels",
+   "id": 11566891,
+   "by": "iam hogir",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/11566891/",
+   "url": "https://images.pexels.com/photos/11566891/pexels-photo-11566891.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "two people under an umbrella in the rain",
+   "people": "adults, not recognisable",
+   "checked": "2026-12-24"
+  },
+  "kaset-kalem": {
+   "source": "pexels",
+   "id": 29888258,
+   "by": "Nascimento Jr.",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/29888258/",
+   "url": "https://images.pexels.com/photos/29888258/pexels-photo-29888258.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "cassette, tangled tape and a pen in a frame",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "tv-hali": {
+   "source": "pexels",
+   "id": 28679905,
+   "by": "Ayşe Köroğlu",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/28679905/",
+   "url": "https://images.pexels.com/photos/28679905/pexels-photo-28679905.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "old TV under a wall carpet, phone below",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "soba": {
+   "source": "pexels",
+   "id": 9307944,
+   "by": "Lokman Sevim",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/9307944/",
+   "url": "https://images.pexels.com/photos/9307944/pexels-photo-9307944.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "stove with a kettle",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "mandalina": {
+   "source": "pexels",
+   "id": 35082996,
+   "by": "giang pham",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/35082996/",
+   "url": "https://images.pexels.com/photos/35082996/pexels-photo-35082996.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "peeled tangerines and peels",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "vapur-pencere": {
+   "source": "pexels",
+   "id": 36086045,
+   "by": "",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/36086045/",
+   "url": "https://images.pexels.com/photos/36086045/pexels-photo-36086045.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "tea on a ferry window ledge",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "vapur-cay": {
+   "source": "pexels",
+   "id": 14747530,
+   "by": "",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/14747530/",
+   "url": "https://images.pexels.com/photos/14747530/pexels-photo-14747530.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "hand holding tea on a ferry",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "vapur-tost": {
+   "source": "pexels",
+   "id": 20809777,
+   "by": "",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/20809777/",
+   "url": "https://images.pexels.com/photos/20809777/pexels-photo-20809777.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "tea and toast by a ferry porthole",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "vapur-bardak": {
+   "source": "pexels",
+   "id": 18515098,
+   "by": "",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/18515098/",
+   "url": "https://images.pexels.com/photos/18515098/pexels-photo-18515098.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "empty tea glasses on a ferry rail",
+   "people": "none",
+   "checked": "2026-12-24"
+  }
+ }
+}
