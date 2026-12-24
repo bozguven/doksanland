@@ -366,5 +366,37 @@
   "at": "top",
   "type": "serif",
   "layer": "text"
+ },
+ {
+  "id": "n18-1",
+  "format": "story",
+  "photo": "kedi-bavul",
+  "text": "Cuma, 16:41.\nBen çıktım sayılır.",
+  "at": "top",
+  "by": "Fotoğraf: Svetlana Bützberger / Pexels"
+ },
+ {
+  "id": "n19-1",
+  "format": "story",
+  "photo": "kahvalti-sofra",
+  "text": "Cumartesi, 13:24.\nKahvaltı devam ediyor.",
+  "at": "bottom",
+  "by": "Fotoğraf: Cuneyt Palta / Pexels"
+ },
+ {
+  "id": "n20-1",
+  "format": "story",
+  "photo": "pencereler-aksam",
+  "text": "Pazar, 19:43.\n“Anne, yarına karton\nlazımmış.”",
+  "at": "bottom",
+  "by": "Fotoğraf: Enes Bayraktar / Pexels"
+ },
+ {
+  "id": "n21-1",
+  "format": "story",
+  "photo": "kedi-masa",
+  "text": "Pazartesi, 12:19.\nHafta çok yoğun geçti.",
+  "at": "bottom",
+  "by": "Fotoğraf: Beyzaa Yurtkuran / Pexels"
  }
 ]

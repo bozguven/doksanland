@@ -9,11 +9,13 @@ Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 
 2. **What worked?** Look at shares, saves and reach per post. Make more of the best series, less of the worst. Say which in the log.
 3. **Gündem:** is there one strange or warm story of today, confirmed at its original source and one more? Then it goes out today, as soon as it is checked.
    No good story is a fine answer. Never fill the slot with a weak one.
+   Speed rules: `gundem.md`.
 4. **Fill the calendar** to the format shares in the brief: a Clip Reel every day. Five candidates per slot, keep one, and be hard:
    would a stranger send it to one named kind of person? Look at the calendar as a whole: no two posts a day with the same animal, desk or joke.
 5. **Clips and photos:** web search on pexels.com, register in `clips.json` / `photos.json` (open the page: author and licence), push, look at the
    contact sheet (`clip-look`), then recipe + `visuals.json`, push. `render` puts everything on `previews`. Open **every** image and several frames of
    every Reel at a readable size. Text on a face or on the joke, a broken line, a child, a phone number, a plate: fix it.
+   **Hikâye:** one "Şu an" story for each of the next days (`.claude/agents/hikaye.md`).
 6. **Times:** its own minute, from what it is about (brief, "Times"). Never a round one.
 7. `node tools/campaign.mjs status ready <ids>` → `node tools/campaign.mjs stories` → push, look at the stories. Then **Haklar ve Güvenlik**, posts and stories: a separate subagent (`haklar-guvenlik`) that did not make the item. Write its verdict into `gate`. No PASS → `draft` with `needs`.
    If no subagent can be started in this session, items stay `ready` without a gate and Bertuğ is asked.

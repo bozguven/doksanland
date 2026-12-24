@@ -93,7 +93,7 @@ if (cmd === 'today') {
     if (i.desk === 'repost' && !i.permission && !i.licensed) no.push("someone else's work needs the author's yes or a licence");
     if (i.mode !== 'auto') no.push(`mode ${i.mode}`);
     const h = (new Date(`${i.date}T${i.time}:00+03:00`) - Date.now()) / 36e5, min = i.desk === 'gundem' ? 1 / 3 : 6; // Türkiye is UTC+3 all year
-    if (i.format !== 'story' && h < min) no.push(`goes out in ${h.toFixed(1)} h, Bertuğ must be able to see it ${min < 1 ? '20 minutes' : '6 hours'} before`);
+    if (!i.after && h < min) no.push(`goes out in ${h.toFixed(1)} h, Bertuğ must be able to see it ${min < 1 ? '20 minutes' : '6 hours'} before`);
     if (no.length) { console.error(`${id} NOT approved: ${no.join(' · ')}`); process.exitCode = 1; continue; }
     i.status = 'approved'; i.approval = { standing: '2026-12-24', gate: i.gate.at }; console.log(`${id} -> approved (standing)`);
   }

@@ -275,6 +275,50 @@
    "shows": "ginger cat sleeping on a desk under a lamp",
    "people": "none",
    "checked": "2026-12-24"
+  },
+  "kedi-bavul": {
+   "source": "pexels",
+   "id": 28113968,
+   "by": "Svetlana Bützberger",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/28113968/",
+   "url": "https://images.pexels.com/photos/28113968/pexels-photo-28113968.jpeg?auto=compress&cs=tinysrgb&w=2200",
+   "shows": "tabby cat asleep in an open suitcase on a desk",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "kedi-masa": {
+   "source": "pexels",
+   "id": 18313027,
+   "by": "Beyzaa Yurtkuran",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/18313027/",
+   "url": "https://images.pexels.com/photos/18313027/pexels-photo-18313027.jpeg?auto=compress&cs=tinysrgb&w=2200",
+   "shows": "cat asleep on a messy desk with books",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "pencereler-aksam": {
+   "source": "pexels",
+   "id": 7694705,
+   "by": "Enes Bayraktar",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/7694705/",
+   "url": "https://images.pexels.com/photos/7694705/pexels-photo-7694705.jpeg?auto=compress&cs=tinysrgb&w=2200",
+   "shows": "lit windows of apartment blocks in Istanbul at night",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "kahvalti-sofra": {
+   "source": "pexels",
+   "id": 36644363,
+   "by": "Cuneyt Palta",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/36644363/",
+   "url": "https://images.pexels.com/photos/36644363/pexels-photo-36644363.jpeg?auto=compress&cs=tinysrgb&w=2200",
+   "shows": "Turkish breakfast table with tea, bread and olives",
+   "people": "none",
+   "checked": "2026-12-24"
   }
  }
 }

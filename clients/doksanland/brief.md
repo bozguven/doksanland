@@ -30,6 +30,19 @@ No date is promised. If a step stalls for 4 weeks, the plan is wrong, not the au
 - **What strangers send:** the sister, the sibling, the colleague, "me every morning". One person you think of at once.
 - Instagram itself names three signals: watch time, likes per reach, sends per reach. Sends matter most for people who don't follow us yet.
 
+## How Instagram decides (checked 24 Dec 2026)
+
+- **To reach strangers:** watch time, likes per reach and, most of all, sends per reach. Comments are not among the three. So the send test decides.
+- **Original or invisible.** Since 30 April 2026 a page that mostly posts other people's photos or videos is no longer recommended to strangers
+  (creators.instagram.com, "Rewarding original creators on Instagram"). A border, a logo, subtitles or a credit do not make it ours. Text that adds
+  a context or a point of view the picture doesn't have does. Instagram counts most of the last 30 days. Our photos and clips are licensed stock,
+  so the line, the edit and the design must carry the post. **If the post is still the same without our line, it is not ours: drop it.**
+  A clip that many pages already used is a bad clip. Every week at least 3 posts that nobody else could have: designed carousels, charts, Reels cut
+  from several shots, photos our followers sent.
+- **Answering comments under our own posts** goes with about 21% more engagement (Buffer, 700,000 posts). That is Topluluk's job.
+- **Liking or commenting on other pages' posts** is not a way to more reach in anything Instagram has published, and likes or comments made by a
+  machine break its rules. We don't do it. Never a bot, never a comment group, never bought followers.
+
 Redo it every month: workflow `peers` (result in the private draft release `inbox`). Our own numbers win over theirs after 30 posts.
 
 ## The send test
@@ -48,13 +61,24 @@ We take a mechanism from others, never the image, the drawing or the wording.
 
 A slideshow of photos is not a Reel. Every photo and carousel also goes to our story about an hour later, with the photographer named on it (`node tools/campaign.mjs stories`). Reels do not.
 
+## Stories
+
+Seen on 24 Dec 2026: @halkekmag had about ten that day, almost all people who tagged the page (its new book), one its own Reel. @onediocom mixes its
+posts with links and ads. @unfilteredcorporate puts whole jokes there. Nobody only repeats the feed.
+
+1. **Our photos and carousels**, about an hour later (`node tools/campaign.mjs stories`).
+2. **"Şu an"**: one story a day that exists only there, tied to its minute (desk **Hikâye**).
+3. **People who tag us**, as soon as there are some: Bertuğ's thumb, the API can't.
+
+Stories are for the people we have, not for strangers. Two or three a day are enough until 10K.
+
 ## Times: nobody posts at 13:00 sharp
 
 Every post gets **its own minute, from what it is about** (Europe/Istanbul). Never :00, :15, :30 or :45. Never the same time two days in a row.
 
 - the commute and coffee 07:50-09:40 · Mesai 10:10-11:50 or 14:10-16:20 on workdays · lunch jokes 11:40-12:25
 - way home 17:40-19:30 · dinner, guests, TV and childhood 20:10-23:20 · weekends start late, after 10:30
-- news: as soon as it is checked and ready, whatever the clock says (never between 00:30 and 07:30)
+- news: five looks a day, and as soon as it is checked and ready, whatever the clock says (never between 00:30 and 07:30)
 - 2 or 3 posts a day, some days 1, a strong day 4. At least 90 minutes apart, unless it is news.
 
 The table above is where we start. After 30 posts `analitik` moves it to when *our* people are there.
@@ -68,6 +92,7 @@ The table above is where we start. After 30 posts `analitik` moves it to when *o
 | **Gündem** | Today's strange or warm story, told dryly with a real photo | 20% |
 | **Nostalji** | 90s and 2000s objects and habits | 10% |
 | **Ekran** | Series, films, music, games, internet | 5% |
+| **Hikâye** | The page's own stories, "Şu an" | stories only |
 | **Repost** | Great photos and clips by others, with a licence or the author's yes | 5%, more when creators say yes |
 
 Plus **Fotoğraf** (photos and clips for everyone), **Tasarım**, **Video**, **Haklar ve Güvenlik**, **Yayıncı**, **Topluluk**, **Analitik**.

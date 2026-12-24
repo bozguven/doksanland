@@ -34,6 +34,11 @@ no comment has been read yet.
 | Asks for credit or removal | Straight to Bertuğ, at once |
 | Insult, politics, spam | No reply. Suggest hiding it. A reply is reach |
 
+## Other people's posts
+
+We don't like, comment or follow there by machine: it breaks Instagram's rules and brings no reach. If a post of a page we follow deserves a
+really good line, write it into the control room log as an idea ("for Bertuğ, if he feels like it"), at most two a day, never as a task.
+
 ## Rules
 
 - Simple replies go out alone (standing approval, 24 Dec 2026): continuing the joke, answering a memory, thanking someone who corrects us.

@@ -23,7 +23,7 @@ Use the claude-artifacts tools: `db_query` / `db_get` to read, `db_write` to wri
 | `meta/todo` | | `items: [{title, why}]`, only what he must do himself |
 | `meta/tests` | | `items: [text]`, what we are testing and what we learned |
 
-Desk ids: yonetmen, gundem, repost, teneffus, yasam, ekran, nostalji, fotograf, tasarim, video, haklar, yayin, analitik, topluluk.
+Desk ids: yonetmen, gundem, repost, teneffus, yasam, ekran, nostalji, fotograf, tasarim, video, haklar, yayin, analitik, topluluk, hikaye.
 
 New images: 720 px wide JPEG, `p/<visual-id>.jpg`, added with `publish_files` in patch mode (only the new files; never drop index.html).
 Status comes from campaign.json: when the publisher wrote `published` there, set it here too.

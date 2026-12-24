@@ -38,7 +38,7 @@ clients/doksanland/
   photos.json       every photo we may use: source, licence, photographer
   clips.json        every video clip we may use: source, licence, author
   visuals.json      every image: the photo, the line on it, the layout
-.claude/agents/     genel-yayin-yonetmeni (editor) · gundem · teneffus · nostalji · ekran · yasam · repost
+.claude/agents/     genel-yayin-yonetmeni (editor) · gundem · teneffus · nostalji · ekran · yasam · repost · hikaye (stories)
                     · fotograf (photo editor) · tasarim (design) · video · haklar-guvenlik (rights gate) · analitik
 .claude/commands/   gunluk (daily newsroom run)
 .claude/skills/     voice-tr · hyperframes · hyperframes-cli · social

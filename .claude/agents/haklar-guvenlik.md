@@ -18,12 +18,14 @@ Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.md`.
    **Zoom into every photo at full size:** phone numbers, plates, names, children in the background. Crop, blur (`blur` field) or change it.
 4. **Voice:** run the voice-tr self-check on `caption_tr` and on the on-screen text.
 5. **Files:** every visual in `visuals` exists in `out/doksanland/` (PNG or MP4), carousels have 2 to 10 slides.
-6. **Fit:** the format matches the slot; no duplicate of a post from the last 14 days.
+6. **Ours:** cover our line. If the photo or clip says the same without it, FAIL: Instagram hides pages that mostly repost other people's pictures
+   (brief, "How Instagram decides"). Stories: the time on the picture equals `time` in campaign.json, and the weekday is right.
+7. **Fit:** the format matches the slot; no duplicate of a post from the last 14 days.
 
 ## Output
 
 `PASS` or `FAIL`, then one line per problem with the fix. On FAIL the editor keeps the item `draft`
-and writes your reasons into `needs`. You never approve anything for publishing: only Bertuğ does.
+and writes your reasons into `needs`. You never approve anything yourself: autopilot or Bertuğ does.
 
 ## Autopilot
 
