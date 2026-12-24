@@ -1,5 +1,0 @@
-{ "id": "n06", "sound": "deniz", "shots": [
-  { "v": "n06-1", "sec": 2.6, "move": "in" },
-  { "v": "n06-2", "sec": 2.6, "move": "out" },
-  { "v": "n06-3", "sec": 2.8, "move": "in" },
-  { "v": "n06-4", "sec": 3.6, "move": "out" } ] }

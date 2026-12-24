@@ -28,7 +28,7 @@
    "license": "Pexels License",
    "page": "https://www.pexels.com/video/6869665/",
    "shows": "white cat drinking from a crystal glass on a dining table",
-   "people": "a blurred adult far in the background after second 8: we only use seconds 0 to 8",
+   "people": "a blurred figure behind the cat before 2.0 s and after 5.7 s: use only 2.0 to 5.6 s",
    "checked": "2026-12-24"
   },
   "kedi-pasta": {
@@ -68,6 +68,16 @@
    "license": "Pexels License",
    "page": "https://www.pexels.com/video/15679698/",
    "shows": "steaming glasses of Turkish tea, Istanbul",
+   "people": "none",
+   "checked": "2026-12-24"
+  },
+  "yagmur-cam": {
+   "source": "pexels",
+   "id": 26524936,
+   "by": "Nur K.",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/rainy-26524936/",
+   "shows": "rain running down a window",
    "people": "none",
    "checked": "2026-12-24"
   }

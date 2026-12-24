@@ -6,7 +6,7 @@
 //   node tools/campaign.mjs pending                   drafts waiting for approval
 //   node tools/campaign.mjs approve <ids...>          ONLY after Bertuğ says yes in the conversation
 //   node tools/campaign.mjs autopilot <ids...>        Bertuğ's standing approval (24 Dec 2026): only items that passed the rights gate
-//   node tools/campaign.mjs stories                   makes the page's own story for every approved post that has none
+//   node tools/campaign.mjs stories                   makes the page's own story for every ready or approved post that has none; the rights gate checks it too
 //   node tools/campaign.mjs status <status> <ids...>  scheduled | done | created-paused | retired ...
 //   node tools/campaign.mjs board                     builds out/<client>/board/index.html (+ img/)
 //   node tools/campaign.mjs pack <ids...>             upload packs for Meta Business Suite / Buffer / phone (approved items)
@@ -99,16 +99,17 @@ if (cmd === 'today') {
 } else if (cmd === 'stories') {
   const vf = path.join(ROOT, 'clients', CLIENT, 'visuals.json'), vis = JSON.parse(fs.readFileSync(vf, 'utf8'));
   for (const i of [...c.items]) {
-    if (!['approved', 'published'].includes(i.status) || i.format === 'story' || i.no_story || c.items.some((x) => x.id === i.id + 'S')) continue;
+    if (!['ready', 'approved', 'published'].includes(i.status) || i.format === 'story' || i.no_story || c.items.some((x) => x.id === i.id + 'S')) continue;
     const reel = (i.visuals || []).find((x) => x.startsWith('video:')); let visuals = [reel];
     if (!reel) {
       const base = vis.find((x) => x.id === i.visuals[0]); if (!base?.photo) continue;
-      const { count, stamp, ...e } = base; visuals = [`${e.id}-s`];
+      const { count, stamp, ...e } = base, p = JSON.parse(fs.readFileSync(path.join(ROOT, 'clients', CLIENT, 'photos.json'), 'utf8')).photos[e.photo]; visuals = [`${e.id}-s`];
+      e.by = `Fotoğraf${/temsili/i.test(i.caption_tr) ? ' temsili' : ''}: ${p.by}${p.source === 'pexels' ? ' / Pexels' : `, ${p.license}, kırpıldı`}`; if (i.format === 'carousel') e.sub = 'devamı gönderide';
       if (!vis.some((x) => x.id === visuals[0])) vis.push({ ...e, ...(i.story || {}), id: visuals[0], format: 'story' });
     }
     const seed = [...i.id].reduce((a, ch) => a * 31 + ch.charCodeAt(0), 7), t = new Date(`${i.date}T${i.time}:00Z`); t.setUTCMinutes(t.getUTCMinutes() + 23 + (seed % 71));
     c.items.push({ id: i.id + 'S', date: t.toISOString().slice(0, 10), time: t.toISOString().slice(11, 16), desk: i.desk, channel: 'instagram', format: 'story', mode: 'auto',
-      title: `Story: ${i.title}`, visuals, after: i.id, needs: [], status: 'approved', approval: { with: i.id } });
+      title: `Story: ${i.title}`, visuals, after: i.id, sources: i.sources, needs: [], status: 'ready', approval: null });
     console.log(`${i.id}S ${t.toISOString().slice(0, 16)}`);
   }
   fs.writeFileSync(vf, JSON.stringify(vis, null, 1)); save(c);

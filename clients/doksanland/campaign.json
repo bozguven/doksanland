@@ -980,7 +980,11 @@
       "sources": [
         "https://openai.com/index/surprising-agent-behavior-in-eim1/",
         "https://www.channelstv.com/2026/12/24/openai-reveals-details-on-virtual-wedding-arranged-by-agents/"
-      ]
+      ],
+      "story": {
+        "at": "top",
+        "by": "Fotoğraf temsili: Samet Tecimen / Pexels\nKaynak: OpenAI raporu, 23 Aralık 2026"
+      }
     },
     {
       "id": "N02",
@@ -1000,6 +1004,16 @@
       "status": "approved",
       "approval": {
         "bertug": "2026-12-24"
+      },
+      "story": {
+        "blur": [
+          [
+            0,
+            4,
+            42,
+            34
+          ]
+        ]
       }
     },
     {
@@ -1031,20 +1045,18 @@
       "time": "10:52",
       "desk": "yasam",
       "channel": "instagram",
-      "format": "post",
+      "format": "reel",
       "mode": "auto",
       "title": "Kar bekliyorduk",
-      "caption_tr": "şemsiyeyi de \"nasıl olsa kar yağacak\" diye almamıştık.\n\nFotoğraf: iam hogir / Pexels",
+      "caption_tr": "şemsiyeyi de \"nasıl olsa kar yağacak\" diye almamıştık.\n\nVideo: Nur K. / Pexels",
       "visuals": [
-        "n04-1"
+        "video:reel-n04"
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "bertug": "2026-12-24"
-      },
-      "notes": "Istanbul forecast for 26 Dec checked on 24 Dec: rain, 7-9 C, no snow."
+      "status": "draft",
+      "approval": null,
+      "notes": "Forecast for Istanbul on 26 Dec, read on 24 Dec: rain, 7-9 C, no snow. The photo was replaced: its rain looked like snow."
     },
     {
       "id": "N05",
@@ -1105,6 +1117,23 @@
       "status": "approved",
       "approval": {
         "bertug": "2026-12-24"
+      },
+      "story": {
+        "blur": [
+          [
+            69,
+            15,
+            11,
+            13
+          ],
+          [
+            92,
+            23,
+            8,
+            5
+          ]
+        ],
+        "at": "bottom"
       }
     },
     {
@@ -1149,8 +1178,8 @@
     },
     {
       "id": "N10",
-      "date": "2026-12-29",
-      "time": "10:21",
+      "date": "2026-12-28",
+      "time": "14:47",
       "desk": "teneffus",
       "channel": "instagram",
       "format": "post",
@@ -1169,8 +1198,8 @@
     },
     {
       "id": "N11",
-      "date": "2026-12-28",
-      "time": "14:47",
+      "date": "2026-12-29",
+      "time": "10:21",
       "desk": "teneffus",
       "channel": "instagram",
       "format": "post",
@@ -1212,8 +1241,8 @@
     },
     {
       "id": "N14",
-      "date": "2026-12-24",
-      "time": "22:41",
+      "date": "2026-12-28",
+      "time": "21:52",
       "desk": "yasam",
       "channel": "instagram",
       "format": "reel",
@@ -1266,14 +1295,14 @@
     },
     {
       "id": "N16",
-      "date": "2026-12-28",
-      "time": "22:12",
+      "date": "2026-12-24",
+      "time": "22:41",
       "desk": "yasam",
       "channel": "instagram",
       "format": "reel",
       "mode": "auto",
-      "title": "“Biz yavaştan kalkalım.” “Bir çay daha içersiniz.”",
-      "caption_tr": "saat 23.40. çay yeni demlendi.\n\nVideo: khezez / Pexels",
+      "title": "“Biz yavaştan kalkalım.” “Çayı yeni demledim.”",
+      "caption_tr": "saat 23.40. daha kapı önü sohbeti var.\n\nVideo: khezez / Pexels",
       "visuals": [
         "video:reel-n16"
       ],
@@ -1290,7 +1319,7 @@
       "channel": "instagram",
       "format": "reel",
       "mode": "auto",
-      "title": "“Dört kişiyiz, iki kişi yolda.”",
+      "title": "“Altı kişiyiz, iki kişi yolda.”",
       "caption_tr": "iki kişi henüz evden çıkmadı.\n\nVideo: KATRIN BOLOVTSOVA / Pexels",
       "visuals": [
         "video:reel-n17"
@@ -1313,11 +1342,13 @@
         "n01-1-s"
       ],
       "after": "N01",
+      "sources": [
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://www.channelstv.com/2026/12/24/openai-reveals-details-on-virtual-wedding-arranged-by-agents/"
+      ],
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "with": "N01"
-      }
+      "status": "ready",
+      "approval": null
     },
     {
       "id": "N02S",
@@ -1333,10 +1364,8 @@
       ],
       "after": "N02",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "with": "N02"
-      }
+      "status": "ready",
+      "approval": null
     },
     {
       "id": "N03S",
@@ -1352,29 +1381,8 @@
       ],
       "after": "N03",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "with": "N03"
-      }
-    },
-    {
-      "id": "N04S",
-      "date": "2026-12-26",
-      "time": "11:56",
-      "desk": "yasam",
-      "channel": "instagram",
-      "format": "story",
-      "mode": "auto",
-      "title": "Story: Kar bekliyorduk",
-      "visuals": [
-        "n04-1-s"
-      ],
-      "after": "N04",
-      "needs": [],
-      "status": "approved",
-      "approval": {
-        "with": "N04"
-      }
+      "status": "ready",
+      "approval": null
     },
     {
       "id": "N05S",
@@ -1390,10 +1398,8 @@
       ],
       "after": "N05",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "with": "N05"
-      }
+      "status": "ready",
+      "approval": null
     },
     {
       "id": "N07S",
@@ -1409,10 +1415,8 @@
       ],
       "after": "N07",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "with": "N07"
-      }
+      "status": "ready",
+      "approval": null
     },
     {
       "id": "N08S",
@@ -1428,10 +1432,8 @@
       ],
       "after": "N08",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "with": "N08"
-      }
+      "status": "ready",
+      "approval": null
     },
     {
       "id": "N09S",
@@ -1447,15 +1449,13 @@
       ],
       "after": "N09",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "with": "N09"
-      }
+      "status": "ready",
+      "approval": null
     },
     {
       "id": "N10S",
-      "date": "2026-12-29",
-      "time": "11:52",
+      "date": "2026-12-28",
+      "time": "16:18",
       "desk": "teneffus",
       "channel": "instagram",
       "format": "story",
@@ -1466,15 +1466,13 @@
       ],
       "after": "N10",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "with": "N10"
-      }
+      "status": "ready",
+      "approval": null
     },
     {
       "id": "N11S",
-      "date": "2026-12-28",
-      "time": "16:19",
+      "date": "2026-12-29",
+      "time": "11:53",
       "desk": "teneffus",
       "channel": "instagram",
       "format": "story",
@@ -1485,10 +1483,8 @@
       ],
       "after": "N11",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "with": "N11"
-      }
+      "status": "ready",
+      "approval": null
     },
     {
       "id": "N12S",
@@ -1504,10 +1500,8 @@
       ],
       "after": "N12",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "with": "N12"
-      }
+      "status": "ready",
+      "approval": null
     }
   ]
 }

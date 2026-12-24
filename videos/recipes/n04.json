@@ -1,0 +1,14 @@
+{
+ "id": "n04",
+ "clip": "yagmur-cam",
+ "start": 2,
+ "sec": 8,
+ "sound": "yagmur",
+ "lines": [
+  {
+   "v": "n04-1-text",
+   "from": 0,
+   "to": 9
+  }
+ ]
+}

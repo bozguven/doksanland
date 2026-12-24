@@ -49,7 +49,15 @@
   "format": "post",
   "photo": "kedi-istanbulkart",
   "text": "Yetersiz bakiye.",
-  "at": "bottom"
+  "at": "bottom",
+  "blur": [
+   [
+    0,
+    0,
+    43,
+    33
+   ]
+  ]
  },
  {
   "id": "n03-1",
@@ -85,13 +93,6 @@
   "count": "4/4"
  },
  {
-  "id": "n04-1",
-  "format": "post",
-  "photo": "yagmur",
-  "text": "Kar bekliyorduk.",
-  "type": "serif"
- },
- {
   "id": "n05-1",
   "format": "post",
   "photo": "kaset-bant",
@@ -103,7 +104,21 @@
   "id": "n07-1",
   "format": "post",
   "photo": "tv-hali",
-  "text": "Evin en hızlı koşusu:\nreklam arası"
+  "text": "Evin en hızlı koşusu:\nreklam arası",
+  "blur": [
+   [
+    63,
+    13,
+    10,
+    13
+   ],
+   [
+    81,
+    21,
+    7,
+    5
+   ]
+  ]
  },
  {
   "id": "n08-1",
@@ -118,78 +133,6 @@
   "photo": "mandalina",
   "text": "Kalorifer üstüne koy.\n90'ların oda parfümü hazır.",
   "at": "bottom"
- },
- {
-  "id": "n06-1-photo",
-  "format": "story",
-  "photo": "vapur-pencere",
-  "text": "Vapurda\n20 dakika",
-  "at": "top",
-  "type": "duz",
-  "layer": "photo"
- },
- {
-  "id": "n06-1-text",
-  "format": "story",
-  "photo": "vapur-pencere",
-  "text": "Vapurda\n20 dakika",
-  "at": "top",
-  "type": "duz",
-  "layer": "text"
- },
- {
-  "id": "n06-2-photo",
-  "format": "story",
-  "photo": "vapur-cay",
-  "text": "1. dakika\nÇay geldi.",
-  "at": "top",
-  "type": "duz",
-  "layer": "photo"
- },
- {
-  "id": "n06-2-text",
-  "format": "story",
-  "photo": "vapur-cay",
-  "text": "1. dakika\nÇay geldi.",
-  "at": "top",
-  "type": "duz",
-  "layer": "text"
- },
- {
-  "id": "n06-3-photo",
-  "format": "story",
-  "photo": "vapur-tost",
-  "text": "8. dakika\nHayatı çözdüm.",
-  "at": "top",
-  "type": "duz",
-  "layer": "photo"
- },
- {
-  "id": "n06-3-text",
-  "format": "story",
-  "photo": "vapur-tost",
-  "text": "8. dakika\nHayatı çözdüm.",
-  "at": "top",
-  "type": "duz",
-  "layer": "text"
- },
- {
-  "id": "n06-4-photo",
-  "format": "story",
-  "photo": "vapur-bardak",
-  "text": "20. dakika\nİskele. Neyi çözdüğümü unuttum.",
-  "at": "top",
-  "type": "duz",
-  "layer": "photo"
- },
- {
-  "id": "n06-4-text",
-  "format": "story",
-  "photo": "vapur-bardak",
-  "text": "20. dakika\nİskele. Neyi çözdüğümü unuttum.",
-  "at": "top",
-  "type": "duz",
-  "layer": "text"
  },
  {
   "id": "n10-1",
@@ -285,7 +228,7 @@
   "id": "n16-2-text",
   "format": "story",
   "clip": "cay-dokme",
-  "text": "“Bir çay daha\niçersiniz.”",
+  "text": "“Çayı yeni\ndemledim.”",
   "at": "top",
   "type": "duz",
   "layer": "text"
@@ -303,7 +246,7 @@
   "id": "n17-2-text",
   "format": "story",
   "clip": "ordek-yavru",
-  "text": "“Dört kişiyiz,\niki kişi yolda.”",
+  "text": "“Altı kişiyiz,\niki kişi yolda.”",
   "at": "bottom",
   "type": "duz",
   "layer": "text"
@@ -314,27 +257,34 @@
   "photo": "dugun-dans",
   "text": "17 yapay zekâ\nişi bırakıp\ndüğün yaptı.",
   "focus": "50% 100%",
-  "zoom": 1.12
+  "zoom": 1.12,
+  "by": "Fotoğraf temsili: Samet Tecimen / Pexels\nKaynak: OpenAI raporu, 23 Aralık 2026",
+  "sub": "devamı gönderide",
+  "at": "top"
  },
  {
   "id": "n02-1-s",
   "format": "story",
   "photo": "kedi-istanbulkart",
   "text": "Yetersiz bakiye.",
-  "at": "bottom"
+  "at": "bottom",
+  "blur": [
+   [
+    0,
+    4,
+    42,
+    34
+   ]
+  ],
+  "by": "Fotoğraf: Eyüpcan Timur / Pexels"
  },
  {
   "id": "n03-1-s",
   "format": "story",
   "photo": "telefon-dantel",
-  "text": "Ev telefonu çalınca\nevde yaşananlar"
- },
- {
-  "id": "n04-1-s",
-  "format": "story",
-  "photo": "yagmur",
-  "text": "Kar bekliyorduk.",
-  "type": "serif"
+  "text": "Ev telefonu çalınca\nevde yaşananlar",
+  "by": "Fotoğraf: Eda Yurtkuran / Pexels",
+  "sub": "devamı gönderide"
  },
  {
   "id": "n05-1-s",
@@ -342,47 +292,79 @@
   "photo": "kaset-bant",
   "text": "Teknik arıza",
   "type": "dar",
-  "at": "top"
+  "at": "top",
+  "by": "Fotoğraf: Tim Reckmann, CC BY 2.0, kırpıldı"
  },
  {
   "id": "n07-1-s",
   "format": "story",
   "photo": "tv-hali",
-  "text": "Evin en hızlı koşusu:\nreklam arası"
+  "text": "Evin en hızlı koşusu:\nreklam arası",
+  "blur": [
+   [
+    69,
+    15,
+    11,
+    13
+   ],
+   [
+    92,
+    23,
+    8,
+    5
+   ]
+  ],
+  "by": "Fotoğraf: Ayşe Köroğlu / Pexels",
+  "at": "bottom"
  },
  {
   "id": "n08-1-s",
   "format": "story",
   "photo": "soba",
   "text": "Evin ilk\nakıllı cihazı",
-  "at": "bottom"
+  "at": "bottom",
+  "by": "Fotoğraf: Lokman Sevim / Pexels"
  },
  {
   "id": "n09-1-s",
   "format": "story",
   "photo": "mandalina",
   "text": "Kalorifer üstüne koy.\n90'ların oda parfümü hazır.",
-  "at": "bottom"
+  "at": "bottom",
+  "by": "Fotoğraf: giang pham / Pexels"
  },
  {
   "id": "n10-1-s",
   "format": "story",
   "photo": "kaplumbaga",
   "text": "“Yılbaşından sonra\nbakarız.”",
-  "at": "top"
+  "at": "top",
+  "by": "Fotoğraf: Doğan Alpaslan Demir / Pexels"
  },
  {
   "id": "n11-1-s",
   "format": "story",
   "photo": "marti-bakis",
   "text": "“Müsaitsen iki dakika\narayayım mı?”",
-  "at": "bottom"
+  "at": "bottom",
+  "by": "Fotoğraf: Sami Aksu / Pexels"
  },
  {
   "id": "n12-1-s",
   "format": "story",
   "photo": "kedi-laptop-oturan",
   "text": "Ofis kedilerinin\n2026 özeti",
-  "at": "bottom"
+  "at": "bottom",
+  "by": "Fotoğraf: João Jesus / Pexels",
+  "sub": "devamı gönderide"
+ },
+ {
+  "id": "n04-1-text",
+  "format": "story",
+  "clip": "yagmur-cam",
+  "text": "Kar bekliyorduk.",
+  "at": "top",
+  "type": "serif",
+  "layer": "text"
  }
 ]

@@ -1,14 +1,19 @@
 {
  "id": "n14",
  "clip": "kedi-kristal",
- "start": 0,
- "sec": 8,
+ "start": 2.0,
+ "src_sec": 3.6,
+ "boomerang": true,
+ "sec": 7.2,
+ "zoom": 1.3,
+ "focus": 0.86,
+ "focus_y": 0.3,
  "tune": 1,
  "lines": [
   {
    "v": "n14-1-text",
    "from": 0,
-   "to": 8
+   "to": 9
   }
  ]
 }
