@@ -42,6 +42,7 @@ clients/doksanland/
   clips.json        every video clip we may use: source, licence, author
   visuals.json      every image: the photo, the line on it, the layout
   learned.md        our numbers by desk, format, music, hour (tools/learn.mjs, after every count)
+  room.json         shift times and account status shown in the control room
   lessons.md        the shared notebook: what to do differently next time
 .claude/agents/     genel-yayin-yonetmeni (editor) · gundem · teneffus · nostalji · ekran · yasam · repost · hikaye (stories)
                     · fotograf (photo editor) · tasarim (design) · video · haklar-guvenlik (rights gate) · analitik
@@ -51,6 +52,8 @@ templates/photo.html the house look: real photo + one line
 templates/card.html chart jokes only: cover | text | list | tazo | chart, post 1080x1350 / story 1080x1920
 render.mjs          node render.mjs doksanland [ids]  (CHROME_PATH=/usr/bin/google-chrome if Chromium can't download)
 tools/campaign.mjs  today | list | pending | approve | status | board | pack
+tools/control.mjs   builds out/control/live.json, the one document the control room page shows (last step of every shift)
+control-room/       the page itself (index.html) and its pictures
 tools/video/        clip_reel.py (main format: one real clip, one line), photo_reel.py,
                     hf_reel.py (beat-synced Reels from a JSON recipe), wide_trailer.py, clip.py, beatcut.py
 tools/publish/      meta.mjs (Instagram via Meta Graph API: post, carousel, reel, story), upload-media.sh

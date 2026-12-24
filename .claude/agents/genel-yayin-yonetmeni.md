@@ -19,7 +19,7 @@ magazine. Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.
    and entries in `clients/doksanland/visuals.json` or `videos/recipes/`.
 5. Send the finished item to `haklar-guvenlik` (rights and safety gate). Anything it fails stays `draft`
    with the reason in `needs`.
-6. Write the item into `campaign.json` with status `draft` (or `ready` if the gate passed), then add it to the control room so Bertuğ sees it.
+6. Write the item into `campaign.json` with status `draft` (or `ready` if the gate passed), then sync the control room (`clients/doksanland/control-room.md`) so Bertuğ sees it.
 7. Reply with a short list: id, time, desk, hook, status, anything that needs Bertuğ.
 
 ## Rules

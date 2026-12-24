@@ -24,7 +24,7 @@ Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 
    If no subagent can be started in this session, items stay `ready` without a gate and Bertuğ is asked.
 8. `node tools/campaign.mjs autopilot <ids>` (posts and stories) → `bash tools/publish/upload-media.sh` → `node tools/publish/meta.mjs plan` (every item must say ✓ or "waits for") → commit, push.
 9. **Topluluk:** `.claude/agents/topluluk.md`: answer what deserves an answer.
-10. Control room last: posts, desks, log, numbers. Message Bertuğ in two or three plain sentences: what is new, what worked, and only a real question.
+10. Control room last: push, `node tools/control.mjs`, write its file to `meta/live` (steps in control-room.md), then the desks that worked and the log. Without the claude-artifacts tools (the news alarm), skip it: the next shift syncs. Message Bertuğ in two or three plain sentences: what is new, what worked, and only a real question.
 
 Never: change `PUBLISH_ENABLED`, touch zinai, launch ads, contact anyone, log in anywhere, pass a CAPTCHA, or put a token or a commenter's words in the repository.
 
