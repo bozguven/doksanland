@@ -1,0 +1,24 @@
+# Downloads the clips in clips.json and puts small contact sheets on the branch "clip-look", so a desk can look before choosing.
+name: clip-look
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['clients/doksanland/clips.json', '.github/workflows/clip-look.yml']
+permissions:
+  contents: write
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - run: |
+          mkdir -p look raw
+          node -e 'const c=require("./clients/doksanland/clips.json").clips;for(const k in c)console.log(k,c[k].url||`https://www.pexels.com/download/video/${c[k].id}/`)' | while read K U; do
+            C=$(curl -sL -A "Mozilla/5.0" -o raw/$K.mp4 -w '%{http_code} %{content_type} %{size_download} %{url_effective}' "$U"); echo "$K $C"
+            ffprobe -v error -show_entries stream=codec_type,width,height,duration -of csv=p=0 raw/$K.mp4 < /dev/null | tr '\n' ' '; echo
+            D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 raw/$K.mp4 < /dev/null); [ -n "$D" ] && ffmpeg -y -v error -i raw/$K.mp4 -vf "fps=8/$D,scale=270:-2,tile=8x1" -frames:v 1 look/$K.jpg < /dev/null || true
+          done
+          cd look && ls && git init -q -b clip-look && git add -A && git -c user.name=doksanland-look -c user.email=look@users.noreply.github.com commit -qm look && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" clip-look

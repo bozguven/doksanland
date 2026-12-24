@@ -1,0 +1,12 @@
+{
+ "_": "Real video clips we may use. Same rule as photos.json: source, licence, author and what it shows, checked by eye, or it does not render. Pexels licence: free to use and edit; never re-share a raw clip.",
+ "clips": {
+  "penguen-ekip": {"source": "pexels", "id": 5592502, "by": "How Far From Home", "license": "Pexels License", "page": "https://www.pexels.com/video/5592502/", "shows": "group of penguins walking on a beach"},
+  "ordek-yavru": {"source": "pexels", "id": 5260088, "by": "KATRIN BOLOVTSOVA", "license": "Pexels License", "page": "https://www.pexels.com/video/5260088/", "shows": "ducklings walking around"},
+  "kedi-kristal": {"source": "pexels", "id": 6869665, "by": "", "license": "Pexels License", "page": "https://www.pexels.com/video/6869665/", "shows": "white cat drinking from a crystal glass on a dining table"},
+  "kedi-pasta": {"source": "pexels", "id": 4013641, "by": "Francesco Ungaro", "license": "Pexels License", "page": "https://www.pexels.com/video/4013641/", "shows": "tabby cat looking at a cake on a table"},
+  "marti-surusu": {"source": "pexels", "id": 11580989, "by": "", "license": "Pexels License", "page": "https://www.pexels.com/video/11580989/", "shows": "seagulls over the sea in Istanbul"},
+  "cay-dokme": {"source": "pexels", "id": 32699365, "by": "khezez", "license": "Pexels License", "page": "https://www.pexels.com/video/32699365/", "shows": "Turkish tea poured into a glass"},
+  "cay-buhar": {"source": "pexels", "id": 15679698, "by": "Blue Arauz", "license": "Pexels License", "page": "https://www.pexels.com/video/15679698/", "shows": "steaming glasses of Turkish tea, Istanbul"}
+ }
+}
