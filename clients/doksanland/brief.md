@@ -78,7 +78,7 @@ Every post gets **its own minute, from what it is about** (Europe/Istanbul). Nev
 
 - the commute and coffee 07:50-09:40 · Mesai 10:10-11:50 or 14:10-16:20 on workdays · lunch jokes 11:40-12:25
 - way home 17:40-19:30 · dinner, guests, TV and childhood 20:10-23:20 · weekends start late, after 10:30
-- news: five looks a day, and as soon as it is checked and ready, whatever the clock says (never between 00:30 and 07:30)
+- news: as soon as it is checked and ready, whatever the clock says (never between 00:30 and 07:30)
 - 2 or 3 posts a day, some days 1, a strong day 4. At least 90 minutes apart, unless it is news.
 
 The table above is where we start. After 30 posts `analitik` moves it to when *our* people are there.
