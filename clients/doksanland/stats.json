@@ -1,46 +1,46 @@
 {
- "at": "2026-12-24T18:11:15.636Z",
- "followers": 5,
+ "at": "2026-12-24T18:41:04.647Z",
+ "followers": 6,
  "posts_count": 1,
  "account": {
   "d7": {
-   "views": 40,
-   "reach": 17,
-   "accounts_engaged": 6,
-   "total_interactions": 12,
-   "profile_views": 6,
+   "views": 55,
+   "reach": 18,
+   "accounts_engaged": 7,
+   "total_interactions": 14,
+   "profile_views": 8,
    "shares": 6,
    "saves": 0
   },
   "d30": {
-   "views": 40,
-   "reach": 17,
-   "accounts_engaged": 6,
-   "total_interactions": 12,
-   "profile_views": 6,
+   "views": 55,
+   "reach": 18,
+   "accounts_engaged": 7,
+   "total_interactions": 14,
+   "profile_views": 8,
    "shares": 6,
    "saves": 0
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 20,
-    "FOLLOWER": 20
+    "NON_FOLLOWER": 26,
+    "FOLLOWER": 29
    },
    "reach": {
-    "NON_FOLLOWER": 14,
-    "FOLLOWER": 4
+    "NON_FOLLOWER": 15,
+    "FOLLOWER": 5
    }
   }
  },
  "history": [
   {
    "day": "2026-12-24",
-   "followers": 5,
+   "followers": 6,
    "posts": 1,
-   "views": 40,
-   "reach": 17,
-   "interactions": 12,
-   "visits": 6
+   "views": 55,
+   "reach": 18,
+   "interactions": 14,
+   "visits": 8
   }
  ],
  "posts": [
@@ -49,15 +49,23 @@
    "permalink": "https://www.instagram.com/p/DhVpbhvHfRo/",
    "type": "CAROUSEL_ALBUM",
    "at": "2026-12-24T16:36:51+0000",
-   "likes": 5,
+   "likes": 6,
    "comments": 0,
-   "reach": 16,
-   "views": 42,
+   "reach": 17,
+   "views": 48,
    "shares": 6,
    "saves": 0
   }
  ],
- "stories": {},
+ "stories": {
+  "N01S": {
+   "at": "2026-12-24T17:37:45+0000",
+   "reach": 5,
+   "views": 9,
+   "shares": 0,
+   "replies": 0
+  }
+ },
  "peers": {
   "day": "2026-12-24",
   "before": {},
