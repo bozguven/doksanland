@@ -74,6 +74,20 @@
     "seedream"
    ],
    "prompt": "Realistic flash photograph, vertical 4:5, in the small basement office of the building manager in an old Istanbul apartment block. Behind a worn wooden desk sits a chubby serious tabby cat on an office chair, upright like a tired official, wearing a slightly too large grey hand-knitted vest, looking straight into the camera. One front paw rests on a tall messy pile of paper folders. On the desk: a small tulip-shaped glass of dark tea on a saucer, a big ring of old keys, an old beige telephone. On the wall behind: a row of grey metal gas meters and pipes, a small calendar with an empty page. Neon light, slightly faded colours, a little dust, everyday and believable, like a picture taken for a residents' notice. The upper third is plain painted wall. Empty paper, plain unmarked surfaces."
+  },
+  {
+   "id": "yonetici-b",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Realistic flash photograph, vertical 4:5, in the small basement office of the building manager in an old Istanbul apartment block. Behind a worn wooden desk sits a chubby serious tabby cat on an office chair, upright like a tired official, wearing a slightly too large grey hand-knitted vest, looking straight into the camera. One front paw rests on a tall messy pile of paper folders. On the desk: a small tulip-shaped glass of dark tea on a saucer, a big ring of old keys, a small plate with a half eaten simit. On the wall behind: old grey water pipes with red valves, a row of plain grey metal mailboxes, one blank sheet of paper pinned to the wall. Neon light, slightly faded colours, a little dust, everyday and believable, like a picture taken for a residents' notice. The upper third is plain painted wall. Empty paper, plain unmarked surfaces."
+  },
+  {
+   "id": "yonetici-c",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Realistic flash photograph, vertical 4:5, in the small basement office of the building manager in an old Istanbul apartment block. Behind a worn wooden desk sits a chubby serious tabby cat on an office chair, upright like a tired official, wearing a slightly too large grey hand-knitted vest with buttons, looking straight into the camera. One front paw rests on a tall messy pile of paper folders. On the desk: a small tulip-shaped glass of dark tea on a saucer, a big ring of old keys, a small plate with a half eaten simit. On the wall behind: old grey water pipes with red valves, a row of plain grey metal mailboxes, one blank sheet of paper pinned to the wall. Neon light, slightly faded colours, a little dust, everyday and believable, like a picture taken for a residents' notice. The upper third is plain painted wall. Empty paper, plain unmarked surfaces."
   }
  ]
 }

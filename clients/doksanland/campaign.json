@@ -2159,10 +2159,19 @@
         "n32-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T15:28:17+03:00"
+      },
       "credit": null,
-      "send_to": "the friend whose car was towed"
+      "send_to": "the friend whose car was towed",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T15:28:17+03:00",
+        "note": "Round 2, retouched original checked at full size; no ovals, badge, plate or recognisable bottles; shop words correct and generic; parody on our own picture, film named only in the caption; AI credit and source ai present"
+      }
     },
     {
       "id": "N33",
@@ -2208,10 +2217,19 @@
         "n35-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T15:28:17+03:00"
+      },
       "credit": null,
-      "send_to": "the mother who keeps köfte in the ice cream tub"
+      "send_to": "the mother who keeps köfte in the ice cream tub",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T15:28:17+03:00",
+        "note": "New MAI picture checked at full size; no brand, letters, children or known face; line clear of the tub; AI credit and source ai present; no duplicate in 14 days"
+      }
     },
     {
       "id": "N36",
