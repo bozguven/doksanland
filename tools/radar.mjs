@@ -54,8 +54,8 @@ const old = existsSync('radar-old.json') ? JSON.parse(readFileSync('radar-old.js
 // Topics on X in Türkiye: one public page, read at most every 30 minutes. A topic that Google searches too is two voices.
 let x = old.x || { at: 0, topics: [] };
 if (now - x.at > 29 * 6e4) try {
-  const r = await fetch('https://trends24.in/turkey/', { signal: AbortSignal.timeout(20000), headers: { 'user-agent': 'doksanland-radar (github.com/bozguven/doksanland)' } }), h = await r.text();
-  const L = h.match(/<ol[^>]*trend-card__list[^>]*>[\s\S]*?<\/ol>/)?.[0] || '', all = [...L.matchAll(/<a[^>]*>([^<]+)<\/a>/g)].map((m) => un(m[1]));
+  const r = await fetch('https://getdaytrends.com/turkey/', { signal: AbortSignal.timeout(20000), headers: { 'user-agent': 'doksanland-radar (github.com/bozguven/doksanland)' } }), h = await r.text();
+  const all = [...new Set([...h.matchAll(/<a[^>]*href="\/turkey\/trend\/[^"]*"[^>]*>([^<]+)<\/a>/g)].map((m) => un(m[1])))].slice(0, 40);
   health.x = r.ok ? `${all.length} topics` : `HTTP ${r.status}`; if (all.length) x = { at: now, topics: all.filter((t) => !off(t.replace(/#/g, ''))) };
 } catch (e) { health.x = `failed: ${e.cause?.code || e.name}`; } else health.x = `${x.topics.length} topics, ${Math.round((now - x.at) / 6e4)} min old`;
 const flat = (s) => words(s.replace(/#/g, '')).join('');
