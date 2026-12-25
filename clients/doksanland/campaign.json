@@ -2291,10 +2291,19 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T15:30:37+03:00"
+      },
       "send_to": "the neighbour who became building manager by accident",
-      "stock": true
+      "stock": true,
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T15:30:37+03:00",
+        "note": "Round 3, new MAI picture without telephone or meters checked at full size; no letters, brand, people or broken objects; line clear of the cat; AI credit and source ai present; no duplicate in 14 days"
+      }
     }
   ]
 }

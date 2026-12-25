@@ -382,12 +382,11 @@
    "by": "Doksanland",
    "license": "AI picture made by us (MAI-Image-2.7 through Vercel AI Gateway)",
    "page": "https://github.com/bozguven/doksanland/tree/ai-images",
-   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/yonetici-mai-r.jpg",
-   "prompt_id": "yonetici",
-   "shows": "AI: a serious tabby cat in a vest behind a building manager's desk",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/yonetici-b-mai.jpg",
+   "prompt_id": "yonetici-b",
+   "shows": "AI: a serious tabby cat in a vest behind a building manager's desk with tea, keys and half a simit",
    "people": "none",
-   "checked": "2026-12-25",
-   "retouched": "letters, badge and shop shelves made unreadable"
+   "checked": "2026-12-25"
   }
  }
 }
