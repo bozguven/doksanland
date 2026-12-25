@@ -126,6 +126,20 @@
    "state": "done",
    "last": "2026-12-25 13:18",
    "result": "Card confirmed. GitHub needs the key AI_GATEWAY_API_KEY, Bertuğ is adding it now"
+  },
+  {
+   "id": "snow-check",
+   "name": "Does it snow in Istanbul? Then stop the snow Reel (N23) before 11:46 Turkish time",
+   "at": "2026-12-26 07:52",
+   "desk": "gundem",
+   "state": "planned"
+  },
+  {
+   "id": "half-day-check",
+   "name": "Is 31 December still a full working day? If leave is announced, take N38 out",
+   "at": "2026-12-31 07:52",
+   "desk": "haklar",
+   "state": "planned"
   }
  ],
  "ran": {

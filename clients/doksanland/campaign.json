@@ -1933,7 +1933,7 @@
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-25T10:34:34+03:00",
-        "note": "WABetaInfo and Sporx/AKOM opened; stop it if it snows in Istanbul before 20:34"
+        "note": "WABetaInfo and Sporx/AKOM opened; stop it if it snows in Istanbul before 26 Dec 11:46"
       }
     },
     {
@@ -2130,11 +2130,24 @@
         "n30-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T16:02:00+03:00"
+      },
       "credit": null,
       "send_to": "the friend who never reads the group chat",
-      "notes": "Trend: red scarves everywhere in Türkiye, news of 25 Dec 2026 (onedio 1405439, bursadabugun 1974635, gazetearena). The joke is on the group chat, never on the women who wear them. AI desk helps the trend desk: no photo of this can exist."
+      "notes": "Trend: red scarves everywhere in Türkiye, news of 25 Dec 2026 (onedio 1405439, bursadabugun 1974635, gazetearena). The joke is on the group chat, never on the women who wear them. AI desk helps the trend desk: no photo of this can exist.",
+      "sources": [
+        "https://onedio.com/haber/metroda-sokakta-kafede-herkesin-boynunda-kirmizi-atki-olayi-nedir-nereden-cikti-1405439",
+        "https://www.bursadabugun.com/haber/herkes-takmaya-basladi-kirmizi-atki-olayi-nedir-neden-takiliyor-1974635.html"
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T16:02:00+03:00",
+        "note": "Onedio opened; joke on the gull without a scarf, not on the women; AI original checked at full size; AI credit and source ai present"
+      }
     },
     {
       "id": "N31",
@@ -2199,21 +2212,17 @@
       "id": "N34",
       "date": "2026-12-29",
       "time": "12:34",
-      "desk": "yasam",
+      "desk": "trend",
       "channel": "instagram",
-      "format": "post",
+      "format": "open",
       "mode": "auto",
-      "title": "“Üç gün yokuz” dedik. Valizden çıkmıyor. (kedi)",
-      "caption_tr": "üç günlük tatil cuma başlıyor. müzakere bugün.\n\nFotoğraf: Svetlana Bützberger / Pexels",
-      "visuals": [
-        "n34-1"
-      ],
+      "title": "Kept open for a trend",
+      "caption_tr": "",
+      "visuals": [],
       "needs": [],
-      "status": "draft",
+      "status": "planned",
       "approval": null,
-      "credit": null,
-      "send_to": "the friend with a cat and a holiday plan",
-      "notes": "1 Jan 2027 is a Friday and a public holiday: three days with the weekend (haberturk 3936642, milligazete, 25 Dec)."
+      "credit": null
     },
     {
       "id": "N35",
@@ -2287,11 +2296,24 @@
         "n38-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T16:02:00+03:00"
+      },
       "credit": null,
       "send_to": "the colleague who already left",
-      "notes": "Everybody searches \"31 Aralık yarım gün mü\". It is not: normal working day (haberturk 3936642, milligazete 25 Dec, politikam). Take it out if an administrative leave is announced for 31 Dec."
+      "notes": "Everybody searches \"31 Aralık yarım gün mü\". It is not: normal working day (haberturk 3936642, milligazete 25 Dec, politikam). Take it out if an administrative leave is announced for 31 Dec.",
+      "sources": [
+        "https://www.ntv.com.tr/turkiye/31-aralik-yarim-gun-mu-yilbasi-tatili-kac-gun-2027-resmi-tatil-takvimi-1756569",
+        "https://www.haberturk.com/bilgi/foto/yilbasi-tatili-tarihleri-2027-1-ocak-yilbasi-hangi-gune-denk-geliyor-31-aralik-yarim-gun-mu-yilbasi-tatili-kac-gun-surecek-3936642"
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T16:02:00+03:00",
+        "note": "NTV opened: full working day; cottonbro confirmed; recheck administrative leave on 30 and 31 Dec"
+      }
     },
     {
       "id": "N39",
@@ -2340,7 +2362,12 @@
       "credit": null,
       "approval": null,
       "send_to": "the colleague still in the office",
-      "notes": "\"christmas\" and \"Noël\" are on the X list in Türkiye today (radar 25 Dec). About work, not about the faith. 25 Dec is a public holiday in most of Europe and a working Friday in Türkiye."
+      "notes": "\"christmas\" and \"Noël\" are on the X list in Türkiye today (radar 25 Dec). About work, not about the faith. 25 Dec is a public holiday in most of Europe and a working Friday in Türkiye. Bertuğ asked for a Christmas post for today in the chat, 25 Dec 13:48 Paris.",
+      "sources": [
+        "https://www.sporx.com/25-aralik-tatil-mi-okullar-tatil-mi-25-aralik-2026-cuma-okul-var-mi-en-yakin-resmi-tatil-ne-zaman-SXHBQ1188032SXQ",
+        "https://www.milligazete.com.tr/25-aralik-2026-resmi-tatil-mi-noel-turkiyede-tatil-mi-bankalar-acik-mi-devlet-daireleri-calisiyor-mu",
+        "https://www.foreks.com/haber/detay/6b2ca5fa5623134edb2e18b3/PICNEWS/tr/avrupa-borsalarinda-noel-tatili-basliyor-hangi-piyasalar-saat-kacta-kapanacak-24-12-26/"
+      ]
     }
   ]
 }
