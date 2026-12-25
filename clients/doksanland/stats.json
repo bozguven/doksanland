@@ -1,33 +1,33 @@
 {
- "at": "2026-12-25T13:41:46.111Z",
- "followers": 7,
+ "at": "2026-12-25T14:12:08.803Z",
+ "followers": 8,
  "posts_count": 3,
  "account": {
   "d7": {
-   "views": 296,
-   "reach": 76,
-   "accounts_engaged": 9,
-   "total_interactions": 55,
-   "profile_views": 48,
-   "shares": 24,
+   "views": 328,
+   "reach": 77,
+   "accounts_engaged": 11,
+   "total_interactions": 68,
+   "profile_views": 52,
+   "shares": 30,
    "saves": 0
   },
   "d30": {
-   "views": 296,
-   "reach": 76,
-   "accounts_engaged": 9,
-   "total_interactions": 55,
-   "profile_views": 48,
-   "shares": 24,
+   "views": 328,
+   "reach": 77,
+   "accounts_engaged": 11,
+   "total_interactions": 68,
+   "profile_views": 52,
+   "shares": 30,
    "saves": 0
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 136,
-    "FOLLOWER": 160
+    "FOLLOWER": 188,
+    "NON_FOLLOWER": 140
    },
    "reach": {
-    "NON_FOLLOWER": 73,
+    "NON_FOLLOWER": 74,
     "FOLLOWER": 6
    }
   }
@@ -44,12 +44,12 @@
   },
   {
    "day": "2026-12-25",
-   "followers": 7,
+   "followers": 8,
    "posts": 3,
-   "views": 203,
-   "reach": 55,
-   "interactions": 27,
-   "visits": 34
+   "views": 235,
+   "reach": 56,
+   "interactions": 40,
+   "visits": 38
   }
  ],
  "people": {
@@ -63,9 +63,9 @@
    "at": "2026-12-25T09:07:32+0000",
    "likes": 6,
    "comments": 0,
-   "reach": 49,
-   "views": 84,
-   "shares": 7,
+   "reach": 51,
+   "views": 89,
+   "shares": 6,
    "saves": 0
   },
   {
@@ -76,8 +76,8 @@
    "likes": 6,
    "comments": 4,
    "reach": 13,
-   "views": 70,
-   "shares": 9,
+   "views": 75,
+   "shares": 8,
    "saves": 0
   },
   {
@@ -87,19 +87,19 @@
    "at": "2026-12-24T16:36:51+0000",
    "likes": 8,
    "comments": 2,
-   "reach": 30,
-   "views": 114,
-   "shares": 8,
+   "reach": 31,
+   "views": 120,
+   "shares": 7,
    "saves": 0
   }
  ],
  "stories": {
   "N01S": {
    "at": "2026-12-24T17:37:45+0000",
-   "reach": 7,
-   "views": 17,
+   "reach": 8,
+   "views": 22,
    "shares": 0,
-   "replies": 0
+   "replies": 1
   }
  },
  "peers": {
