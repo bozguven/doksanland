@@ -55,6 +55,7 @@ jobs:
         run: |
           CMD="${{ github.event.inputs.command || 'run' }}"
           ITEM="${{ github.event.inputs.item }}"
+          if [ "$CMD" = "run" ] && [ "$PUBLISH_ENABLED" = "true" ]; then node tools/campaign.mjs fill || true; fi
           node tools/publish/meta.mjs plan
           if [ "$CMD" = "check" ]; then node tools/publish/meta.mjs check; fi
           if [ "$CMD" = "run" ]; then

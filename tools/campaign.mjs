@@ -4,6 +4,7 @@
 //   node tools/campaign.mjs today [YYYY-MM-DD]        what happens that day, by mode
 //   node tools/campaign.mjs list [from] [to]          one line per item
 //   node tools/campaign.mjs mix                       share of every desk, plan and reality
+//   node tools/campaign.mjs fill                      closes open places nobody filled, stock steps in (publish.yml)
 //   node tools/campaign.mjs pending                   drafts waiting for approval
 //   node tools/campaign.mjs approve <ids...>          ONLY after Bertuğ says yes in the conversation
 //   node tools/campaign.mjs autopilot <ids...>        Bertuğ's standing approval (24 Dec 2026): only items that passed the rights gate
@@ -58,10 +59,23 @@ if (cmd === 'today') {
   }
   const trig = c.items.filter((i) => i.date === 'trigger' && i.status !== 'done');
   if (trig.length) console.log('On trigger: ' + trig.map((i) => `${i.id} (${i.trigger})`).join(', '));
+} else if (cmd === 'fill') {
+  // Free safety net, every 5 minutes (publish.yml). An open place that nobody filled 100 minutes before its time closes by itself.
+  // Only a day with fewer than 2 posts gets the next post from the stock (approved, timeless, `stock: true`). Nothing good is better than something weak.
+  const at = (i) => Date.parse(`${i.date}T${i.time}:00+03:00`); let changed = false;
+  for (const s of c.items.filter((i) => i.status === 'planned' && /^\d{4}-/.test(i.date) && at(i) - Date.now() < 100 * 6e4)) {
+    const n = c.items.filter((i) => i.date === s.date && i.format !== 'story' && ['published', 'publishing', 'approved'].includes(i.status)).length, wd = new Date(s.date + 'T12:00:00Z').getUTCDay();
+    const x = n < 2 && at(s) > Date.now() + 10 * 6e4 ? c.items.filter((i) => i.stock && i.status === 'approved' && !(i.needs || []).length && i.date > s.date && !(i.id === 'N11' && [0, 6].includes(wd))).sort(byTime)[0] : null;
+    if (x) { const d = at(s) - at(x), y = c.items.find((i) => i.after === x.id && i.status === 'approved');
+      for (const i of [x, y].filter(Boolean)) { const t = new Date(at(i) + d + 3 * 36e5); i.date = t.toISOString().slice(0, 10); i.time = t.toISOString().slice(11, 16); }
+      delete x.stock; }
+    s.status = 'retired'; s.notes = x ? `nothing ready, ${x.id} from the stock went out instead` : 'nothing good enough, place closed'; changed = true; console.log(`${s.id}: ${s.notes}`);
+  }
+  if (changed) save(c);
 } else if (cmd === 'mix') {
   const mix = JSON.parse(fs.readFileSync(path.join(ROOT, 'clients', CLIENT, 'room.json'), 'utf8')).mix, day = (n) => new Date(Date.now() + n * 864e5).toISOString().slice(0, 10);
-  const P = c.items.filter((i) => i.format !== 'story' && ['published', 'approved', 'ready'].includes(i.status) && i.date >= day(-7) && i.date <= day(7));
-  console.log(`Posts of the last and next 7 days: ${P.length} (stories not counted)`);
+  const P = c.items.filter((i) => i.format !== 'story' && ['published', 'approved', 'ready', 'planned'].includes(i.status) && i.date >= day(-7) && i.date <= day(7));
+  console.log(`Posts of the last and next 7 days: ${P.length}, ${P.filter((i) => i.status === 'planned').length} of them still open places (stories not counted)`);
   for (const [d, want] of Object.entries(mix)) { const n = P.filter((i) => i.desk === d).length, is = Math.round(100 * n / (P.length || 1)); console.log(`${d.padEnd(10)} plan ${String(want).padStart(2)}%  now ${String(is).padStart(2)}% (${n})  ${is < want - 5 ? 'too few' : is > want + 5 ? 'too many' : 'ok'}`); }
 } else if (cmd === 'list') {
   const [from = '0000', to = '9999'] = args;

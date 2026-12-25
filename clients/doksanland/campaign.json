@@ -1100,7 +1100,7 @@
     },
     {
       "id": "N05",
-      "date": "2026-12-31",
+      "date": "2027-01-20",
       "time": "11:38",
       "desk": "nostalji",
       "channel": "instagram",
@@ -1120,7 +1120,8 @@
       "story": {
         "by": "Fotoğraf: “Noname blank compact cassette, loose tape”\nTim Reckmann, CC BY 2.0, kırpıldı, yazı eklendi\ncreativecommons.org/licenses/by/2.0"
       },
-      "notes": "Moved from 26 Dec: N03 (same desk) took that evening."
+      "notes": "Moved from 26 Dec: N03 (same desk) took that evening.",
+      "stock": true
     },
     {
       "id": "N06",
@@ -1145,7 +1146,7 @@
     },
     {
       "id": "N07",
-      "date": "2026-12-27",
+      "date": "2027-01-02",
       "time": "21:08",
       "desk": "nostalji",
       "channel": "instagram",
@@ -1178,11 +1179,12 @@
           ]
         ],
         "at": "bottom"
-      }
+      },
+      "stock": true
     },
     {
       "id": "N08",
-      "date": "2026-12-28",
+      "date": "2027-01-11",
       "time": "09:34",
       "desk": "nostalji",
       "channel": "instagram",
@@ -1198,13 +1200,14 @@
       "status": "approved",
       "approval": {
         "bertug": "2026-12-24"
-      }
+      },
+      "stock": true
     },
     {
       "id": "N09",
-      "date": "2026-12-29",
+      "date": "2027-01-30",
       "time": "20:53",
-      "desk": "yasam",
+      "desk": "nostalji",
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
@@ -1218,7 +1221,8 @@
       "status": "approved",
       "approval": {
         "bertug": "2026-12-24"
-      }
+      },
+      "stock": true
     },
     {
       "id": "N10",
@@ -1242,7 +1246,7 @@
     },
     {
       "id": "N11",
-      "date": "2026-12-29",
+      "date": "2027-01-04",
       "time": "10:21",
       "desk": "mizah",
       "channel": "instagram",
@@ -1258,7 +1262,8 @@
       "status": "approved",
       "approval": {
         "bertug": "2026-12-24"
-      }
+      },
+      "stock": true
     },
     {
       "id": "N12",
@@ -1451,7 +1456,7 @@
     },
     {
       "id": "N17",
-      "date": "2026-12-30",
+      "date": "2027-01-01",
       "time": "18:58",
       "desk": "mizah",
       "channel": "instagram",
@@ -1486,7 +1491,8 @@
           "by": "haklar-guvenlik",
           "at": "2026-12-24T20:20:00+03:00"
         }
-      }
+      },
+      "stock": true
     },
     {
       "id": "N01S",
@@ -1583,7 +1589,7 @@
     },
     {
       "id": "N05S",
-      "date": "2026-12-31",
+      "date": "2027-01-20",
       "time": "12:49",
       "desk": "nostalji",
       "channel": "instagram",
@@ -1610,7 +1616,7 @@
     },
     {
       "id": "N07S",
-      "date": "2026-12-27",
+      "date": "2027-01-02",
       "time": "22:18",
       "desk": "nostalji",
       "channel": "instagram",
@@ -1636,7 +1642,7 @@
     },
     {
       "id": "N08S",
-      "date": "2026-12-28",
+      "date": "2027-01-11",
       "time": "10:42",
       "desk": "nostalji",
       "channel": "instagram",
@@ -1662,9 +1668,9 @@
     },
     {
       "id": "N09S",
-      "date": "2026-12-29",
+      "date": "2027-01-30",
       "time": "22:02",
-      "desk": "yasam",
+      "desk": "nostalji",
       "channel": "instagram",
       "format": "story",
       "mode": "auto",
@@ -1714,7 +1720,7 @@
     },
     {
       "id": "N11S",
-      "date": "2026-12-29",
+      "date": "2027-01-04",
       "time": "11:53",
       "desk": "mizah",
       "channel": "instagram",
@@ -2126,6 +2132,141 @@
         "at": "2026-12-25T10:34:34+03:00",
         "note": "Thursday 17:26 correct; \"taş\" confirmed"
       }
+    },
+    {
+      "id": "N30",
+      "date": "2026-12-26",
+      "time": "16:52",
+      "desk": "trend",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for a trend",
+      "caption_tr": "",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N31",
+      "date": "2026-12-27",
+      "time": "17:41",
+      "desk": "trend",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for a trend",
+      "caption_tr": "",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N32",
+      "date": "2026-12-27",
+      "time": "20:49",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "caption_tr": "",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N33",
+      "date": "2026-12-28",
+      "time": "19:24",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "caption_tr": "",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N34",
+      "date": "2026-12-29",
+      "time": "12:34",
+      "desk": "trend",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for a trend",
+      "caption_tr": "",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N35",
+      "date": "2026-12-29",
+      "time": "20:56",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "caption_tr": "",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N36",
+      "date": "2026-12-30",
+      "time": "16:23",
+      "desk": "trend",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for a trend",
+      "caption_tr": "",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N37",
+      "date": "2026-12-30",
+      "time": "19:46",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "caption_tr": "",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N38",
+      "date": "2026-12-31",
+      "time": "14:08",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "caption_tr": "",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
     }
   ]
 }

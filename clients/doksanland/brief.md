@@ -97,6 +97,8 @@ The table above is where we start. `analitik` reads our own numbers every Monday
 ## Departments
 
 The shares are for the posts of the last and next 7 days together, stories not counted (`mix` in room.json; `node tools/campaign.mjs mix` shows plan and reality). Every morning shift moves towards them.
+**They follow the numbers (Bertuğ, 25 Dec 2026):** the table is the start; `mix` in room.json is what counts. On Mondays `tools/mix.mjs` moves it by up to 5 points towards what people send, like and save,
+and `analitik` reads who our followers are (from 100 followers). News never falls below 20%, trends and humor never below 10%, nothing rises above 40%.
 
 | Desk | Job | Share |
 | --- | --- | --- |

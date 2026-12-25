@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/stats.yml', 'tools/learn.mjs']
+    paths: ['.github/workflows/stats.yml', 'tools/learn.mjs', 'tools/mix.mjs']
 permissions:
   contents: write
 concurrency:
@@ -24,8 +24,9 @@ jobs:
         with: { node-version: 22 }
       - run: node tools/publish/meta.mjs stats
       - run: node tools/learn.mjs   # stats.json -> learned.md, what every desk reads
+      - run: node tools/mix.mjs --weekly   # Mondays: the desk shares move towards what people like
       - run: |
-          git add clients/doksanland/stats.json clients/doksanland/learned.md
+          git add clients/doksanland/stats.json clients/doksanland/learned.md clients/doksanland/room.json
           git diff --cached --quiet && exit 0
           git -c user.name=doksanland-stats -c user.email=stats@users.noreply.github.com commit -qm "stats [skip ci]"
           for n in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 4; done

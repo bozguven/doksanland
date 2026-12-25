@@ -340,6 +340,13 @@ if (cmd === 'plan') {
   const put = (d, v) => { const h = history.find((q) => q.day === d); if (h && Object.keys(v).length) Object.assign(h, { views: v.views, reach: v.reach, interactions: v.total_interactions, visits: v.profile_views }); };
   put(day, await acc(mid, T0)); if (!LIGHT) put(new Date(mid - 21 * 36e5).toISOString().slice(0, 10), await acc(mid - D, mid));
   const account = { d7: await acc(T0 - 7 * D, T0), d30: LIGHT && old.account?.d30 || await acc(T0 - 30 * D, T0), who: LIGHT && old.account?.who || await acc(T0 - 30 * D, T0, { metric: 'views,reach', breakdown: 'follow_type' }) };
+  // Who are they? Totals per age, gender, city and country. Instagram gives them from 100 followers (or 100 people who reacted), asked on full counts only.
+  let people = old.people || {};
+  if (!LIGHT) { people = { day }; for (const [name, metric] of [['followers', 'follower_demographics'], ['active', 'engaged_audience_demographics']]) for (const b of ['age', 'gender', 'city', 'country']) try {
+    const r = await api('GET', `${x.ig}/insights`, { metric, period: 'lifetime', timeframe: 'this_month', metric_type: 'total_value', breakdown: b });
+    const L = (r.data[0]?.total_value?.breakdowns?.[0]?.results || []).map((z) => [z.dimension_values[0], z.value]).sort((p, q) => q[1] - p[1]).slice(0, 8);
+    if (L.length) (people[name] ||= {})[b] = L;
+  } catch (e) { log(`${metric}, ${b}: ${e.message}`); break; } }
   // Stories live 24 hours, so their numbers are kept once seen
   const stories = { ...(old.stories || {}) };
   for (const st of (await api('GET', `${x.ig}/stories`, { fields: 'id,timestamp' }).catch(() => ({ data: [] }))).data) {
@@ -355,7 +362,7 @@ if (cmd === 'plan') {
       peers.list.push({ page: h, followers: b.followers_count, likes: L[L.length >> 1], per_day: +(W.length / Math.max(span, 1)).toFixed(1) });
     } catch (e) { log(`${h}: ${e.message}`); } }
   const to = LIGHT ? path.join(ROOT, 'out', 'control', 'stats.json') : f; fs.mkdirSync(path.dirname(to), { recursive: true });
-  fs.writeFileSync(to, JSON.stringify({ at: now.toISOString(), followers: me.followers_count, posts_count: me.media_count, account, history, posts, stories, peers }, null, 1) + '\n');
+  fs.writeFileSync(to, JSON.stringify({ at: now.toISOString(), followers: me.followers_count, posts_count: me.media_count, account, history, people, posts, stories, peers }, null, 1) + '\n');
   log(`stats: ${me.followers_count} followers, ${me.media_count} posts`);
 } else {
   log('Commands: plan | media | check | token | stats | run [--now <id>]');

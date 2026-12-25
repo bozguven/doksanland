@@ -17,7 +17,7 @@ const posts = c.filter((i) => i.status !== 'retired' && /^\d{4}-/.test(i.date)).
     ...(n ? { link: n.permalink, n: { likes: n.likes, comments: n.comments, reach: n.reach, views: n.views, shares: n.shares, saves: n.saves } } : st ? { n: st } : {}) };
 });
 const md = fs.readFileSync(D + 'lessons.md', 'utf8').split(/^## /m).slice(1).map((s) => { const [h, ...r] = s.split('\n'); return { from: h.replace(/\s*\(.*/, ''), items: r.filter((l) => l.startsWith('- ')).map((l) => l.slice(2)) }; });
-const live = { at: new Date().toISOString(), counted: stats.at, followers: stats.followers, account: stats.account, history: stats.history, peers: stats.peers, posts,
+const live = { at: new Date().toISOString(), counted: stats.at, followers: stats.followers, account: stats.account, history: stats.history, people: stats.people, peers: stats.peers, posts,
   radar: { at: radar.at, feeds: Object.keys(radar.health || {}).length, failed: Object.values(radar.health || {}).filter((h) => /failed|HTTP/.test(h)).length, wakes: radar.wakes || [], leads: (radar.leads || []).slice(0, 8).map(({ title, about, link, sources, searches, hot, at }) => ({ title, about, link, sources, searches, hot, at })) },
   lessons: md, problems: J('out/control/problems.json', []), jobs: J(D + 'jobs.json', {}).jobs || [], ...room };
 delete live._; fs.mkdirSync('out/control', { recursive: true }); fs.writeFileSync('out/control/live.json', JSON.stringify(live));

@@ -20,6 +20,11 @@ Every Monday in the morning shift, and whenever a post gets five times the middl
 2. Rank by **sends per 1,000 reached**, then follows. Respect the trust column: "hint only" may be tried again, never concluded from.
 3. Ask why, by looking at the posts themselves: the line, the photo, the first second, the music, the hour. One reason per lesson. If you can't tell why, write that.
 4. Write at most three new lessons under "From our numbers", each an instruction a desk can follow tomorrow. Remove the ones the numbers no longer support.
-5. **Change the plan yourself** (standing approval, brief "Autopilot"): the format and desk shares in the brief by at most 10 points a week, the order of songs in
+5. **The desk shares move by themselves:** `tools/mix.mjs` runs on GitHub after every count and on Mondays shifts the shares in `room.json` by at most 5 points towards what people send, like and save
+   (from 20 counted posts and 3,000 people reached). Read `mix_history`, explain the change in one sentence, correct it only with a reason you can name.
+6. **Who they are** (`people` in stats.json, from 100 followers): age, gender, cities, countries, of the followers and of those who react. Use it for what the numbers cannot say: under 25 → school, first job, phone, few 80s and 90s memories;
+   over 35 → home, parents, 90s; many outside Türkiye → homesick topics, and hours that fit both; many in one city → its weather and ferries. Compare with the brief's audience, change topics and hours, never aim a joke at a group.
+   A group under a tenth decides nothing. Say what you changed.
+7. **Change the rest of the plan yourself** (standing approval, brief "Autopilot"): the format shares in the brief by at most 10 points a week, the order of songs in
    `.claude/skills/ses`, the hours. Say each change in the control room log and in `meta/tests`. Never touch the rules on rights, facts, off-limits or autopilot.
-6. Tell Bertuğ in the shift's last message: best post, weakest post, what changes. Three sentences.
+8. Tell Bertuğ in the shift's last message: best post, weakest post, what changes. Three sentences.

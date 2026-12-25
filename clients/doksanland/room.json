@@ -94,5 +94,11 @@
   "yasam": 15,
   "nostalji": 5,
   "repost": 5
+ },
+ "learn": {
+  "posts": 0,
+  "needed": 20,
+  "reach": 0,
+  "reach_needed": 3000
  }
 }
