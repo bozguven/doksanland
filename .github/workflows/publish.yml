@@ -1,4 +1,4 @@
-# Doksanland publisher: every 10 minutes, publishes APPROVED campaign items that are due
+# Doksanland publisher: every 5 minutes, publishes APPROVED campaign items that are due
 # to Instagram and the Facebook Page through Meta's Graph API. Runs on GitHub, so the Mac can be off.
 #
 # Setup (once, in GitHub → this repo → Settings → Secrets and variables → Actions):

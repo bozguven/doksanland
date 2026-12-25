@@ -9,6 +9,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 25 Dec 2026: "we also had an agent who follows people… why havent you mentioned that". The follow job was one reminder in a chat: no desk, not on his page. Every promise goes into `jobs.json` the same minute.
 - 25 Dec 2026: "the music is good for 3 reels" (most likely the new pieces of N22, N25 and N26). "We cant hear them": every song now has a link in the control room.
 - 24 Dec 2026: a story said "devamı gönderide" but "you cant click on it". The API allows nothing tappable: a story is complete by itself or says "devamı profilde".
 - 24 Dec 2026: the credit box on the story: "its already on the description of the post… put it smaller and at the bottom". Tiny, at the bottom, and only where it is needed.

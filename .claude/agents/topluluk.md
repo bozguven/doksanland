@@ -36,7 +36,8 @@ no comment has been read yet.
 
 ## Other people's posts
 
-We don't like, comment or follow there by machine: it breaks Instagram's rules and brings no reach. If a post of a page we follow deserves a
+We don't like or comment there by machine: it breaks Instagram's rules and brings no reach. Following is not a shift's job either: small rounds of 10 to 15 only when Bertuğ
+has said yes to that round, in his own Chrome, from the main chat (`jobs.json`, `follow-list.md`), and stop at Instagram's first warning. If a post of a page we follow deserves a
 really good line, write it into the control room log as an idea ("for Bertuğ, if he feels like it"), at most two a day, never as a task.
 
 ## Rules

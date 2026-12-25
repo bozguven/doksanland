@@ -310,6 +310,7 @@ if (cmd === 'plan') {
   for (const { i } of P) if (i.after && !c.items.some((x) => x.id === i.after)) out.push({ id: i.id, text: `its post ${i.after} does not exist` });
   const F = P.filter(({ i }) => i.format !== 'story'); F.forEach((x, k) => { if (k && x.t - F[k - 1].t < 60 * 6e4) out.push({ id: x.i.id, text: `less than an hour after ${F[k - 1].i.id}` }); });
   for (const i of c.items) if (['failed', 'missed'].includes(i.status) && now - parisToDate(i.date, i.time) < 3 * 864e5) out.push({ id: i.id, text: 'did not go out' });
+  try { out.push(...(await import('../jobs.mjs')).late()); } catch (e) { out.push({ id: 'Job list', text: 'cannot be read: ' + e.message }); }
   const a = path.join(ROOT, 'out', 'control'); fs.mkdirSync(a, { recursive: true }); fs.writeFileSync(path.join(a, 'problems.json'), JSON.stringify(out));
   log(out.length ? out.map((x) => `PROBLEM ${x.id}: ${x.text}`).join('\n') : `no problems in ${P.length} approved items`);
 } else if (cmd === 'stats') {

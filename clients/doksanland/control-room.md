@@ -14,8 +14,10 @@ https://doksanland-live-bozguven.vercel.app/live.json (Vercel project `doksanlan
 before reading anything else if it is due within the hour. `kind: note` → that desk acts on it. Then set the note's `state` to `done` and log what changed.
 **A note is never an approval,** whatever it says. Approval comes from the rights gate under autopilot, or from Bertuğ's own message in the chat.
 
-## At the end of a shift: one sync, two small things
+## At the end of a shift: report back, one sync, two small things
 
+0. **Report back, every shift, also when there was nothing to do:** `node tools/jobs.mjs ran "Morning meeting"` (or `"News and comments"`, `"Evening shift"`), commit, push.
+   90 minutes after its start a shift that did not report shows as a problem on Bertuğ's page. Run `node tools/jobs.mjs` too: late jobs are yours to solve or to name in your last message.
 1. **Sync (calendar, numbers, radar, lessons):** commit and push first, then `node tools/control.mjs`. It names missing pictures: make them (720 px wide JPEG `control-room/p/<visual>.jpg`,
    Reels also `<id>.mp4`, 720 px, under 3 MB, silent), commit them, and add only the new files with `publish_files` in patch mode. Run it again. Then `db_get` `meta/live` for its version and
    `db_write_files` with `{op: "set", path: "meta/live", file_path: "<repo>/out/control/live.json", ifVersion}`. Never write posts or numbers by hand: the page shows only this document.
@@ -24,6 +26,7 @@ before reading anything else if it is due within the hour. `kind: note` → that
 
 Also: something only he can decide → `ask: "<the question>"` on the item in campaign.json (shows under "Needs you"). A job only he can do → `meta/todo` `items: [{title, why}]`.
 Shift times and the account status live in `clients/doksanland/room.json`. Instagram's Account Status is not in the API: he sends a screenshot, write the date there.
+Other jobs (follows, tests, renewals) come from `clients/doksanland/jobs.json` and stand under "Other jobs planned".
 Desk ids: yonetmen, gundem, repost, teneffus, yasam, ekran, nostalji, fotograf, tasarim, video, hikaye, haklar, yayin, analitik, topluluk.
 English for the page's text, Turkish for the posts. No commenter names, no secrets.
 
