@@ -1,0 +1,81 @@
+# Makes the AI pictures asked for in clients/doksanland/ai.json, free, on GitHub's own machines, without a key. Model: Z-Image-Turbo (Apache 2.0) with stable-diffusion.cpp (MIT).
+# The result goes to the branch "ai-images". It never publishes. Whatever uses such a picture goes out with Instagram's AI label (tools/publish/meta.mjs).
+name: ai-image
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['clients/doksanland/ai.json', '.github/workflows/ai-image.yml']
+permissions:
+  contents: write
+concurrency:
+  group: ai-image
+  cancel-in-progress: false
+jobs:
+  what:
+    runs-on: ubuntu-latest
+    outputs: { list: '${{ steps.l.outputs.list }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: |
+          git fetch -q --depth 1 origin ai-images && git ls-tree --name-only FETCH_HEAD > have.txt || touch have.txt
+          node -e "
+            const fs=require('fs'),h=new Set(fs.readFileSync('have.txt','utf8').split('\n')),L=[];
+            for(const i of JSON.parse(fs.readFileSync('clients/doksanland/ai.json')).images)for(const s of i.seeds)if(/^[a-z0-9-]+$/.test(i.id)&&Number.isInteger(s)&&!h.has(i.id+'-'+s+'.jpg'))L.push({id:i.id,seed:s,w:i.w||880,h:i.h||1104});
+            fs.appendFileSync(process.env.GITHUB_OUTPUT,'list='+JSON.stringify(L.slice(0,12))+'\n');console.log(L.length,'to make')"
+  make:
+    needs: what
+    if: needs.what.outputs.list != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix: { x: '${{ fromJson(needs.what.outputs.list) }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        id: m
+        with: { path: ai-models, key: z-image-turbo-q4-1 }
+      - name: Model files (Hugging Face, official repositories)
+        if: steps.m.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ai-models && cd ai-models
+          curl -s https://huggingface.co/api/models/leejet/Z-Image-Turbo-GGUF | grep -o '"rfilename":"[^"]*"' || true
+          curl -fL --retry 3 -o dit.gguf https://huggingface.co/leejet/Z-Image-Turbo-GGUF/resolve/main/z_image_turbo-Q4_K.gguf
+          curl -fL --retry 3 -o llm.gguf https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+          curl -fL --retry 3 -o ae.safetensors https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors
+          ls -la
+      - uses: actions/cache@v4
+        id: b
+        with: { path: sd-bin, key: sdcpp-1 }
+      - name: Program (built from source)
+        if: steps.b.outputs.cache-hit != 'true'
+        run: |
+          git clone -q --depth 1 --recursive --shallow-submodules https://github.com/leejet/stable-diffusion.cpp sd && cd sd
+          cmake -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON >/dev/null && cmake --build build -j4 --config Release 2>&1 | tail -3
+          mkdir -p ../sd-bin && cp build/bin/* ../sd-bin/ && ls ../sd-bin
+      - name: Picture
+        env: { ID: '${{ matrix.x.id }}', SEED: '${{ matrix.x.seed }}', W: '${{ matrix.x.w }}', H: '${{ matrix.x.h }}' }
+        run: |
+          node -e "process.stdout.write(JSON.parse(require('fs').readFileSync('clients/doksanland/ai.json')).images.find(i=>i.id===process.env.ID).prompt)" > prompt.txt
+          BIN=$(ls sd-bin/sd-cli sd-bin/sd 2>/dev/null | head -1); chmod +x "$BIN"
+          time "$BIN" --diffusion-model ai-models/dit.gguf --vae ai-models/ae.safetensors --llm ai-models/llm.gguf -p "$(cat prompt.txt)" --cfg-scale 1.0 --steps 8 --diffusion-fa --vae-tiling -t 4 -W "$W" -H "$H" -s "$SEED" -o out.png 2>&1 | grep -vE '^\s*$' | tail -25
+          which ffmpeg >/dev/null || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg >/dev/null)
+          mkdir -p done && ffmpeg -loglevel error -y -i out.png -vf "scale=1.5*iw:-2:flags=lanczos" -q:v 2 "done/$ID-$SEED.jpg"
+      - uses: actions/upload-artifact@v4
+        with: { name: '${{ matrix.x.id }}-${{ matrix.x.seed }}', path: done, retention-days: 3 }
+  keep:
+    needs: make
+    if: always() && needs.make.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: new, merge-multiple: true }
+      - run: |
+          mkdir -p b; if git fetch -q --depth 1 origin ai-images; then git archive FETCH_HEAD | tar -x -C b; fi
+          cp new/*.jpg b/ && cd b && git init -q -b ai-images && git add -A
+          git -c user.name=doksanland-ai -c user.email=ai@users.noreply.github.com commit -qm "AI pictures"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ai-images; ls
