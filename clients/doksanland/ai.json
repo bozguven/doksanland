@@ -102,6 +102,20 @@
     "mai"
    ],
    "prompt": "Realistic documentary photograph, vertical 4:5, on the open side deck of an old white Istanbul city ferry on a grey winter morning. Close view: five real seagulls sit side by side on the white painted railing, all facing the camera, each one wearing a chunky bright red knitted scarf around its neck. A sixth gull at the end of the row has no scarf and looks sideways at the others. Behind them the calm grey Bosphorus and a soft hazy skyline of apartment blocks. A glass of tea and a sesame simit stand forgotten on the wooden bench in the foreground. The gulls look dignified and slightly bored, like commuters. Everyday, believable, natural overcast light, sharp feathers and visible wool texture, slight film grain. The upper third is plain pale sky. Plain unmarked surfaces, no writing."
+  },
+  {
+   "id": "zil-a",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Realistic documentary photograph, vertical 4:5, blue hour on a wet winter evening in front of the entrance of an ordinary 1980s apartment block in Istanbul: beige tiled facade, glass and dark aluminium front door, warm stairwell light behind it, a metal intercom panel with many small buttons beside the door. Santa Claus in a slightly worn classic red coat with white fur trim and red hat stands at the intercom, seen from behind and a little from the side, his face not visible, one gloved finger pressing a button, leaning his ear towards the panel, a big old brown cloth sack over his shoulder. Next to him on the wet pavement a real reindeer with a simple leather harness waits patiently like a parked scooter. On the doorstep a grey street cat sits and looks at the reindeer, unimpressed. Everyday, believable, like a picture a neighbour took from the pavement, natural colours, slight film grain. The upper third is plain dark beige wall without details. Blank buttons, plain unmarked surfaces, no writing, no numbers, no licence plates."
+  },
+  {
+   "id": "zil-b",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Realistic documentary photograph, vertical 4:5, blue hour on a wet winter evening in front of the entrance of an ordinary 1980s apartment block in Istanbul: beige tiled facade, glass and dark aluminium front door, warm stairwell light behind it, a metal intercom panel with many small buttons beside the door. Santa Claus in a classic red coat with white fur trim and red hat, seen fully from behind, stands small and slightly lost in front of the closed door and presses a button of the intercom panel, a huge overfilled brown cloth sack on the ground beside him. Two real reindeer stand on the narrow pavement between a parked small white car and the wall, one of them sniffing at a big flower pot made from an old olive oil tin. A woman with shopping bags walks past in the background, seen from behind, and does not look at them. Everyday, believable, like a picture a neighbour took from the pavement, natural colours, slight film grain. The upper third is plain dark beige wall without details. Blank buttons, plain unmarked surfaces, no writing, no numbers, no licence plates."
   }
  ]
 }

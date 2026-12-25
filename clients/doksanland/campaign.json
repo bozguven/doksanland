@@ -2348,35 +2348,23 @@
       "id": "N40",
       "date": "2026-12-25",
       "time": "19:24",
-      "desk": "gundem",
+      "desk": "yapay",
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "Müşteri Noel tatilinde. Işığı yanan kat: biz.",
-      "caption_tr": "25 aralık, cuma. avrupa tatilde. bizde revize var.\n\nFotoğraf temsili: Bayram Er / Pexels",
+      "title": "“Kim o?” “Benim.” (Noel Baba apartman zilinde, yapay zekâ)",
+      "caption_tr": "bizde baca yok, kombi var. mecbur zile bastı.\n\nGörsel: yapay zekâ",
       "visuals": [
         "n40-1"
       ],
-      "needs": [],
-      "status": "approved",
-      "credit": null,
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-25T16:03:16+03:00"
-      },
-      "send_to": "the colleague still in the office",
-      "notes": "\"christmas\" and \"Noël\" are on the X list in Türkiye today (radar 25 Dec). About work, not about the faith. 25 Dec is a public holiday in most of Europe and a working Friday in Türkiye. Bertuğ asked for a Christmas post for today in the chat, 25 Dec 13:48 Paris.",
-      "sources": [
-        "https://www.sporx.com/25-aralik-tatil-mi-okullar-tatil-mi-25-aralik-2026-cuma-okul-var-mi-en-yakin-resmi-tatil-ne-zaman-SXHBQ1188032SXQ",
-        "https://www.milligazete.com.tr/25-aralik-2026-resmi-tatil-mi-noel-turkiyede-tatil-mi-bankalar-acik-mi-devlet-daireleri-calisiyor-mu",
-        "https://www.foreks.com/haber/detay/6b2ca5fa5623134edb2e18b3/PICNEWS/tr/avrupa-borsalarinda-noel-tatili-basliyor-hangi-piyasalar-saat-kacta-kapanacak-24-12-26/"
+      "needs": [
+        "new picture and rights gate"
       ],
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-25T16:03:16+03:00",
-        "note": "Round 2: Pexels page opened, Bayram Er confirmed; three sources listed by the desk, not opened by the gate; Noel tatili only as days off work, no faith content; image checked at full size"
-      }
+      "status": "draft",
+      "approval": null,
+      "send_to": "the friend who always answers the intercom with \"benim\"",
+      "notes": "First version (client on Christmas holiday, one lit window) stopped by Bertuğ, 25 Dec 14:10 Paris: not funny. He wants Christmas, but funnier. In work in the main chat: other shifts leave this item alone.",
+      "credit": null
     }
   ]
 }
