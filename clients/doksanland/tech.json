@@ -1,21 +1,21 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-25T12:39:26.586Z",
+ "at": "2026-12-25T13:20:23.728Z",
  "errors": 0,
  "findings": [],
  "numbers": {
-  "posts_ready_3_days": 8,
+  "posts_ready_3_days": 10,
   "stock": 7,
-  "ai_share": 13
+  "ai_share": 21
  },
  "jobs": {
   "ai-image-pro": {
-   "runs": 3,
+   "runs": 6,
    "failed": 0,
    "last": "success"
   },
   "ai-image": {
-   "runs": 7,
+   "runs": 9,
    "failed": 0,
    "last": "cancelled"
   },
@@ -30,7 +30,7 @@
    "last": "success"
   },
   "community": {
-   "runs": 244,
+   "runs": 253,
    "failed": 0,
    "last": "success"
   },
@@ -40,34 +40,34 @@
    "last": "success"
   },
   "photo-search": {
-   "runs": 8,
+   "runs": 14,
    "failed": 0,
    "last": "success"
   },
   "publish": {
-   "runs": 293,
+   "runs": 294,
    "failed": 0,
    "last": "success"
   },
   "radar": {
-   "runs": 245,
+   "runs": 254,
    "failed": 0,
    "last": "success"
   },
   "render": {
-   "runs": 33,
+   "runs": 37,
    "failed": 2,
    "last": "success"
   },
   "stats": {
-   "runs": 50,
+   "runs": 53,
    "failed": 0,
    "last": "success"
   },
   "tech": {
-   "runs": 1,
+   "runs": 4,
    "failed": 0,
-   "last": null
+   "last": "success"
   },
   "token-test": {
    "runs": 5,
@@ -75,7 +75,7 @@
    "last": "success"
   },
   "trends": {
-   "runs": 9,
+   "runs": 11,
    "failed": 0,
    "last": "success"
   },
