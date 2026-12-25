@@ -1870,8 +1870,11 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T10:34:34+03:00"
+      },
       "send_to": "the friend who still waits for the Hogwarts letter",
       "sources": [
         "https://www.broadbandtvnews.com/2026/12/02/hbo-max-confirms-global-harry-potter-premiere-schedule/",
@@ -1885,6 +1888,12 @@
         "artist": "Man DeLorean",
         "alt": "151795265451275",
         "source": "Instagram Audio API"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T10:34:34+03:00",
+        "note": "Round 2: courier wording and author read at the source; facts from Türkgün and Broadband TV News"
       }
     },
     {
@@ -1902,8 +1911,11 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T10:34:34+03:00"
+      },
       "send_to": "the friend who has been waiting for snow since November",
       "sources": [
         "https://wabetainfo.com/whatsapp-launches-a-festive-look-for-chats-on-android/",
@@ -1918,6 +1930,12 @@
         "artist": "Mike Block",
         "alt": "132857813143118",
         "source": "Instagram Audio API"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T10:34:34+03:00",
+        "note": "WABetaInfo and Sporx/AKOM opened; stop it if it snows in Istanbul before 20:34"
       }
     },
     {
@@ -1935,8 +1953,11 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T10:34:34+03:00"
+      },
       "send_to": "the sibling",
       "audio": {
         "id": "1767024680073772",
@@ -1944,6 +1965,12 @@
         "artist": "Mike Block",
         "alt": "247227693060059",
         "source": "Instagram Audio API"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T10:34:34+03:00",
+        "note": "Round 2: author read on the Pexels page; line 2 lands with the paw"
       }
     },
     {
@@ -1961,8 +1988,11 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T10:34:34+03:00"
+      },
       "send_to": "the people you live with",
       "audio": {
         "id": "516965045472988",
@@ -1970,6 +2000,12 @@
         "artist": "Mike Block",
         "alt": "2124222354497919",
         "source": "Instagram Audio API"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T10:34:34+03:00",
+        "note": "Round 2: line 2 lies below the faces; author read on the Pexels page"
       }
     },
     {
@@ -1987,8 +2023,11 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T10:34:34+03:00"
+      },
       "send_to": "the one who sleeps before midnight every year",
       "audio": {
         "id": "548014265918937",
@@ -1996,6 +2035,12 @@
         "artist": "Mike Block",
         "alt": "271420880465004",
         "source": "Instagram Audio API"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T10:34:34+03:00",
+        "note": "Round 2: author read on the Pexels page"
       }
     },
     {
@@ -2011,8 +2056,17 @@
         "n27-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T10:34:34+03:00"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T10:34:34+03:00",
+        "note": "Tuesday 19:08 correct; author read on the Pexels page"
+      }
     },
     {
       "id": "N28",
@@ -2027,8 +2081,17 @@
         "n28-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T10:34:34+03:00"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T10:34:34+03:00",
+        "note": "Round 2: book blurred; Wednesday 15:43 correct"
+      }
     },
     {
       "id": "N29",
@@ -2043,8 +2106,17 @@
         "n29-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T10:34:34+03:00"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T10:34:34+03:00",
+        "note": "Thursday 17:26 correct; \"taş\" confirmed"
+      }
     }
   ]
 }
