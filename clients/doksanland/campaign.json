@@ -2151,14 +2151,18 @@
       "time": "20:49",
       "desk": "yapay",
       "channel": "instagram",
-      "format": "open",
+      "format": "post",
       "mode": "auto",
-      "title": "Being made: a flying broom on a tow truck (Harry Potter parody)",
-      "caption_tr": "",
-      "visuals": [],
+      "title": "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)",
+      "caption_tr": "hogwarts'ta çekici yokmuş.\n\nGörsel: yapay zekâ",
+      "visuals": [
+        "n32-1"
+      ],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "send_to": "the friend whose car was towed"
     },
     {
       "id": "N33",
@@ -2204,19 +2208,10 @@
         "n35-1"
       ],
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-25T13:45:04+03:00"
-      },
+      "status": "draft",
+      "approval": null,
       "credit": null,
-      "send_to": "the mother who keeps köfte in the ice cream tub",
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-25T13:45:04+03:00",
-        "note": "AI picture checked at full size: no letters, brands, faces or broken objects; AI label and caption line in place; köfte in the tub sourced (haber7); no duplicate within 14 days"
-      }
+      "send_to": "the mother who keeps köfte in the ice cream tub"
     },
     {
       "id": "N36",
@@ -2278,19 +2273,10 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-25T13:45:52+03:00"
-      },
+      "status": "draft",
+      "approval": null,
       "send_to": "the neighbour who became building manager by accident",
-      "stock": true,
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-25T13:45:52+03:00",
-        "note": "Round 2: 15 days after N12, new caption without the sleeping-cat joke, mailbox letters blurred; AI label and caption line in place; no duplicate within 14 days"
-      }
+      "stock": true
     }
   ]
 }

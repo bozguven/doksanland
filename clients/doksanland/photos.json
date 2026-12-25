@@ -354,24 +354,35 @@
    "people": "none",
    "checked": "2026-12-25"
   },
-  "ai-dondurma-muze": {
+  "ai-supurge": {
    "source": "ai",
    "by": "Doksanland",
-   "license": "AI picture made by us (Z-Image-Turbo, Apache 2.0)",
+   "license": "AI picture made by us (MAI-Image-2.7 through Vercel AI Gateway)",
    "page": "https://github.com/bozguven/doksanland/tree/ai-images",
-   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/dondurma-muze-12.jpg",
-   "prompt_id": "dondurma-muze",
-   "shows": "AI: an ice cream tub in a glass case in a museum",
-   "people": "AI-made visitors from behind, out of focus",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/supurge-mai.jpg",
+   "prompt_id": "supurge",
+   "shows": "AI: a flying broom hovering above a tow truck, held back by straps, a street cat looking up",
+   "people": "none",
    "checked": "2026-12-25"
   },
-  "ai-kedi-yonetici": {
+  "ai-dondurma": {
    "source": "ai",
    "by": "Doksanland",
-   "license": "AI picture made by us (Z-Image-Turbo, Apache 2.0)",
+   "license": "AI picture made by us (MAI-Image-2.7 through Vercel AI Gateway)",
    "page": "https://github.com/bozguven/doksanland/tree/ai-images",
-   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/kedi-yonetici-21.jpg",
-   "prompt_id": "kedi-yonetici",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/dondurma-mai.jpg",
+   "prompt_id": "dondurma",
+   "shows": "AI: a full ice cream tub in a glass case, a silent crowd in front of it",
+   "people": "AI-made visitors from behind, a guard in half profile",
+   "checked": "2026-12-25"
+  },
+  "ai-yonetici": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (MAI-Image-2.7 through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/yonetici-mai.jpg",
+   "prompt_id": "yonetici",
    "shows": "AI: a serious tabby cat in a vest behind a building manager's desk",
    "people": "none",
    "checked": "2026-12-25"
