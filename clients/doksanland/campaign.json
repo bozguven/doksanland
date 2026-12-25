@@ -1877,7 +1877,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-25T10:34:34+03:00"
@@ -1901,6 +1901,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-25T10:34:34+03:00",
         "note": "Round 2: courier wording and author read at the source; facts from Türkgün and Broadband TV News"
+      },
+      "attempts": {
+        "instagram_reel": 1
+      },
+      "published": {
+        "instagram_reel": {
+          "id": "18432792208158702",
+          "at": "2026-12-25T14:52:51.613Z"
+        }
       }
     },
     {
