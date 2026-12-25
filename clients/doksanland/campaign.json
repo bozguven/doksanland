@@ -1374,7 +1374,8 @@
           "at": "2026-12-25T09:07:38.550Z",
           "sound": "ORIGINAL_SOUND"
         }
-      }
+      },
+      "notes": "Silent, but it stays: Bertuğ, 25 Dec 16:13 Paris."
     },
     {
       "id": "N15",
@@ -1912,6 +1913,11 @@
           "at": "2026-12-25T14:52:51.613Z",
           "sound": "ORIGINAL_SOUND"
         }
+      },
+      "takedown": {
+        "state": "due",
+        "reason": "went out without its song; Bertuğ in the chat, 25 Dec 16:13 Paris: repost the owl",
+        "asked": "2026-12-25"
       }
     },
     {
@@ -2395,7 +2401,7 @@
     {
       "id": "N41",
       "date": "2026-12-25",
-      "time": "18:20",
+      "time": "18:19",
       "desk": "gundem",
       "channel": "instagram",
       "format": "reel",
@@ -2406,17 +2412,15 @@
         "video:reel-n22"
       ],
       "credit": null,
-      "needs": [
-        "Bertuğ's yes: delete the silent N22 and put the owl up again"
-      ],
-      "status": "ready",
+      "needs": [],
+      "status": "approved",
       "send_to": "the friend who still waits for the Hogwarts letter",
       "sources": [
         "https://www.broadbandtvnews.com/2026/12/02/hbo-max-confirms-global-harry-potter-premiere-schedule/",
         "https://www.turkgun.com/televizyon-dizi-film/harry-potter-dizisi-ne-zaman-saat-kacta-25-aralik-2026-hbo-max/429408",
         "https://press.wbd.com/us/media-release/hbo-0/harry-potter/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas"
       ],
-      "notes": "Second start of N22, which went out silent. First Reel sent the documented way: it proves the sound (published.instagram_reel.sound must be MUSIC). Only with his yes in the main chat; other shifts leave it alone.",
+      "notes": "Second start of N22, which went out silent. First Reel sent the documented way: it proves the sound (published.instagram_reel.sound must be MUSIC). Only with his yes in the main chat; other shifts leave it alone. Yes from Bertuğ, 25 Dec 16:13 Paris. If it is silent again: delete it at once.",
       "audio": {
         "id": "1893470571021449",
         "title": "Sugar Plum Fairy 15s",
@@ -2431,7 +2435,9 @@
         "at": "2026-12-25T10:34:34+03:00",
         "note": "Round 2: courier wording and author read at the source; facts from Türkgün and Broadband TV News"
       },
-      "approval": null
+      "approval": {
+        "bertug": "2026-12-25"
+      }
     }
   ]
 }
