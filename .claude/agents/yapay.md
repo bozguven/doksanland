@@ -17,6 +17,7 @@ Everybody else here works with real photos. You make the one thing they can't: *
 
 Add an entry to `clients/doksanland/ai.json` (`id`, `prompt` in English, two `seeds`) and push: `ai-image.yml` puts `<id>-<seed>.jpg` on the branch `ai-images`, about 20 to 40 minutes later.
 Prompt: one clear subject in the middle, what stands around it, the light, "documentary photograph", an empty area for our line, "No text, no letters, no logos". Our line is set by the template, never by the model.
+Describe the thing itself, not its story: "witch's broom" gave a pile of sticks with a hat (25 Dec 2026). Say what it is made of, how long, how it lies, and from which side we see it.
 Then register it in `photos.json`: `source: "ai"`, `by: "Doksanland"`, `license: "AI picture made by us (Z-Image-Turbo, Apache 2.0)"`, `url: https://raw.githubusercontent.com/bozguven/doksanland/ai-images/<file>`, `prompt_id`.
 From there on it is a normal post: `visuals.json`, caption, rights gate, autopilot.
 
