@@ -1,33 +1,33 @@
 {
- "at": "2026-12-25T20:40:51.588Z",
+ "at": "2026-12-25T21:11:00.178Z",
  "followers": 8,
  "posts_count": 6,
  "account": {
   "d7": {
-   "views": 533,
-   "reach": 106,
-   "accounts_engaged": 13,
-   "total_interactions": 105,
-   "profile_views": 72,
+   "views": 538,
+   "reach": 110,
+   "accounts_engaged": 14,
+   "total_interactions": 106,
+   "profile_views": 73,
    "shares": 42,
    "saves": 0
   },
   "d30": {
-   "views": 533,
-   "reach": 106,
-   "accounts_engaged": 13,
-   "total_interactions": 105,
-   "profile_views": 72,
+   "views": 538,
+   "reach": 110,
+   "accounts_engaged": 14,
+   "total_interactions": 106,
+   "profile_views": 73,
    "shares": 42,
    "saves": 0
   },
   "who": {
    "views": {
     "FOLLOWER": 321,
-    "NON_FOLLOWER": 212
+    "NON_FOLLOWER": 217
    },
    "reach": {
-    "NON_FOLLOWER": 103,
+    "NON_FOLLOWER": 107,
     "FOLLOWER": 7
    }
   }
@@ -46,14 +46,19 @@
    "day": "2026-12-25",
    "followers": 8,
    "posts": 6,
-   "views": 440,
-   "reach": 87,
-   "interactions": 77,
-   "visits": 58
+   "views": 445,
+   "reach": 91,
+   "interactions": 78,
+   "visits": 59
+  },
+  {
+   "day": "2026-12-26",
+   "followers": 8,
+   "posts": 6
   }
  ],
  "people": {
-  "day": "2026-12-25"
+  "day": "2026-12-26"
  },
  "posts": [
   {
@@ -64,7 +69,7 @@
    "likes": 7,
    "comments": 6,
    "reach": 13,
-   "views": 46,
+   "views": 47,
    "shares": 0,
    "saves": 0
   },
@@ -99,8 +104,8 @@
    "at": "2026-12-25T09:07:32+0000",
    "likes": 6,
    "comments": 0,
-   "reach": 75,
-   "views": 124,
+   "reach": 78,
+   "views": 128,
    "shares": 7,
    "saves": 0
   },
@@ -146,49 +151,49 @@
   }
  },
  "peers": {
-  "day": "2026-12-25",
+  "day": "2026-12-26",
   "before": {
-   "halkekmag": 852646,
-   "onediocom": 2883750,
-   "aylakanimasyon": 336763,
-   "unfilteredcorporate": 398405,
-   "listelistcom": 137171,
-   "catsofistanbul": 25089
+   "halkekmag": 852604,
+   "onediocom": 2883734,
+   "aylakanimasyon": 336740,
+   "unfilteredcorporate": 398765,
+   "listelistcom": 137165,
+   "catsofistanbul": 25088
   },
   "list": [
    {
     "page": "halkekmag",
-    "followers": 852604,
-    "likes": 12953,
-    "per_day": 2.4
+    "followers": 852652,
+    "likes": 12621,
+    "per_day": 2.5
    },
    {
     "page": "onediocom",
-    "followers": 2883734,
-    "likes": 2886,
-    "per_day": 12.6
+    "followers": 2883522,
+    "likes": 2602,
+    "per_day": 12.5
    },
    {
     "page": "aylakanimasyon",
-    "followers": 336740,
-    "likes": 3113,
+    "followers": 336636,
+    "likes": 3006,
     "per_day": 0.8
    },
    {
     "page": "unfilteredcorporate",
-    "followers": 398765,
-    "likes": 5619,
-    "per_day": 4.1
+    "followers": 399984,
+    "likes": 3868,
+    "per_day": 3.8
    },
    {
     "page": "listelistcom",
-    "followers": 137165,
+    "followers": 137132,
     "likes": 303,
     "per_day": 0.2
    },
    {
     "page": "catsofistanbul",
-    "followers": 25088,
+    "followers": 25089,
     "likes": 1029,
     "per_day": 0
    }
