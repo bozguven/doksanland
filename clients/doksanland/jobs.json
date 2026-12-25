@@ -28,7 +28,9 @@
    "desk": "trend",
    "at": "2026-12-25 14:37",
    "how": "afternoon shift, trend.md. Origin: a waiter who takes every order with \"başımla beraber\". It is some months old, so only with a real twist. Never his accent, his person or his video",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-25 14:43",
+   "result": "Done with a fresher trend: the red scarf (N30), 26 Dec 16:52 Turkish time. Başımla beraber is months old and nobody repeats it this week"
   },
   {
    "id": "follow-daily",
@@ -144,6 +146,7 @@
  ],
  "ran": {
   "Morning meeting": "2026-12-25 08:38",
-  "Evening shift": "2026-12-24 20:54"
+  "Evening shift": "2026-12-24 20:54",
+  "News and comments": "2026-12-25 14:43"
  }
 }

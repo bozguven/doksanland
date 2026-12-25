@@ -94,3 +94,9 @@ carousels and for the **Tazoları** card set, one round card per game.
 The three hardest are our signature territory: the Turkish tazo brand and years (14), the
 ice-cream-stick prize (15) and the bottle-cap prize (18). Best leads: `eskireklamlar.com`,
 TRT Nostalji, and tr.wikipedia once it's reachable from a browser session.
+
+## Waiting for its day (news desk)
+
+- **Aile grubu, kuantum korumalı.** Meta said on 21 Dec 2026 that WhatsApp has begun rolling out hybrid post-quantum protection, one-to-one chats only;
+  more of WhatsApp follows in the first half of 2027 (engineering.fb.com, 21 Dec 2026; The Hacker News, 23 Dec; Webrazzi, 25 Dec). The day family **groups** are covered it is ours:
+  a rose and a glass of tea, "Aile grubundaki gül artık kuantum korumalı." Before that day the word "grup" is false. `send_to`: the aunt who sends the morning rose.
