@@ -9,7 +9,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
-- 25 Dec 2026: "Last two reels who went dont have any sound!!!!!!!" Our fault: Instagram accepted the song and lost it, because we uploaded the file directly, and nobody checked a live Reel. "Accepted" is not "heard". Whatever goes out is checked where people see it, the first time and every time.
+- 25 Dec 2026: "Last two reels who went dont have any sound!!!!!!!" Our fault: Instagram accepted the song and lost it, because we uploaded the file directly, and nobody checked a live Reel. "Accepted" is not "heard". Whatever goes out is checked where people see it, the first time and every time. Solved the same afternoon: the owl went up again with its music (N41); the penguins stay as they are.
 - 25 Dec 2026, on Santa at the intercom (“Kim o?” “Benim.”): "Amazing just amazing!" Why it works: a foreign figure has to deal with an ordinary Turkish problem, and the line is one that every Turk says.
 - 25 Dec 2026: he wants to follow what everything uses and costs, on one page. Desk Teknik keeps it (`services.json`).
 - 25 Dec 2026, on the Christmas post with the lit office window: "i didnt find it funny humoreous". It was true but sad: a comment about work, no joke. A post needs a small scene that makes you laugh before you think. Everything else of that day he liked: broom, red scarf ("all seems great").

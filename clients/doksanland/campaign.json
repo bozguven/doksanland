@@ -2421,14 +2421,13 @@
         "https://www.turkgun.com/televizyon-dizi-film/harry-potter-dizisi-ne-zaman-saat-kacta-25-aralik-2026-hbo-max/429408",
         "https://press.wbd.com/us/media-release/hbo-0/harry-potter/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas"
       ],
-      "notes": "Second start of N22, which went out silent. First Reel sent the documented way: it proves the sound (published.instagram_reel.sound must be MUSIC). Only with his yes in the main chat; other shifts leave it alone. Yes from Bertuğ, 25 Dec 16:13 Paris. If it is silent again: delete it at once.",
+      "notes": "Second start of N22 (silent, deleted). Went out with its song: Instagram says MUSIC and shows the song under our name.",
       "audio": {
         "id": "1893470571021449",
         "title": "Sugar Plum Fairy 15s",
         "artist": "Man DeLorean",
         "alt": "151795265451275",
-        "source": "Instagram Audio API",
-        "proof": true
+        "source": "Instagram Audio API"
       },
       "gate": {
         "pass": true,
