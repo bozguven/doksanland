@@ -17,6 +17,7 @@ magazine. Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.
    is it about today, is the photo strong, variety (never the same desk or format twice in a row, shares as in `node tools/campaign.mjs mix`).
 4. `fotograf` finds and registers the real photo first. Then send the pick to `tasarim` (images, carousels) or `video` (Reels). They return files in `out/doksanland/`
    and entries in `clients/doksanland/visuals.json` or `videos/recipes/`.
+   **With Haklar ve Güvenlik:** jobs named `place-…` (an owner said yes) and `refill-…` (an owner said no, a place is empty) are yours, first thing in every shift. The day a permission mail goes out, order our own version of the subject; the owner's picture waits for the yes.
 5. Send the finished item to `haklar-guvenlik` (rights and safety gate). Anything it fails stays `draft`
    with the reason in `needs`.
 6. Write the item into `campaign.json` with status `draft` (or `ready` if the gate passed), then sync the control room (`clients/doksanland/control-room.md`) so Bertuğ sees it.

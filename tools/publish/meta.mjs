@@ -273,12 +273,25 @@ if (cmd === 'plan') {
   const missing = need.filter((p) => !(d.scopes || []).includes(p));
   log(`type ${d.type} · valid ${d.is_valid} · app ${d.application} · expires ${d.expires_at ? new Date(d.expires_at * 1000).toISOString() : 'never'} · data access until ${d.data_access_expires_at ? new Date(d.data_access_expires_at * 1000).toISOString() : 'n/a'}`);
   log(`permissions: ${(d.scopes || []).join(', ')}`);
+  log((d.scopes || []).includes('instagram_manage_contents') ? 'deleting posts: allowed' : 'deleting posts: not allowed yet (instagram_manage_contents)');
   log(missing.length ? `MISSING: ${missing.join(', ')}` : 'all needed permissions are there');
   const x = await ids();
   log(`Page "${x.name}" · Instagram @${x.username}`);
   const ins = await api('GET', `${x.ig}/insights`, { metric: 'reach', period: 'day' }).then(() => 'works', (e) => `fails: ${e.message}`);
   log(`insights: ${ins}`);
   if (missing.length || d.type !== 'PAGE' || x.username !== 'doksanland' || d.expires_at || ins !== 'works') process.exitCode = 1;
+} else if (cmd === 'takedown') {
+  // Deletes a post whose owner said no. Only posts that tools/permissions.mjs marked (takedown.state "due"), nothing else can be deleted here. Needs instagram_manage_contents.
+  let changed = false;
+  for (const i of c.items.filter((x) => x.takedown?.state === 'due' && (x.takedown.tries || 0) < 3)) {
+    if (!TOKEN) { log(`[no token] would delete ${i.id}`); continue; }
+    try {
+      for (const [k, p] of Object.entries(i.published || {}).filter(([k, p]) => k.startsWith('instagram') && !p.deleted)) { await api('DELETE', p.id); p.deleted = new Date().toISOString(); log(`deleted ${i.id} (${k})`); }
+      i.takedown.state = 'done'; i.status = 'retired';
+    } catch (e) { i.takedown.tries = (i.takedown.tries || 0) + 1; i.takedown.error = e.message; log(`NOT deleted ${i.id}: ${e.message}`); }
+    changed = true; save(c);
+  }
+  if (!changed) log('nothing to delete');
 } else if (cmd === 'run') {
   const only = args[0] === '--now' ? args[1] : null;
   if (LIVE && !TOKEN) { log('PUBLISH_ENABLED is true but META_PAGE_TOKEN is missing.'); process.exit(1); }
@@ -323,6 +336,7 @@ if (cmd === 'plan') {
   for (const { i } of P) if (i.after && !c.items.some((x) => x.id === i.after)) out.push({ id: i.id, text: `its post ${i.after} does not exist` });
   const F = P.filter(({ i }) => i.format !== 'story'); F.forEach((x, k) => { if (k && x.t - F[k - 1].t < 60 * 6e4) out.push({ id: x.i.id, text: `less than an hour after ${F[k - 1].i.id}` }); });
   for (const i of c.items) if (['failed', 'missed'].includes(i.status) && now - parisToDate(i.date, i.time) < 3 * 864e5) out.push({ id: i.id, text: 'did not go out' });
+  for (const i of c.items) if (i.takedown?.state === 'due') out.push({ id: i.id, text: `must be deleted now: ${i.takedown.reason}`, fix: 'The publisher tries it three times. If it stays here, delete it by hand on Instagram.' });
   try { out.push(...(await import('../jobs.mjs')).late()); } catch (e) { out.push({ id: 'Job list', text: 'cannot be read: ' + e.message }); }
   const a = path.join(ROOT, 'out', 'control'); fs.mkdirSync(a, { recursive: true }); fs.writeFileSync(path.join(a, 'problems.json'), JSON.stringify(out));
   log(out.length ? out.map((x) => `PROBLEM ${x.id}: ${x.text}`).join('\n') : `no problems in ${P.length} approved items`);

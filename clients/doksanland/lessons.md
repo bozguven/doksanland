@@ -9,6 +9,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 25 Dec 2026: "this agent must send it automatically… we will fully automate these", and "if an email comes saying you can't use it then we have to delete". Both are built (`permission-mail.md`). Using a picture right after the mail, before a yes, is not: that is use without permission, and Instagram closes accounts that do it repeatedly.
 - 25 Dec 2026: "for a parody I asked a lawyer, it is okay in Turkey, so let's go ahead… but if it's not a parody we must ask for the right." Parody: brief, "Parody". Asking: `permission-mail.md`.
 - 25 Dec 2026: he wants posts like "Hogwarts'ın Sürpiz Konukları" (Turkish celebrities as film characters, made with AI). Checked that day: labelled as AI, no partnership label, no sign of a permission. Without a written yes of the studio and of the people shown, we take the subject and the day, not the characters or the faces: our own magic world (a broom on a tow truck).
 - 25 Dec 2026: "if an important today news is coming in, the editor can only see it at 8am… is it logical?" No: whoever the alarm wakes is the editor on duty (gundem.md).

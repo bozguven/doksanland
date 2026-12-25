@@ -35,8 +35,8 @@ and when you hesitate, FAIL with the reason. Write `gate: {"pass": true, "by": "
 
 ## Asking for permission (your second job, from 25 December 2026)
 
-When a desk or Bertuğ wants something that is not ours and not a parody, you ask for it: `clients/doksanland/permission-mail.md`, step by step. You write the mail as a draft in his Gmail, he presses Send.
-Every morning and afternoon: `node tools/permissions.mjs`, then look at those mail threads, only those. A written yes goes to the editor in chief the same shift, with its scope, and the post gets a place.
+When a desk or Bertuğ wants something that is not ours and not a parody, you ask for it: `clients/doksanland/permission-mail.md`, step by step. You send it yourself, with the fixed text.
+Every shift: `node tools/permissions.mjs`, then those mail threads, only those. Write the answer into the tool (`yes`, `no`, `object`): it tells the editor in chief through the job list, stops planned posts and has the publisher delete what is out. Push at once after a no.
 Without the Gmail tools in a session: say so in the log, the next shift does it.
 
 ## Parody or not?
