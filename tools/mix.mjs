@@ -22,7 +22,7 @@ export function next(mix, posts) {
 }
 if (process.argv[1]?.endsWith('mix.mjs')) {
   const s = J('stats.json'), room = J('room.json'), by = Object.fromEntries(J('campaign.json').items.map((i) => [i.id, i])), now = Date.parse(s.at), day = new Date(now + 3 * 36e5), today = day.toISOString().slice(0, 10);
-  const posts = s.posts.filter((p) => by[p.item] && by[p.item].desk !== 'oneri' &&   // Bertuğ's picks do not move the shares
+  const posts = s.posts.filter((p) => by[p.item] && !['oneri', 'konuk'].includes(by[p.item].desk) &&   // the choosers' picks do not move the shares
      p.reach > 0 && now - Date.parse(p.at) >= 864e5 && now - Date.parse(p.at) < 60 * 864e5).map((p) => ({ ...p, desk: by[p.item].desk }));
   const old = JSON.stringify(room), reach = posts.reduce((a, p) => a + p.reach, 0), enough = posts.length >= MIN_POSTS && reach >= MIN_REACH;
   room.learn = { posts: posts.length, needed: MIN_POSTS, reach, reach_needed: MIN_REACH };

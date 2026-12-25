@@ -19,7 +19,8 @@
     "hikaye",
     "haklar",
     "topluluk",
-    "oneri"
+    "oneri",
+    "konuk"
    ],
    "monday": [
     "analitik"
@@ -34,7 +35,8 @@
     "trend",
     "haklar",
     "topluluk",
-    "oneri"
+    "oneri",
+    "konuk"
    ],
    "what": "Looks for today's story and the trend of the week, answers comments"
   },
@@ -98,7 +100,14 @@
    "every": "5 min",
    "from": "00:00",
    "to": "24:00",
-   "what": "Collects what Bertuğ shares with the page by direct message. Only his own conversation, no AI"
+   "what": "Collects what you share with the page by direct message. Only your own conversation, no AI"
+  },
+  {
+   "desk": "konuk",
+   "every": "5 min",
+   "from": "00:00",
+   "to": "24:00",
+   "what": "Collects what our second chooser shares with the page. Only that conversation, no AI"
   }
  ],
  "account_status": {

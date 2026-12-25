@@ -153,6 +153,15 @@
    "how": "run community.yml, read the log line of suggest.mjs, then node tools/suggest.mjs",
    "last": "2026-12-25 16:47",
    "result": "Works: picture and comment arrive"
+  },
+  {
+   "id": "second-chooser",
+   "name": "Second chooser: does a message from that account reach us?",
+   "at": "2026-12-26 14:37",
+   "desk": "konuk",
+   "state": "planned",
+   "needs": "a first message to @doksanland, accepted by Bertuğ in Requests",
+   "how": "log line \"konuk:\" of community.yml. No conversation although a message was sent: Meta shows only people with a role on our app, tell Bertuğ"
   }
  ],
  "ran": {
