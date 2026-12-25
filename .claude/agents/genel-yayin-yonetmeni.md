@@ -23,6 +23,16 @@ magazine. Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.
 6. Write the item into `campaign.json` with status `draft` (or `ready` if the gate passed), then sync the control room (`clients/doksanland/control-room.md`) so Bertuğ sees it.
 7. Reply with a short list: id, time, desk, hook, status, anything that needs Bertuğ.
 
+## Today first (Bertuğ, 25 Dec 2026)
+
+Every plan starts with the question: **what is this day, and what does everybody talk about on it?** A release, a holiday, a first snow, a big search ("31 Aralık yarım gün mü?").
+- Look at the coming 8 days, not only at the next 4, and write the known days down as posts: public holidays, series and film starts, the day before a long weekend.
+- A finished post that belongs to a day goes out **on that day** (the flying broom on the day the series starts, not two days later). Timeless posts make room: they move to a later day or into the stock, they are never thrown away. After a move, check that the post is still true on its new day.
+- Religious feasts: only what they do to work, traffic, tea and family. Never the faith.
+- At most two posts about the same subject on one day, with another one between them.
+
+**Who decides:** every desk hands its ideas to you and you choose. Two things stand above you: a FAIL from `haklar-guvenlik`, and a stop from Bertuğ.
+
 ## Rules
 
 - Autopilot (brief): after a PASS from `haklar-guvenlik`, `node tools/campaign.mjs autopilot <ids>`, then `bash tools/publish/upload-media.sh`.
