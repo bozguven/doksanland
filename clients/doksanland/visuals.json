@@ -64,7 +64,7 @@
   "format": "post",
   "photo": "telefon-dantel",
   "text": "Ev telefonu çalınca\nevde yaşananlar",
-  "stamp": "25 12 '26"
+  "stamp": "26 12 '26"
  },
  {
   "id": "n03-2",
@@ -423,7 +423,7 @@
   "format": "story",
   "clip": "kedi-kutu",
   "text": "“Odamdan çık.”",
-  "at": "bottom",
+  "at": "top",
   "type": "duz",
   "layer": "text"
  },
@@ -432,7 +432,7 @@
   "format": "story",
   "clip": "kedi-kutu",
   "text": "“Girmedim ki,\nkapıdayım.”",
-  "at": "bottom",
+  "at": "top",
   "type": "duz",
   "layer": "text"
  },
@@ -441,7 +441,7 @@
   "format": "story",
   "clip": "mirket-nobet",
   "text": "Kapı çaldı.",
-  "at": "bottom",
+  "at": "top",
   "type": "duz",
   "layer": "text"
  },
@@ -476,7 +476,8 @@
   "photo": "kopek-laptop",
   "text": "Çarşamba, 15:43.\nBir an cuma sandım.",
   "at": "bottom",
-  "focus": "38% 50%"
+  "focus": "46% 42%",
+  "zoom": 1.32
  },
  {
   "id": "n29-1",

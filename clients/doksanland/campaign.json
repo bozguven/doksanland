@@ -1036,8 +1036,8 @@
     },
     {
       "id": "N03",
-      "date": "2026-12-25",
-      "time": "21:26",
+      "date": "2026-12-26",
+      "time": "19:37",
       "desk": "nostalji",
       "channel": "instagram",
       "format": "carousel",
@@ -1055,7 +1055,8 @@
       "status": "approved",
       "approval": {
         "bertug": "2026-12-24"
-      }
+      },
+      "notes": "Moved from 25 Dec: today's talk (N22, N23) comes first. The orange camera date on the cover follows the new day."
     },
     {
       "id": "N04",
@@ -1072,12 +1073,12 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "retired",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-24T18:20:00+03:00"
       },
-      "notes": "Forecast for Istanbul on 26 Dec, read on 24 Dec: rain, 7-9 C, no snow. The photo was replaced: its rain looked like snow.",
+      "notes": "Forecast for Istanbul on 26 Dec, read on 24 Dec: rain, 7-9 C, no snow. The photo was replaced: its rain looked like snow. Replaced on 25 Dec 2026 by N23: same rain, but the line now says something the clip does not (snow only falls in WhatsApp).",
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
@@ -1099,8 +1100,8 @@
     },
     {
       "id": "N05",
-      "date": "2026-12-26",
-      "time": "19:14",
+      "date": "2026-12-31",
+      "time": "11:38",
       "desk": "nostalji",
       "channel": "instagram",
       "format": "post",
@@ -1118,7 +1119,8 @@
       },
       "story": {
         "by": "Fotoğraf: “Noname blank compact cassette, loose tape”\nTim Reckmann, CC BY 2.0, kırpıldı, yazı eklendi\ncreativecommons.org/licenses/by/2.0"
-      }
+      },
+      "notes": "Moved from 26 Dec: N03 (same desk) took that evening."
     },
     {
       "id": "N06",
@@ -1374,7 +1376,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "retired",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-24T18:20:00+03:00"
@@ -1396,7 +1398,8 @@
           "by": "haklar-guvenlik",
           "at": "2026-12-24T20:20:00+03:00"
         }
-      }
+      },
+      "notes": "Replaced on 25 Dec 2026 by N24: the line only said what the clip shows (originality rule)."
     },
     {
       "id": "N16",
@@ -1544,8 +1547,8 @@
     },
     {
       "id": "N03S",
-      "date": "2026-12-25",
-      "time": "22:29",
+      "date": "2026-12-26",
+      "time": "20:41",
       "desk": "nostalji",
       "channel": "instagram",
       "format": "story",
@@ -1566,12 +1569,13 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-24T18:17:35Z",
         "note": "New picture without the credit box, checked again; photographer named in the post or tiny at the bottom"
-      }
+      },
+      "notes": "Moved with N03."
     },
     {
       "id": "N05S",
-      "date": "2026-12-26",
-      "time": "20:19",
+      "date": "2026-12-31",
+      "time": "12:49",
       "desk": "nostalji",
       "channel": "instagram",
       "format": "story",
@@ -1592,7 +1596,8 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-24T18:19:40Z",
         "note": "Author and CC BY 2.0 read at the Commons page by tools/licence.mjs (run 51642321298); tiny credit complete"
-      }
+      },
+      "notes": "Moved with N05."
     },
     {
       "id": "N07S",
@@ -1849,6 +1854,197 @@
         "at": "2026-12-24T20:10:00Z",
         "note": "No credit on the picture (Pexels does not ask for one); author and licence in photos.json; checked again"
       }
+    },
+    {
+      "id": "N22",
+      "date": "2026-12-25",
+      "time": "17:52",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "Hogwarts mektubunuz dağıtıma çıktı (baykuş)",
+      "caption_tr": "harry potter dizisi bugün başladı. bizim mektup hâlâ şubede.\n\nKaynak: HBO Max yayın takvimi\nVideo temsili: Jari Lobo / Pexels",
+      "visuals": [
+        "video:reel-n22"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "send_to": "the friend who still waits for the Hogwarts letter",
+      "sources": [
+        "https://www.broadbandtvnews.com/2026/12/02/hbo-max-confirms-global-harry-potter-premiere-schedule/",
+        "https://www.turkgun.com/televizyon-dizi-film/harry-potter-dizisi-ne-zaman-saat-kacta-25-aralik-2026-hbo-max/429408",
+        "https://press.wbd.com/us/media-release/hbo-0/harry-potter/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas"
+      ],
+      "notes": "The WBD press page did not open; its title in the search says \"To Debut Around The World On Christmas Day With Two-Episode Premiere\". Türkiye, 25 Dec 11:00: Türkgün (25 Dec, 09:25) and ekranom.com. Courier wording \"Adreste bulunamadı\": https://www.turkiyegazetesi.com.tr/ekonomi/kuryeden-adreste-bulunamadi-oyunu-1005896",
+      "audio": {
+        "id": "1893470571021449",
+        "title": "Sugar Plum Fairy 15s",
+        "artist": "Man DeLorean",
+        "alt": "151795265451275",
+        "source": "Instagram Audio API"
+      }
+    },
+    {
+      "id": "N23",
+      "date": "2026-12-25",
+      "time": "20:34",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "İstanbul'da kar yağan tek yer: WhatsApp",
+      "caption_tr": "❄️ gönderince sohbete kar yağıyor, şimdilik bazı android telefonlarda. dışarıda yağmur.\n\nKaynak: WABetaInfo ve AKOM tahmini, 25 Aralık 2026\nVideo temsili: Nur K. / Pexels",
+      "visuals": [
+        "video:reel-n23"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "send_to": "the friend who has been waiting for snow since November",
+      "sources": [
+        "https://wabetainfo.com/whatsapp-launches-a-festive-look-for-chats-on-android/",
+        "https://shiftdelete.net/whatsapp-kar-tanesi-emojisi-kar-animasyonu",
+        "https://www.sporx.com/istanbul-da-yagmur-ne-zaman-bitecek-hafta-sonu-hava-nasil-olacak-26-27-ve-28-aralik-tahmini-SXHBQ1188189SXQ",
+        "https://www.aydinlik.com.tr/haber/akom-istanbul-icin-uyardi-4-gun-boyunca-yagmur-bekleniyor-605048"
+      ],
+      "notes": "AKOM: rain in Istanbul 25 to 28 Dec, no snow expected (Sporx 25 Dec 07:55, Aydınlık 24 Dec).",
+      "audio": {
+        "id": "599254820508511",
+        "title": "Vivaldi's Winter, second movement",
+        "artist": "Mike Block",
+        "alt": "132857813143118",
+        "source": "Instagram Audio API"
+      }
+    },
+    {
+      "id": "N24",
+      "date": "2026-12-27",
+      "time": "14:36",
+      "desk": "teneffus",
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "“Odamdan çık.” “Girmedim ki, kapıdayım.”",
+      "caption_tr": "annem geldi. ikisi de suçlu.\n\nVideo: aslı aydoğdu / Pexels",
+      "visuals": [
+        "video:reel-n24"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "send_to": "the sibling",
+      "audio": {
+        "id": "1767024680073772",
+        "title": "Trepak",
+        "artist": "Mike Block",
+        "alt": "247227693060059",
+        "source": "Instagram Audio API"
+      }
+    },
+    {
+      "id": "N25",
+      "date": "2026-12-29",
+      "time": "17:37",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "Kapı çaldı. “Birini mi bekliyorduk?”",
+      "caption_tr": "kıpırdamayın, gider.\n\nVideo: Joolsmagools ®️ / Pexels",
+      "visuals": [
+        "video:reel-n25"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "send_to": "the people you live with",
+      "audio": {
+        "id": "516965045472988",
+        "title": "Dance of the Reed Flutes",
+        "artist": "Mike Block",
+        "alt": "2124222354497919",
+        "source": "Instagram Audio API"
+      }
+    },
+    {
+      "id": "N26",
+      "date": "2026-12-31",
+      "time": "21:52",
+      "desk": "teneffus",
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "“Yeni yıla girmeden uyumam.”",
+      "caption_tr": "“on ikide beni uyandırın” dedi. kıyamadık.\n\nVideo: Peggy Anke / Pexels",
+      "visuals": [
+        "video:reel-n26"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "send_to": "the one who sleeps before midnight every year",
+      "audio": {
+        "id": "548014265918937",
+        "title": "The Swan",
+        "artist": "Mike Block",
+        "alt": "271420880465004",
+        "source": "Instagram Audio API"
+      }
+    },
+    {
+      "id": "N27",
+      "date": "2026-12-29",
+      "time": "19:08",
+      "desk": "hikaye",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Salı, 19:08. Herkes “geliyorum” dedi.",
+      "visuals": [
+        "n27-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "approval": null
+    },
+    {
+      "id": "N28",
+      "date": "2026-12-30",
+      "time": "15:43",
+      "desk": "hikaye",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Çarşamba, 15:43. Bir an cuma sandım.",
+      "visuals": [
+        "n28-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "approval": null
+    },
+    {
+      "id": "N29",
+      "date": "2026-12-31",
+      "time": "17:26",
+      "desk": "hikaye",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Perşembe, 17:26. Tombalanın bir taşı yine eksik.",
+      "visuals": [
+        "n29-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "approval": null
     }
   ]
 }
