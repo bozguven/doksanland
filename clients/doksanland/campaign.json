@@ -2358,16 +2358,25 @@
         "n40-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "credit": null,
-      "approval": null,
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T16:03:16+03:00"
+      },
       "send_to": "the colleague still in the office",
       "notes": "\"christmas\" and \"Noël\" are on the X list in Türkiye today (radar 25 Dec). About work, not about the faith. 25 Dec is a public holiday in most of Europe and a working Friday in Türkiye. Bertuğ asked for a Christmas post for today in the chat, 25 Dec 13:48 Paris.",
       "sources": [
         "https://www.sporx.com/25-aralik-tatil-mi-okullar-tatil-mi-25-aralik-2026-cuma-okul-var-mi-en-yakin-resmi-tatil-ne-zaman-SXHBQ1188032SXQ",
         "https://www.milligazete.com.tr/25-aralik-2026-resmi-tatil-mi-noel-turkiyede-tatil-mi-bankalar-acik-mi-devlet-daireleri-calisiyor-mu",
         "https://www.foreks.com/haber/detay/6b2ca5fa5623134edb2e18b3/PICNEWS/tr/avrupa-borsalarinda-noel-tatili-basliyor-hangi-piyasalar-saat-kacta-kapanacak-24-12-26/"
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T16:03:16+03:00",
+        "note": "Round 2: Pexels page opened, Bayram Er confirmed; three sources listed by the desk, not opened by the gate; Noel tatili only as days off work, no faith content; image checked at full size"
+      }
     }
   ]
 }
