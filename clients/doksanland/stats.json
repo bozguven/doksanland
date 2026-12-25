@@ -1,33 +1,33 @@
 {
- "at": "2026-12-25T18:10:56.207Z",
+ "at": "2026-12-25T18:40:55.294Z",
  "followers": 8,
  "posts_count": 6,
  "account": {
   "d7": {
-   "views": 428,
-   "reach": 97,
+   "views": 433,
+   "reach": 98,
    "accounts_engaged": 13,
-   "total_interactions": 90,
+   "total_interactions": 92,
    "profile_views": 64,
    "shares": 42,
    "saves": 0
   },
   "d30": {
-   "views": 428,
-   "reach": 97,
+   "views": 433,
+   "reach": 98,
    "accounts_engaged": 13,
-   "total_interactions": 90,
+   "total_interactions": 92,
    "profile_views": 64,
    "shares": 42,
    "saves": 0
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 186,
-    "FOLLOWER": 242
+    "FOLLOWER": 246,
+    "NON_FOLLOWER": 187
    },
    "reach": {
-    "NON_FOLLOWER": 94,
+    "NON_FOLLOWER": 95,
     "FOLLOWER": 7
    }
   }
@@ -46,9 +46,9 @@
    "day": "2026-12-25",
    "followers": 8,
    "posts": 6,
-   "views": 335,
-   "reach": 77,
-   "interactions": 62,
+   "views": 340,
+   "reach": 78,
+   "interactions": 64,
    "visits": 50
   }
  ],
@@ -61,10 +61,10 @@
    "permalink": "https://www.instagram.com/p/DhYXj0NGvQq/",
    "type": "IMAGE",
    "at": "2026-12-25T17:58:25+0000",
-   "likes": 0,
-   "comments": 0,
-   "reach": 0,
-   "views": 0,
+   "likes": 4,
+   "comments": 2,
+   "reach": 2,
+   "views": 20,
    "shares": 0,
    "saves": 0
   },
@@ -73,10 +73,10 @@
    "permalink": "https://www.instagram.com/p/DhYMyR4pf6P/",
    "type": "IMAGE",
    "at": "2026-12-25T16:24:17+0000",
-   "likes": 3,
+   "likes": 5,
    "comments": 0,
-   "reach": 4,
-   "views": 13,
+   "reach": 5,
+   "views": 30,
    "shares": 0,
    "saves": 0
   },
@@ -85,10 +85,10 @@
    "permalink": "https://www.instagram.com/reel/DhYFYnwChPJ/",
    "type": "VIDEO",
    "at": "2026-12-25T15:20:01+0000",
-   "likes": 3,
+   "likes": 4,
    "comments": 0,
    "reach": 5,
-   "views": 17,
+   "views": 25,
    "shares": 6,
    "saves": 0
   },
@@ -99,8 +99,8 @@
    "at": "2026-12-25T09:07:32+0000",
    "likes": 6,
    "comments": 0,
-   "reach": 68,
-   "views": 112,
+   "reach": 69,
+   "views": 116,
    "shares": 7,
    "saves": 0
   },
@@ -112,7 +112,7 @@
    "likes": 8,
    "comments": 4,
    "reach": 17,
-   "views": 85,
+   "views": 92,
    "shares": 9,
    "saves": 0
   },
@@ -124,7 +124,7 @@
    "likes": 8,
    "comments": 2,
    "reach": 33,
-   "views": 125,
+   "views": 131,
    "shares": 8,
    "saves": 0
   }
