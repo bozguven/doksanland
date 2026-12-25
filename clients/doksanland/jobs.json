@@ -16,8 +16,8 @@
    "id": "first-ai",
    "name": "First parody: the witch's broom on a tow truck, Sunday 27 Dec",
    "desk": "yapay",
-   "at": "2026-12-25 13:28",
-   "how": "supurge-cekici 41 and 42 were no broom but a pile of sticks with a hat: dropped. New try supurge-yatik 51 and 52 on the branch ai-images. Good: N32 (27 Dec 20:49), line \"Beş dakikalığına bırakmıştı.\", caption \"hogwarts'ta çekici yokmuş.\" + \"Görsel: yapay zekâ\". Gate, autopilot, upload, control-room picture. Bad again: marti-toplanti-31 goes to N32 instead, with its own line, and the broom idea is dropped",
+   "at": "2026-12-25 14:04",
+   "how": "First choice supurge-ucan 61/62 (the broom hovers and pulls at the straps: everybody sees it can fly, Bertuğ, 25 Dec), then supurge-yatik 51/52, on the branch ai-images. N32 (27 Dec 20:49), line \"Beş dakikalığına bırakmıştı.\", caption \"hogwarts'ta çekici yokmuş.\" + \"Görsel: yapay zekâ\". The joke must be clear without the text. Gate, autopilot, upload, control-room picture. Not finished: look again later today. None good: marti-toplanti-31 with its own line",
    "state": "planned"
   },
   {
@@ -101,6 +101,15 @@
    "at": "2027-01-15 11:23",
    "needs": "Bertuğ and his Chrome, 10 minutes",
    "how": "25 Dec: instagram_manage_contents is added to the app and ticked in the Graph API Explorer. Left for Bertuğ: Generate, Extend in the debugger, me/accounts, copy the page access into the GitHub secret META_PAGE_TOKEN_NEW. Then token-test must say: deleting posts: allowed. The old access keeps working until then. Bertuğ, 25 Dec: \"I'll do it later, I'll ask you when needed\": do not remind him before this date",
+   "state": "planned"
+  },
+  {
+   "id": "vercel-2fa",
+   "name": "Vercel wants a second sign-in step on your account by 20 January",
+   "desk": "yayin",
+   "at": "2027-01-12 11:14",
+   "needs": "Bertuğ, 5 minutes, his own phone",
+   "how": "Seen on 25 Dec 2026 on vercel.com: \"Set up an authenticator app by January 20, 2027\". The live numbers of the control room run through Vercel. Only he can do it",
    "state": "planned"
   }
  ],

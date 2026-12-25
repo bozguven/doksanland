@@ -17,9 +17,23 @@ Everybody else here works with real photos. You make the one thing they can't: *
 
 Add an entry to `clients/doksanland/ai.json` (`id`, `prompt` in English, two `seeds`) and push: `ai-image.yml` puts `<id>-<seed>.jpg` on the branch `ai-images`, about 20 to 40 minutes later.
 Prompt: one clear subject in the middle, what stands around it, the light, "documentary photograph", an empty area for our line, "No text, no letters, no logos". Our line is set by the template, never by the model.
-Describe the thing itself, not its story: "witch's broom" gave a pile of sticks with a hat (25 Dec 2026). Say what it is made of, how long, how it lies, and from which side we see it.
 Then register it in `photos.json`: `source: "ai"`, `by: "Doksanland"`, `license: "AI picture made by us (Z-Image-Turbo, Apache 2.0)"`, `url: https://raw.githubusercontent.com/bozguven/doksanland/ai-images/<file>`, `prompt_id`.
 From there on it is a normal post: `visuals.json`, caption, rights gate, autopilot.
+
+## Writing the words for the picture (this decides the quality)
+
+1. **The joke is visible with the text covered.** The impossible thing must be happening in the picture: a broom lying on a truck is a broom, a broom that hovers and pulls at the straps can fly. (Bertuğ, 25 Dec 2026: "you don't understand it's a flying broom".)
+2. **Describe what the eye sees, not the story.** "Witch's broom" gave a pile of sticks with a hat. Say material, length, how it lies or floats, which end points where, and what touches what.
+3. **One subject, one place, one light.** Where it stands in the frame, how big, from which side and height we look, what is empty for our line.
+4. **A witness who does not react:** a cat looking up, a tea getting cold. It makes the scene true and funny.
+5. **A real street, not "a Mediterranean city":** a hill in an old Istanbul neighbourhood, a grocery shop, wet asphalt.
+6. **Say what is there, not what is not.** This model has no "without": every "no hat" can bring a hat. Write "the street is empty", "plain unmarked surfaces".
+7. Photograph words: documentary photo, 35mm, available light, slight grain. No "8k", "masterpiece", "ultra detailed".
+8. Two seeds. If both miss the idea, change the words, not the seed.
+
+**Which model:** Claude itself has no picture model. We use Z-Image-Turbo, free on GitHub's machines, small and slow (40 minutes). It is good at one calm scene and bad at things that do something impossible.
+Better ones (GPT Image, Seedream, FLUX) run through Vercel's AI Gateway, tool `generate_ai_gateway_image`, about 1 to 10 cents a picture, inside Vercel's free monthly credit once Bertuğ has switched it on (tried on 25 Dec 2026: refused with 401, not set up yet).
+When it works: use it for every picture, one call per try, at most three a post, never buy credit.
 
 ## Look at it at full size before anything else
 
