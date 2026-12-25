@@ -453,6 +453,28 @@
    "shows": "goat in hay",
    "people": "none",
    "checked": "2026-12-26"
+  },
+  "ai-mandalina": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (MAI-Image-2.7 through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/mandalina-b-mai.jpg",
+   "prompt_id": "mandalina-b",
+   "shows": "AI: office, one mandarin with a ribbon on every desk, a colleague from behind",
+   "people": "none recognisable",
+   "checked": "2026-12-26"
+  },
+  "ai-tabak": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (MAI-Image-2.7 through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/tabak-a-mai.jpg",
+   "prompt_id": "tabak-a",
+   "shows": "AI: a far too full plate on a school desk",
+   "people": "none recognisable",
+   "checked": "2026-12-26"
   }
  }
 }

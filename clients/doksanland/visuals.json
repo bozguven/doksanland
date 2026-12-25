@@ -554,23 +554,37 @@
   "format": "post",
   "photo": "saman-a",
   "text": "“Sakla samanı,\ngelir zamanı.”",
-  "by": "üç ay sonra “naber” yazan biri",
-  "at": "top"
+  "at": "top",
+  "sub": "üç ay sonra “naber” yazan biri"
  },
  {
   "id": "n43-b",
   "format": "post",
   "photo": "saman-b",
   "text": "“Sakla samanı,\ngelir zamanı.”",
-  "by": "üç ay sonra “naber” yazan biri",
-  "at": "top"
+  "at": "top",
+  "sub": "üç ay sonra “naber” yazan biri"
  },
  {
   "id": "n43-c",
   "format": "post",
   "photo": "saman-c",
   "text": "“Sakla samanı,\ngelir zamanı.”",
-  "by": "üç ay sonra “naber” yazan biri",
+  "at": "top",
+  "sub": "üç ay sonra “naber” yazan biri"
+ },
+ {
+  "id": "n42-1",
+  "format": "post",
+  "photo": "ai-mandalina",
+  "text": "Yönetimden: “Siz bizim\nen değerli varlığımızsınız.”",
+  "at": "top"
+ },
+ {
+  "id": "n44-1",
+  "format": "post",
+  "photo": "ai-tabak",
+  "text": "12 teyzeye “iyiyim” dedim.\nKarşılığı:",
   "at": "top"
  }
 ]
