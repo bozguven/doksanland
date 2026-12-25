@@ -388,17 +388,6 @@
    "people": "none",
    "checked": "2026-12-25"
   },
-  "pencere-a": {
-   "source": "pexels",
-   "id": 10659974,
-   "by": "Bayram Er",
-   "license": "Pexels License",
-   "page": "https://www.pexels.com/photo/light-in-one-window-in-block-of-flats-10659974/",
-   "url": "https://images.pexels.com/photos/10659974/pexels-photo-10659974.jpeg?auto=compress&cs=tinysrgb&w=1600",
-   "shows": "dark building, one lit window",
-   "people": "none",
-   "checked": "2026-12-25"
-  },
   "ofis-a": {
    "source": "pexels",
    "id": 5483236,
@@ -419,6 +408,17 @@
    "prompt_id": "atki-b",
    "shows": "AI: five seagulls with red scarves on a ferry railing, the sixth without one",
    "people": "none",
+   "checked": "2026-12-25"
+  },
+  "ai-zil": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (MAI-Image-2.7 through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/zil-a-mai.jpg",
+   "prompt_id": "zil-a",
+   "shows": "AI: Santa Claus from behind at the intercom of an Istanbul apartment block, a reindeer and a street cat waiting",
+   "people": "AI-made Santa Claus, from behind",
    "checked": "2026-12-25"
   }
  }
