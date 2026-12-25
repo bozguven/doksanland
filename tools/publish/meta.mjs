@@ -248,6 +248,17 @@ if (cmd === 'plan') {
   const lim = await api('GET', `${x.ig}/content_publishing_limit`, { fields: 'quota_usage,config' }).catch((e) => ({ error: e.message }));
   log(`OK · Page "${x.name}" (${x.page}) · Instagram @${x.username} (${x.ig}) · publishing limit: ${JSON.stringify(lim.data?.[0] || lim)}`);
   log(`Mode: ${LIVE ? 'LIVE' : 'dry run'}`);
+} else if (cmd === 'probe-audio') {
+  // Which way of sending a song does Instagram really read? A made-up song must be refused; where it is accepted, the song is ignored. Never publishes.
+  const { ig } = await ids(), item = args[0] || 'N23', i = c.items.find((x) => x.id === item), file = targets(i)[0].file, good = { audio_id: String(i.audio.id), audio_volume: 100, video_volume: 1 }, bad = { ...good, audio_id: '123456789012345' }, url = `${RAW}/${file}`;
+  const form = async (params) => { const r = await fetch(`${G}/${ig}/media`, { method: 'POST', headers: { Authorization: `OAuth ${TOKEN}` }, body: new URLSearchParams(params) }), j = await r.json(); if (j.error) throw new Error(`${j.error.message} ${j.error.error_user_msg || ''}`); return j; };
+  const ways = { 'resumable, json object (what we do)': (a) => api('POST', `${ig}/media`, { media_type: 'REELS', upload_type: 'resumable', audio_configuration: a }), 'resumable, json text': (a) => api('POST', `${ig}/media`, { media_type: 'REELS', upload_type: 'resumable', audio_configuration: JSON.stringify(a) }),
+    'resumable, form': (a) => form({ media_type: 'REELS', upload_type: 'resumable', audio_configuration: JSON.stringify(a) }), 'video_url, json object': (a) => api('POST', `${ig}/media`, { media_type: 'REELS', video_url: url, audio_configuration: a }), 'video_url, form': (a) => form({ media_type: 'REELS', video_url: url, audio_configuration: JSON.stringify(a) }) };
+  for (const [n, f] of Object.entries(ways)) for (const [k, a] of [['made-up song', bad], ['real song', good]]) {
+    try { const m = await f(a); let w = 'container made'; if (m.id && n.startsWith('video_url')) await igWait(m.id).then(() => { w = 'container FINISHED'; }, (e) => { w = e.message; }); log(`${n} | ${k} | ${w} | keys ${Object.keys(m)}`);
+      if (k === 'real song') for (const fl of ['audio_configuration', 'audio_id', 'copyright_check_status']) await api('GET', m.id, { fields: fl }).then((r) => log(`   ${fl}: ${JSON.stringify(r).slice(0, 200)}`), (e) => log(`   ${fl}: ${e.message.slice(0, 120)}`)); } catch (e) { log(`${n} | ${k} | REFUSED: ${e.message.slice(0, 260)}`); }
+  }
+  for (const id of ['N13', 'N22']) { const m = c.items.find((x) => x.id === id)?.published?.instagram_reel?.id; if (m) for (const fl of ['media_url', 'audio_name', 'has_audio', 'audio_configuration', 'music_metadata']) await api('GET', m, { fields: fl }).then((r) => log(`${id} ${fl}: ${r[fl] === undefined ? 'left out' : fl === 'media_url' ? 'given' : JSON.stringify(r[fl]).slice(0, 160)}`), (e) => log(`${id} ${fl}: ${e.message.slice(0, 130)}`)); }
 } else if (cmd === 'try-audio') {
   // Uploads each approved Reel with its song and waits until Instagram accepts it. Never publishes: the container just expires after 24 hours.
   const { ig } = await ids();
