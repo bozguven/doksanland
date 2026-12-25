@@ -1,10 +1,10 @@
 {
- "at": "2026-12-25T08:10:56.599Z",
+ "at": "2026-12-25T08:40:51.397Z",
  "followers": 7,
  "posts_count": 2,
  "account": {
   "d7": {
-   "views": 93,
+   "views": 96,
    "reach": 29,
    "accounts_engaged": 8,
    "total_interactions": 28,
@@ -13,7 +13,7 @@
    "saves": 0
   },
   "d30": {
-   "views": 93,
+   "views": 96,
    "reach": 29,
    "accounts_engaged": 8,
    "total_interactions": 28,
@@ -23,7 +23,7 @@
   },
   "who": {
    "views": {
-    "FOLLOWER": 48,
+    "FOLLOWER": 51,
     "NON_FOLLOWER": 45
    },
    "reach": {
@@ -46,8 +46,8 @@
    "day": "2026-12-25",
    "followers": 7,
    "posts": 2,
-   "views": 0,
-   "reach": 0,
+   "views": 3,
+   "reach": 1,
    "interactions": 0,
    "visits": 0
   }
@@ -58,10 +58,10 @@
    "permalink": "https://www.instagram.com/p/DhXDeEEnfGR/",
    "type": "IMAGE",
    "at": "2026-12-25T05:43:38+0000",
-   "likes": 2,
+   "likes": 3,
    "comments": 0,
-   "reach": 3,
-   "views": 9,
+   "reach": 4,
+   "views": 16,
    "shares": 8,
    "saves": 0
   },
