@@ -31,9 +31,10 @@ From there on it is a normal post: `visuals.json`, caption, rights gate, autopil
 7. Photograph words: documentary photo, 35mm, available light, slight grain. No "8k", "masterpiece", "ultra detailed".
 8. Two seeds. If both miss the idea, change the words, not the seed.
 
-**Which model:** Claude itself has no picture model. We use Z-Image-Turbo, free on GitHub's machines, small and slow (40 minutes). It is good at one calm scene and bad at things that do something impossible.
-Better ones run through Vercel's AI Gateway. In the free monthly credit (list of 25 Dec 2026, vercel.com/ai-gateway/models?freeTier=true&type=image): microsoft/mai-image-2.7, klingai/kling-image-4.0, bytedance/seedream-5.0-pro, bfl/flux-2-max, spacexai/grok-imagine-image, recraft/recraft-v4.1. NOT in it: GPT Image, FLUX 3, Seedream 5.5. They run, tool `generate_ai_gateway_image`, about 1 to 10 cents a picture, inside Vercel's free monthly credit once Bertuğ has switched it on (tried on 25 Dec 2026: refused with 401, not set up yet).
-When it works: use it for every picture, one call per try, at most three a post, never buy credit.
+**Which model:** always a strong one (Bertuğ, 25 Dec 2026: "always use a good model"). Claude itself has no picture model. `ai-image-pro.yml` asks Vercel's AI Gateway from GitHub, without Claude: put the entry into `ai.json` under **`pro`**
+(`id`, `models`, `prompt`), push, and about two minutes later `<id>-<model>.jpg` is on the branch `ai-images`. Models: `mai`, `seedream`, `kling`, `flux`, `grok`, `recraft`: only those that the free monthly credit of 5 dollars covers, 2 to 9 cents each.
+Two models per idea, the better one wins; at most three rounds an idea, about 40 pictures a month. A changed prompt needs a new `id`. **Never buy credit:** that ends the free one. GPT Image is not in the free set.
+`images` in ai.json (Z-Image-Turbo, 40 minutes) is only the emergency exit when the credit is used up. The tool `generate_ai_gateway_image` is refused (401): do not try it.
 
 ## Look at it at full size before anything else
 

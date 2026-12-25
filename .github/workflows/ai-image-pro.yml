@@ -1,0 +1,32 @@
+# Strong AI pictures through Vercel's AI Gateway, inside its free monthly credit (secret AI_GATEWAY_API_KEY). Asked for in clients/doksanland/ai.json under "pro".
+# The result goes to the branch "ai-images". It never publishes; a post with such a picture always carries Instagram's AI label.
+name: ai-image-pro
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['clients/doksanland/ai.json', 'tools/ai-image.mjs', '.github/workflows/ai-image-pro.yml']
+permissions:
+  contents: write
+concurrency:
+  group: ai-image-pro
+  cancel-in-progress: false
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - run: git fetch -q --depth 1 origin ai-images && git ls-tree --name-only FETCH_HEAD > have.txt
+      - env: { AI_GATEWAY_API_KEY: '${{ secrets.AI_GATEWAY_API_KEY }}' }
+        run: node tools/ai-image.mjs new
+      - name: Put them on the branch ai-images
+        run: |
+          ls new/*.jpg 2>/dev/null || exit 0
+          mkdir -p b && git fetch -q --depth 1 origin ai-images && git archive FETCH_HEAD | tar -x -C b && cp new/*.jpg b/
+          cd b && git init -q -b ai-images && git add -A
+          git -c user.name=doksanland-ai -c user.email=ai@users.noreply.github.com commit -qm "AI pictures"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ai-images
