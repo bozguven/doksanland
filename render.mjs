@@ -2,7 +2,7 @@
 //   node render.mjs [client] [visual-id ...]
 // An entry with "photo" uses templates/photo.html (real photo); an entry with "kind" uses templates/card.html (charts, lists).
 import { createRequire } from 'node:module';
-import { readFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, mkdirSync, existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -22,6 +22,9 @@ export function photoUrl(key) {
   if (!p) throw new Error(`photo "${key}" is not in photos.json: every photo needs a source and a licence`);
   if (!p.license) throw new Error(`photo "${key}" has no licence`);
   if (p.file) return pathToFileURL(resolve(here, p.file)).href;
+  // our own AI pictures: from the copy of the branch ai-images in out/ai (GitHub refuses to serve them to its own machines now and then)
+  const own = resolve(here, 'out/ai', (p.url || '').split('/').pop());
+  if (p.source === 'ai' && existsSync(own)) return pathToFileURL(own).href;
   return process.env.PHOTO_PLACEHOLDER || p.url;
 }
 
