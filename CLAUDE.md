@@ -50,6 +50,7 @@ clients/doksanland/
   visuals.json      every image: the photo, the line on it, the layout
   learned.md        our numbers by desk, format, music, hour (tools/learn.mjs, after every count)
   permissions.json  every request to use somebody's work, and its answer (tools/permissions.mjs, rules in permission-mail.md)
+  services.json     everything we run on, its plan and its limit; usage.json: what we used (tools/usage.mjs, no AI). Page Usage of the control room
   tech.json         the daily health check (tools/tech.mjs, tech.yml, free); shifts.md: copy of the shift prompts
   jobs.json         every promised job that is not a post, and when each shift last ran (tools/jobs.mjs)
   room.json         shift times and account status shown in the control room

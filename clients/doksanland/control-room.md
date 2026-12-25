@@ -28,6 +28,7 @@ Also: something only he can decide → `ask: "<the question>"` on the item in ca
 Shift times and the account status live in `clients/doksanland/room.json`. Instagram's Account Status is not in the API: he sends a screenshot, write the date there.
 Other jobs (follows, tests, renewals) come from `clients/doksanland/jobs.json` and stand under "Other jobs planned".
 Desk ids: yonetmen, gundem, trend, mizah, yasam, yapay, nostalji, repost, fotograf, tasarim, video, hikaye, haklar, yayin, analitik, topluluk, teknik.
+   `meta/claude` is written by Bertuğ on the page Usage (his Claude week in percent): read it, never overwrite it.
 English for the page's text, Turkish for the posts. No commenter names, no secrets.
 
 ## iPhone widget

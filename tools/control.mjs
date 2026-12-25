@@ -19,7 +19,8 @@ const posts = c.filter((i) => i.status !== 'retired' && /^\d{4}-/.test(i.date)).
 const md = fs.readFileSync(D + 'lessons.md', 'utf8').split(/^## /m).slice(1).map((s) => { const [h, ...r] = s.split('\n'); return { from: h.replace(/\s*\(.*/, ''), items: r.filter((l) => l.startsWith('- ')).map((l) => l.slice(2)) }; });
 const live = { at: new Date().toISOString(), counted: stats.at, followers: stats.followers, account: stats.account, history: stats.history, people: stats.people, peers: stats.peers, posts,
   radar: { at: radar.at, feeds: Object.keys(radar.health || {}).length, failed: Object.values(radar.health || {}).filter((h) => /failed|HTTP/.test(h)).length, wakes: radar.wakes || [], wake_log: radar.wake_log || [], leads: (radar.leads || []).slice(0, 8).map(({ title, about, link, sources, searches, hot, at }) => ({ title, about, link, sources, searches, hot, at })) },
-  lessons: md, problems: J('out/control/problems.json', []), jobs: J(D + 'jobs.json', {}).jobs || [], ...room };
+  lessons: md, problems: J('out/control/problems.json', []), jobs: J(D + 'jobs.json', {}).jobs || [], usage: { ...J(D + 'usage.json', {}), ...J(D + 'services.json', {}) }, ...room };
+delete live.usage._;
 delete live._; fs.mkdirSync('out/control', { recursive: true }); fs.writeFileSync('out/control/live.json', JSON.stringify(live));
 console.log(`live.json: ${posts.length} posts, ${(JSON.stringify(live).length / 1024).toFixed(0)} KB. Counted ${stats.at}, radar ${radar.at}.`);
 console.log(missing.size ? `Pictures the control room still needs (720 px wide): ${[...missing].join(' ')}` : 'All pictures are there.');

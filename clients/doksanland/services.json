@@ -1,0 +1,60 @@
+{
+ "_": "Everything Doksanland runs on. Shown in the control room, page Usage. A new service gets a line here the day we start using it (desk Teknik). paid: what was really paid, one line each with day, what, amount.",
+ "paid": [],
+ "list": [
+  {
+   "id": "claude",
+   "name": "Claude",
+   "for": "The desks: ideas, texts, checks, answers",
+   "plan": "Your own plan, weekly limit",
+   "link": "https://claude.ai/settings/usage"
+  },
+  {
+   "id": "vercel",
+   "name": "Vercel AI Gateway",
+   "for": "The AI pictures",
+   "plan": "Free, $5 a month",
+   "limit": 5,
+   "link": "https://vercel.com/bozguven/~/ai-gateway"
+  },
+  {
+   "id": "site",
+   "name": "Vercel hosting",
+   "for": "Brings the numbers to this page and to your iPhone widget",
+   "plan": "Free"
+  },
+  {
+   "id": "instagram",
+   "name": "Instagram publishing",
+   "for": "Posts, Reels and stories through Meta's own access",
+   "plan": "Free",
+   "renew": "2027-03-25"
+  },
+  {
+   "id": "github",
+   "name": "GitHub",
+   "for": "Publishing, counting, pictures, health check",
+   "plan": "Free, because the project is public",
+   "link": "https://github.com/bozguven/doksanland/actions"
+  },
+  {
+   "id": "cron",
+   "name": "cron-job.org",
+   "for": "Wakes the publisher every 5 minutes",
+   "plan": "Free",
+   "renew": "2027-11-19"
+  },
+  {
+   "id": "gmail",
+   "name": "Gmail",
+   "for": "Permission mails, at most 3 a day",
+   "plan": "Free"
+  },
+  {
+   "id": "photos",
+   "name": "Pexels and Wikimedia",
+   "for": "Real photos and clips",
+   "plan": "Free"
+  }
+ ]
+}

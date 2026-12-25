@@ -9,6 +9,8 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 25 Dec 2026, on Santa at the intercom (“Kim o?” “Benim.”): "Amazing just amazing!" Why it works: a foreign figure has to deal with an ordinary Turkish problem, and the line is one that every Turk says.
+- 25 Dec 2026: he wants to follow what everything uses and costs, on one page. Desk Teknik keeps it (`services.json`).
 - 25 Dec 2026, on the Christmas post with the lit office window: "i didnt find it funny humoreous". It was true but sad: a comment about work, no joke. A post needs a small scene that makes you laugh before you think. Everything else of that day he liked: broom, red scarf ("all seems great").
 - 25 Dec 2026, from the gate: before a photo is registered, search photos.json for its Pexels number. The same cat in the suitcase was nearly used twice in four days.
 - 25 Dec 2026: "different content according to today's news… today is the release of harry potter it must be today". The broom was planned two days late, and nobody had thought of Christmas. New rule: today first (`genel-yayin-yonetmeni.md`). What is finished is moved, never thrown away.

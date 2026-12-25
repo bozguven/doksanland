@@ -23,6 +23,13 @@ if (near.length >= 8 && ai.length / near.length > 0.25) add('error', `${ai.lengt
 const twice = {}; for (const [k, p] of Object.entries(P)) if (p.source === 'pexels') (twice[p.id] ||= []).push(k); for (const [id, k] of Object.entries(twice)) if (k.length > 1) add('error', `the same photo ${id} is registered twice: ${k.join(', ')}`, 'Keep one name; never use one photo in two posts of the same month');
 // 5. notebook sizes: too long means nobody reads it
 for (const [f, max] of [['lessons.md', 14000], ['brief.md', 26000]]) { const n = fs.statSync(D + f).size; if (n > max) add('note', `${f} is long (${Math.round(n / 1000)} KB)`, 'Merge old lines, keep the meaning'); }
+// what we use: warn before something runs out
+const U = fs.existsSync(D + 'usage.json') ? rd('usage.json').services || {} : {};
+if (U.vercel?.left != null && U.vercel.left < 1) add('error', `only $${U.vercel.left} of the free picture credit is left`, 'No new AI pictures until it renews. Buying credit is only for Bertuğ to decide');
+if (U.instagram?.used > 60) add('note', `Instagram counts ${U.instagram.used} publications in 24 hours`, 'Look for something that publishes twice');
+if (U.github?.size_mb > 3000) add('note', `the repository is ${U.github.size_mb} MB`, 'Start the branch publish-media fresh: FRESH=1 bash tools/publish/upload-media.sh');
+for (const [k, v] of Object.entries(U)) if (v.problem) add('note', `usage of ${k} could not be read: ${v.problem}`);
+for (const s of rd('services.json').list) if (s.renew && (Date.parse(s.renew) - now) / 864e5 < 21) add('error', `${s.name} ends on ${s.renew}`, 'See jobs.json');
 // 6. GitHub: did every free job run and succeed in the last 24 hours?
 const T = process.env.GITHUB_TOKEN || process.env.GH_TOKEN, R = process.env.GITHUB_REPOSITORY || 'bozguven/doksanland', jobs = {};
 if (T) try {

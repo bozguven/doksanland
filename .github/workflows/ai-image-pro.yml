@@ -8,6 +8,7 @@ on:
     paths: ['clients/doksanland/ai.json', 'tools/ai-image.mjs', '.github/workflows/ai-image-pro.yml']
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: ai-image-pro
   cancel-in-progress: false
@@ -30,3 +31,7 @@ jobs:
           cd b && git init -q -b ai-images && git add -A
           git -c user.name=doksanland-ai -c user.email=ai@users.noreply.github.com commit -qm "AI pictures"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ai-images
+      - name: Count what they cost (page Usage)
+        if: always()
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/tech.yml/dispatches" -f ref=main || true
