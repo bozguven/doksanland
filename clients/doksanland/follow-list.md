@@ -6,11 +6,14 @@
 
 **Followed on 25 Dec 2026, on Bertuğ's wish (2):** @heterosavar (51.7K, verified, absurd pop culture) · @tatsizfotolar (525K, verified, flat lines on odd pictures). Both count for the round of that day: at most 13 more
 
+**Followed on 25 Dec 2026, round of 11:24 (8, page now follows 25):** @212photographyistanbul (44.7K, photo festival) · @yeldegirmenimahallesi (40.5K, neighbourhood and cats) · @personofkuzguncuk (71.3K, neighbourhood photos) ·
+@enginguneysu (14.1K, documentary photos) · @gokhanarer (14.9K, street photos) · @alperhasaneryigit (6.3K, funny street coincidences) · @hayalleme (44K, old and new Istanbul) · @sedatgirgin (67.9K, painter)
+
 **Plan (Bertuğ, 25 Dec 2026: "lets reach 124"):** follow until the page follows 124 accounts, then stop. 10 to 15 a day, each profile opened first, one round a day (from 26 Dec at 09:26 Paris; the round of 25 Dec at 11:24 runs from the main chat). Stop at Instagram's first warning. The big pages we read follow between 0 and 1,137
 accounts (@halkekmag 235, @onediocom 15). Next: small and mid-size Turkish photographers, cartoonists and city or cat pages, who notice a follow
 and may later say yes to a repost or a collab. Never follow-and-unfollow to get followers back. Needs Bertuğ's Chrome, signed in.
 
-Opened and not followed: @swift.hoteltr (advertises a game) · @halilibrahimgoker (now mostly fashion and acting) ·
+Opened and not followed: (25 Dec) @tahayyul.tr and @ufukakari (politics) · @kadikoysokak (alcohol) · @selcukerdem @onurertugrul @cekomastik @istanbulstreetart @aydinbuyuktas (nothing recent) · @mahallemoda @istanbulcandidstreet @emirssevim @kaanbagci (no post seen from December) · @fisheyedreams (photo of a child) · @ecokendomag (small, looks private) · @umitko @balat_sokaklari (empty or gone) · @cemguventurk @pastelsezer (over 200K, not small; maybe later) · (24 Dec) @swift.hoteltr (advertises a game) · @halilibrahimgoker (now mostly fashion and acting) ·
 @serdargokalp (not our tone) · @2000ler.nostalji (page no longer exists) · @sehirhatlari (empty account, not the ferry company).
 @edasayiinn says in the bio not to put a logo on the videos: respect that. Following is not a permission to repost.
 
