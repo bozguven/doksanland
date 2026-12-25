@@ -1337,7 +1337,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-24T18:20:00+03:00"
@@ -1358,6 +1358,15 @@
           "pass": true,
           "by": "haklar-guvenlik",
           "at": "2026-12-24T20:20:00+03:00"
+        }
+      },
+      "attempts": {
+        "instagram_reel": 1
+      },
+      "published": {
+        "instagram_reel": {
+          "id": "18147019603619598",
+          "at": "2026-12-25T09:07:38.550Z"
         }
       }
     },
