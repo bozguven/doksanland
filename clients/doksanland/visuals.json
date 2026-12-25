@@ -548,5 +548,29 @@
   "photo": "ai-atki",
   "text": "Gruba yazmıştık.",
   "at": "top"
+ },
+ {
+  "id": "n43-1",
+  "format": "post",
+  "photo": "saman-a",
+  "text": "“Sakla samanı,\ngelir zamanı.”",
+  "by": "üç ay sonra “naber” yazan biri",
+  "at": "top"
+ },
+ {
+  "id": "n43-b",
+  "format": "post",
+  "photo": "saman-b",
+  "text": "“Sakla samanı,\ngelir zamanı.”",
+  "by": "üç ay sonra “naber” yazan biri",
+  "at": "top"
+ },
+ {
+  "id": "n43-c",
+  "format": "post",
+  "photo": "saman-c",
+  "text": "“Sakla samanı,\ngelir zamanı.”",
+  "by": "üç ay sonra “naber” yazan biri",
+  "at": "top"
  }
 ]

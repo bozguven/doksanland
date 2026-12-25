@@ -420,6 +420,39 @@
    "shows": "AI: Santa Claus from behind and the side at the intercom of an Istanbul apartment block, a reindeer and a street cat waiting",
    "people": "AI-made Santa Claus, from behind and the side",
    "checked": "2026-12-25"
+  },
+  "saman-a": {
+   "source": "pexels",
+   "id": 4918090,
+   "by": "[DOĞRULANACAK]",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/4918090/",
+   "url": "https://images.pexels.com/photos/4918090/pexels-photo-4918090.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "donkey with hay",
+   "people": "none",
+   "checked": "2026-12-26"
+  },
+  "saman-b": {
+   "source": "pexels",
+   "id": 13809854,
+   "by": "Boys in Bristol Photography",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/13809854/",
+   "url": "https://images.pexels.com/photos/13809854/pexels-photo-13809854.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "donkey looking into the camera",
+   "people": "none",
+   "checked": "2026-12-26"
+  },
+  "saman-c": {
+   "source": "pexels",
+   "id": 38964502,
+   "by": "Federico Galassi",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/38964502/",
+   "url": "https://images.pexels.com/photos/38964502/pexels-photo-38964502.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "goat in hay",
+   "people": "none",
+   "checked": "2026-12-26"
   }
  }
 }
