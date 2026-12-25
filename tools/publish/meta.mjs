@@ -256,6 +256,12 @@ if (cmd === 'plan') {
       await igWait(k); log(`OK   ${i.id} "${i.audio.title}" accepted (not published)`);
     } catch (e) { log(`FAIL ${i.id} "${i.audio.title}": ${e.message}`); process.exitCode = 1; }
   }
+} else if (cmd === 'try-label') {
+  // Does Instagram accept our AI label? Makes a container from one public JPEG, waits, never publishes: it expires by itself after a day.
+  const { ig } = await ids(), f = args[0] || 'n02-1.jpg';
+  const id = (await api('POST', `${ig}/media`, { image_url: /^https:/.test(f) ? f : `${RAW}/${f}`, caption: 'test', is_ai_generated: true })).id; await igWait(id);
+  log(`AI label accepted (container ready, not published)`);
+  const bad = await api('POST', `${ig}/media`, { image_url: `${RAW}/n02-1.jpg`, caption: 'test', is_ai_generated: 'perhaps' }).then(() => 'a wrong value is accepted too, so the test proves little', (e) => `a wrong value is refused: ${e.message}`); log(bad);
 } else if (cmd === 'token') {
   // What can this token do? Prints permissions and expiry, never the token, and no comment text or names.
   if (!TOKEN) { log('No token set.'); process.exit(1); }

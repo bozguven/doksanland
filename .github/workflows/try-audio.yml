@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       ids: { description: 'post ids, separated by spaces (empty = all approved Reels with a song)', default: '' }
+      label: { description: 'a file on publish-media (or a public JPEG address): tests the AI label instead', default: '' }
 permissions:
   contents: read
 jobs:
@@ -13,9 +14,10 @@ jobs:
     env:
       META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW }}
       IDS: ${{ github.event.inputs.ids }}
+      LABEL: ${{ github.event.inputs.label }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: mkdir -p out/doksanland && git fetch -q origin publish-media && git archive FETCH_HEAD | tar -x -C out/doksanland
-      - run: node tools/publish/meta.mjs try-audio $IDS
+      - run: if [ -n "$LABEL" ]; then node tools/publish/meta.mjs try-label "$LABEL"; else node tools/publish/meta.mjs try-audio $IDS; fi
