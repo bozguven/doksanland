@@ -98,5 +98,5 @@ TRT Nostalji, and tr.wikipedia once it's reachable from a browser session.
 ## Waiting for its day (news desk)
 
 - **Aile grubu, kuantum korumalı.** Meta said on 21 Dec 2026 that WhatsApp has begun rolling out hybrid post-quantum protection, one-to-one chats only;
-  more of WhatsApp follows in the first half of 2027 (engineering.fb.com, 21 Dec 2026; The Hacker News, 23 Dec; Webrazzi, 25 Dec). The day family **groups** are covered it is ours:
+  more of WhatsApp follows in the first half of 2027 (read in The Hacker News, 23 Dec, and Webrazzi, 25 Dec; original on engineering.fb.com, 21 Dec, not opened yet: open it first). The day family **groups** are covered it is ours:
   a rose and a glass of tea, "Aile grubundaki gül artık kuantum korumalı." Before that day the word "grup" is false. `send_to`: the aunt who sends the morning rose.
