@@ -5,7 +5,7 @@
 // towards the average and its luckiest post does not count, so one hit changes nothing. A step is at most 5 points a week; every desk keeps a small place, or we would never learn.
 import { readFileSync, writeFileSync } from 'node:fs';
 const D = 'clients/doksanland/', J = (f) => JSON.parse(readFileSync(D + f, 'utf8'));
-const MIN_POSTS = 20, MIN_REACH = 3000, MIN_DESK = 4, STEP = 5, PULL = 400, FLOOR = { gundem: 20, trend: 10, mizah: 10, yasam: 5, nostalji: 5, repost: 0 }, CEIL = 40;
+const MIN_POSTS = 20, MIN_REACH = 3000, MIN_DESK = 4, STEP = 5, PULL = 400, FLOOR = { gundem: 20, trend: 10, mizah: 10, yasam: 5, nostalji: 5, yapay: 5, repost: 0 }, CEIL = 40, TOP = { yapay: 15 }; // a page of real photos
 export function next(mix, posts) {
   const tot = posts.reduce((a, p) => ({ r: a.r + p.reach, s: a.s + (p.shares || 0), l: a.l + (p.likes || 0), v: a.v + (p.saves || 0) }), { r: 0, s: 0, l: 0, v: 0 }), score = {};
   for (const d of Object.keys(mix)) {
@@ -14,7 +14,7 @@ export function next(mix, posts) {
     score[d] = 0.6 * rel('shares', tot.s) + 0.25 * rel('likes', tot.l) + 0.15 * rel('saves', tot.v);
   }
   // Points that leave the weaker desks go to the stronger ones, so the sum stays 100. A desk with too few posts keeps its share.
-  const want = {}; for (const [d, m] of Object.entries(mix)) want[d] = score[d] == null ? 0 : Math.max(Math.min(m * (score[d] - 1), STEP, CEIL - m), -STEP, FLOOR[d] - m);
+  const want = {}; for (const [d, m] of Object.entries(mix)) want[d] = score[d] == null ? 0 : Math.max(Math.min(m * (score[d] - 1), STEP, (TOP[d] ?? CEIL) - m), -STEP, FLOOR[d] - m);
   const up = Object.values(want).reduce((a, v) => a + Math.max(0, v), 0), down = -Object.values(want).reduce((a, v) => a + Math.min(0, v), 0), n = Math.min(up, down), out = {};
   for (const [d, m] of Object.entries(mix)) out[d] = Math.round(m + (want[d] > 0 ? want[d] * n / up : want[d] < 0 ? want[d] * n / down : 0));
   const top = Object.keys(out).sort((a, b) => out[b] - out[a])[0]; out[top] += Object.values(mix).reduce((a, v) => a + v, 0) - Object.values(out).reduce((a, v) => a + v, 0);

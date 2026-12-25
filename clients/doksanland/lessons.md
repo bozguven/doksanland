@@ -9,6 +9,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 25 Dec 2026: he saw an AI post at @halkekmag and wants a team for it: "we must have another agent department who does ai content". See `yapay.md`. Another page he likes: @tatsizfotolar (stiff stock-photo and GTA pictures with a flat line).
 - 25 Dec 2026: "I like these new repertition" (news 30, trends 20, humor 25, daily life 15, nostalgia 5, others 5) and "these numbers must also change with the analytics": see tools/mix.mjs.
 - 25 Dec 2026: "in humor we have to follow trends… başımla beraber, it couldve been used somewhere in the posts". Trends are a desk of their own now (`trend.md`). He likes @heterosavar: "funny people we could inspire and follow". And names must say what a desk does: Teneffüs is now Mizah.
 - 25 Dec 2026: "we also had an agent who follows people… why havent you mentioned that". The follow job was one reminder in a chat: no desk, not on his page. Every promise goes into `jobs.json` the same minute.

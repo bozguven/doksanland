@@ -4,7 +4,7 @@
 @edasayiinn @aylakanimasyon @uberkuloz @efruzaydin @kaangungoor @catsofistanbul @everydayturkey @unfilteredcorporate
 @daveyboyyyyyy @elisgunesustun
 
-**Followed on 25 Dec 2026, on Bertuğ's wish (1):** @heterosavar (51.7K, verified, absurd pop culture; it counts for the round of that day)
+**Followed on 25 Dec 2026, on Bertuğ's wish (2):** @heterosavar (51.7K, verified, absurd pop culture) · @tatsizfotolar (525K, verified, flat lines on odd pictures). Both count for the round of that day: at most 13 more
 
 **Plan (Bertuğ, 25 Dec 2026: "lets reach 124"):** follow until the page follows 124 accounts, then stop. 10 to 15 a day, each profile opened first, one round a day (from 26 Dec at 09:26 Paris; the round of 25 Dec at 11:24 runs from the main chat). Stop at Instagram's first warning. The big pages we read follow between 0 and 1,137
 accounts (@halkekmag 235, @onediocom 15). Next: small and mid-size Turkish photographers, cartoonists and city or cat pages, who notice a follow

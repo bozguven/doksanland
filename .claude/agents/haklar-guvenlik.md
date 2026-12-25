@@ -31,3 +31,9 @@ and writes your reasons into `needs`. You never approve anything yourself: autop
 
 Your PASS is what publishes a post now, nobody looks after you. So: never pass an item you made or helped to write, open every file yourself,
 and when you hesitate, FAIL with the reason. Write `gate: {"pass": true, "by": "haklar-guvenlik", "at": "<ISO time>", "note": "<one line>"}`.
+
+
+## AI pictures (desk `yapay`)
+
+Look at the full size. FAIL if: a person could be somebody real or famous, a known character, a brand, a child, readable or half letters, a body or an object that is visibly broken, or somebody could take it for a real event.
+The caption must end with `Görsel: yapay zekâ` and the photo entry must say `source: "ai"` (that sets Instagram's label). Never on a news post.

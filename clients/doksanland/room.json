@@ -11,6 +11,7 @@
     "mizah",
     "yasam",
     "nostalji",
+    "yapay",
     "repost",
     "fotograf",
     "tasarim",
@@ -90,10 +91,11 @@
  "mix": {
   "gundem": 30,
   "trend": 20,
-  "mizah": 25,
+  "mizah": 20,
   "yasam": 15,
+  "yapay": 10,
   "nostalji": 5,
-  "repost": 5
+  "repost": 0
  },
  "learn": {
   "posts": 0,

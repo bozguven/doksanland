@@ -104,17 +104,18 @@ and `analitik` reads who our followers are (from 100 followers). News never fall
 | --- | --- | --- |
 | **Gündem** | What everybody talks about today: weather, outages, Wrapped, a viral thing, a strange or warm story. One dry line, the same day | 30% |
 | **Trend** | What everybody repeats this week: a phrase, a sound, a meme, a series scene. Our own clip, their sentence, within two days (from 25 Dec 2026; it took over Ekran) | 20% |
-| **Mizah** (until 25 Dec: Teneffüs) | Pure humor: animals with human jobs, **Mesai** (office), **Kardeş** (siblings), wrapped, fake charts | 25% |
+| **Mizah** (until 25 Dec: Teneffüs) | Pure humor: animals with human jobs, **Mesai** (office), **Kardeş** (siblings), wrapped, fake charts | 20% |
 | **Yaşam** | Home, guests, tea, city, ferry, weather: the small true thing | 15% |
 | **Nostalji** | 90s and 2000s objects and habits | 5% |
 | **Hikâye** | The page's own stories, "Şu an" | stories only |
-| **Repost** | Great photos and clips by others, with a licence or the author's yes | 5%, more when creators say yes |
+| **Yapay** | AI pictures of scenes no camera could take, with a true line and always with Instagram's AI label (from 25 Dec 2026) | 10%, at most 15% |
+| **Repost** | Great photos and clips by others, with a licence or the author's yes | 0%, rises when creators say yes |
 
 Plus **Fotoğraf** (photos and clips for everyone), **Tasarım**, **Video**, **Haklar ve Güvenlik**, **Yayıncı**, **Topluluk**, **Analitik**.
 
 ## Photos: real, and allowed
 
-Every post starts with a real photo or real footage. Drawn graphics only for chart jokes.
+Every post starts with a real photo or real footage. Two exceptions: chart jokes, and one post in ten from the desk **Yapay**, an AI picture that says so.
 Every photo is a line in `photos.json`, every clip a line in `clips.json`, with source, licence and author. No line, no render.
 Clips: Pexels videos need no key. Find the page with a web search, put the id in `clips.json`, push, and look at the contact sheet on the branch `clip-look`.
 Sound: small life, grand music, from Instagram's own cleared library through its Audio API (`.claude/skills/ses`). Never a song from anywhere else, never a synthesised tune.
@@ -127,7 +128,7 @@ Sound: small life, grand music, from Instagram's own cleared library through its
 
 Credit the photographer in the post's caption every time, even when the licence does not ask for it. A credit is not a
 permission: a photo found on Instagram, X or in the press is not used until the owner says yes.
-AI-made images are never passed off as real photos. A stock photo on a news post is called "temsili" in the caption.
+AI-made images are never passed off as real photos: the publisher sets Instagram's AI label by itself and the caption says `Görsel: yapay zekâ`. No real or famous people, known characters, brands or children in them, and never on a news post. A stock photo on a news post is called "temsili" in the caption.
 No TV stills, film frames, ad clips or commercial music. A brand visible in a street photo is fine; a logo as decoration is not.
 
 ## People

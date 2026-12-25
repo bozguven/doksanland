@@ -26,6 +26,7 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
   than the desk that made it, is approved with `node tools/campaign.mjs autopilot <ids>`. `approve <ids>` stays for his own yes in the chat.
   Others' work without a licence, deals, ads, named private people and borderline topics always need his yes. Any stop from him wins.
 - **Never invent facts.** Unconfirmed → `[DOĞRULANACAK]`; the publisher refuses text that holds it.
+- **AI pictures** only from the desk `yapay` (`ai.json`, `ai-image.yml`, branch `ai-images`): always with Instagram's AI label, never real people, known characters, brands or children.
 - **Photos:** real photos first. Each one is in `photos.json` with source, licence and author, or it does not render. Found on social
   media = permission first; a credit is not a permission. No TV stills, ad clips or real children. Music only through Instagram's Audio API.
 - **Off-limits:** party politics, religion, NSFW/alcohol, economy/crisis/price comparisons, mocking people.
@@ -40,6 +41,7 @@ clients/doksanland/
   brief.md          source of truth
   campaign.json     the calendar: id, date, time (Europe/Istanbul), desk, format (post|carousel|reel|story),
                     mode, title, caption_tr, visuals, credit, needs, status, approval, published ids
+  ai.json           every AI picture we asked for, with the words we gave
   photos.json       every photo we may use: source, licence, photographer
   clips.json        every video clip we may use: source, licence, author
   visuals.json      every image: the photo, the line on it, the layout
@@ -47,7 +49,7 @@ clients/doksanland/
   jobs.json         every promised job that is not a post, and when each shift last ran (tools/jobs.mjs)
   room.json         shift times and account status shown in the control room
   lessons.md        the shared notebook: what to do differently next time
-.claude/agents/     genel-yayin-yonetmeni (editor) · gundem · trend · mizah · yasam · nostalji · repost · hikaye (stories)
+.claude/agents/     genel-yayin-yonetmeni (editor) · gundem · trend · mizah · yasam · yapay (AI pictures) · nostalji · repost · hikaye (stories)
                     · fotograf (photo editor) · tasarim (design) · video · haklar-guvenlik (rights gate) · analitik
 .claude/commands/   gunluk (daily newsroom run)
 .claude/skills/     voice-tr · ses (sound) · hyperframes · hyperframes-cli · social

@@ -109,10 +109,14 @@ function blockers(i) {
     if (/^CC BY/.test(PHO[x.photo]?.license || '') && !/CC BY/.test(x.by || '')) b.push(`${x.id}: the licence asks for the photographer's name on the story`);
     if (x.by && !/^CC BY/.test(PHO[x.photo]?.license || '') && x.by.trim() !== 'Fotoğraf temsili') b.push(`${x.id}: a credit on the picture that no licence asks for`);
   }
+  if (isAI(i) && i.format !== 'story' && !/yapay zek/i.test(i.caption_tr || '')) b.push('an AI picture, but the caption does not say so ("Görsel: yapay zekâ")');
   if (!targets(i).length) b.push('no Instagram/Facebook target or no media');
   for (const t of targets(i)) for (const f of t.files || [t.file]) if (!fs.existsSync(path.join(OUT, f))) b.push(`missing file ${f}`);
   return [...new Set(b)];
 }
+// A post with an AI picture always carries Instagram's AI label. Set from photos.json / clips.json, so nobody can forget it; if Instagram refuses the label, the post does not go out.
+const isAI = (i) => i.ai === true || (i.visuals || []).some((q) => PHO[VIS[q]?.photo]?.source === 'ai');
+const aiLabel = (i) => (isAI(i) ? { is_ai_generated: true } : {});
 const done = (i, t) => i.published?.[`${t.net}_${t.kind}`];
 
 // ---------- Graph API ----------
@@ -157,9 +161,9 @@ async function publishInstagram(i, t) {
     const children = [];
     for (const f of t.files) children.push((await api('POST', `${ig}/media`, { image_url: `${RAW}/${f}`, is_carousel_item: true })).id);
     for (const ch of children) await igWait(ch);
-    container = (await api('POST', `${ig}/media`, { media_type: 'CAROUSEL', children: children.join(','), caption: caption(i) })).id;
+    container = (await api('POST', `${ig}/media`, { media_type: 'CAROUSEL', children: children.join(','), caption: caption(i), ...aiLabel(i) })).id;
   } else if (isVideo) {
-    const params = { media_type: t.kind === 'reel' ? 'REELS' : 'STORIES', upload_type: 'resumable' };
+    const params = { media_type: t.kind === 'reel' ? 'REELS' : 'STORIES', upload_type: 'resumable', ...aiLabel(i) };
     if (t.kind === 'reel') { params.caption = caption(i); params.share_to_feed = true;
       if (i.audio?.id) params.audio_configuration = { audio_id: String(i.audio.id), audio_volume: i.audio.volume || 100, video_volume: i.audio.video_volume || 1 };
       const collab = (i.collaborators || []).filter((x) => /^@?[\w.]+$/.test(x)).map((x) => x.replace('@', ''));
@@ -179,7 +183,7 @@ async function publishInstagram(i, t) {
       { offset: '0', file_size: String(data.length), 'Content-Type': 'application/octet-stream' }, data);
   } else {
     // images: Instagram fetches them itself (JPEG only), from the public publish-media branch
-    const params = { image_url: `${RAW}/${t.file}` };
+    const params = { image_url: `${RAW}/${t.file}`, ...aiLabel(i) };
     if (t.kind === 'story') params.media_type = 'STORIES';
     else params.caption = caption(i);
     container = (await api('POST', `${ig}/media`, params)).id;
