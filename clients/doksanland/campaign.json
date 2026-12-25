@@ -2357,14 +2357,18 @@
       "visuals": [
         "n40-1"
       ],
-      "needs": [
-        "new picture and rights gate"
-      ],
-      "status": "draft",
+      "needs": [],
+      "status": "ready",
       "approval": null,
       "send_to": "the friend who always answers the intercom with \"benim\"",
-      "notes": "First version (client on Christmas holiday, one lit window) stopped by Bertuğ, 25 Dec 14:10 Paris: not funny. He wants Christmas, but funnier. In work in the main chat: other shifts leave this item alone.",
-      "credit": null
+      "notes": "First version (office window) stopped by Bertuğ, 25 Dec 14:10 Paris: not funny. This one waits for his own yes in the main chat. No yes before 19:24 Turkish time: it does not go out. Other shifts leave it alone.",
+      "credit": null,
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T16:13:12+03:00",
+        "note": "New version: AI original checked at full size, no letters, brands or recognisable face; generic folk Santa, no faith content; AI credit and source ai present. Under 6 hours: only with Bertuğ's own yes, not autopilot"
+      }
     }
   ]
 }
