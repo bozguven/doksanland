@@ -1,30 +1,30 @@
 {
- "at": "2026-12-25T08:42:39.398Z",
+ "at": "2026-12-25T09:10:49.657Z",
  "followers": 7,
- "posts_count": 2,
+ "posts_count": 3,
  "account": {
   "d7": {
-   "views": 96,
+   "views": 100,
    "reach": 29,
    "accounts_engaged": 8,
-   "total_interactions": 28,
-   "profile_views": 14,
+   "total_interactions": 29,
+   "profile_views": 15,
    "shares": 15,
    "saves": 0
   },
   "d30": {
-   "views": 96,
+   "views": 100,
    "reach": 29,
    "accounts_engaged": 8,
-   "total_interactions": 28,
-   "profile_views": 14,
+   "total_interactions": 29,
+   "profile_views": 15,
    "shares": 15,
    "saves": 0
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 45,
-    "FOLLOWER": 51
+    "FOLLOWER": 55,
+    "NON_FOLLOWER": 45
    },
    "reach": {
     "NON_FOLLOWER": 26,
@@ -45,22 +45,34 @@
   {
    "day": "2026-12-25",
    "followers": 7,
-   "posts": 2,
-   "views": 3,
-   "reach": 1,
-   "interactions": 0,
-   "visits": 0
+   "posts": 3,
+   "views": 7,
+   "reach": 2,
+   "interactions": 1,
+   "visits": 1
   }
  ],
  "posts": [
+  {
+   "item": "N13",
+   "permalink": "https://www.instagram.com/reel/DhXawyDCUga/",
+   "type": "VIDEO",
+   "at": "2026-12-25T09:07:32+0000",
+   "likes": 0,
+   "comments": 0,
+   "reach": 0,
+   "views": 0,
+   "shares": 0,
+   "saves": 0
+  },
   {
    "item": "N02",
    "permalink": "https://www.instagram.com/p/DhXDeEEnfGR/",
    "type": "IMAGE",
    "at": "2026-12-25T05:43:38+0000",
-   "likes": 3,
+   "likes": 4,
    "comments": 0,
-   "reach": 4,
+   "reach": 5,
    "views": 16,
    "shares": 8,
    "saves": 0
