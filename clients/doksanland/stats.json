@@ -1,33 +1,33 @@
 {
- "at": "2026-12-25T15:14:29.102Z",
+ "at": "2026-12-25T15:38:08.745Z",
  "followers": 8,
- "posts_count": 3,
+ "posts_count": 4,
  "account": {
   "d7": {
-   "views": 351,
-   "reach": 82,
+   "views": 372,
+   "reach": 83,
    "accounts_engaged": 12,
-   "total_interactions": 70,
-   "profile_views": 56,
-   "shares": 30,
+   "total_interactions": 77,
+   "profile_views": 59,
+   "shares": 36,
    "saves": 0
   },
   "d30": {
-   "views": 351,
-   "reach": 82,
+   "views": 372,
+   "reach": 83,
    "accounts_engaged": 12,
-   "total_interactions": 70,
-   "profile_views": 56,
-   "shares": 30,
+   "total_interactions": 77,
+   "profile_views": 59,
+   "shares": 36,
    "saves": 0
   },
   "who": {
    "views": {
-    "FOLLOWER": 201,
-    "NON_FOLLOWER": 150
+    "FOLLOWER": 216,
+    "NON_FOLLOWER": 156
    },
    "reach": {
-    "NON_FOLLOWER": 79,
+    "NON_FOLLOWER": 80,
     "FOLLOWER": 7
    }
   }
@@ -45,11 +45,11 @@
   {
    "day": "2026-12-25",
    "followers": 8,
-   "posts": 3,
-   "views": 258,
-   "reach": 61,
-   "interactions": 42,
-   "visits": 42
+   "posts": 4,
+   "views": 279,
+   "reach": 62,
+   "interactions": 49,
+   "visits": 45
   }
  ],
  "people": {
@@ -57,14 +57,26 @@
  },
  "posts": [
   {
+   "item": "N41",
+   "permalink": "https://www.instagram.com/reel/DhYFYnwChPJ/",
+   "type": "VIDEO",
+   "at": "2026-12-25T15:20:01+0000",
+   "likes": 1,
+   "comments": 0,
+   "reach": 0,
+   "views": 9,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "item": "N13",
    "permalink": "https://www.instagram.com/reel/DhXawyDCUga/",
    "type": "VIDEO",
    "at": "2026-12-25T09:07:32+0000",
    "likes": 6,
    "comments": 0,
-   "reach": 55,
-   "views": 96,
+   "reach": 56,
+   "views": 99,
    "shares": 7,
    "saves": 0
   },
@@ -97,9 +109,16 @@
   "N01S": {
    "at": "2026-12-24T17:37:45+0000",
    "reach": 9,
-   "views": 22,
+   "views": 26,
    "shares": 0,
    "replies": 1
+  },
+  "N18": {
+   "at": "2026-12-25T13:41:19+0000",
+   "reach": 5,
+   "views": 14,
+   "shares": 6,
+   "replies": 0
   }
  },
  "peers": {
