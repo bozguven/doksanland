@@ -111,6 +111,15 @@
    "needs": "Bertuğ, 5 minutes, his own phone",
    "how": "Seen on 25 Dec 2026 on vercel.com: \"Set up an authenticator app by January 20, 2027\". The live numbers of the control room run through Vercel. Only he can do it",
    "state": "planned"
+  },
+  {
+   "id": "better-pictures",
+   "name": "Switch on Vercel's free credit, for much better AI pictures",
+   "desk": "yapay",
+   "at": "2026-12-26 18:17",
+   "needs": "Bertuğ: confirm his card in the open Vercel window, 1 minute, nothing is charged",
+   "how": "Then generate_ai_gateway_image, team bozguven, first test: the prompt of supurge-ucan with mai-image-2.7 and seedream-5.0-pro, one each. Never buy credit: that ends the free 5 dollars",
+   "state": "planned"
   }
  ],
  "ran": {
