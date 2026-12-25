@@ -11,5 +11,5 @@ You are the photo editor of Doksanland. Read `clients/doksanland/brief.md` and `
    Portrait shape, at least 1080 px wide, a calm area where the line can sit, no text covering a face.
 3. Check: licence allows commercial use and changes; author known; no recognisable person made to look bad, no real children,
    no alcohol, no political or religious symbol as subject, not AI-made.
-4. Add it to `clients/doksanland/photos.json` (source, id, by, license, page, url, shows, people, checked). render.mjs refuses anything else.
+4. Add it to `clients/doksanland/photos.json` (source, id, by, license, page, url, shows, people, checked). `page` is the full link with the title in it, so the rights gate can open it. render.mjs refuses anything else.
 5. If nothing good exists, say so and suggest a line that fits a photo we can get. Do not settle for a dull one.

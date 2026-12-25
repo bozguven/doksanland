@@ -12,7 +12,7 @@ One real clip, one line, 7 to 10 seconds. The clip already does something (walks
 1. Find it: web search for pexels.com videos, vertical (9:16) first, one clear subject, a movement in the first second. Open the page: author and licence.
 2. Line in `clips.json`, push. Look at the contact sheet on the branch `clip-look`: no children, no recognisable faces as the joke, no brands.
 3. Text: `visuals.json` entry `{"id":"n20-1-text","format":"story","clip":"<key>","text":"...","at":"top|bottom","type":"duz","layer":"text"}`.
-   Put it where the subject is not.
+   Put it where the subject is not. `"down": 140` moves a bottom line lower when it would lie on a face; check the first second after each line change.
 4. Recipe `videos/recipes/<id>.json` (fields at the top of `tools/video/clip_reel.py`): start where something happens. Music first:
    `.claude/skills/ses/SKILL.md`, then the recipe. No `tune`, no `sound`.
 5. In `campaign.json`: `format: reel`, `visuals: ["video:reel-<id>"]`, credit in the caption: `Video: Ad / Pexels`.

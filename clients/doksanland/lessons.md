@@ -18,6 +18,11 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From the rights gate (what failed, so nobody does it twice)
 
+- 25 Dec 2026: store the full Pexels link with the title in it (`/video/<title>-<id>/`), not `/video/<id>/`: the short one is refused, and then nobody can read the author's name.
+- 25 Dec 2026: line 2 of N25 landed on a face, because the animals had moved by then. Look at the first second after every line change; `down` in visuals.json moves a line lower.
+- 25 Dec 2026: a book title and a publisher's logo were readable under our line (N28). Blur or crop covers, never write over other letters.
+- 25 Dec 2026: a joke in courier language needs a source for every status phrase, not only for the punchline (N22).
+- 25 Dec 2026: moving a post with the orange camera date means a new render, a new upload and a new control room picture (N03).
 - 24 Dec 2026: a credit box covered the cat's face. Look at the finished image: nothing lies on the joke.
 - 24 Dec 2026: a photographer's surname came from a search result and not from the photo's page. Copy the name from the page itself.
 - 24 Dec 2026: a clock in the photo showed another time than the line. Check every clock, date and screen in a "Şu an" story.
