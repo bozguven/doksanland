@@ -103,6 +103,8 @@ function blockers(i) {
   for (const x of i.needs || []) b.push(`needs: ${x}`);
   if (i.after && c.items.find((x) => x.id === i.after)?.status !== 'published') b.push(`waits for ${i.after}`);
   if (i.format === 'reel' && !i.audio?.id && !i.own_sound) b.push('no sound chosen (audio or own_sound, see .claude/skills/ses)');
+  // Safety stop: the last Reel lost its song, so no other Reel with a song goes out until one with audio.proof has shown that it works again
+  if (i.format === 'reel' && i.audio?.id && !i.audio.proof && songs().at(-1) && songs().at(-1).published.instagram_reel.sound !== 'MUSIC') b.push(`the last Reel (${songs().at(-1).id}) went out without its song`);
   // Instagram's API cannot put anything tappable on a story, so a story never asks for a tap; a CC licence needs the name on the picture
   if (i.format === 'story') for (const x of (i.visuals || []).map((q) => VIS[q]).filter(Boolean)) {
     if (/gönderide|tıkla|yukarı kaydır|linke|bağlantıya|ankete|oy ver/i.test(`${x.text} ${x.sub || ''}`)) b.push(`${x.id}: the story asks for a tap that is not possible`);
@@ -120,6 +122,9 @@ function blockers(i) {
 // A post with an AI picture always carries Instagram's AI label. Set from photos.json / clips.json, so nobody can forget it; if Instagram refuses the label, the post does not go out.
 const isAI = (i) => i.ai === true || (i.visuals || []).some((q) => PHO[VIS[q]?.photo]?.source === 'ai');
 const aiLabel = (i) => (isAI(i) ? { is_ai_generated: true } : {});
+// Did the song really arrive? Instagram's own answer about the published Reel: MUSIC, or ORIGINAL_SOUND when it was lost
+async function heard(id) { for (let k = 0; k < 6; k++) { const r = await api('GET', id, { fields: 'media_audio_type' }).catch(() => null); if (r?.media_audio_type) return r.media_audio_type; await sleep(10e3); } return 'UNKNOWN'; }
+const songs = () => c.items.filter((x) => x.audio?.id && x.published?.instagram_reel?.sound).sort((a, b) => a.published.instagram_reel.at.localeCompare(b.published.instagram_reel.at));
 const done = (i, t) => i.published?.[`${t.net}_${t.kind}`];
 
 // ---------- Graph API ----------
@@ -166,7 +171,9 @@ async function publishInstagram(i, t) {
     for (const ch of children) await igWait(ch);
     container = (await api('POST', `${ig}/media`, { media_type: 'CAROUSEL', children: children.join(','), caption: caption(i), ...aiLabel(i) })).id;
   } else if (isVideo) {
-    const params = { media_type: t.kind === 'reel' ? 'REELS' : 'STORIES', upload_type: 'resumable', ...aiLabel(i) };
+    // A song only arrives when Instagram fetches the video itself (video_url): with a direct upload it is checked, accepted and then silently lost (N13 and N22, 25 Dec 2026)
+    const song = t.kind === 'reel' && i.audio?.id;
+    const params = { media_type: t.kind === 'reel' ? 'REELS' : 'STORIES', ...(song ? { video_url: `${RAW}/${t.file}` } : { upload_type: 'resumable' }), ...aiLabel(i) };
     if (t.kind === 'reel') { params.caption = caption(i); params.share_to_feed = true;
       if (i.audio?.id) params.audio_configuration = { audio_id: String(i.audio.id), audio_volume: i.audio.volume || 100, video_volume: i.audio.video_volume || 1 };
       const collab = (i.collaborators || []).filter((x) => /^@?[\w.]+$/.test(x)).map((x) => x.replace('@', ''));
@@ -181,9 +188,8 @@ async function publishInstagram(i, t) {
       delete params.collaborators;
       return (await api('POST', `${ig}/media`, params)).id;
     });
-    const data = bytes(t.file);
-    await api('POST', `https://rupload.facebook.com/ig-api-upload/${V}/${container}`, {},
-      { offset: '0', file_size: String(data.length), 'Content-Type': 'application/octet-stream' }, data);
+    if (!song) { const data = bytes(t.file); await api('POST', `https://rupload.facebook.com/ig-api-upload/${V}/${container}`, {},
+      { offset: '0', file_size: String(data.length), 'Content-Type': 'application/octet-stream' }, data); }
   } else {
     // images: Instagram fetches them itself (JPEG only), from the public publish-media branch
     const params = { image_url: `${RAW}/${t.file}`, ...aiLabel(i) };
@@ -258,7 +264,7 @@ if (cmd === 'plan') {
     try { const m = await f(a); let w = 'container made'; if (m.id && n.startsWith('video_url')) await igWait(m.id).then(() => { w = 'container FINISHED'; }, (e) => { w = e.message; }); log(`${n} | ${k} | ${w} | keys ${Object.keys(m)}`);
       if (k === 'real song') for (const fl of ['audio_configuration', 'audio_id', 'copyright_check_status']) await api('GET', m.id, { fields: fl }).then((r) => log(`   ${fl}: ${JSON.stringify(r).slice(0, 200)}`), (e) => log(`   ${fl}: ${e.message.slice(0, 120)}`)); } catch (e) { log(`${n} | ${k} | REFUSED: ${e.message.slice(0, 260)}`); }
   }
-  for (const id of ['N13', 'N22']) { const m = c.items.find((x) => x.id === id)?.published?.instagram_reel?.id; if (m) for (const fl of ['media_url', 'audio_name', 'has_audio', 'audio_configuration', 'music_metadata']) await api('GET', m, { fields: fl }).then((r) => log(`${id} ${fl}: ${r[fl] === undefined ? 'left out' : fl === 'media_url' ? 'given' : JSON.stringify(r[fl]).slice(0, 160)}`), (e) => log(`${id} ${fl}: ${e.message.slice(0, 130)}`)); }
+  for (const id of ['N13', 'N22']) { const m = c.items.find((x) => x.id === id)?.published?.instagram_reel?.id; if (m) for (const fl of ['media_url', 'media_audio_type']) await api('GET', m, { fields: fl }).then((r) => log(`${id} ${fl}: ${r[fl] === undefined ? 'left out' : fl === 'media_url' ? 'given' : JSON.stringify(r[fl]).slice(0, 160)}`), (e) => log(`${id} ${fl}: ${e.message.slice(0, 130)}`)); }
 } else if (cmd === 'try-audio') {
   // Uploads each approved Reel with its song and waits until Instagram accepts it. Never publishes: the container just expires after 24 hours.
   const { ig } = await ids();
@@ -328,6 +334,7 @@ if (cmd === 'plan') {
         const id = t.net === 'instagram' ? await publishInstagram(i, t) : await publishFacebook(i, t);
         i.published = { ...(i.published || {}), [key]: { id, at: new Date().toISOString() } };
         log(`published ${i.id} → ${key} (${id})`);
+        if (key === 'instagram_reel' && i.audio?.id) { save(c); i.published[key].sound = await heard(id); log(`sound of ${i.id}: ${i.published[key].sound}`); }
       } catch (e) {
         failures++;
         i.publish_errors = [...(i.publish_errors || []), { key, at: new Date().toISOString(), error: e.message }].slice(-5);
