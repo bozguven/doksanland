@@ -2386,7 +2386,7 @@
         "n40-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "bertug": "2026-12-25"
       },
@@ -2398,6 +2398,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-25T16:13:12+03:00",
         "note": "New version: AI original checked at full size, no letters, brands or recognisable face; generic folk Santa, no faith content; AI credit and source ai present. Under 6 hours: only with Bertuğ's own yes, not autopilot"
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "17923762317540520",
+          "at": "2026-12-25T16:24:19.872Z"
+        }
       }
     },
     {
