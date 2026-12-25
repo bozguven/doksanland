@@ -2206,7 +2206,7 @@
         "n32-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-25T15:28:17+03:00"
@@ -2219,7 +2219,16 @@
         "at": "2026-12-25T15:28:17+03:00",
         "note": "Round 2, retouched original checked at full size; no ovals, badge, plate or recognisable bottles; shop words correct and generic; parody on our own picture, film named only in the caption; AI credit and source ai present"
       },
-      "notes": "Moved to 25 Dec, the day the series starts (Bertuğ, 25 Dec)."
+      "notes": "Moved to 25 Dec, the day the series starts (Bertuğ, 25 Dec).",
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18104557526212835",
+          "at": "2026-12-25T17:58:28.154Z"
+        }
+      }
     },
     {
       "id": "N33",
