@@ -399,28 +399,6 @@
    "people": "none",
    "checked": "2026-12-25"
   },
-  "pencere-b": {
-   "source": "pexels",
-   "id": 16824915,
-   "by": "Ramon Karolan",
-   "license": "Pexels License",
-   "page": "https://www.pexels.com/photo/16824915/",
-   "url": "https://images.pexels.com/photos/16824915/pexels-photo-16824915.jpeg?auto=compress&cs=tinysrgb&w=1600",
-   "shows": "dark building, one lit window",
-   "people": "none",
-   "checked": "2026-12-25"
-  },
-  "pencere-c": {
-   "source": "pexels",
-   "id": 15065468,
-   "by": "Isaac Mitchell",
-   "license": "Pexels License",
-   "page": "https://www.pexels.com/photo/15065468/",
-   "url": "https://images.pexels.com/photos/15065468/pexels-photo-15065468.jpeg?auto=compress&cs=tinysrgb&w=1600",
-   "shows": "building at night, few lit windows",
-   "people": "none",
-   "checked": "2026-12-25"
-  },
   "ofis-a": {
    "source": "pexels",
    "id": 5483236,
@@ -429,17 +407,6 @@
    "page": "https://www.pexels.com/photo/5483236/",
    "url": "https://images.pexels.com/photos/5483236/pexels-photo-5483236.jpeg?auto=compress&cs=tinysrgb&w=1600",
    "shows": "empty office, rows of desks",
-   "people": "none",
-   "checked": "2026-12-25"
-  },
-  "ofis-b": {
-   "source": "pexels",
-   "id": 5483245,
-   "by": "cottonbro studio",
-   "license": "Pexels License",
-   "page": "https://www.pexels.com/photo/5483245/",
-   "url": "https://images.pexels.com/photos/5483245/pexels-photo-5483245.jpeg?auto=compress&cs=tinysrgb&w=1600",
-   "shows": "empty office, desks and chairs",
    "people": "none",
    "checked": "2026-12-25"
   },

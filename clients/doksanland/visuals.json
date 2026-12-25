@@ -532,22 +532,8 @@
   "id": "n40-1",
   "format": "post",
   "photo": "pencere-a",
-  "text": "Yurt dışındaki müşteri:\n“4 Ocak'ta dönüyorum.”\nBiz:",
-  "at": "top"
- },
- {
-  "id": "n40-b",
-  "format": "post",
-  "photo": "pencere-b",
-  "text": "Yurt dışındaki müşteri:\n“4 Ocak'ta dönüyorum.”\nBiz:",
-  "at": "top"
- },
- {
-  "id": "n40-c",
-  "format": "post",
-  "photo": "pencere-c",
-  "text": "Yurt dışındaki müşteri:\n“4 Ocak'ta dönüyorum.”\nBiz:",
-  "at": "top"
+  "text": "Müşteri: “Noel tatilindeyiz,\n4 Ocak'ta döneriz.”\nIşığı yanan kat: biz.",
+  "at": "bottom"
  },
  {
   "id": "n38-1",
@@ -557,18 +543,12 @@
   "at": "top"
  },
  {
-  "id": "n38-b",
-  "format": "post",
-  "photo": "ofis-b",
-  "text": "31 Aralık yarım gün değil.\nOfis, saat 12.04:",
-  "at": "top"
- },
- {
   "id": "n34-1",
   "format": "post",
   "photo": "valiz-a",
   "text": "“Üç gün yokuz” dedik.\nValizden çıkmıyor.",
-  "at": "top"
+  "at": "top",
+  "focus": "0% 100%"
  },
  {
   "id": "n30-1",

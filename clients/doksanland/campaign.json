@@ -2122,14 +2122,19 @@
       "time": "16:52",
       "desk": "trend",
       "channel": "instagram",
-      "format": "open",
+      "format": "post",
       "mode": "auto",
-      "title": "Kept open for a trend",
-      "caption_tr": "",
-      "visuals": [],
+      "title": "“Gruba yazmıştık.” (kırmızı atkı akımı, martılar, yapay zekâ)",
+      "caption_tr": "kırmızı atkı akımı vapura da ulaştı. biri hâlâ mesajı görmemiş.\n\nGörsel: yapay zekâ",
+      "visuals": [
+        "n30-1"
+      ],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "send_to": "the friend who never reads the group chat",
+      "notes": "Trend: red scarves everywhere in Türkiye, news of 25 Dec 2026 (onedio 1405439, bursadabugun 1974635, gazetearena). The joke is on the group chat, never on the women who wear them. AI desk helps the trend desk: no photo of this can exist."
     },
     {
       "id": "N31",
@@ -2194,16 +2199,21 @@
       "id": "N34",
       "date": "2026-12-29",
       "time": "12:34",
-      "desk": "trend",
+      "desk": "yasam",
       "channel": "instagram",
-      "format": "open",
+      "format": "post",
       "mode": "auto",
-      "title": "Kept open for a trend",
-      "caption_tr": "",
-      "visuals": [],
+      "title": "“Üç gün yokuz” dedik. Valizden çıkmıyor. (kedi)",
+      "caption_tr": "üç günlük tatil cuma başlıyor. müzakere bugün.\n\nFotoğraf: Svetlana Bützberger / Pexels",
+      "visuals": [
+        "n34-1"
+      ],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "send_to": "the friend with a cat and a holiday plan",
+      "notes": "1 Jan 2027 is a Friday and a public holiday: three days with the weekend (haberturk 3936642, milligazete, 25 Dec)."
     },
     {
       "id": "N35",
@@ -2269,14 +2279,19 @@
       "time": "14:08",
       "desk": "gundem",
       "channel": "instagram",
-      "format": "open",
+      "format": "post",
       "mode": "auto",
-      "title": "Kept open for today's talk",
-      "caption_tr": "",
-      "visuals": [],
+      "title": "31 Aralık yarım gün değil. Ofis, saat 12.04:",
+      "caption_tr": "resmî tatil yarın. bugün herkes “bir şey alıp geleceğim” dedi.\n\nFotoğraf temsili: cottonbro studio / Pexels",
+      "visuals": [
+        "n38-1"
+      ],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "send_to": "the colleague who already left",
+      "notes": "Everybody searches \"31 Aralık yarım gün mü\". It is not: normal working day (haberturk 3936642, milligazete 25 Dec, politikam). Take it out if an administrative leave is announced for 31 Dec."
     },
     {
       "id": "N39",
@@ -2306,6 +2321,26 @@
         "at": "2026-12-25T15:30:37+03:00",
         "note": "Round 3, new MAI picture without telephone or meters checked at full size; no letters, brand, people or broken objects; line clear of the cat; AI credit and source ai present; no duplicate in 14 days"
       }
+    },
+    {
+      "id": "N40",
+      "date": "2026-12-25",
+      "time": "19:24",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Müşteri Noel tatilinde. Işığı yanan kat: biz.",
+      "caption_tr": "25 aralık, cuma. avrupa tatilde. bizde revize var.\n\nFotoğraf temsili: Bayram Er / Pexels",
+      "visuals": [
+        "n40-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "credit": null,
+      "approval": null,
+      "send_to": "the colleague still in the office",
+      "notes": "\"christmas\" and \"Noël\" are on the X list in Türkiye today (radar 25 Dec). About work, not about the faith. 25 Dec is a public holiday in most of Europe and a working Friday in Türkiye."
     }
   ]
 }
