@@ -2222,10 +2222,19 @@
         "n35-1"
       ],
       "needs": [],
-      "status": "ready",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T13:45:04+03:00"
+      },
       "credit": null,
-      "send_to": "the mother who keeps köfte in the ice cream tub"
+      "send_to": "the mother who keeps köfte in the ice cream tub",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T13:45:04+03:00",
+        "note": "AI picture checked at full size: no letters, brands, faces or broken objects; AI label and caption line in place; köfte in the tub sourced (haber7); no duplicate within 14 days"
+      }
     },
     {
       "id": "N36",
@@ -2274,23 +2283,32 @@
     },
     {
       "id": "N39",
-      "date": "2027-01-06",
+      "date": "2027-01-14",
       "time": "19:23",
       "desk": "yapay",
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
       "title": "“Toplantıya bir tek o geldi. Yönetici seçildi.” (yapay zekâ)",
-      "caption_tr": "şikâyetler öğleden sonra, uyanınca.\n\nGörsel: yapay zekâ",
+      "caption_tr": "asansörü sorduk. uzun uzun baktı.\n\nGörsel: yapay zekâ",
       "visuals": [
         "n39-1"
       ],
       "credit": null,
       "needs": [],
-      "status": "ready",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-25T13:45:52+03:00"
+      },
       "send_to": "the neighbour who became building manager by accident",
-      "stock": true
+      "stock": true,
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T13:45:52+03:00",
+        "note": "Round 2: 15 days after N12, new caption without the sleeping-cat joke, mailbox letters blurred; AI label and caption line in place; no duplicate within 14 days"
+      }
     }
   ]
 }

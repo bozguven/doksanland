@@ -26,6 +26,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From the rights gate (what failed, so nobody does it twice)
 
+- 25 Dec 2026: an office cat with a sleeping punchline seven days after another one (N39, N12). Before an animal joke, look 14 days both ways for the same animal, the same place and the same punchline, across all desks. And `ready` comes after the PASS, not before.
 - 25 Dec 2026: store the full Pexels link with the title in it (`/video/<title>-<id>/`), not `/video/<id>/`: the short one is refused, and then nobody can read the author's name.
 - 25 Dec 2026: line 2 of N25 landed on a face, because the animals had moved by then. Look at the first second after every line change; `down` in visuals.json moves a line lower.
 - 25 Dec 2026: a book title and a publisher's logo were readable under our line (N28). Blur or crop covers, never write over other letters.
