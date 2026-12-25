@@ -70,7 +70,7 @@ jobs:
             git config user.email "doksanland-publisher@users.noreply.github.com"
             git add clients/
             git commit -m "publisher: record published items [skip ci]"
-            for n in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+            ok=; for n in 1 2 3 4 5; do git pull --rebase -q && git push -q && ok=1 && break; git rebase --abort 2>/dev/null || true; sleep 5; done; [ -n "$ok" ] || { echo 'could not save'; exit 1; }
           fi
       - name: Fresh data for the control room and the widget (branch live)
         if: always()
