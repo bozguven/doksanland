@@ -89,4 +89,5 @@ jobs:
           M=$((10#$(date +%M)))
           gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/community.yml/dispatches" -f ref=main
           if [ $(((M + 20) % 30)) -lt 5 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/stats.yml/dispatches" -f ref=main; fi
+          if [ $M -lt 5 ] && [ $((10#$(date -u +%H) % 3)) -eq 1 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/trends.yml/dispatches" -f ref=main; fi
           gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/radar.yml/dispatches" -f ref=main

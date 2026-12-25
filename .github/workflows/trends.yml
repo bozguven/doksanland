@@ -1,0 +1,29 @@
+# Trend reader, every 3 hours (publish.yml starts it). Meta's official API, reads only, no AI. The result is an asset of the draft release "inbox": people with write access only.
+name: trends
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/trends.mjs', 'clients/doksanland/trend-pages.json', '.github/workflows/trends.yml']
+permissions:
+  contents: write
+concurrency:
+  group: trends
+jobs:
+  trends:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node tools/trends.mjs
+      - name: Keep it in the draft release
+        run: |
+          ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" --jq '[.[]|select(.draft and .name=="inbox")][0].id // empty')
+          [ -n "$ID" ] || ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" -f tag_name=inbox -f name=inbox -F draft=true --jq .id)
+          for A in $(gh api "repos/$GITHUB_REPOSITORY/releases/$ID/assets" --jq '.[]|select(.name=="trends.json").id'); do gh api -X DELETE "repos/$GITHUB_REPOSITORY/releases/assets/$A"; done
+          curl -sf -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/json" --data-binary @trends.json "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/$ID/assets?name=trends.json" >/dev/null && echo saved

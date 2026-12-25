@@ -96,13 +96,15 @@ The table above is where we start. `analitik` reads our own numbers every Monday
 
 ## Departments
 
+The shares are for the posts of the last and next 7 days together, stories not counted (`mix` in room.json; `node tools/campaign.mjs mix` shows plan and reality). Every morning shift moves towards them.
+
 | Desk | Job | Share |
 | --- | --- | --- |
-| **Gündem** | What everybody talks about today: weather, outages, Wrapped, a viral thing, a strange or warm story. One dry line, the same day | 40% |
-| **Teneffüs** | Pure humor: animals with human jobs, **Mesai** (office), **Kardeş** (siblings), wrapped, fake charts | 25% |
+| **Gündem** | What everybody talks about today: weather, outages, Wrapped, a viral thing, a strange or warm story. One dry line, the same day | 30% |
+| **Trend** | What everybody repeats this week: a phrase, a sound, a meme, a series scene. Our own clip, their sentence, within two days (from 25 Dec 2026; it took over Ekran) | 20% |
+| **Mizah** (until 25 Dec: Teneffüs) | Pure humor: animals with human jobs, **Mesai** (office), **Kardeş** (siblings), wrapped, fake charts | 25% |
 | **Yaşam** | Home, guests, tea, city, ferry, weather: the small true thing | 15% |
-| **Nostalji** | 90s and 2000s objects and habits | 8% |
-| **Ekran** | Series, films, music, games, internet: feeds Gündem | 7% |
+| **Nostalji** | 90s and 2000s objects and habits | 5% |
 | **Hikâye** | The page's own stories, "Şu an" | stories only |
 | **Repost** | Great photos and clips by others, with a licence or the author's yes | 5%, more when creators say yes |
 

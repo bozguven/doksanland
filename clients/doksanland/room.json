@@ -7,10 +7,10 @@
    "desks": [
     "yonetmen",
     "gundem",
-    "teneffus",
+    "trend",
+    "mizah",
     "yasam",
     "nostalji",
-    "ekran",
     "repost",
     "fotograf",
     "tasarim",
@@ -29,10 +29,11 @@
    "name": "News and comments",
    "desks": [
     "gundem",
+    "trend",
     "haklar",
     "topluluk"
    ],
-   "what": "Looks for today's story, answers comments"
+   "what": "Looks for today's story and the trend of the week, answers comments"
   },
   {
    "at": "20:53",
@@ -51,6 +52,13 @@
    "from": "05:30",
    "to": "21:30",
    "what": "Radar reads 11 news feeds and wakes Claude when something is big"
+  },
+  {
+   "desk": "trend",
+   "every": "3 h",
+   "from": "00:00",
+   "to": "24:00",
+   "what": "Reads which Reels, phrases and sounds rise on 16 Turkish pages, and the topics on X and Google"
   },
   {
    "desk": "topluluk",
@@ -78,5 +86,13 @@
   "good": true,
   "seen": "2026-12-24",
   "how": "Bertuğ's screenshot of the dashboard"
+ },
+ "mix": {
+  "gundem": 30,
+  "trend": 20,
+  "mizah": 25,
+  "yasam": 15,
+  "nostalji": 5,
+  "repost": 5
  }
 }

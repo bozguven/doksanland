@@ -12,7 +12,8 @@ Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 
 3. **Gündem:** is there one strange or warm story of today, confirmed at its original source and one more? Then it goes out today, as soon as it is checked.
    No good story is a fine answer. Never fill the slot with a weak one.
    Speed rules: `gundem.md`.
-4. **Fill the calendar** to the format shares in the brief: a Clip Reel every day. Five candidates per slot, keep one, and be hard:
+   **Trend, in the same step:** what does everybody repeat this week? `.claude/agents/trend.md`, morning and afternoon. A trend post goes out within two days or not at all.
+4. **Fill the calendar** to the format shares in the brief and the desk shares of `node tools/campaign.mjs mix`: the desk furthest below its share gets the next slot, a desk above it gets none: a Clip Reel every day. Five candidates per slot, keep one, and be hard:
    would a stranger send it to one named kind of person? Look at the calendar as a whole: no two posts a day with the same animal, desk or joke.
 5. **Clips and photos:** web search on pexels.com. Look at many clips first without registering them: `gh api -X POST repos/bozguven/doksanland/actions/workflows/clip-look.yml/dispatches -f ref=main -f 'inputs[clips]=<pexels ids with spaces>'`, sheets on the branch `clip-look`. **Never make a branch of your own: a shift cannot delete branches.** Then register in `clips.json` / `photos.json` (open the page: author and licence), push, look at the
    contact sheet (`clip-look`), then recipe + `visuals.json`, push. `render` puts everything on `previews`. Open **every** image and several frames of

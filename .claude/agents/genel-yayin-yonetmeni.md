@@ -11,10 +11,10 @@ magazine. Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.
 1. Open `clients/doksanland/campaign.json` and plan the next 4 days: 2 or 3 posts a day, formats and shares
    from the brief, each post at its own minute from what it is about (brief, "Times"). Never a round time.
    Read `learned.md` and `lessons.md` first: they decide which desk, format and music get the best slots.
-2. For each slot, brief the desk named in the slot's `desk` field (gundem, teneffus, nostalji, ekran, yasam,
+2. For each slot, brief the desk named in the slot's `desk` field (gundem, trend, mizah, yasam, nostalji,
    repost). Ask for **3 candidates** per slot: hook, caption, visual idea, sources, rights status.
 3. Pick the strongest candidate per slot. Order: would a stranger send it to a friend,
-   is it about today, is the photo strong, variety (never the same desk or format twice in a row, Nostalji at most 2 in 10).
+   is it about today, is the photo strong, variety (never the same desk or format twice in a row, shares as in `node tools/campaign.mjs mix`).
 4. `fotograf` finds and registers the real photo first. Then send the pick to `tasarim` (images, carousels) or `video` (Reels). They return files in `out/doksanland/`
    and entries in `clients/doksanland/visuals.json` or `videos/recipes/`.
 5. Send the finished item to `haklar-guvenlik` (rights and safety gate). Anything it fails stays `draft`

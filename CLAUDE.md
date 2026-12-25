@@ -47,14 +47,14 @@ clients/doksanland/
   jobs.json         every promised job that is not a post, and when each shift last ran (tools/jobs.mjs)
   room.json         shift times and account status shown in the control room
   lessons.md        the shared notebook: what to do differently next time
-.claude/agents/     genel-yayin-yonetmeni (editor) · gundem · teneffus · nostalji · ekran · yasam · repost · hikaye (stories)
+.claude/agents/     genel-yayin-yonetmeni (editor) · gundem · trend · mizah · yasam · nostalji · repost · hikaye (stories)
                     · fotograf (photo editor) · tasarim (design) · video · haklar-guvenlik (rights gate) · analitik
 .claude/commands/   gunluk (daily newsroom run)
 .claude/skills/     voice-tr · ses (sound) · hyperframes · hyperframes-cli · social
 templates/photo.html the house look: real photo + one line
 templates/card.html chart jokes only: cover | text | list | tazo | chart, post 1080x1350 / story 1080x1920
 render.mjs          node render.mjs doksanland [ids]  (CHROME_PATH=/usr/bin/google-chrome if Chromium can't download)
-tools/campaign.mjs  today | list | pending | approve | status | board | pack
+tools/campaign.mjs  today | list | mix | pending | approve | status | board | pack
 tools/control.mjs   builds out/control/live.json, the one document the control room page shows (last step of every shift)
 control-room/       the page itself (index.html) and its pictures
 tools/video/        clip_reel.py (main format: one real clip, one line), photo_reel.py,
@@ -64,7 +64,7 @@ tools/publish/      meta.mjs (Instagram via Meta Graph API: post, carousel, reel
                     publish.yml: publishes approved items that are due (triggered every 5 min by cron-job.org) ·
                     community.yml: reads comments into the private draft release `inbox`, sends the replies written there ·
                     clip-look.yml: contact sheets of new clips · stats.yml · peers.yml: how the big pages post ·
-                    audio.yml: search Instagram's music · try-audio.yml: does Instagram accept Reel + song · radar.yml: news radar, public feeds every 5 minutes, no AI (branch radar)
+                    audio.yml: search Instagram's music · try-audio.yml: does Instagram accept Reel + song · trends.yml: rising Reels, phrases and sounds every 3 hours, no AI (draft release `inbox`) · radar.yml: news radar, public feeds every 5 minutes, no AI (branch radar)
 out/doksanland/     renders (not in git); approved media go to the orphan branch publish-media
 ```
 

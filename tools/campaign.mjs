@@ -3,6 +3,7 @@
 //
 //   node tools/campaign.mjs today [YYYY-MM-DD]        what happens that day, by mode
 //   node tools/campaign.mjs list [from] [to]          one line per item
+//   node tools/campaign.mjs mix                       share of every desk, plan and reality
 //   node tools/campaign.mjs pending                   drafts waiting for approval
 //   node tools/campaign.mjs approve <ids...>          ONLY after Bertuğ says yes in the conversation
 //   node tools/campaign.mjs autopilot <ids...>        Bertuğ's standing approval (24 Dec 2026): only items that passed the rights gate
@@ -57,6 +58,11 @@ if (cmd === 'today') {
   }
   const trig = c.items.filter((i) => i.date === 'trigger' && i.status !== 'done');
   if (trig.length) console.log('On trigger: ' + trig.map((i) => `${i.id} (${i.trigger})`).join(', '));
+} else if (cmd === 'mix') {
+  const mix = JSON.parse(fs.readFileSync(path.join(ROOT, 'clients', CLIENT, 'room.json'), 'utf8')).mix, day = (n) => new Date(Date.now() + n * 864e5).toISOString().slice(0, 10);
+  const P = c.items.filter((i) => i.format !== 'story' && ['published', 'approved', 'ready'].includes(i.status) && i.date >= day(-7) && i.date <= day(7));
+  console.log(`Posts of the last and next 7 days: ${P.length} (stories not counted)`);
+  for (const [d, want] of Object.entries(mix)) { const n = P.filter((i) => i.desk === d).length, is = Math.round(100 * n / (P.length || 1)); console.log(`${d.padEnd(10)} plan ${String(want).padStart(2)}%  now ${String(is).padStart(2)}% (${n})  ${is < want - 5 ? 'too few' : is > want + 5 ? 'too many' : 'ok'}`); }
 } else if (cmd === 'list') {
   const [from = '0000', to = '9999'] = args;
   for (const i of [...c.items].sort(byTime)) {

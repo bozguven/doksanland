@@ -50,13 +50,22 @@ await Promise.all(FEEDS.map(async ([src, url]) => {
     health[src] = r.ok ? `${kept} of ${list.length}` : `HTTP ${r.status}`;
   } catch (e) { health[src] = `failed: ${e.cause?.code || e.name}`; }
 }));
+const old = existsSync('radar-old.json') ? JSON.parse(readFileSync('radar-old.json', 'utf8')) : {};
+// Topics on X in Türkiye: one public page, read at most every 30 minutes. A topic that Google searches too is two voices.
+let x = old.x || { at: 0, topics: [] };
+if (now - x.at > 29 * 6e4) try {
+  const r = await fetch('https://trends24.in/turkey/', { signal: AbortSignal.timeout(20000), headers: { 'user-agent': 'doksanland-radar (github.com/bozguven/doksanland)' } }), h = await r.text();
+  const L = h.match(/<ol[^>]*trend-card__list[^>]*>[\s\S]*?<\/ol>/)?.[0] || '', all = [...L.matchAll(/<a[^>]*>([^<]+)<\/a>/g)].map((m) => un(m[1]));
+  health.x = r.ok ? `${all.length} topics` : `HTTP ${r.status}`; if (all.length) x = { at: now, topics: all.filter((t) => !off(t.replace(/#/g, ''))) };
+} catch (e) { health.x = `failed: ${e.cause?.code || e.name}`; } else health.x = `${x.topics.length} topics, ${Math.round((now - x.at) / 6e4)} min old`;
+const flat = (s) => words(s.replace(/#/g, '')).join('');
+for (const i of [...items]) if (i.src === 'trends' && x.topics.some((t) => flat(t) === flat(i.title))) items.push({ ...i, src: 'x' });
 const groups = [];
 for (const i of items) {
   const k = keys(`${i.title} ${i.about || ''}`);
-  const g = groups.find((g) => g.some((j) => [...k].filter((w) => j.k.has(w)).length >= 3));
+  const g = groups.find((g) => g.some((j) => j.title === i.title || [...k].filter((w) => j.k.has(w)).length >= 3));
   g ? g.push({ ...i, k }) : groups.push([{ ...i, k }]);
 }
-const old = existsSync('radar-old.json') ? JSON.parse(readFileSync('radar-old.json', 'utf8')) : {};
 const leads = groups.map((g) => {
   const { k, ...top } = g[0], sources = [...new Set(g.map((i) => i.src))], searches = Math.max(...g.map((i) => i.searches || 0));
   return { ...top, sources, searches, hot: searches >= HOT_SEARCHES || new Set(sources.map((x) => TECH.has(x) ? 'tech' : x.split('-')[0])).size >= 2, also: g.slice(1, 4).map((i) => `${i.src}: ${i.title}`) };
@@ -74,5 +83,5 @@ if (!why) {
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, 'wake=true\n');
   console.log(`Waking the news desk for: ${fresh.map((l) => l.title).join(' | ')}`); wakes.push(new Date(now).toISOString()); for (const l of fresh) told.add(l.title);
 } else console.log(`News desk not woken: ${why}`);
-writeFileSync('radar.json', JSON.stringify({ at: new Date(now).toISOString(), health, wakes, told: [...told].slice(-200), leads }, null, 1));
+writeFileSync('radar.json', JSON.stringify({ at: new Date(now).toISOString(), health, wakes, told: [...told].slice(-200), x, leads }, null, 1));
 console.log(JSON.stringify(health)); for (const l of leads.slice(0, 30)) console.log(l.hot ? 'HOT' : '   ', l.searches || '', l.sources.join('+'), '|', l.title, l.about ? `(${l.about})` : '');

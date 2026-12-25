@@ -32,7 +32,7 @@ live at `https://onedio.com/Publisher/publisher-<kategori>.rss`.
 
 ## Ready for the other desks
 
-**Ekran** — `https://kayiprihtim.com/feed/` (best fit: film, series, sci-fi, warm by nature) ·
+**Trend (series, films, games)** — `https://kayiprihtim.com/feed/` (best fit: film, series, sci-fi, warm by nature) ·
 `https://www.beyazperde.com/rss/haberler.xml` · `https://onedio.com/Publisher/publisher-tv.rss`
 (dizi finals, reyting) · `https://oyungezer.com.tr/rss` (note `/rss`, not `/feed`) ·
 `https://www.nintendolife.com/feeds/latest` (retro lists are perfect nostalgia hooks) ·
@@ -41,7 +41,7 @@ live at `https://onedio.com/Publisher/publisher-<kategori>.rss`.
 **Nostalji** — `https://flashbak.com/feed/` is the one that matters: found photos, 90s/00s archives,
 design manuals. **All of its images are third-party**, so it feeds our facts, never our frames.
 
-**Teneffüs / Yaşam** — `https://www.openculture.com/feed` · `https://laughingsquid.com/feed/` ·
+**Mizah / Yaşam** — `https://www.openculture.com/feed` · `https://laughingsquid.com/feed/` ·
 `https://www.thisiscolossal.com/feed/` · `https://mymodernmet.com/feed` ·
 `https://www.goodnewsnetwork.org/feed/` · `https://www.positive.news/feed/` ·
 `https://onedio.com/Publisher/publisher-genel+kultur.rss` · `https://bigumigu.com/feed/`
