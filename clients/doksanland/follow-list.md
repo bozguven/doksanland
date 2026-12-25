@@ -9,7 +9,7 @@
 **Followed on 25 Dec 2026, round of 11:24 (8, page now follows 25):** @212photographyistanbul (44.7K, photo festival) · @yeldegirmenimahallesi (40.5K, neighbourhood and cats) · @personofkuzguncuk (71.3K, neighbourhood photos) ·
 @enginguneysu (14.1K, documentary photos) · @gokhanarer (14.9K, street photos) · @alperhasaneryigit (6.3K, funny street coincidences) · @hayalleme (44K, old and new Istanbul) · @sedatgirgin (67.9K, painter)
 
-**Plan (Bertuğ, 25 Dec 2026: "lets reach 124"):** follow until the page follows 124 accounts, then stop. 10 to 15 a day, each profile opened first, one round a day (from 26 Dec at 09:26 Paris; the round of 25 Dec at 11:24 runs from the main chat). Stop at Instagram's first warning. The big pages we read follow between 0 and 1,137
+**Plan (Bertuğ, 25 Dec 2026: "lets reach 124"):** follow until the page follows 124 accounts, then stop. 10 to 15 a day, each profile opened first, one round a day (from 26 Dec at 09:26 Paris; the round of 25 Dec at 11:24 runs from the main chat). Stop at Instagram's first warning. **The round of 26 Dec starts with small humor and cat pages** (25 Dec had none). The big pages we read follow between 0 and 1,137
 accounts (@halkekmag 235, @onediocom 15). Next: small and mid-size Turkish photographers, cartoonists and city or cat pages, who notice a follow
 and may later say yes to a repost or a collab. Never follow-and-unfollow to get followers back. Needs Bertuğ's Chrome, signed in.
 
