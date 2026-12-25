@@ -1,34 +1,34 @@
 {
- "at": "2026-12-25T18:40:55.294Z",
+ "at": "2026-12-25T19:10:57.388Z",
  "followers": 8,
  "posts_count": 6,
  "account": {
   "d7": {
-   "views": 433,
-   "reach": 98,
+   "views": 500,
+   "reach": 100,
    "accounts_engaged": 13,
-   "total_interactions": 92,
-   "profile_views": 64,
+   "total_interactions": 100,
+   "profile_views": 71,
    "shares": 42,
    "saves": 0
   },
   "d30": {
-   "views": 433,
-   "reach": 98,
+   "views": 500,
+   "reach": 100,
    "accounts_engaged": 13,
-   "total_interactions": 92,
-   "profile_views": 64,
+   "total_interactions": 100,
+   "profile_views": 71,
    "shares": 42,
    "saves": 0
   },
   "who": {
    "views": {
-    "FOLLOWER": 246,
-    "NON_FOLLOWER": 187
+    "NON_FOLLOWER": 199,
+    "FOLLOWER": 301
    },
    "reach": {
-    "NON_FOLLOWER": 95,
-    "FOLLOWER": 7
+    "FOLLOWER": 7,
+    "NON_FOLLOWER": 97
    }
   }
  },
@@ -46,10 +46,10 @@
    "day": "2026-12-25",
    "followers": 8,
    "posts": 6,
-   "views": 340,
-   "reach": 78,
-   "interactions": 64,
-   "visits": 50
+   "views": 407,
+   "reach": 80,
+   "interactions": 72,
+   "visits": 57
   }
  ],
  "people": {
@@ -61,10 +61,10 @@
    "permalink": "https://www.instagram.com/p/DhYXj0NGvQq/",
    "type": "IMAGE",
    "at": "2026-12-25T17:58:25+0000",
-   "likes": 4,
-   "comments": 2,
-   "reach": 2,
-   "views": 20,
+   "likes": 6,
+   "comments": 5,
+   "reach": 4,
+   "views": 33,
    "shares": 0,
    "saves": 0
   },
@@ -75,8 +75,8 @@
    "at": "2026-12-25T16:24:17+0000",
    "likes": 5,
    "comments": 0,
-   "reach": 5,
-   "views": 30,
+   "reach": 6,
+   "views": 36,
    "shares": 0,
    "saves": 0
   },
@@ -87,7 +87,7 @@
    "at": "2026-12-25T15:20:01+0000",
    "likes": 4,
    "comments": 0,
-   "reach": 5,
+   "reach": 6,
    "views": 25,
    "shares": 6,
    "saves": 0
@@ -99,8 +99,8 @@
    "at": "2026-12-25T09:07:32+0000",
    "likes": 6,
    "comments": 0,
-   "reach": 69,
-   "views": 116,
+   "reach": 71,
+   "views": 119,
    "shares": 7,
    "saves": 0
   },
@@ -112,7 +112,7 @@
    "likes": 8,
    "comments": 4,
    "reach": 17,
-   "views": 92,
+   "views": 94,
    "shares": 9,
    "saves": 0
   },
@@ -124,7 +124,7 @@
    "likes": 8,
    "comments": 2,
    "reach": 33,
-   "views": 131,
+   "views": 133,
    "shares": 8,
    "saves": 0
   }
