@@ -159,9 +159,11 @@
    "name": "Second chooser: does a message from that account reach us?",
    "at": "2026-12-26 14:37",
    "desk": "konuk",
-   "state": "planned",
+   "state": "done",
    "needs": "a first message to @doksanland, accepted by Bertuğ in Requests",
-   "how": "log line \"konuk:\" of community.yml. No conversation although a message was sent: Meta shows only people with a role on our app, tell Bertuğ"
+   "how": "log line \"konuk:\" of community.yml. No conversation although a message was sent: Meta shows only people with a role on our app, tell Bertuğ",
+   "last": "2026-12-25 23:50",
+   "result": "Works. Her words arrive, some shares stay closed: then a screenshot"
   }
  ],
  "ran": {
