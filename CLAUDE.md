@@ -51,6 +51,7 @@ clients/doksanland/
   learned.md        our numbers by desk, format, music, hour (tools/learn.mjs, after every count)
   permissions.json  every request to use somebody's work, and its answer (tools/permissions.mjs, rules in permission-mail.md)
   suggestions.json  what became of our two choosers' picks, in our own words (tools/suggest.mjs); the picks themselves are private, in the draft release `inbox`
+  konuk-notes.md    the second chooser's own taste, only for the desk konuk
   services.json     everything we run on, its plan and its limit; usage.json: what we used (tools/usage.mjs, no AI). Page Usage of the control room
   tech.json         the daily health check (tools/tech.mjs, tech.yml, free); shifts.md: copy of the shift prompts
   jobs.json         every promised job that is not a post, and when each shift last ran (tools/jobs.mjs)

@@ -42,6 +42,10 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 - 24 Dec 2026: posting at 8:30 or 13:00 is "robotic". Every post has its own minute.
 - 24 Dec 2026: the İstanbulkart machine says "Yetersiz Bakiye". Real-life wording is looked up, always.
 
+## From the second chooser (good for every desk)
+
+- 26 Dec 2026: nothing in a line may make the reader ask "why that?". A random number, a formal word, a detail that does not fit: he thinks and does not laugh. Say the silly truth in the words people use at the table.
+
 ## From the rights gate (what failed, so nobody does it twice)
 
 - 25 Dec 2026: a story is as old as its first announcement, not as the Turkish article. WhatsApp's quantum protection was in Turkish feeds on the 25th, Meta said it on the 21st; the "today" dog in the Antalya bus was from October. Open the source and read the date before writing a line.

@@ -33,7 +33,7 @@ for (const [who, mark] of Object.entries(WHO)) try {
     let file = ''; for (const u of media) { try { const r = await fetch(u, { signal: AbortSignal.timeout(40000) }), t = r.headers.get('content-type') || '', e = /jpe?g|webp|png/.test(t) ? 'jpg' : /mp4|video/.test(t) ? 'mp4' : ''; if (!r.ok || !e) continue; const b = Buffer.from(await r.arrayBuffer()); if (b.length > 40e6) continue; file = `pick-${n}.${e}`; await put(file, b, t); break; } catch {} }
     // a comment comes as a message of its own: it belongs to the last share before it (up to 10 minutes), or to a share that follows within 90 seconds
     const share = !!(file || web.size || !text.trim()), when = Date.parse(d.created_time), mine = box.list.filter((x) => (x.who || 'oneri') === who), last = mine.at(-1), gap = last ? when - Date.parse(last.at) : Infinity;
-    if (last && !share && last.share && gap <= 6e5 && !/^\s*(fikir|öneri)/i.test(text)) { last.text = [last.text, text].filter(Boolean).join(' / '); box.seen.push(m.id); box.next--; console.log(`${who}: joined to the pick before it`); continue; }
+    if (last && !share && last.share && gap <= 6e5 && !/^\s*(fikir|öneri|yorum)/i.test(text)) { last.text = [last.text, text].filter(Boolean).join(' / '); box.seen.push(m.id); box.next--; console.log(`${who}: joined to the pick before it`); continue; }
     if (last && share && !last.share && gap <= 9e4 && !text) { Object.assign(last, { share, file, links: [...web], hidden: !file && !web.size }); box.seen.push(m.id); console.log(`${who}: joined to the pick before it`); continue; }
     box.list.push({ n, who, at: d.created_time, text, links: [...web], file, share, hidden: share && !file && !web.size, ...(miss.length ? { miss } : {}) }); box.seen.push(m.id);
     console.log(`${who}: pick ${n}: ${text ? 'text' : 'no text'}, ${web.size} links, ${file ? file.split('.')[1] : 'no picture'}${d.is_unsupported ? ', Instagram keeps it closed' : ''}${miss.length ? `, not readable: ${miss.join(' | ')}` : ''}`);
@@ -41,7 +41,7 @@ for (const [who, mark] of Object.entries(WHO)) try {
   if (!ids.length) console.log(`${who}: nothing new`);
 } catch (e) { console.log(`${who}: messages could not be read: ${e.message}`); }
 // Ordinary chat is none of our business: from the second chooser only a share counts (with the words next to it), or a text that starts with "fikir" or "öneri"
-const chat = (x) => x.who === 'konuk' && (Date.parse(x.at) < START || (x.text && !x.share && !x.file && !x.links.length && !/^\s*(fikir|öneri)/i.test(x.text) && Date.now() - Date.parse(x.at) > 12e4));
+const chat = (x) => x.who === 'konuk' && (Date.parse(x.at) < START || (x.text && !x.share && !x.file && !x.links.length && !/^\s*(fikir|öneri|yorum)/i.test(x.text) && Date.now() - Date.parse(x.at) > 12e4));
 const talk = box.list.filter(chat); for (const x of talk) if (x.file) await drop(x.file); box.list = box.list.filter((x) => !chat(x)); if (talk.length) console.log(`${talk.length} ordinary messages thrown away`);
 // tidy up: decided or old
 const done = JSON.parse(fs.readFileSync('clients/doksanland/suggestions.json', 'utf8')).picks.filter((p) => ['no', 'made'].includes(p.state)).map((p) => p.n);

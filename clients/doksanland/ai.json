@@ -144,6 +144,20 @@
     "mai"
    ],
    "prompt": "Realistic documentary photograph, vertical 4:5, seen from slightly above. Large in the foreground on a wooden school desk stands an old white porcelain plate with a thin gold rim and small faded flowers, piled far too full: two golden cheese-filled fried pastry rolls, four dark green stuffed vine leaves, a spoonful of reddish bulgur salad on a lettuce leaf, a round bun with black seeds, and a square of soft cake with shiny chocolate sauce that runs into the vine leaves, with a fork stuck upright in the bun. Behind it, out of focus, the bedroom door stands a hand's width open, and through the gap one sees a bright living room with the backs of several older women with short permed hair sitting close together on sofas. Warm lamp light in a small ordinary Turkish bedroom at dusk, 35mm, slight film grain, homely, everyday and appetising. The upper third is a plain, softly lit pale wall. Blank pages, plain unmarked surfaces."
+  },
+  {
+   "id": "tabak-c",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Realistic documentary photograph, vertical 4:5, slightly from above. Large and sharp in the foreground of a computer desk stands an old white porcelain plate with a thin gold rim and small faded flowers, piled far too full: a big square of soft cake with shiny chocolate sauce leans directly against a heap of dark green stuffed vine leaves, and the chocolate sauce runs visibly over two of the vine leaves; next to them two thin crisp fried cheese rolls, a spoonful of reddish bulgur salad and a round bun with black seeds, everything touching everything. Directly behind it a black keyboard pushed aside to make room, a mouse, big headphones and the lower part of a glowing monitor with an empty blue screen. Evening in a small ordinary Turkish teenager's bedroom, warm lamp light mixed with the soft blue glow of the screen, 35mm, slight film grain, homely and appetising. The upper third is a plain, softly lit wall. Plain unmarked surfaces."
+  },
+  {
+   "id": "tabak-d",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Realistic documentary photograph, vertical 4:5, slightly from above. Close view: on a computer desk, filling the lower two thirds, stands an old white porcelain plate with a thin gold rim and small faded flowers, piled far too full: a big square of soft cake with shiny chocolate sauce leans directly against a heap of dark green stuffed vine leaves, and the chocolate sauce runs visibly over two of the vine leaves; next to them two thin crisp fried cheese rolls, a spoonful of reddish bulgur salad and a round bun with black seeds, everything touching everything. A fork is just lifting one vine leaf with chocolate sauce on it. Out of focus behind it a keyboard with a soft glow, headphones and a small glass of tea. Evening in a small ordinary Turkish teenager's bedroom, warm lamp light mixed with the soft blue glow of the screen, 35mm, slight film grain, homely and appetising. The upper third is a plain, softly lit wall. Plain unmarked surfaces."
   }
  ]
 }
