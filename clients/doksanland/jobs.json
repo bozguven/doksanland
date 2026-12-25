@@ -100,7 +100,7 @@
    "desk": "yayin",
    "at": "2026-12-28 18:23",
    "needs": "Bertuğ and his Chrome, 10 minutes",
-   "how": "Same steps as the token on 24 Dec, with instagram_manage_contents ticked as well. He enters and copies the token himself. Then token-test must say: deleting posts: allowed. Also moves the data access end date",
+   "how": "25 Dec: instagram_manage_contents is added to the app and ticked in the Graph API Explorer. Left for Bertuğ: Generate, Extend in the debugger, me/accounts, copy the page access into the GitHub secret META_PAGE_TOKEN_NEW. Then token-test must say: deleting posts: allowed. The old access keeps working until then",
    "state": "planned"
   }
  ],
