@@ -2467,6 +2467,75 @@
           "sound": "MUSIC"
         }
       }
+    },
+    {
+      "id": "N42",
+      "date": "2026-12-30",
+      "time": "17:38",
+      "desk": "konuk",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Yönetimden: “En değerli varlığımız sizsiniz.” (her masada bir mandalina, yapay zekâ)",
+      "caption_tr": "yıl sonu hediyeniz masanızda. kurdelesi iade edilecek.\n\nGörsel: yapay zekâ",
+      "visuals": [
+        "n42-1"
+      ],
+      "needs": [
+        "Bertuğ looks at it first"
+      ],
+      "status": "draft",
+      "credit": null,
+      "pick": 17,
+      "approval": null,
+      "send_to": "the colleague at the next desk",
+      "notes": "Trial post of the second chooser, made for Bertuğ to look at (chat, 26 Dec 00:17). Date is only a proposal. Shifts leave it alone until he has decided in the main chat; then rights gate as always."
+    },
+    {
+      "id": "N43",
+      "date": "2027-01-03",
+      "time": "21:43",
+      "desk": "konuk",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "“Sakla samanı, gelir zamanı.” Üç ay sonra “naber” yazan biri",
+      "caption_tr": "görüldü. saman kendisinde kalabilir.\n\nFotoğraf: cottonbro studio / Pexels",
+      "visuals": [
+        "n43-1"
+      ],
+      "needs": [
+        "Bertuğ looks at it first"
+      ],
+      "status": "draft",
+      "credit": null,
+      "pick": 18,
+      "approval": null,
+      "send_to": "the friend who just got a \"naber\" from an ex",
+      "notes": "Trial post of the second chooser, made for Bertuğ to look at (chat, 26 Dec 00:17). Date is only a proposal. Shifts leave it alone until he has decided in the main chat; then rights gate as always."
+    },
+    {
+      "id": "N44",
+      "date": "2027-01-06",
+      "time": "16:27",
+      "desk": "konuk",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "12 teyzeye “iyiyim” dedim. Karşılığı: (gün tabağı, yapay zekâ)",
+      "caption_tr": "okul nasıl, dersler nasıl, ne kadar büyüdün. hepsi cevaplandı.\n\nGörsel: yapay zekâ",
+      "visuals": [
+        "n44-1"
+      ],
+      "needs": [
+        "Bertuğ looks at it first"
+      ],
+      "status": "draft",
+      "credit": null,
+      "pick": 22,
+      "approval": null,
+      "send_to": "the sibling who had to say hello to every aunt",
+      "notes": "Trial post of the second chooser, made for Bertuğ to look at (chat, 26 Dec 00:17). Date is only a proposal. Shifts leave it alone until he has decided in the main chat; then rights gate as always."
     }
   ]
 }
