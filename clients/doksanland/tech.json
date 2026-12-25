@@ -1,6 +1,6 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-25T19:56:20.424Z",
+ "at": "2026-12-25T23:00:27.117Z",
  "errors": 0,
  "findings": [],
  "numbers": {
@@ -30,7 +30,7 @@
    "last": "success"
   },
   "community": {
-   "runs": 303,
+   "runs": 308,
    "failed": 0,
    "last": "success"
   },
@@ -55,7 +55,7 @@
    "last": "success"
   },
   "render": {
-   "runs": 16,
+   "runs": 15,
    "failed": 1,
    "last": "success"
   },
@@ -65,7 +65,7 @@
    "last": "success"
   },
   "tech": {
-   "runs": 5,
+   "runs": 6,
    "failed": 0,
    "last": "success"
   },
@@ -75,7 +75,7 @@
    "last": "success"
   },
   "trends": {
-   "runs": 26,
+   "runs": 32,
    "failed": 0,
    "last": "success"
   },
