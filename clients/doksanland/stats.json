@@ -1,34 +1,34 @@
 {
- "at": "2026-12-25T12:41:21.073Z",
+ "at": "2026-12-25T13:19:53.181Z",
  "followers": 7,
  "posts_count": 3,
  "account": {
   "d7": {
-   "views": 254,
-   "reach": 71,
+   "views": 281,
+   "reach": 72,
    "accounts_engaged": 8,
-   "total_interactions": 51,
-   "profile_views": 40,
-   "shares": 21,
+   "total_interactions": 54,
+   "profile_views": 44,
+   "shares": 24,
    "saves": 0
   },
   "d30": {
-   "views": 254,
-   "reach": 71,
+   "views": 281,
+   "reach": 72,
    "accounts_engaged": 8,
-   "total_interactions": 51,
-   "profile_views": 40,
-   "shares": 21,
+   "total_interactions": 54,
+   "profile_views": 44,
+   "shares": 24,
    "saves": 0
   },
   "who": {
    "views": {
-    "FOLLOWER": 137,
-    "NON_FOLLOWER": 117
+    "NON_FOLLOWER": 129,
+    "FOLLOWER": 152
    },
    "reach": {
-    "FOLLOWER": 6,
-    "NON_FOLLOWER": 68
+    "NON_FOLLOWER": 69,
+    "FOLLOWER": 6
    }
   }
  },
@@ -46,10 +46,10 @@
    "day": "2026-12-25",
    "followers": 7,
    "posts": 3,
-   "views": 161,
-   "reach": 50,
-   "interactions": 23,
-   "visits": 26
+   "views": 188,
+   "reach": 51,
+   "interactions": 26,
+   "visits": 30
   }
  ],
  "people": {
@@ -61,10 +61,10 @@
    "permalink": "https://www.instagram.com/reel/DhXawyDCUga/",
    "type": "VIDEO",
    "at": "2026-12-25T09:07:32+0000",
-   "likes": 4,
+   "likes": 5,
    "comments": 0,
-   "reach": 46,
-   "views": 75,
+   "reach": 47,
+   "views": 83,
    "shares": 6,
    "saves": 0
   },
@@ -76,7 +76,7 @@
    "likes": 6,
    "comments": 4,
    "reach": 11,
-   "views": 58,
+   "views": 68,
    "shares": 8,
    "saves": 0
   },
@@ -88,7 +88,7 @@
    "likes": 7,
    "comments": 2,
    "reach": 30,
-   "views": 103,
+   "views": 112,
    "shares": 7,
    "saves": 0
   }
