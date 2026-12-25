@@ -2358,8 +2358,10 @@
         "n40-1"
       ],
       "needs": [],
-      "status": "ready",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "bertug": "2026-12-25"
+      },
       "send_to": "the friend who always answers the intercom with \"benim\"",
       "notes": "First version (office window) stopped by Bertuğ, 25 Dec 14:10 Paris: not funny. This one waits for his own yes in the main chat. No yes before 19:24 Turkish time: it does not go out. Other shifts leave it alone.",
       "credit": null,
