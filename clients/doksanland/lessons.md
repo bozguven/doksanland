@@ -9,6 +9,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 25 Dec 2026: "always use a good model", "even the dondurma one doesn't look good". All AI pictures now come from the strong models (`yapay.md`), the first three were made again.
 - 25 Dec 2026: the broom picture is "not really good, you don't understand it's a flying broom". The impossible thing must happen in the picture itself; rules in `yapay.md`, "Writing the words for the picture".
 - 25 Dec 2026: the link sticker "gönderiye git" is "ugly and too big… get a benchmark how they do it". Benchmark in the brief, "Stories": no sticker, no copies of posts, our own complete stories. The card that opens a post is only in the phone app.
 - 25 Dec 2026: his screenshot showed the edge of a blurred oval in the cat story. Blurs fade out now; still look at every one at phone size.

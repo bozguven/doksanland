@@ -46,5 +46,5 @@ A film named in the caption does not make a picture a parody: ask what our line 
 
 ## AI pictures (desk `yapay`)
 
-Look at the full size. FAIL if: a person could be somebody real or famous, a known character, a brand, a child, readable or half letters, a body or an object that is visibly broken, or somebody could take it for a real event.
+Look at the full size. FAIL if: a person could be somebody real or famous, a known character, a brand or car badge, a child, half or invented letters, readable words that are misspelled, a brand, a name or a claim (correct everyday words on a shop, like "Bakkal", are fine), a body or an object that is visibly broken, or somebody could take it for a real event.
 The caption must end with `Görsel: yapay zekâ` and the photo entry must say `source: "ai"` (that sets Instagram's label). Never on a news post.

@@ -38,6 +38,9 @@ Two models per idea, the better one wins; at most three rounds an idea, about 40
 
 ## Look at it at full size before anything else
 
+Strong models like to add badges on cars, bottles in shops, signs on telephones and papers. Retouch them in the picture itself (cv2 inpaint, saved as `<name>-r.jpg` on the branch `ai-images`), never with a blur spot in visuals.json: everybody sees the spot.
+Seedream prints "AI generated" into the corner: never cut or paint that away, take another model's picture.
+
 Hands, paws, eyes, chair legs, reflections, half letters, two of something. If a stranger sees the mistake before the joke, make a new seed or drop it. At most three tries.
 
 ## Rules
