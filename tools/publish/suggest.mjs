@@ -13,6 +13,7 @@ const drop = async (n) => { const a = asset(n); if (a) { await gh('DELETE', `rel
 const WHO = { oneri: 'a2524fa91fe3f24c468b4365b3c1cb827ab03562a044ee02936030248a52cd8c', konuk: '9a7c441b4f9dfe17ad0ba4fe1d85c8d66f5cf48f1d4fe0a1605bd0795b76b863' };   // desk: fingerprint
 const print = (name) => createHash('sha256').update(`doksanland:${name}`).digest('hex');
 const box = await read('suggestions.json', { next: 1, seen: [], list: [] }), before = JSON.stringify(box);
+const START = Date.parse('2026-12-25T21:36:00Z');   // the day she became a chooser: older messages are never opened
 box.threads ||= box.thread ? { oneri: box.thread } : {}; delete box.thread;
 const me = await meta('me', { fields: 'id' }).catch(() => null);
 for (const [who, mark] of Object.entries(WHO)) try {
@@ -22,7 +23,7 @@ for (const [who, mark] of Object.entries(WHO)) try {
   if (!box.threads[who]) for (let u = `${me.id}/conversations`, p = { platform: 'instagram', fields: 'id,participants', limit: '50' }, k = 0; u && !box.threads[who] && k < 6; k++) {
     const j = await meta(u, p), t = (j.data || []).find((c) => (c.participants?.data || []).some((x) => his(x.username)))?.id; if (t) box.threads[who] = t; u = j.paging?.next; p = {}; }
   if (!box.threads[who]) { console.log(`${who}: no conversation yet`); continue; }
-  const ids = ((await meta(box.threads[who], { fields: 'messages.limit(20){id,created_time,from}' })).messages?.data || []).filter((m) => his(m.from?.username) && !box.seen.includes(m.id)).reverse();
+  const ids = ((await meta(box.threads[who], { fields: 'messages.limit(20){id,created_time,from}' })).messages?.data || []).filter((m) => his(m.from?.username) && !box.seen.includes(m.id) && (who !== 'konuk' || Date.parse(m.created_time) >= START)).reverse();
   for (const m of ids) {
     const d = { ...m }, miss = []; for (const f of ['message', 'attachments', 'shares', 'story']) try { Object.assign(d, await meta(m.id, { fields: f })); } catch (e) { miss.push(`${f}: ${e.message.slice(0, 60)}`); }
     const n = box.next++, text = d.message || '', web = new Set(), media = [];
@@ -37,6 +38,9 @@ for (const [who, mark] of Object.entries(WHO)) try {
   }
   if (!ids.length) console.log(`${who}: nothing new`);
 } catch (e) { console.log(`${who}: messages could not be read: ${e.message}`); }
+// Ordinary chat is none of our business: from the second chooser only a share counts (with the words next to it), or a text that starts with "fikir" or "öneri"
+const chat = (x) => x.who === 'konuk' && (Date.parse(x.at) < START || (x.text && !x.file && !x.links.length && !/^\s*(fikir|öneri)/i.test(x.text) && Date.now() - Date.parse(x.at) > 12e4));
+const talk = box.list.filter(chat); for (const x of talk) if (x.file) await drop(x.file); box.list = box.list.filter((x) => !chat(x)); if (talk.length) console.log(`${talk.length} ordinary messages thrown away`);
 // tidy up: decided or old
 const done = JSON.parse(fs.readFileSync('clients/doksanland/suggestions.json', 'utf8')).picks.filter((p) => ['no', 'made'].includes(p.state)).map((p) => p.n);
 for (const x of box.list) if (x.file && (done.includes(x.n) || Date.now() - Date.parse(x.at) > DAYS * 864e5)) { await drop(x.file); x.file = ''; }

@@ -12,7 +12,7 @@ else if (a[0]) {
 } else {
   let L = []; try {
     const rel = JSON.parse(gh(`repos/${R}/releases?per_page=30`)).find((x) => x.draft && x.name === 'inbox'), get = (n) => { const x = rel.assets.find((y) => y.name === n); return x && gh('-H', 'Accept: application/octet-stream', `repos/${R}/releases/assets/${x.id}`); };
-    L = JSON.parse(get('suggestions.json') || '{"list":[]}').list.filter((x) => !d.picks.some((p) => p.n === x.n)); fs.mkdirSync('out/picks', { recursive: true });
+    L = JSON.parse(get('suggestions.json') || '{"list":[]}').list.filter((x) => !d.picks.some((p) => p.n === x.n) && !(x.who === 'konuk' && x.text && !x.file && !x.links.length && !/^\s*(fikir|öneri)/i.test(x.text)));   // ordinary chat is not a pick fs.mkdirSync('out/picks', { recursive: true });
     fs.writeFileSync('out/picks/who.json', JSON.stringify(Object.fromEntries(L.map((x) => [x.n, x.who || 'oneri']))));
     for (const x of L) { if (x.file) fs.writeFileSync('out/picks/' + x.file, get(x.file)); console.log(`NEW ${x.n} desk ${x.who || 'oneri'} (${x.at}) ${x.text || ''} ${x.links.join(' ')} ${x.file ? 'out/picks/' + x.file : 'no picture'}`); }
   } catch (e) { console.log('the private inbox could not be read: ' + e.message.slice(0, 120)); }
