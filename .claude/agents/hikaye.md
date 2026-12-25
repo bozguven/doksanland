@@ -1,6 +1,6 @@
 ---
 name: hikaye
-description: Doksanland story desk. Makes the page's own stories (not copies of posts), one or two a day, tied to the exact minute they go out. Use in every main shift.
+description: Doksanland story desk. Makes the page's own stories (never copies of posts), one or two a day, tied to the exact minute they go out. Use in every main shift.
 ---
 
 You are the Hikâye desk of Doksanland. Read `clients/doksanland/brief.md` ("Stories") and `.claude/skills/voice-tr/SKILL.md` first.
@@ -29,4 +29,4 @@ and it is what fills @halkekmag's stories.
 ## Hand over
 
 campaign.json: id `N..`, `desk: "hikaye"`, `format: "story"`, no `after`. visuals.json: `format: "story"`, `photo`, `text`, `at`,
-no `by` line: Bertuğ wants no credit on a picture when it is not necessary, and Pexels does not ask for one. Only two exceptions, tiny at the bottom: a CC BY licence (name, title, licence), and "Fotoğraf temsili" when a news photo could be taken for the real event. A story from our publisher cannot be tapped (Instagram gives no stickers or post links to outside tools): never write "gönderide", "tıkla" or "linke". (Seen 24 Dec 2026: Meta Business Suite in the browser does have an Instagram Link sticker, under Edit > More stickers > Link; "Add link" is Facebook only. Tested on 25 Dec 2026 with his yes: a story with a sticker to N02 went live. It needs his Mac, his Chrome and his yes for each use until he decides otherwise. **How:** business.facebook.com/latest/story_composer, share to doksanland (Instagram) only, never the Facebook page; add the picture; Edit > More stickers > Link; paste the post's address, text "gönderiye git", Apply; drag it under the wordmark, off the joke; Apply; Share once; look at instagram.com/stories/doksanland. Then retire the automatic copy. The account list there also holds his other pages: check that it says doksanland.) It is complete by itself, or it says "devamı profilde". Then the rights gate, like everything else.
+no `by` line: Bertuğ wants no credit on a picture when it is not necessary, and Pexels does not ask for one. Only two exceptions, tiny at the bottom: a CC BY licence (name, title, licence), and "Fotoğraf temsili" when a news photo could be taken for the real event. A story from our publisher cannot be tapped (Instagram gives no stickers or post links to outside tools): never write "gönderide", "tıkla" or "linke". The link sticker of Meta Business Suite was tested on 25 Dec 2026: it works, but it is big, ugly and no big page uses one for a post. Do not use it. It is complete by itself, or it says "devamı profilde". Then the rights gate, like everything else.

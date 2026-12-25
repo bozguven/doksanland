@@ -25,7 +25,7 @@ Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 
    **Hikâye:** one "Şu an" story for each of the next days (`.claude/agents/hikaye.md`).
    **Reels:** music from `.claude/skills/ses`, then `try-audio` must say OK.
 6. **Times:** its own minute, from what it is about (brief, "Times"). Never a round one.
-7. `node tools/campaign.mjs status ready <ids>` → `node tools/campaign.mjs stories` → push, look at the stories. Then **Haklar ve Güvenlik**, posts and stories: a separate subagent (`haklar-guvenlik`) that did not make the item. Write its verdict into `gate`. No PASS → `draft` with `needs`,
+7. `node tools/campaign.mjs status ready <ids>` → push. Then **Haklar ve Güvenlik**, posts and stories: a separate subagent (`haklar-guvenlik`) that did not make the item. Write its verdict into `gate`. No PASS → `draft` with `needs`,
    and one line in `lessons.md` under "From the rights gate" if another desk could make the same mistake.
    If no subagent can be started in this session, items stay `ready` without a gate and Bertuğ is asked.
 8. `node tools/campaign.mjs autopilot <ids>` (posts and stories) → `bash tools/publish/upload-media.sh` → `node tools/publish/meta.mjs plan` (every item must say ✓ or "waits for") → commit, push.

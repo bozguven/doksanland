@@ -9,6 +9,9 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 25 Dec 2026: the link sticker "gönderiye git" is "ugly and too big… get a benchmark how they do it". Benchmark in the brief, "Stories": no sticker, no copies of posts, our own complete stories. The card that opens a post is only in the phone app.
+- 25 Dec 2026: his screenshot showed the edge of a blurred oval in the cat story. Blurs fade out now; still look at every one at phone size.
+- 25 Dec 2026: he says his lawyer also allows other people's works outside parody. The rule stays: used only after the owner's written yes or with a licence.
 - 25 Dec 2026: "I've seen three comments but only responded to one." One waited for the hourly wake-up, one was an answer to our answer, which the script never saw. Fixed; while we are small everybody friendly gets a line.
 - 25 Dec 2026: "this agent must send it automatically… we will fully automate these", and "if an email comes saying you can't use it then we have to delete". Both are built (`permission-mail.md`). Using a picture right after the mail, before a yes, is not: that is use without permission, and Instagram closes accounts that do it repeatedly.
 - 25 Dec 2026: "for a parody I asked a lawyer, it is okay in Turkey, so let's go ahead… but if it's not a parody we must ask for the right." Parody: brief, "Parody". Asking: `permission-mail.md`.

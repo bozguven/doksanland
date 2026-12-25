@@ -70,15 +70,20 @@ We take a mechanism from others, never the image, the drawing or the wording.
 | **Carousel** that escalates | 25% | people swipe, save and send |
 | **Single photo** with one line | 15% | only when the photo alone is enough |
 
-A slideshow of photos is not a Reel. Every photo and carousel also goes to our story about an hour later, without the credit, which is in the post (CC BY and news excepted: tiny, at the bottom). It cannot be tapped, so it never says "gönderide" (`node tools/campaign.mjs stories`). Reels do not.
+A slideshow of photos is not a Reel.
 
 ## Stories
 
 Seen on 24 Dec 2026: @halkekmag had about ten that day, almost all people who tagged the page (its new book), one its own Reel. @onediocom mixes its
 posts with links and ads. @unfilteredcorporate puts whole jokes there. Nobody only repeats the feed.
 
-1. **Our photos and carousels**, about an hour later (`node tools/campaign.mjs stories`).
-2. **"Şu an"**: one story a day that exists only there, tied to its minute (desk **Hikâye**).
+Looked at again on 25 Dec 2026, in the app itself: @halkekmag one photo with one line, made for the story, no link. @tatsizfotolar the same. @heterosavar shows its own post as a small card on a blurred
+background: Instagram's own "Add post to story", a tap on the card opens the post. @listelistcom uses the link sticker, but only to its website. **Nobody puts a link sticker to a post.**
+
+1. **"Şu an"**: one or two stories a day that exist only there, tied to their minute, complete without a tap (desk **Hikâye**). This is what goes out by itself.
+2. **The card that opens the post** exists only in the phone app: post → paper plane → Add to story → share. No tool of ours can press it (the API has no reshare, the Mac cannot steer an iPhone in the EU).
+   So it is Bertuğ's thumb, when he feels like it. At most once a week a shift may name the one post that earned it, never as a task.
+   **Off since 25 Dec 2026:** copies of posts as stories (they lead nowhere) and the link sticker (he called it ugly and too big, rightly).
 3. **People who tag us**, as soon as there are some: Bertuğ's thumb, the API can't.
 
 Stories are for the people we have, not for strangers. Two or three a day are enough until 10K.

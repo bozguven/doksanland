@@ -119,6 +119,8 @@ if (cmd === 'today') {
   }
   save(c);
 } else if (cmd === 'stories') {
+  // Off since 25 Dec 2026: no big page repeats a post as a story you cannot tap (brief, "Stories"). Only for a special case: stories --copies
+  if (!process.argv.includes('--copies')) { console.log('Copies of posts as stories are off (brief, "Stories"). Our own stories: desk Hikâye.'); process.exit(0); }
   const vf = path.join(ROOT, 'clients', CLIENT, 'visuals.json'), vis = JSON.parse(fs.readFileSync(vf, 'utf8'));
   for (const i of [...c.items]) {
     if (!['ready', 'approved', 'published'].includes(i.status) || ['story', 'reel'].includes(i.format) || i.no_story || c.items.some((x) => x.id === i.id + 'S')) continue;

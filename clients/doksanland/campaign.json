@@ -1574,18 +1574,15 @@
       ],
       "after": "N03",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-24T18:20:00+03:00"
-      },
+      "status": "retired",
+      "approval": null,
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-24T18:17:35Z",
         "note": "New picture without the credit box, checked again; photographer named in the post or tiny at the bottom"
       },
-      "notes": "Moved with N03."
+      "notes": "Moved with N03. Copies of posts are off since 25 Dec 2026: a story you cannot tap leads nowhere."
     },
     {
       "id": "N05S",
@@ -1601,18 +1598,15 @@
       ],
       "after": "N05",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-24T18:19:40Z"
-      },
+      "status": "retired",
+      "approval": null,
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-24T18:19:40Z",
         "note": "Author and CC BY 2.0 read at the Commons page by tools/licence.mjs (run 51642321298); tiny credit complete"
       },
-      "notes": "Moved with N05."
+      "notes": "Moved with N05. Copies of posts are off since 25 Dec 2026: a story you cannot tap leads nowhere."
     },
     {
       "id": "N07S",
@@ -1628,17 +1622,15 @@
       ],
       "after": "N07",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-24T18:20:00+03:00"
-      },
+      "status": "retired",
+      "approval": null,
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-24T18:17:35Z",
         "note": "New picture without the credit box, checked again; photographer named in the post or tiny at the bottom"
-      }
+      },
+      "notes": "Copies of posts are off since 25 Dec 2026: a story you cannot tap leads nowhere."
     },
     {
       "id": "N08S",
@@ -1654,17 +1646,15 @@
       ],
       "after": "N08",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-24T18:20:00+03:00"
-      },
+      "status": "retired",
+      "approval": null,
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-24T18:17:35Z",
         "note": "New picture without the credit box, checked again; photographer named in the post or tiny at the bottom"
-      }
+      },
+      "notes": "Copies of posts are off since 25 Dec 2026: a story you cannot tap leads nowhere."
     },
     {
       "id": "N09S",
@@ -1680,17 +1670,15 @@
       ],
       "after": "N09",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-24T18:20:00+03:00"
-      },
+      "status": "retired",
+      "approval": null,
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-24T18:17:35Z",
         "note": "New picture without the credit box, checked again; photographer named in the post or tiny at the bottom"
-      }
+      },
+      "notes": "Copies of posts are off since 25 Dec 2026: a story you cannot tap leads nowhere."
     },
     {
       "id": "N10S",
@@ -1706,17 +1694,15 @@
       ],
       "after": "N10",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-24T18:20:00+03:00"
-      },
+      "status": "retired",
+      "approval": null,
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-24T18:17:35Z",
         "note": "New picture without the credit box, checked again; photographer named in the post or tiny at the bottom"
-      }
+      },
+      "notes": "Copies of posts are off since 25 Dec 2026: a story you cannot tap leads nowhere."
     },
     {
       "id": "N11S",
@@ -1732,17 +1718,15 @@
       ],
       "after": "N11",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-24T18:20:00+03:00"
-      },
+      "status": "retired",
+      "approval": null,
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-24T18:17:35Z",
         "note": "New picture without the credit box, checked again; photographer named in the post or tiny at the bottom"
-      }
+      },
+      "notes": "Copies of posts are off since 25 Dec 2026: a story you cannot tap leads nowhere."
     },
     {
       "id": "N12S",
@@ -1758,17 +1742,15 @@
       ],
       "after": "N12",
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-24T18:20:00+03:00"
-      },
+      "status": "retired",
+      "approval": null,
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-24T18:17:35Z",
         "note": "New picture without the credit box, checked again; photographer named in the post or tiny at the bottom"
-      }
+      },
+      "notes": "Copies of posts are off since 25 Dec 2026: a story you cannot tap leads nowhere."
     },
     {
       "id": "N18",

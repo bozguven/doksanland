@@ -98,9 +98,9 @@
    "id": "delete-right",
    "name": "Give our Instagram access the right to delete posts",
    "desk": "yayin",
-   "at": "2026-12-28 18:23",
+   "at": "2027-01-15 11:23",
    "needs": "Bertuğ and his Chrome, 10 minutes",
-   "how": "25 Dec: instagram_manage_contents is added to the app and ticked in the Graph API Explorer. Left for Bertuğ: Generate, Extend in the debugger, me/accounts, copy the page access into the GitHub secret META_PAGE_TOKEN_NEW. Then token-test must say: deleting posts: allowed. The old access keeps working until then",
+   "how": "25 Dec: instagram_manage_contents is added to the app and ticked in the Graph API Explorer. Left for Bertuğ: Generate, Extend in the debugger, me/accounts, copy the page access into the GitHub secret META_PAGE_TOKEN_NEW. Then token-test must say: deleting posts: allowed. The old access keeps working until then. Bertuğ, 25 Dec: \"I'll do it later, I'll ask you when needed\": do not remind him before this date",
    "state": "planned"
   }
  ],
