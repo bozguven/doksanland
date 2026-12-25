@@ -88,6 +88,20 @@
     "mai"
    ],
    "prompt": "Realistic flash photograph, vertical 4:5, in the small basement office of the building manager in an old Istanbul apartment block. Behind a worn wooden desk sits a chubby serious tabby cat on an office chair, upright like a tired official, wearing a slightly too large grey hand-knitted vest with buttons, looking straight into the camera. One front paw rests on a tall messy pile of paper folders. On the desk: a small tulip-shaped glass of dark tea on a saucer, a big ring of old keys, a small plate with a half eaten simit. On the wall behind: old grey water pipes with red valves, a row of plain grey metal mailboxes, one blank sheet of paper pinned to the wall. Neon light, slightly faded colours, a little dust, everyday and believable, like a picture taken for a residents' notice. The upper third is plain painted wall. Empty paper, plain unmarked surfaces."
+  },
+  {
+   "id": "atki-a",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Realistic documentary photograph, vertical 4:5, on the open side deck of an old white Istanbul city ferry on a grey winter morning. Seven real seagulls stand in a neat row on the wooden handrail, and every single one of them wears its own small bright red hand-knitted wool scarf wrapped once around the neck, the ends hanging down over the chest. Behind them the calm grey Bosphorus and a soft hazy skyline of apartment blocks. At the right edge, seen from behind, a middle-aged man in a dark coat sits on the wooden bench with a small tulip-shaped glass of tea and does not pay any attention to them. The gulls look dignified and slightly bored, like commuters. Everyday, believable, natural overcast light, sharp feathers and visible wool texture, slight film grain. The upper third is plain pale sky. Plain unmarked surfaces, no writing."
+  },
+  {
+   "id": "atki-b",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Realistic documentary photograph, vertical 4:5, on the open side deck of an old white Istanbul city ferry on a grey winter morning. Close view: five real seagulls sit side by side on the white painted railing, all facing the camera, each one wearing a chunky bright red knitted scarf around its neck. A sixth gull at the end of the row has no scarf and looks sideways at the others. Behind them the calm grey Bosphorus and a soft hazy skyline of apartment blocks. A glass of tea and a sesame simit stand forgotten on the wooden bench in the foreground. The gulls look dignified and slightly bored, like commuters. Everyday, believable, natural overcast light, sharp feathers and visible wool texture, slight film grain. The upper third is plain pale sky. Plain unmarked surfaces, no writing."
   }
  ]
 }

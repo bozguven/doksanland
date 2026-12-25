@@ -1417,8 +1417,8 @@
     },
     {
       "id": "N16",
-      "date": "2026-12-26",
-      "time": "22:17",
+      "date": "2026-12-27",
+      "time": "20:49",
       "desk": "yasam",
       "channel": "instagram",
       "format": "reel",
@@ -1452,7 +1452,8 @@
           "by": "haklar-guvenlik",
           "at": "2026-12-24T20:20:00+03:00"
         }
-      }
+      },
+      "notes": "Moved from 26 Dec: Sunday is visiting day."
     },
     {
       "id": "N17",
@@ -1895,8 +1896,8 @@
     },
     {
       "id": "N23",
-      "date": "2026-12-25",
-      "time": "20:34",
+      "date": "2026-12-26",
+      "time": "11:46",
       "desk": "gundem",
       "channel": "instagram",
       "format": "reel",
@@ -1920,7 +1921,7 @@
         "https://www.sporx.com/istanbul-da-yagmur-ne-zaman-bitecek-hafta-sonu-hava-nasil-olacak-26-27-ve-28-aralik-tahmini-SXHBQ1188189SXQ",
         "https://www.aydinlik.com.tr/haber/akom-istanbul-icin-uyardi-4-gun-boyunca-yagmur-bekleniyor-605048"
       ],
-      "notes": "AKOM: rain in Istanbul 25 to 28 Dec, no snow expected (Sporx 25 Dec 07:55, Aydınlık 24 Dec).",
+      "notes": "AKOM: rain in Istanbul 25 to 28 Dec, no snow expected (Sporx 25 Dec 07:55, Aydınlık 24 Dec). Moved from 25 Dec: Harry Potter day comes first. AKOM expects rain until 28 Dec; take it out if it really snows.",
       "audio": {
         "id": "599254820508511",
         "title": "Vivaldi's Winter, second movement",
@@ -2147,8 +2148,8 @@
     },
     {
       "id": "N32",
-      "date": "2026-12-27",
-      "time": "20:49",
+      "date": "2026-12-25",
+      "time": "20:58",
       "desk": "yapay",
       "channel": "instagram",
       "format": "post",
@@ -2171,7 +2172,8 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-25T15:28:17+03:00",
         "note": "Round 2, retouched original checked at full size; no ovals, badge, plate or recognisable bottles; shop words correct and generic; parody on our own picture, film named only in the caption; AI credit and source ai present"
-      }
+      },
+      "notes": "Moved to 25 Dec, the day the series starts (Bertuğ, 25 Dec)."
     },
     {
       "id": "N33",
