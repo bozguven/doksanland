@@ -148,9 +148,11 @@
    "name": "First pick from Bertuğ by direct message: can we read it, with its picture?",
    "at": "2026-12-25 20:53",
    "desk": "oneri",
-   "state": "planned",
+   "state": "done",
    "needs": "Bertuğ: switch on message access in the Instagram app of @doksanland, then share one post from his own account",
-   "how": "run community.yml, read the log line of suggest.mjs, then node tools/suggest.mjs"
+   "how": "run community.yml, read the log line of suggest.mjs, then node tools/suggest.mjs",
+   "last": "2026-12-25 16:47",
+   "result": "Works: picture and comment arrive"
   }
  ],
  "ran": {

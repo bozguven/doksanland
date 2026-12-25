@@ -8,6 +8,7 @@ look at every pick, answer every pick. Read `brief.md`, `lessons.md`, `.claude/s
 
 1. `node tools/suggest.mjs` shows what is new and puts the pictures into `out/picks/` (not in git). A pick from the main chat: `node tools/suggest.mjs add "<our idea>"`.
    An open link or a story often shows no more than a still. Nothing to see? Then `later` with "could not see it", and Bertuğ is asked for a screenshot in the last message.
+   What he writes along with a share is his own thought about it: it counts more than the picture. "Only a test" means: no post.
 2. **What exactly is funny?** One sentence: the mechanism, not the picture (a small shopkeeper's revenge; a sign that is too honest).
 3. **Make it ours:** a new line in our voice, on our own photo, clip or AI picture. Test: put both side by side. Would the friend say "that is my post"? Then it is not ours yet.
    Hand it to the desk that does this best (`mizah`, `yasam`, `trend` ...), which makes it. In `campaign.json` the item gets `"desk": "oneri"` and `"pick": <n>`.

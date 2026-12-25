@@ -5,7 +5,22 @@
    "n": "c1",
    "day": "2026-12-25",
    "state": "idea",
-   "idea": "A shop window sign that charges money for asking the way. Funny: a small shopkeeper's revenge. Ours: the bakkal's price list for directions, with 'düz git, kime sorsan gösterir' as the most expensive line"
+   "idea": "Shop window sign that charges money for asking the way. Ours: the corner shop's price list for directions, most expensive line: Düz git, kime sorsan gösterir. Bertuğ likes the idea (chat, 25 Dec). The editor gives it a day",
+   "decided": "2026-12-25"
+  },
+  {
+   "n": 1,
+   "day": "2026-12-25",
+   "state": "no",
+   "idea": "Only a test. A cat asleep on the ticket gate: lovely, but this morning's post was already a cat on a card reader",
+   "decided": "2026-12-25"
+  },
+  {
+   "n": 2,
+   "day": "2026-12-25",
+   "state": "no",
+   "idea": "Only a test: his comment came through",
+   "decided": "2026-12-25"
   }
  ]
 }

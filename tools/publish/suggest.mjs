@@ -24,6 +24,9 @@ try {
     const walk = (o) => { if (typeof o === 'string') { if (/^https:\/\//.test(o)) (/instagram\.com\/(p|reel|reels|stories|share)\//.test(o) ? web.add(o) : media.push(o)); } else if (o && typeof o === 'object') Object.values(o).forEach(walk); };
     walk(d.attachments); walk(d.shares); walk(d.story); for (const l of text.match(/https:\/\/\S+/g) || []) web.add(l);
     let file = ''; for (const u of media) { try { const r = await fetch(u, { signal: AbortSignal.timeout(40000) }), t = r.headers.get('content-type') || '', e = /jpe?g|webp|png/.test(t) ? 'jpg' : /mp4|video/.test(t) ? 'mp4' : ''; if (!r.ok || !e) continue; const b = Buffer.from(await r.arrayBuffer()); if (b.length > 40e6) continue; file = `pick-${n}.${e}`; await put(file, b, t); break; } catch {} }
+    // a comment that he sends along comes as a message of its own: it belongs to the share next to it
+    const near = box.list.find((x) => Math.abs(Date.parse(x.at) - Date.parse(d.created_time)) <= 9e4 && (file || web.size ? !x.file && !x.links.length : !x.text));
+    if (near && !(near.file && file)) { near.text ||= text; near.links.push(...web); near.file ||= file; box.seen.push(m.id); console.log('joined to the pick next to it'); continue; }
     box.list.push({ n, at: d.created_time, text, links: [...web], file, ...(miss.length ? { miss } : {}) }); box.seen.push(m.id);
     console.log(`pick ${n}: ${text ? 'text' : 'no text'}, ${web.size} links, ${file ? file.split('.')[1] : 'no picture'}${miss.length ? `, not readable: ${miss.join(' | ')}` : ''}`);
   }
