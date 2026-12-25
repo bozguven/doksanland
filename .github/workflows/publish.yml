@@ -93,3 +93,4 @@ jobs:
           if [ $(((M + 20) % 30)) -lt 5 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/stats.yml/dispatches" -f ref=main; fi
           if [ $(((M + 10) % 30)) -lt 5 ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/trends.yml/dispatches" -f ref=main; fi
           gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/radar.yml/dispatches" -f ref=main
+          if node tools/tech.mjs due; then gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/tech.yml/dispatches" -f ref=main; fi   # daily health check, about 19:23 Paris

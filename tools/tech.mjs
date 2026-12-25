@@ -1,7 +1,13 @@
 // The free half of the desk Teknik: a daily health check of the whole machine. No AI, reads only, writes clients/doksanland/tech.json (numbers and file names, no secrets).
 //   node tools/tech.mjs          GITHUB_TOKEN or GH_TOKEN and GITHUB_REPOSITORY are optional: without them the GitHub part is left out
+//   node tools/tech.mjs due      exit 0 when today's check is still missing (19:20 to 19:45 Paris). The publisher asks every 5 minutes, GitHub's own clock is not reliable
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { paris } from './jobs.mjs';
+if (process.argv[2] === 'due') {
+  const now = process.argv[3] || paris(); let last = ''; try { last = paris(new Date(JSON.parse(fs.readFileSync('clients/doksanland/tech.json', 'utf8')).at)); } catch {} // no readable result = due
+  process.exit(now.slice(11) >= '19:20' && now.slice(11) < '19:45' && last < `${now.slice(0, 10)} 19:20` ? 0 : 1);
+}
 const D = 'clients/doksanland/', F = [], add = (level, what, fix) => F.push({ level, what, ...(fix ? { fix } : {}) }), rd = (f) => JSON.parse(fs.readFileSync(D + f, 'utf8')), ls = (d) => fs.readdirSync(d);
 // 1. every data file can be read, every tool can start
 for (const f of ls(D).filter((f) => f.endsWith('.json'))) try { rd(f); } catch (e) { add('error', `${f} is broken: ${e.message.slice(0, 80)}`, 'Restore the last good version from git'); }

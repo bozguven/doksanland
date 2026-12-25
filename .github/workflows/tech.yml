@@ -1,4 +1,5 @@
 # Daily health check of the whole machine for the desk Teknik. Free, no AI, changes nothing but clients/doksanland/tech.json and usage.json.
+# The publisher starts it once a day at about 19:23 Paris (node tools/tech.mjs due). The schedule below is only the reserve: GitHub starts it hours late or not at all.
 name: tech
 on:
   workflow_dispatch:
