@@ -52,14 +52,14 @@
    "every": "5 min",
    "from": "05:30",
    "to": "21:30",
-   "what": "Radar reads 11 news feeds and wakes Claude when something is big"
+   "what": "Radar reads 11 news feeds, Google and X, and wakes the editor on duty when something is big, up to 6 times a day"
   },
   {
    "desk": "trend",
-   "every": "3 h",
+   "every": "30 min",
    "from": "00:00",
    "to": "24:00",
-   "what": "Reads which Reels, phrases and sounds rise on 16 Turkish pages, and the topics on X and Google"
+   "what": "Reads which Reels, phrases and sounds rise on 17 Turkish and humor pages"
   },
   {
    "desk": "topluluk",

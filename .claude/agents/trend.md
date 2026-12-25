@@ -8,7 +8,7 @@ Gündem is what happened **today**. You are what everybody **repeats this week**
 
 ## Where you look, in this order
 
-1. **Our trend reader** (free, every 3 hours): `ID=$(gh api repos/bozguven/doksanland/releases --jq '[.[]|select(.draft and .name=="inbox")][0].id'); A=$(gh api repos/bozguven/doksanland/releases/$ID/assets --jq '.[]|select(.name=="trends.json").id'); gh api -H "Accept: application/octet-stream" repos/bozguven/doksanland/releases/assets/$A`
+1. **Our trend reader** (free, every half hour): `ID=$(gh api repos/bozguven/doksanland/releases --jq '[.[]|select(.draft and .name=="inbox")][0].id'); A=$(gh api repos/bozguven/doksanland/releases/$ID/assets --jq '.[]|select(.name=="trends.json").id'); gh api -H "Accept: application/octet-stream" repos/bozguven/doksanland/releases/assets/$A`
    `rising` = posts far above normal on pages like ours, `phrases` = words several pages share, `sounds` = what Instagram lists as trending. Its captions never go into the repository.
 2. **X and Google:** `git fetch origin radar && git show FETCH_HEAD:radar.json`: `x` (topics on X in Türkiye) and `leads` with `searches`.
 3. **Web search:** "akım", "viral replik", "sosyal medyada gündem olan video", "Reels akımı" with the month and year; Onedio, Know Your Meme. Series, films, games and music of the week are yours too.

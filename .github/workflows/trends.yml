@@ -1,4 +1,4 @@
-# Trend reader, every 3 hours (publish.yml starts it). Meta's official API, reads only, no AI. The result is an asset of the draft release "inbox": people with write access only.
+# Trend reader, every half hour (publish.yml starts it). Meta's official API, reads only, no AI. The result is an asset of the draft release "inbox": people with write access only.
 name: trends
 on:
   workflow_dispatch:

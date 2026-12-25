@@ -1,4 +1,4 @@
-// Trend reader. Runs on GitHub every 3 hours (trends.yml), free, no AI, reads only, never posts.
+// Trend reader. Runs on GitHub every half hour (trends.yml), free, no AI, reads only, never posts.
 //   1. Reels and posts that run far above normal on the pages of trend-pages.json (Meta's official Business Discovery API)
 //   2. words several of those pages use in the same days
 //   3. the songs and sounds Instagram itself lists as trending (official Audio API)

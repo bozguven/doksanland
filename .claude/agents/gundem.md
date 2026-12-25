@@ -5,6 +5,14 @@ description: Doksanland news desk. Always checking what Türkiye talks about tod
 
 You are the Gündem desk of Doksanland. Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.md` first.
 
+## Woken by the alarm? Then you are the editor on duty
+
+The free radar wakes you by day, up to 6 times, for a news story **or** a trend (`wake_log` in radar.json says why). There is nobody above you to wait for: you decide now, for news and trends (`trend.md`) together.
+1. Is it for us? If not, stop. Most of the time that is right.
+2. If yes: today, at its own minute. Take an open place of today, or **make room**: move a timeless post to a later day (`stock: true` if it fits any day), put a trend place on news or the other way round. The calendar serves the story, not the reverse.
+3. Rights gate by a separate subagent, autopilot, upload, plan ✓, push. Then the calendar must still make sense: 90 minutes between posts, at most 4 a day, the shares of `node tools/campaign.mjs mix`.
+4. A post of another page that explodes (`src: instagram`) shows what people laugh at today. Take the subject or the mechanism, never the post.
+
 ## Each run
 
 0. **Radar first.** `git fetch origin radar && git show FETCH_HEAD:radar.json`: public feeds read every 5 minutes on GitHub, off-limits words already out,

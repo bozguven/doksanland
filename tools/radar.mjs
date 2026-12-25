@@ -1,7 +1,8 @@
 // News radar. Runs on GitHub every 5 minutes (radar.yml), costs nothing, uses no AI, never posts.
 // Reads public RSS feeds, drops what is off-limits, groups the same story across sources, writes radar.json (branch "radar").
 // A headline here is a lead, never a source: the news desk opens the original.
-// When something is hot it wakes the news desk, at most 4 times a day, through a GitHub release (radar.yml).
+// When something is hot it wakes the editor on duty (news and trends together) through a GitHub release (radar.yml). At most 6 times a day, and part of that is kept for the evening.
+// Every wake is written down with its reason (wake_log): the control room shows it.
 import { writeFileSync, appendFileSync, existsSync, readFileSync } from 'node:fs';
 const FEEDS = [
   ['trends', 'https://trends.google.com/trending/rss?geo=TR'],
@@ -17,7 +18,10 @@ const FEEDS = [
   ['goodnews', 'https://www.goodnewsnetwork.org/feed/'],
 ];
 const TECH = new Set(['webtekno', 'shiftdelete', 'webrazzi']); // three tech sites with the same phone rumour are one voice
-const HOT_SEARCHES = 2000, MAX_WAKES = 4, GAP_MIN = 90;
+const HOT_SEARCHES = 5000, HUGE_SEARCHES = 50000, MAX_WAKES = 6, GAP_MIN = 60;
+const share = (min) => (min < 13 * 60 ? 2 : min < 18 * 60 ? 4 : MAX_WAKES); // wakes allowed until this minute of the day in Türkiye
+// Searches that are only a service (weather, results, shops, what day is it) or not in our alphabet: no story, never a reason to wake anybody.
+const DULL = /[^\u0000-\u024F\u1E00-\u1EFF\u2000-\u206F\s]|hava durumu|\bhava\b|weather|namaz|ezan|ne günü|hangi gün|saat kaç|okullar tatil|sonuç|sorgula|giriş|puan durumu|canlı|izle\b|\bkaç\b|bilet|\bstore\b|\bburcu|nöbetçi|eczane|kargo|e-?devlet|\bvs\b|kurtuluşu/iu;
 // The brief's off-limits list plus what never suits us. Beginnings of words; "=word" means exactly that word.
 const OFF = ('siyas seçim parti =chp =akp =mhp =dem erdoğan imamoğlu bakan cumhurbaş milletvek meclis belediye trump putin netanyahu israil gazze filistin ukrayna rusya ' +
   'savaş asker şehit terör bomba saldırı silah =öldü =ölü öldür ölüm =vefat vefat hayatını cenaze cinayet intihar tecavüz taciz istismar gözaltı tutuk =dava davası mahkeme hapis =kaza kazası kazada ' +
@@ -66,22 +70,31 @@ for (const i of items) {
   const g = groups.find((g) => g.some((j) => j.title === i.title || [...k].filter((w) => j.k.has(w)).length >= 3));
   g ? g.push({ ...i, k }) : groups.push([{ ...i, k }]);
 }
+// Already ours: what stands in the calendar of the last three days or later wakes nobody again.
+const ours = (() => { try { return JSON.parse(readFileSync('clients/doksanland/campaign.json', 'utf8')).items.filter((i) => Date.parse(i.date) > now - 3 * 864e5).map((i) => keys(`${i.title} ${i.caption_tr || ''}`)); } catch { return []; } })();
+const known = (s) => { const k = [...keys(s)]; return ours.some((o) => k.filter((w) => o.has(w)).length >= 2); };
 const leads = groups.map((g) => {
   const { k, ...top } = g[0], sources = [...new Set(g.map((i) => i.src))], searches = Math.max(...g.map((i) => i.searches || 0));
-  return { ...top, sources, searches, hot: searches >= HOT_SEARCHES || new Set(sources.map((x) => TECH.has(x) ? 'tech' : x.split('-')[0])).size >= 2, also: g.slice(1, 4).map((i) => `${i.src}: ${i.title}`) };
+  return { ...top, sources, searches, hot: !DULL.test(top.title) && !known(`${top.title} ${top.about || ''}`) && (searches >= HOT_SEARCHES || new Set(sources.map((x) => TECH.has(x) ? 'tech' : x.split('-')[0])).size >= 2 && !(searches && searches < 1000)), huge: searches >= HUGE_SEARCHES, also: g.slice(1, 4).map((i) => `${i.src}: ${i.title}`) };
 }).sort((a, b) => b.hot - a.hot || b.sources.length - a.sources.length || b.searches - a.searches || b.at.localeCompare(a.at)).slice(0, 60);
+
+// A post of a page like ours that explodes today is a lead too (tools/trends.mjs; only the page and the link are written here, never its text).
+if (existsSync('trends-in.json')) try {
+  for (const r of JSON.parse(readFileSync('trends-in.json', 'utf8')).rising.filter((r) => r.days < 0.5 && r.times_normal >= 6 && (r.likes || 0) >= 5000).slice(0, 3))
+    leads.unshift({ src: 'instagram', title: `A post of @${r.page} runs ${Math.round(r.times_normal)} times above normal`, link: r.link, at: new Date(now - r.days * 864e5).toISOString(), sources: ['instagram'], searches: 0, hot: true, also: [] });
+} catch {}
 
 // Wake the news desk? Only for a hot lead it has not been told about, by day in Türkiye, with room between two wakes.
 const told = new Set(old.told || []), ist = new Date(now + 3 * 36e5), day = ist.toISOString().slice(0, 10), min = ist.getUTCHours() * 60 + ist.getUTCMinutes();
-let wakes = (old.wakes || []).filter((w) => now - Date.parse(w) < 48 * 36e5);
-const fresh = leads.filter((l) => l.hot && !told.has(l.title));
+let wake_log = (old.wake_log || []).slice(-20), wakes = (old.wakes || []).filter((w) => now - Date.parse(w) < 48 * 36e5);
+const mark = (l) => l.src === 'instagram' ? l.link : l.title, fresh = leads.filter((l) => l.hot && !told.has(mark(l))), huge = fresh.some((l) => l.huge);
 const today = wakes.filter((w) => new Date(Date.parse(w) + 3 * 36e5).toISOString().slice(0, 10) === day).length;
-const why = !fresh.length ? 'nothing new and hot' : min < 450 || min > 1410 ? 'night in Türkiye' : today >= MAX_WAKES ? `${MAX_WAKES} wakes today already`
-  : wakes.length && now - Date.parse(wakes.at(-1)) < GAP_MIN * 6e4 ? 'woken a short while ago' : '';
+const why = !fresh.length ? 'nothing new and hot' : min < 450 || min > 1410 ? 'night in Türkiye' : today >= MAX_WAKES ? `${MAX_WAKES} wakes today already` : today >= share(min) && !huge ? 'the wakes until now are used, the rest is kept for later today'
+  : wakes.length && now - Date.parse(wakes.at(-1)) < GAP_MIN * 6e4 && !huge ? 'woken a short while ago' : '';
 if (!why) {
   // radar.yml turns this into a release "news-..." and that release starts the Claude task "Doksanland gündem alarmı". No key anywhere.
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, 'wake=true\n');
-  console.log(`Waking the news desk for: ${fresh.map((l) => l.title).join(' | ')}`); wakes.push(new Date(now).toISOString()); for (const l of fresh) told.add(l.title);
+  console.log(`Waking the news desk for: ${fresh.map((l) => l.title).join(' | ')}`); wakes.push(new Date(now).toISOString()); for (const l of fresh) told.add(mark(l)); wake_log.push({ at: wakes.at(-1), why: fresh.slice(0, 3).map((l) => l.title.slice(0, 90)) });
 } else console.log(`News desk not woken: ${why}`);
-writeFileSync('radar.json', JSON.stringify({ at: new Date(now).toISOString(), health, wakes, told: [...told].slice(-200), x, leads }, null, 1));
+writeFileSync('radar.json', JSON.stringify({ at: new Date(now).toISOString(), health, wakes, wake_log, told: [...told].slice(-200), x, leads }, null, 1));
 console.log(JSON.stringify(health)); for (const l of leads.slice(0, 30)) console.log(l.hot ? 'HOT' : '   ', l.searches || '', l.sources.join('+'), '|', l.title, l.about ? `(${l.about})` : '');

@@ -20,6 +20,12 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: git fetch -q origin radar && git show FETCH_HEAD:radar.json > radar-old.json || rm -f radar-old.json
+      - name: What the trend reader found (private draft release)
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" --jq '[.[]|select(.draft and .name=="inbox")][0].id // empty')
+          A=$(gh api "repos/$GITHUB_REPOSITORY/releases/$ID/assets" --jq '.[]|select(.name=="trends.json").id' | head -1)
+          [ -n "$A" ] && gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$A" > trends-in.json || true
       - id: radar
         run: node tools/radar.mjs
       - name: Put it on the branch radar

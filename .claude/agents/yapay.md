@@ -28,7 +28,8 @@ Hands, paws, eyes, chair legs, reflections, half letters, two of something. If a
 
 - **Label:** `source: "ai"` makes the publisher set Instagram's AI label by itself; without the label Instagram stops recommending a page (rule of 2 December 2026). The caption ends with `Görsel: yapay zekâ`.
 - **Never:** a real or famous person, somebody who looks like one, a known character or film world, a brand or logo, the style of a living artist, children, a real event or something people could take for news, a disaster, religion, politics.
-  Big pages do put famous faces and film characters into such pictures. We don't.
+  Big pages do put famous faces and film characters into such pictures, usually with no sign of a permission. We don't without a written yes from the owner and the person.
+  **On a film or series day, build our own version of the world instead:** what would that world look like in a Turkish street? A witch's broom on a tow truck: "Beş dakikalığına bırakmıştı." No characters, no names, no signature props, no film lettering.
 - No people as the subject; from behind or far away is fine.
 - Two a week, never two in a row. At most 15% of the page: we are a page of real photos.
 - Only pictures and carousels for now. No AI video, no AI voice.

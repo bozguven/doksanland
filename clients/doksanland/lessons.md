@@ -9,6 +9,8 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 25 Dec 2026: he wants posts like "Hogwarts'ın Sürpiz Konukları" (Turkish celebrities as film characters, made with AI). Checked that day: labelled as AI, no partnership label, no sign of a permission. Without a written yes of the studio and of the people shown, we take the subject and the day, not the characters or the faces: our own magic world (a broom on a tow truck).
+- 25 Dec 2026: "if an important today news is coming in, the editor can only see it at 8am… is it logical?" No: whoever the alarm wakes is the editor on duty (gundem.md).
 - 25 Dec 2026: he saw an AI post at @halkekmag and wants a team for it: "we must have another agent department who does ai content". See `yapay.md`. Another page he likes: @tatsizfotolar (stiff stock-photo and GTA pictures with a flat line).
 - 25 Dec 2026: "I like these new repertition" (news 30, trends 20, humor 25, daily life 15, nostalgia 5, others 5) and "these numbers must also change with the analytics": see tools/mix.mjs.
 - 25 Dec 2026: "in humor we have to follow trends… başımla beraber, it couldve been used somewhere in the posts". Trends are a desk of their own now (`trend.md`). He likes @heterosavar: "funny people we could inspire and follow". And names must say what a desk does: Teneffüs is now Mizah.
