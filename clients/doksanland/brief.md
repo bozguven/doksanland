@@ -116,11 +116,11 @@ and `analitik` reads who our followers are (from 100 followers). News never fall
 | **Yapay** | AI pictures of scenes no camera could take, with a true line and always with Instagram's AI label (from 25 Dec 2026) | 10%, at most 15% |
 | **Repost** | Great photos and clips by others, with a licence or the author's yes | 0%, rises when creators say yes |
 
-Plus **Fotoğraf** (photos and clips for everyone), **Tasarım**, **Video**, **Haklar ve Güvenlik**, **Yayıncı**, **Topluluk**, **Analitik**.
+Plus **Fotoğraf** (photos and clips for everyone), **Tasarım**, **Video**, **Haklar ve Güvenlik**, **Yayıncı**, **Topluluk**, **Analitik**, **Teknik** (checks and improves the machine every evening).
 
 ## Photos: real, and allowed
 
-Every post starts with a real photo or real footage. Two exceptions: chart jokes, and one post in ten from the desk **Yapay**, an AI picture that says so.
+Every post starts with a real photo or real footage. Two exceptions: chart jokes, and AI pictures from the desk **Yapay**, which always say so: its own two ideas a week, and help for the other desks when three photo searches found nothing good. Never for news. Together at most one post in four (Bertuğ, 25 Dec 2026).
 Every photo is a line in `photos.json`, every clip a line in `clips.json`, with source, licence and author. No line, no render.
 Clips: Pexels videos need no key. Find the page with a web search, put the id in `clips.json`, push, and look at the contact sheet on the branch `clip-look`.
 Sound: small life, grand music, from Instagram's own cleared library through its Audio API (`.claude/skills/ses`). Never a song from anywhere else, never a synthesised tune.

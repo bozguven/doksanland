@@ -77,6 +77,8 @@ if (cmd === 'today') {
   const P = c.items.filter((i) => i.format !== 'story' && ['published', 'approved', 'ready', 'planned'].includes(i.status) && i.date >= day(-7) && i.date <= day(7));
   console.log(`Posts of the last and next 7 days: ${P.length}, ${P.filter((i) => i.status === 'planned').length} of them still open places (stories not counted)`);
   for (const [d, want] of Object.entries(mix)) { const n = P.filter((i) => i.desk === d).length, is = Math.round(100 * n / (P.length || 1)); console.log(`${d.padEnd(10)} plan ${String(want).padStart(2)}%  now ${String(is).padStart(2)}% (${n})  ${is < want - 5 ? 'too few' : is > want + 5 ? 'too many' : 'ok'}`); }
+  const J = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'clients', CLIENT, f), 'utf8')), V = Object.fromEntries(J('visuals.json').map((v) => [v.id, v])), H = J('photos.json').photos, ai = P.filter((i) => (i.visuals || []).some((q) => H[V[q]?.photo]?.source === 'ai')).length;
+  console.log(`AI pictures, all desks together: ${ai} of ${P.length} (${Math.round(100 * ai / (P.length || 1))}%, at most 25%)`);
 } else if (cmd === 'list') {
   const [from = '0000', to = '9999'] = args;
   for (const i of [...c.items].sort(byTime)) {

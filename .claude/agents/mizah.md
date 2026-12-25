@@ -22,3 +22,7 @@ Start from the photo as often as from the line. Never a person, body, accent, re
 `line` (on the photo) · `format` · slide by slide if a carousel · `caption_tr` · `photo` (what the picture must show, plus two
 search phrases in English) · `sources` · `send_to` (the one kind of person someone would send this to).
 Three candidates, best first, with one honest sentence on the weakness of each.
+
+## No good photo?
+
+Ask `fotograf` first. When three searches found nothing good, `yapay` can make the picture for you (rules in its file, "You also help the others"). The post stays yours. It carries the AI label and `Görsel: yapay zekâ`.

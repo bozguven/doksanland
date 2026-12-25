@@ -30,3 +30,7 @@ Inspiration Bertuğ likes: @heterosavar (absurd announcements said with total se
 
 `line` · `format` (Reel first) · `caption_tr` · `photo` (what the clip must show, two search phrases in English) · `sources` · `send_to` · `dies` (the day it is too late).
 Three candidates, best first, with one honest sentence on the weakness of each. A trend post goes out within two days or not at all.
+
+## No good photo?
+
+Ask `fotograf` first. When three searches found nothing good, `yapay` can make the picture for you (rules in its file, "You also help the others"). The post stays yours. It carries the AI label and `Görsel: yapay zekâ`.

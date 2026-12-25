@@ -41,9 +41,11 @@
    "name": "Evening shift",
    "desks": [
     "topluluk",
-    "yayin"
+    "yayin",
+    "haklar",
+    "teknik"
    ],
-   "what": "Checks that everything went out, answers comments"
+   "what": "Checks that everything went out, answers comments, checks the machine and makes one thing better"
   }
  ],
  "always": [
@@ -66,7 +68,7 @@
    "every": "5 min",
    "from": "00:00",
    "to": "24:00",
-   "what": "Collects new comments and wakes Claude when somebody writes, at most 4 times a day"
+   "what": "Collects new comments and wakes Claude when somebody writes, at most 6 times a day"
   },
   {
    "desk": "analitik",
@@ -81,6 +83,13 @@
    "from": "00:00",
    "to": "24:00",
    "what": "Sends what is due and checks every coming post for errors"
+  },
+  {
+   "desk": "teknik",
+   "every": "once a day",
+   "from": "19:23",
+   "to": "19:40",
+   "what": "Free health check: every job, every file, the stock, the share of AI pictures"
   }
  ],
  "account_status": {

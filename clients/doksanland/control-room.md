@@ -27,7 +27,7 @@ before reading anything else if it is due within the hour. `kind: note` → that
 Also: something only he can decide → `ask: "<the question>"` on the item in campaign.json (shows under "Needs you"). A job only he can do → `meta/todo` `items: [{title, why}]`.
 Shift times and the account status live in `clients/doksanland/room.json`. Instagram's Account Status is not in the API: he sends a screenshot, write the date there.
 Other jobs (follows, tests, renewals) come from `clients/doksanland/jobs.json` and stand under "Other jobs planned".
-Desk ids: yonetmen, gundem, trend, mizah, yasam, yapay, nostalji, repost, fotograf, tasarim, video, hikaye, haklar, yayin, analitik, topluluk.
+Desk ids: yonetmen, gundem, trend, mizah, yasam, yapay, nostalji, repost, fotograf, tasarim, video, hikaye, haklar, yayin, analitik, topluluk, teknik.
 English for the page's text, Turkish for the posts. No commenter names, no secrets.
 
 ## iPhone widget

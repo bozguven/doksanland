@@ -1,0 +1,38 @@
+// The free half of the desk Teknik: a daily health check of the whole machine. No AI, reads only, writes clients/doksanland/tech.json (numbers and file names, no secrets).
+//   node tools/tech.mjs          GITHUB_TOKEN or GH_TOKEN and GITHUB_REPOSITORY are optional: without them the GitHub part is left out
+import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
+const D = 'clients/doksanland/', F = [], add = (level, what, fix) => F.push({ level, what, ...(fix ? { fix } : {}) }), rd = (f) => JSON.parse(fs.readFileSync(D + f, 'utf8')), ls = (d) => fs.readdirSync(d);
+// 1. every data file can be read, every tool can start
+for (const f of ls(D).filter((f) => f.endsWith('.json'))) try { rd(f); } catch (e) { add('error', `${f} is broken: ${e.message.slice(0, 80)}`, 'Restore the last good version from git'); }
+for (const d of ['tools', 'tools/publish']) for (const f of ls(d).filter((f) => f.endsWith('.mjs'))) try { execFileSync('node', ['--check', `${d}/${f}`], { stdio: 'pipe' }); } catch { add('error', `${d}/${f} does not start`, 'Look at the last change of this file'); }
+// 2. desks: everybody on the page has instructions, and the other way round
+const room = rd('room.json'), file = { yonetmen: 'genel-yayin-yonetmeni', haklar: 'haklar-guvenlik', yayin: null }, desks = new Set(room.shifts.flatMap((s) => [...s.desks, ...(s.monday || [])]));
+for (const d of desks) { const f = d in file ? file[d] : d; if (f && !fs.existsSync(`.claude/agents/${f}.md`)) add('error', `the desk ${d} has no instructions`, 'Write its file in .claude/agents'); }
+const known = new Set([...desks].map((d) => file[d] || d)); for (const f of ls('.claude/agents')) if (!known.has(f.replace('.md', ''))) add('note', `${f} works in no shift`, 'Put it into a shift in room.json or remove it');
+// 3. files that the rules point to exist
+const docs = ['CLAUDE.md', D + 'brief.md', D + 'control-room.md', D + 'permission-mail.md', '.claude/commands/gunluk.md', ...ls('.claude/agents').map((f) => '.claude/agents/' + f)], gone = new Set();
+for (const f of docs) for (const m of fs.readFileSync(f, 'utf8').matchAll(/`(?:node |bash )?((?:tools|clients|templates|\.claude|\.github)\/[\w./-]+\.(?:mjs|md|json|sh|yml|html|py))/g)) if (!fs.existsSync(m[1])) gone.add(`${f} points to ${m[1]}, which is gone`);
+for (const g of gone) add('error', g, 'Correct the path or bring the file back');
+// 4. the page: coming days, stock, share of AI pictures
+const c = rd('campaign.json').items, V = Object.fromEntries(rd('visuals.json').map((v) => [v.id, v])), P = rd('photos.json').photos, now = Date.now(), day = (n) => new Date(now + n * 864e5).toISOString().slice(0, 10);
+const feed = c.filter((i) => i.format !== 'story' && ['published', 'approved'].includes(i.status)), next = feed.filter((i) => i.status === 'approved' && i.date <= day(3) && !i.stock), stock = c.filter((i) => i.stock && i.status === 'approved'), near = feed.filter((i) => i.date >= day(-7) && i.date <= day(7)), ai = near.filter((i) => (i.visuals || []).some((q) => P[V[q]?.photo]?.source === 'ai'));
+if (next.length < 4) add('error', `only ${next.length} approved posts for the next 3 days`, 'The morning shift fills them');
+if (stock.length < 4) add('note', `only ${stock.length} posts in the stock`, 'Humor and daily life make new timeless ones');
+if (near.length >= 8 && ai.length / near.length > 0.25) add('error', `${ai.length} of ${near.length} posts are AI pictures, more than one in four`, 'Real photos next');
+// 5. notebook sizes: too long means nobody reads it
+for (const [f, max] of [['lessons.md', 14000], ['brief.md', 26000]]) { const n = fs.statSync(D + f).size; if (n > max) add('note', `${f} is long (${Math.round(n / 1000)} KB)`, 'Merge old lines, keep the meaning'); }
+// 6. GitHub: did every free job run and succeed in the last 24 hours?
+const T = process.env.GITHUB_TOKEN || process.env.GH_TOKEN, R = process.env.GITHUB_REPOSITORY || 'bozguven/doksanland', jobs = {};
+if (T) try {
+  const g = async (u) => (await fetch(`https://api.github.com/repos/${R}/${u}`, { headers: { Authorization: `Bearer ${T}`, Accept: 'application/vnd.github+json' } })).json(), since = new Date(now - 864e5).toISOString().slice(0, 19) + 'Z';
+  for (const w of (await g('actions/workflows?per_page=50')).workflows || []) {
+    const [all, bad, last] = await Promise.all([g(`actions/workflows/${w.id}/runs?per_page=1&created=>=${since}`), g(`actions/workflows/${w.id}/runs?per_page=1&status=failure&created=>=${since}`), g(`actions/workflows/${w.id}/runs?per_page=1&status=completed`)]);
+    const l = last.workflow_runs?.[0]; jobs[w.name] = { runs: all.total_count ?? 0, failed: bad.total_count ?? 0, last: l?.conclusion || null };
+    if (l?.conclusion === 'failure') add('error', `the job ${w.name} failed the last time (${l.created_at.slice(0, 16)})`, l.html_url); else if ((bad.total_count || 0) > 2) add('note', `the job ${w.name} failed ${bad.total_count} times in 24 hours, but works again`);
+  }
+  for (const n of ['publish', 'radar', 'community', 'stats', 'trends']) if (jobs[n] && !jobs[n].runs) add('error', `the job ${n} did not run for 24 hours`, 'cron-job.org or its key: see jobs.json, github-key');
+} catch (e) { add('note', 'GitHub could not be asked: ' + e.message); }
+const out = { _: 'Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.', at: new Date().toISOString(), errors: F.filter((f) => f.level === 'error').length, findings: F, numbers: { posts_ready_3_days: next.length, stock: stock.length, ai_share: near.length ? Math.round(100 * ai.length / near.length) : 0 }, jobs };
+fs.writeFileSync(D + 'tech.json', JSON.stringify(out, null, 1) + '\n');
+console.log(F.length ? F.map((f) => `${f.level.toUpperCase()} ${f.what}${f.fix ? ` → ${f.fix}` : ''}`).join('\n') : 'Everything is healthy.'); console.log(JSON.stringify(out.numbers));

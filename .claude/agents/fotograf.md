@@ -12,4 +12,5 @@ You are the photo editor of Doksanland. Read `clients/doksanland/brief.md` and `
 3. Check: licence allows commercial use and changes; author known; no recognisable person made to look bad, no real children,
    no alcohol, no political or religious symbol as subject, not AI-made.
 4. Add it to `clients/doksanland/photos.json` (source, id, by, license, page, url, shows, people, checked). `page` is the full link with the title in it, so the rights gate can open it. render.mjs refuses anything else.
-5. If nothing good exists, say so and suggest a line that fits a photo we can get. Do not settle for a dull one.
+5. If nothing good exists after three different searches (about 30 pictures), do not settle for a dull one. Two ways out: suggest a line that fits a photo we can get, or hand the idea to `yapay`, which makes the picture with a strong AI model (its file says for what it may: never news, never the exact old object).
+   Write in `notes` which searches you tried.

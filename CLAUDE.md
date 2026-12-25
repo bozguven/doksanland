@@ -18,7 +18,8 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
 5. Bertuğ follows the work in the control room: `clients/doksanland/control-room.md`. Log what each desk really did.
 6. **`clients/doksanland/jobs.json` (`node tools/jobs.mjs`) holds every promise that is not a post:** follows, tests, renewals, monthly checks. Promised something? Put it there the same minute, with a desk and a time.
    Before telling Bertuğ what comes next, run it and name every job in it. Late jobs and shifts that did not report show up by themselves in the control room.
-7. The newsroom is in `.claude/agents/`; the daily run is `.claude/commands/gunluk.md`.
+7. **Every decision goes to GitHub the same minute** (Bertuğ, 25 Dec 2026): a rule, a desk, a tool, a lesson. Commit, push to `main`, check that `git status` is clean. An unsaved change does not exist for the next shift.
+8. The newsroom is in `.claude/agents/`; the daily run is `.claude/commands/gunluk.md`.
 
 ## Rules (never break these)
 
@@ -49,11 +50,12 @@ clients/doksanland/
   visuals.json      every image: the photo, the line on it, the layout
   learned.md        our numbers by desk, format, music, hour (tools/learn.mjs, after every count)
   permissions.json  every request to use somebody's work, and its answer (tools/permissions.mjs, rules in permission-mail.md)
+  tech.json         the daily health check (tools/tech.mjs, tech.yml, free); shifts.md: copy of the shift prompts
   jobs.json         every promised job that is not a post, and when each shift last ran (tools/jobs.mjs)
   room.json         shift times and account status shown in the control room
   lessons.md        the shared notebook: what to do differently next time
 .claude/agents/     genel-yayin-yonetmeni (editor) · gundem · trend · mizah · yasam · yapay (AI pictures) · nostalji · repost · hikaye (stories)
-                    · fotograf (photo editor) · tasarim (design) · video · haklar-guvenlik (rights gate) · analitik
+                    · fotograf (photo editor) · tasarim (design) · video · haklar-guvenlik (rights gate) · analitik · teknik (health check, one improvement a day)
 .claude/commands/   gunluk (daily newsroom run)
 .claude/skills/     voice-tr · ses (sound) · hyperframes · hyperframes-cli · social
 templates/photo.html the house look: real photo + one line

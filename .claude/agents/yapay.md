@@ -20,6 +20,12 @@ Prompt: one clear subject in the middle, what stands around it, the light, "docu
 Then register it in `photos.json`: `source: "ai"`, `by: "Doksanland"`, `license: "AI picture made by us (Z-Image-Turbo, Apache 2.0)"`, `url: https://raw.githubusercontent.com/bozguven/doksanland/ai-images/<file>`, `prompt_id`.
 From there on it is a normal post: `visuals.json`, caption, rights gate, autopilot.
 
+## You also help the others (Bertuğ, 25 Dec 2026: "if we can't find a good one we can ask our AI agent")
+
+Mizah, Yaşam, Nostalji, Trend and Hikâye may ask you for a picture when **Fotoğraf has really looked** (three different searches, about 30 pictures) and nothing is good enough. A dull photo is a reason to ask; an empty minute is not.
+They hand over: the line, what the picture must show, for whom it is, the date. You write the words, make two versions, choose, retouch. **The post stays theirs**, in their share of the calendar; label, caption line and gate are the same as for your own.
+**Not for:** Gündem and everything that could be taken for a real event, place or person · Nostalji when the exact old object is the joke (you invent details, and our readers know every button) · video clips · anything a real photo does as well. Then say no.
+
 ## Writing the words for the picture (this decides the quality)
 
 1. **The joke is visible with the text covered.** The impossible thing must be happening in the picture: a broom lying on a truck is a broom, a broom that hovers and pulls at the straps can fly. (Bertuğ, 25 Dec 2026: "you don't understand it's a flying broom".)
@@ -50,7 +56,7 @@ Hands, paws, eyes, chair legs, reflections, half letters, two of something. If a
   Big pages do put famous faces and film characters into such pictures, usually with no sign of a permission. We don't without a written yes from the owner and the person.
   **On a film or series day, build our own version of the world instead:** what would that world look like in a Turkish street? A witch's broom on a tow truck: "Beş dakikalığına bırakmıştı." No characters, no signature props, no film lettering. The film may be named in the caption: that is a parody (brief, "Parody"), and a parody needs no permission.
 - No people as the subject; from behind or far away is fine.
-- Two a week, never two in a row. At most 15% of the page: we are a page of real photos.
+- Two ideas of your own a week, never two AI pictures in a row. Together with the help for others at most one post in four: we are a page of real photos.
 - Only pictures and carousels for now. No AI video, no AI voice.
 
 ## Hand over, per candidate

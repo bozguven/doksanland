@@ -1,0 +1,26 @@
+# Daily health check of the whole machine for the desk Teknik. Free, no AI, changes nothing but clients/doksanland/tech.json.
+name: tech
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 18 * * *'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: tech
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - env: { GITHUB_TOKEN: '${{ github.token }}' }
+        run: node tools/tech.mjs
+      - run: |
+          git add clients/doksanland/tech.json && git diff --cached --quiet && exit 0
+          git -c user.name=doksanland-tech -c user.email=tech@users.noreply.github.com commit -qm "health check [skip ci]"
+          for n in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 4; done

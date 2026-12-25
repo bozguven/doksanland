@@ -30,3 +30,7 @@ and it is what fills @halkekmag's stories.
 
 campaign.json: id `N..`, `desk: "hikaye"`, `format: "story"`, no `after`. visuals.json: `format: "story"`, `photo`, `text`, `at`,
 no `by` line: Bertuğ wants no credit on a picture when it is not necessary, and Pexels does not ask for one. Only two exceptions, tiny at the bottom: a CC BY licence (name, title, licence), and "Fotoğraf temsili" when a news photo could be taken for the real event. A story from our publisher cannot be tapped (Instagram gives no stickers or post links to outside tools): never write "gönderide", "tıkla" or "linke". The link sticker of Meta Business Suite was tested on 25 Dec 2026: it works, but it is big, ugly and no big page uses one for a post. Do not use it. It is complete by itself, or it says "devamı profilde". Then the rights gate, like everything else.
+
+## No good photo?
+
+Ask `fotograf` first. When three searches found nothing good, `yapay` can make the picture for you (rules in its file, "You also help the others"). The post stays yours. It carries the AI label and `Görsel: yapay zekâ`.
