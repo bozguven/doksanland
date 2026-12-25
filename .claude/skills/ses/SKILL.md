@@ -47,6 +47,7 @@ When a trending song in the library fits the joke by itself, take it: that is th
 4. `campaign.json`: `"audio": {"id": "...", "title": "...", "artist": "...", "alt": "<second choice id, same rules: it goes out unseen if the first is refused>", "source": "Instagram Audio API"}`. Recipe without `tune`
    and `sound`. The publisher refuses a Reel with neither `audio` nor `own_sound`.
 5. `gh api -X POST .../workflows/try-audio.yml/dispatches -f ref=main -f 'inputs[ids]=N20'`: Instagram must answer OK. It never publishes.
+   **OK only means that the song exists. It does not mean that anybody hears it** (N13 and N22 went out silent on 25 Dec 2026). After every Reel the publisher asks Instagram for `media_audio_type` and writes it into `published.instagram_reel.sound`: `MUSIC` is right. Anything else stops all Reels with a song by itself until the one with `audio.proof` went out as `MUSIC`. Never set `proof` on two Reels at once. Songs only arrive when Instagram fetches the video from publish-media (`video_url`), never with a direct upload.
 6. Not the same piece twice within 10 Reels. The Music table in `clients/doksanland/learned.md` shows which pieces get sent: with "fair" trust or better it beats the table above.
 7. No boosting a Reel with music as an ad without a new check (the songs are cleared for posts).
 8. We measure but can't hear. The control room (Planner, "Music of the coming Reels") links every song to `https://www.instagram.com/reels/audio/<id>/`; for a piece not in this table, say so in the shift's last message.

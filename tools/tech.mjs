@@ -23,6 +23,7 @@ if (near.length >= 8 && ai.length / near.length > 0.25) add('error', `${ai.lengt
 const twice = {}; for (const [k, p] of Object.entries(P)) if (p.source === 'pexels') (twice[p.id] ||= []).push(k); for (const [id, k] of Object.entries(twice)) if (k.length > 1) add('error', `the same photo ${id} is registered twice: ${k.join(', ')}`, 'Keep one name; never use one photo in two posts of the same month');
 // 5. notebook sizes: too long means nobody reads it
 for (const [f, max] of [['lessons.md', 14000], ['brief.md', 26000]]) { const n = fs.statSync(D + f).size; if (n > max) add('note', `${f} is long (${Math.round(n / 1000)} KB)`, 'Merge old lines, keep the meaning'); }
+for (const i of c) { const r = i.published?.instagram_reel; if (i.audio?.id && r && !r.deleted && r.sound && r.sound !== 'MUSIC' && now - Date.parse(r.at) < 3 * 864e5) add('error', `the Reel ${i.id} is live without its song`, 'See .claude/skills/ses, step 5'); }
 // what we use: warn before something runs out
 const U = fs.existsSync(D + 'usage.json') ? rd('usage.json').services || {} : {};
 if (U.vercel?.left != null && U.vercel.left < 1) add('error', `only $${U.vercel.left} of the free picture credit is left`, 'No new AI pictures until it renews. Buying credit is only for Bertuğ to decide');

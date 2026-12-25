@@ -1371,7 +1371,8 @@
       "published": {
         "instagram_reel": {
           "id": "18147019603619598",
-          "at": "2026-12-25T09:07:38.550Z"
+          "at": "2026-12-25T09:07:38.550Z",
+          "sound": "ORIGINAL_SOUND"
         }
       }
     },
@@ -1908,7 +1909,8 @@
       "published": {
         "instagram_reel": {
           "id": "18432792208158702",
-          "at": "2026-12-25T14:52:51.613Z"
+          "at": "2026-12-25T14:52:51.613Z",
+          "sound": "ORIGINAL_SOUND"
         }
       }
     },
@@ -2389,6 +2391,47 @@
         "at": "2026-12-25T16:13:12+03:00",
         "note": "New version: AI original checked at full size, no letters, brands or recognisable face; generic folk Santa, no faith content; AI credit and source ai present. Under 6 hours: only with Bertuğ's own yes, not autopilot"
       }
+    },
+    {
+      "id": "N41",
+      "date": "2026-12-25",
+      "time": "18:20",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "Hogwarts mektubunuz dağıtıma çıktı (baykuş)",
+      "caption_tr": "harry potter dizisi bugün başladı. bizim mektup hâlâ şubede.\n\nKaynak: HBO Max yayın takvimi\nVideo temsili: Jari Lobo / Pexels",
+      "visuals": [
+        "video:reel-n22"
+      ],
+      "credit": null,
+      "needs": [
+        "Bertuğ's yes: delete the silent N22 and put the owl up again"
+      ],
+      "status": "ready",
+      "send_to": "the friend who still waits for the Hogwarts letter",
+      "sources": [
+        "https://www.broadbandtvnews.com/2026/12/02/hbo-max-confirms-global-harry-potter-premiere-schedule/",
+        "https://www.turkgun.com/televizyon-dizi-film/harry-potter-dizisi-ne-zaman-saat-kacta-25-aralik-2026-hbo-max/429408",
+        "https://press.wbd.com/us/media-release/hbo-0/harry-potter/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas"
+      ],
+      "notes": "Second start of N22, which went out silent. First Reel sent the documented way: it proves the sound (published.instagram_reel.sound must be MUSIC). Only with his yes in the main chat; other shifts leave it alone.",
+      "audio": {
+        "id": "1893470571021449",
+        "title": "Sugar Plum Fairy 15s",
+        "artist": "Man DeLorean",
+        "alt": "151795265451275",
+        "source": "Instagram Audio API",
+        "proof": true
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-25T10:34:34+03:00",
+        "note": "Round 2: courier wording and author read at the source; facts from Türkgün and Broadband TV News"
+      },
+      "approval": null
     }
   ]
 }
