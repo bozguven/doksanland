@@ -1,0 +1,19 @@
+{
+ "id": "n22",
+ "clip": "baykus-donen",
+ "start": 6.2,
+ "sec": 9,
+ "focus": 0.5,
+ "lines": [
+  {
+   "v": "n22-1-text",
+   "from": 0,
+   "to": 2.6
+  },
+  {
+   "v": "n22-2-text",
+   "from": 2.6,
+   "to": 10
+  }
+ ]
+}

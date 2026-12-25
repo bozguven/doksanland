@@ -320,6 +320,39 @@
    "shows": "Turkish breakfast table with tea, bread and olives",
    "people": "none",
    "checked": "2026-12-24"
+  },
+  "tencere": {
+   "source": "pexels",
+   "id": 20682392,
+   "by": "Clément Proust",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/20682392/",
+   "url": "https://images.pexels.com/photos/20682392/pexels-photo-20682392.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "pot with a red lid on a gas stove, dark kitchen",
+   "people": "none",
+   "checked": "2026-12-25"
+  },
+  "kopek-laptop": {
+   "source": "pexels",
+   "id": 4297813,
+   "by": "ready made",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/4297813/",
+   "url": "https://images.pexels.com/photos/4297813/pexels-photo-4297813.jpeg?auto=compress&cs=tinysrgb&w=3000",
+   "shows": "golden retriever lying next to a laptop on a bed",
+   "people": "none",
+   "checked": "2026-12-25"
+  },
+  "tombala": {
+   "source": "pexels",
+   "id": 8803363,
+   "by": "Tatiana Аzatskaya",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/8803363/",
+   "url": "https://images.pexels.com/photos/8803363/pexels-photo-8803363.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "wooden lotto barrels and cards on a flowered tablecloth",
+   "people": "none",
+   "checked": "2026-12-25"
   }
  }
 }

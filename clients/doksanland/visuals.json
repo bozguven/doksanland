@@ -390,5 +390,99 @@
   "at": "top",
   "focus": "92% 100%",
   "zoom": 1.55
+ },
+ {
+  "id": "n22-1-text",
+  "format": "story",
+  "clip": "baykus-donen",
+  "text": "Hogwarts mektubunuz\ndağıtıma çıktı.",
+  "at": "bottom",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n22-2-text",
+  "format": "story",
+  "clip": "baykus-donen",
+  "text": "Adreste bulunamadı.",
+  "at": "bottom",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n23-1-text",
+  "format": "story",
+  "clip": "yagmur-cam",
+  "text": "İstanbul'da kar\nyağan tek yer:\nWhatsApp.",
+  "at": "top",
+  "type": "serif",
+  "layer": "text"
+ },
+ {
+  "id": "n24-1-text",
+  "format": "story",
+  "clip": "kedi-kutu",
+  "text": "“Odamdan çık.”",
+  "at": "bottom",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n24-2-text",
+  "format": "story",
+  "clip": "kedi-kutu",
+  "text": "“Girmedim ki,\nkapıdayım.”",
+  "at": "bottom",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n25-1-text",
+  "format": "story",
+  "clip": "mirket-nobet",
+  "text": "Kapı çaldı.",
+  "at": "bottom",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n25-2-text",
+  "format": "story",
+  "clip": "mirket-nobet",
+  "text": "“Birini mi\nbekliyorduk?”",
+  "at": "bottom",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n26-1-text",
+  "format": "story",
+  "clip": "kopek-uyku",
+  "text": "“Yeni yıla girmeden\nuyumam.”",
+  "at": "top",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n27-1",
+  "format": "story",
+  "photo": "tencere",
+  "text": "Salı, 19:08.\nHerkes “geliyorum” dedi.",
+  "at": "bottom"
+ },
+ {
+  "id": "n28-1",
+  "format": "story",
+  "photo": "kopek-laptop",
+  "text": "Çarşamba, 15:43.\nBir an cuma sandım.",
+  "at": "bottom",
+  "focus": "38% 50%"
+ },
+ {
+  "id": "n29-1",
+  "format": "story",
+  "photo": "tombala",
+  "text": "Perşembe, 17:26.\nTombalanın bir taşı\nyine eksik.",
+  "at": "top"
  }
 ]

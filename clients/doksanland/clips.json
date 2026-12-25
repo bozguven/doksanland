@@ -80,6 +80,46 @@
    "shows": "rain running down a window",
    "people": "none",
    "checked": "2026-12-24"
+  },
+  "baykus-donen": {
+   "source": "pexels",
+   "id": 19081244,
+   "by": "Jari Lobo",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/19081244/",
+   "shows": "burrowing owl turns its head and stares into the camera",
+   "people": "none",
+   "checked": "2026-12-25"
+  },
+  "kedi-kutu": {
+   "source": "pexels",
+   "id": 17536779,
+   "by": "aslı aydoğdu",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/17536779/",
+   "shows": "big cat lying in a cardboard box, a kitten standing outside it",
+   "people": "none",
+   "checked": "2026-12-25"
+  },
+  "mirket-nobet": {
+   "source": "pexels",
+   "id": 37769188,
+   "by": "Joolsmagools ®️",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/37769188/",
+   "shows": "huddle of meerkats, one stands up and looks around",
+   "people": "none",
+   "checked": "2026-12-25"
+  },
+  "kopek-uyku": {
+   "source": "pexels",
+   "id": 5279819,
+   "by": "Peggy Anke",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/5279819/",
+   "shows": "brown dog leaning on a post, eyes closing",
+   "people": "none",
+   "checked": "2026-12-25"
   }
  }
 }

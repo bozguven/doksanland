@@ -1,0 +1,18 @@
+{
+ "id": "n25",
+ "clip": "mirket-nobet",
+ "start": 2.4,
+ "sec": 9,
+ "lines": [
+  {
+   "v": "n25-1-text",
+   "from": 0,
+   "to": 2.6
+  },
+  {
+   "v": "n25-2-text",
+   "from": 2.6,
+   "to": 10
+  }
+ ]
+}
