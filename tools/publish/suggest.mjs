@@ -12,6 +12,13 @@ const drop = async (n) => { const a = asset(n); if (a) { await gh('DELETE', `rel
 // only these accounts may suggest: fingerprints of the user names, so no name is in this public file. A new chooser is only added by Bertuğ in the main chat
 const WHO = { oneri: 'a2524fa91fe3f24c468b4365b3c1cb827ab03562a044ee02936030248a52cd8c', konuk: '9a7c441b4f9dfe17ad0ba4fe1d85c8d66f5cf48f1d4fe0a1605bd0795b76b863' };   // desk: fingerprint
 const print = (name) => createHash('sha256').update(`doksanland:${name}`).digest('hex');
+if (process.env.SHAPE) {   // what does Instagram send for a share? Only names of fields, kinds and hosts, never content
+  const b = await read('suggestions.json', { threads: {}, list: [] }), shape = (o) => typeof o === 'string' ? (/^https?:/.test(o) ? `<link ${new URL(o).host}>` : `<text ${o.length}>`) : Array.isArray(o) ? o.map(shape) : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, shape(v)])) : typeof o;
+  const ms = (await meta(b.threads.konuk, { fields: 'messages.limit(20){id,created_time,from}' })).messages.data.filter((m) => b.list.some((x) => x.who === 'konuk' && x.at === m.created_time));
+  for (const m of ms) { console.log('--- message', m.created_time.slice(11, 19)); for (const f of ['attachments', 'shares', 'story', 'is_unsupported', 'attachments{id,name,mime_type,image_data,video_data,file_url,generic_template,type,payload}', 'shares{id,name,link,description,template}', 'reel', 'tags', 'sticker']) try { const r = await meta(m.id, { fields: f }); delete r.id; console.log(f, JSON.stringify(shape(r)).slice(0, 700));
+      const urls = []; const w = (o) => typeof o === 'string' ? /^https:/.test(o) && urls.push(o) : o && typeof o === 'object' && Object.values(o).forEach(w); w(r);
+      if (f === 'attachments' || f === 'shares') for (const u of urls) try { const q = await fetch(u, { signal: AbortSignal.timeout(20000) }); console.log('   ', new URL(u).host, q.status, q.headers.get('content-type'), q.headers.get('content-length')); await q.body?.cancel(); } catch (e) { console.log('   ', new URL(u).host, e.name); } } catch (e) { console.log(f, 'ERR', e.message.slice(0, 110)); } }
+  process.exit(0); }
 const box = await read('suggestions.json', { next: 1, seen: [], list: [] }), before = JSON.stringify(box);
 const START = Date.parse('2026-12-25T21:36:00Z');   // the day she became a chooser: older messages are never opened
 box.threads ||= box.thread ? { oneri: box.thread } : {}; delete box.thread;

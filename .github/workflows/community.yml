@@ -4,6 +4,7 @@ name: community
 on:
   workflow_dispatch:
     inputs:
+      shape: { description: 'look only at the structure of the shares, no content', default: '' }
       replies: { description: 'JSON list of {comment_id, message}', default: '[]' }
 permissions:
   contents: write
@@ -27,3 +28,4 @@ jobs:
       - run: node tools/publish/suggest.mjs   # Bertuğ's picks: only his own conversation, nothing in the log
         if: always()
         continue-on-error: true
+        env: { SHAPE: '${{ github.event.inputs.shape }}' }
