@@ -50,12 +50,13 @@ clients/doksanland/
   visuals.json      every image: the photo, the line on it, the layout
   learned.md        our numbers by desk, format, music, hour (tools/learn.mjs, after every count)
   permissions.json  every request to use somebody's work, and its answer (tools/permissions.mjs, rules in permission-mail.md)
+  suggestions.json  what became of Bertuğ's picks, in our own words (tools/suggest.mjs); the picks themselves are private, in the draft release `inbox`
   services.json     everything we run on, its plan and its limit; usage.json: what we used (tools/usage.mjs, no AI). Page Usage of the control room
   tech.json         the daily health check (tools/tech.mjs, tech.yml, free); shifts.md: copy of the shift prompts
   jobs.json         every promised job that is not a post, and when each shift last ran (tools/jobs.mjs)
   room.json         shift times and account status shown in the control room
   lessons.md        the shared notebook: what to do differently next time
-.claude/agents/     genel-yayin-yonetmeni (editor) · gundem · trend · mizah · yasam · yapay (AI pictures) · nostalji · repost · hikaye (stories)
+.claude/agents/     genel-yayin-yonetmeni (editor) · gundem · trend · mizah · yasam · yapay (AI pictures) · nostalji · repost · oneri (Bertuğ's own picks, by direct message) · hikaye (stories)
                     · fotograf (photo editor) · tasarim (design) · video · haklar-guvenlik (rights gate) · analitik · teknik (health check, one improvement a day)
 .claude/commands/   gunluk (daily newsroom run)
 .claude/skills/     voice-tr · ses (sound) · hyperframes · hyperframes-cli · social
@@ -87,4 +88,4 @@ Only `approved` + `mode: auto` items with every file present, no open `needs` an
 Instagram from the public `publish-media` branch (JPEG); Reels and video stories are uploaded directly.
 `PUBLISH_ENABLED=true` (GitHub variable) is the master switch; anything else is a dry run.
 Instagram's API cannot add stickers (link, poll, countdown) or edit the bio. Since June 2026 it can add music (Audio API).
-Comment text and names never go into a file or a log here: this repository is public. They stay in the draft release `inbox`.
+Bertuğ's picks (`tools/publish/suggest.mjs`, in community.yml): only his own conversation is read. Comment text and names never go into a file or a log here: this repository is public. They stay in the draft release `inbox`.

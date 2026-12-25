@@ -18,7 +18,8 @@
     "video",
     "hikaye",
     "haklar",
-    "topluluk"
+    "topluluk",
+    "oneri"
    ],
    "monday": [
     "analitik"
@@ -32,7 +33,8 @@
     "gundem",
     "trend",
     "haklar",
-    "topluluk"
+    "topluluk",
+    "oneri"
    ],
    "what": "Looks for today's story and the trend of the week, answers comments"
   },
@@ -90,6 +92,13 @@
    "from": "19:23",
    "to": "19:40",
    "what": "Free health check: every job, every file, the stock, the share of AI pictures"
+  },
+  {
+   "desk": "oneri",
+   "every": "5 min",
+   "from": "00:00",
+   "to": "24:00",
+   "what": "Collects what Bertuğ shares with the page by direct message. Only his own conversation, no AI"
   }
  ],
  "account_status": {

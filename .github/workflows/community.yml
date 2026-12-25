@@ -24,3 +24,6 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node tools/publish/inbox.mjs
+      - run: node tools/publish/suggest.mjs   # Bertuğ's picks: only his own conversation, nothing in the log
+        if: always()
+        continue-on-error: true

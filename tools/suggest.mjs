@@ -1,0 +1,19 @@
+// Bertuğ's picks, for the desk Öneri (.claude/agents/oneri.md).
+//   node tools/suggest.mjs                         new picks: downloads them from the private inbox to out/picks and shows what waits (needs gh)
+//   node tools/suggest.mjs add "<our idea>"        a pick that he sent in the chat instead of Instagram
+//   node tools/suggest.mjs <n> idea|made|later|no "<our own words>" [post id]     what became of it. PUBLIC file: never a name, a user name, a link or words of the original
+import fs from 'node:fs'; import { execFileSync } from 'node:child_process';
+const F = 'clients/doksanland/suggestions.json', R = 'bozguven/doksanland', d = JSON.parse(fs.readFileSync(F, 'utf8')), save = () => fs.writeFileSync(F, JSON.stringify(d, null, 1) + '\n'), a = process.argv.slice(2), today = new Date().toISOString().slice(0, 10), gh = (...x) => execFileSync('gh', ['api', ...x], { maxBuffer: 1e8 });
+const clean = (t) => { if (!t || /@\w|https?:|instagram\.com/i.test(t)) { console.error('Our own words only: no names, no links. This file is public.'); process.exit(1); } return t; };
+if (a[0] === 'add') { const n = `c${1 + d.picks.filter((p) => /^c/.test(p.n)).length}`; d.picks.push({ n, day: today, state: 'idea', idea: clean(a[1]) }); save(); console.log(`${n} written down`); }
+else if (a[0]) {
+  if (!['idea', 'made', 'later', 'no'].includes(a[1])) { console.error('state: idea, made, later or no'); process.exit(1); }
+  const n = /^\d+$/.test(a[0]) ? +a[0] : a[0]; let p = d.picks.find((x) => x.n === n); if (!p) d.picks.push(p = { n, day: today }); Object.assign(p, { state: a[1], idea: clean(a[2]), decided: today, ...(a[3] ? { post: a[3] } : {}) }); save(); console.log(`pick ${n}: ${a[1]}`);
+} else {
+  let L = []; try {
+    const rel = JSON.parse(gh(`repos/${R}/releases?per_page=30`)).find((x) => x.draft && x.name === 'inbox'), get = (n) => { const x = rel.assets.find((y) => y.name === n); return x && gh('-H', 'Accept: application/octet-stream', `repos/${R}/releases/assets/${x.id}`); };
+    L = JSON.parse(get('suggestions.json') || '{"list":[]}').list.filter((x) => !d.picks.some((p) => p.n === x.n)); fs.mkdirSync('out/picks', { recursive: true });
+    for (const x of L) { if (x.file) fs.writeFileSync('out/picks/' + x.file, get(x.file)); console.log(`NEW ${x.n} (${x.at}) ${x.text || ''} ${x.links.join(' ')} ${x.file ? 'out/picks/' + x.file : 'no picture'}`); }
+  } catch (e) { console.log('the private inbox could not be read: ' + e.message.slice(0, 120)); }
+  for (const p of d.picks.filter((x) => ['idea', 'later'].includes(x.state))) console.log(`${p.state.toUpperCase()} ${p.n} (${p.day}): ${p.idea}`); if (!L.length) console.log('nothing new');
+}

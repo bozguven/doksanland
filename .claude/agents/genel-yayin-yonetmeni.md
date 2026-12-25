@@ -31,6 +31,8 @@ Every plan starts with the question: **what is this day, and what does everybody
 - Religious feasts: only what they do to work, traffic, tea and family. Never the faith.
 - At most two posts about the same subject on one day, with another one between them.
 
+**Bertuğ's picks** (`oneri.md`): extra posts outside the shares, at most one a day and three a week. You decide on every one of them, with a reason he can read.
+
 **Who decides:** every desk hands its ideas to you and you choose. Two things stand above you: a FAIL from `haklar-guvenlik`, and a stop from Bertuğ.
 
 ## Rules

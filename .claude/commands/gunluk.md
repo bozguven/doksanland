@@ -7,6 +7,7 @@ Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 
 0. **Control room:** follow `clients/doksanland/control-room.md`. Bertuğ's new notes first: a hold is done before anything else.
    Then `node tools/jobs.mjs`: do what is due today and does not need his Chrome, then `node tools/jobs.mjs done <id> "<result>"`. Late jobs come first.
    Then `node tools/permissions.mjs`: requests to use other people's work. Look for answers in those mail threads only (`clients/doksanland/permission-mail.md`). A yes gets a place in the calendar in this shift, a no stops or deletes the post at once. New requests are sent by the rights desk itself, only with the fixed text.
+   Then **Bertuğ's picks**, morning and afternoon: `node tools/suggest.mjs`. Anything new → `.claude/agents/oneri.md`. Every pick gets an answer in the same shift, the editor decides.
 1. Read `CLAUDE.md`, `clients/doksanland/brief.md`, `.claude/skills/voice-tr/SKILL.md`, `campaign.json`, `learned.md`, `lessons.md`, and the desk files you use.
 2. **What worked?** Read `learned.md` (numbers) and `lessons.md` (what to do about them), and use them for every choice below: more of the best series, less of the worst.
    **On Mondays** start a separate `analitik` subagent first; its lessons count from this shift on. Say in the log which lesson you used.
