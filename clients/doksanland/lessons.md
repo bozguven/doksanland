@@ -9,6 +9,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 25 Dec 2026, from the gate: before a photo is registered, search photos.json for its Pexels number. The same cat in the suitcase was nearly used twice in four days.
 - 25 Dec 2026: "different content according to today's news… today is the release of harry potter it must be today". The broom was planned two days late, and nobody had thought of Christmas. New rule: today first (`genel-yayin-yonetmeni.md`). What is finished is moved, never thrown away.
 - 25 Dec 2026: the new AI pictures are "amazing" (flying broom, ice cream museum, cat manager): one impossible thing in a real Turkish place, a witness who does not react, a strong model. More like these.
 - 25 Dec 2026: the AI desk helps other desks when no good photo exists; every improvement is pushed at once; a tech desk makes one thing better every day (`teknik.md`).

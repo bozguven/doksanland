@@ -20,6 +20,7 @@ const feed = c.filter((i) => i.format !== 'story' && ['published', 'approved'].i
 if (next.length < 4) add('error', `only ${next.length} approved posts for the next 3 days`, 'The morning shift fills them');
 if (stock.length < 4) add('note', `only ${stock.length} posts in the stock`, 'Humor and daily life make new timeless ones');
 if (near.length >= 8 && ai.length / near.length > 0.25) add('error', `${ai.length} of ${near.length} posts are AI pictures, more than one in four`, 'Real photos next');
+const twice = {}; for (const [k, p] of Object.entries(P)) if (p.source === 'pexels') (twice[p.id] ||= []).push(k); for (const [id, k] of Object.entries(twice)) if (k.length > 1) add('error', `the same photo ${id} is registered twice: ${k.join(', ')}`, 'Keep one name; never use one photo in two posts of the same month');
 // 5. notebook sizes: too long means nobody reads it
 for (const [f, max] of [['lessons.md', 14000], ['brief.md', 26000]]) { const n = fs.statSync(D + f).size; if (n > max) add('note', `${f} is long (${Math.round(n / 1000)} KB)`, 'Merge old lines, keep the meaning'); }
 // 6. GitHub: did every free job run and succeed in the last 24 hours?
