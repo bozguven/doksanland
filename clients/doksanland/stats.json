@@ -1,33 +1,33 @@
 {
- "at": "2026-12-25T14:40:52.779Z",
+ "at": "2026-12-25T15:10:57.626Z",
  "followers": 8,
- "posts_count": 3,
+ "posts_count": 4,
  "account": {
   "d7": {
-   "views": 341,
-   "reach": 79,
-   "accounts_engaged": 11,
-   "total_interactions": 68,
-   "profile_views": 54,
+   "views": 351,
+   "reach": 82,
+   "accounts_engaged": 12,
+   "total_interactions": 70,
+   "profile_views": 55,
    "shares": 30,
    "saves": 0
   },
   "d30": {
-   "views": 341,
-   "reach": 79,
-   "accounts_engaged": 11,
-   "total_interactions": 68,
-   "profile_views": 54,
+   "views": 351,
+   "reach": 82,
+   "accounts_engaged": 12,
+   "total_interactions": 70,
+   "profile_views": 55,
    "shares": 30,
    "saves": 0
   },
   "who": {
    "views": {
-    "FOLLOWER": 197,
-    "NON_FOLLOWER": 144
+    "FOLLOWER": 201,
+    "NON_FOLLOWER": 150
    },
    "reach": {
-    "NON_FOLLOWER": 76,
+    "NON_FOLLOWER": 79,
     "FOLLOWER": 7
    }
   }
@@ -45,11 +45,11 @@
   {
    "day": "2026-12-25",
    "followers": 8,
-   "posts": 3,
-   "views": 248,
-   "reach": 58,
-   "interactions": 40,
-   "visits": 40
+   "posts": 4,
+   "views": 258,
+   "reach": 61,
+   "interactions": 42,
+   "visits": 41
   }
  ],
  "people": {
@@ -57,14 +57,26 @@
  },
  "posts": [
   {
+   "item": "N22",
+   "permalink": "https://www.instagram.com/reel/DhYCRMnKohf/",
+   "type": "VIDEO",
+   "at": "2026-12-25T14:52:43+0000",
+   "likes": 2,
+   "comments": 0,
+   "reach": 2,
+   "views": 12,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "item": "N13",
    "permalink": "https://www.instagram.com/reel/DhXawyDCUga/",
    "type": "VIDEO",
    "at": "2026-12-25T09:07:32+0000",
    "likes": 6,
    "comments": 0,
-   "reach": 52,
-   "views": 92,
+   "reach": 55,
+   "views": 96,
    "shares": 7,
    "saves": 0
   },
@@ -75,8 +87,8 @@
    "at": "2026-12-25T05:43:38+0000",
    "likes": 7,
    "comments": 4,
-   "reach": 14,
-   "views": 80,
+   "reach": 15,
+   "views": 81,
    "shares": 9,
    "saves": 0
   },
@@ -88,7 +100,7 @@
    "likes": 8,
    "comments": 2,
    "reach": 31,
-   "views": 120,
+   "views": 121,
    "shares": 8,
    "saves": 0
   }
