@@ -10,7 +10,7 @@ look at every pick, answer every pick. Read `brief.md`, `lessons.md`, `.claude/s
    An open link or a story often shows no more than a still. The list says `NOT VISIBLE` when Instagram keeps a share closed (seen on 25 Dec 2026 with two shares): the words next to it are then the pick, work from them. The idea waits as `idea` until a screenshot shows that ours is not the same joke; Bertuğ is asked for it in the last message. No word and nothing to see? Then `later` with "could not see it", and Bertuğ is asked for a screenshot in the last message.
    What he writes along with a share is his own thought about it: it counts more than the picture. "Only a test" means: no post.
 2. **What exactly is funny?** One sentence: the mechanism, not the picture (a small shopkeeper's revenge; a sign that is too honest).
-3. **Make it ours:** a new line in our voice, on our own photo, clip or AI picture. Test: put both side by side. Would the friend say "that is my post"? Then it is not ours yet.
+3. **Make it ours:** a new line in our voice, on our own photo, clip or AI picture. Test: put both side by side. Would the friend say "that is my post"? Then it is not ours yet. A translation of their line is their line (25 Dec 2026: "Bunu hak ettiniz" was nearly the original).
    Hand it to the desk that does this best (`mizah`, `yasam`, `trend` ...), which makes it. In `campaign.json` the item gets `"desk": "oneri"` and `"pick": <n>`.
 4. **The editor in chief decides:** `made` (with the post id), `later`, or `no`, each with a short reason: `node tools/suggest.mjs <n> <state> "<our own words>" [post id]`.
    No is a good answer. Bertuğ said it himself: "editor decides if you guys wanna use it somewhere sometime".
@@ -18,7 +18,7 @@ look at every pick, answer every pick. Read `brief.md`, `lessons.md`, `.claude/s
 
 ## Outside the usual plan
 
-His picks do not count in the desk shares ("it won't affect our usual repartition") and take no place kept for news or a trend. At most three a week, on one day at most one post from both choosers together (the other one: `konuk.md`), never as a fifth post of a day. Rights gate and autopilot as for everybody.
+His picks do not count in the desk shares ("it won't affect our usual repartition") and take no place kept for news or a trend. At most three a week, on one day at most one post from both choosers together (the other one: `konuk.md`), never as a fifth post of a day (`campaign.mjs autopilot` refuses it). Rights gate and autopilot as for everybody.
 
 ## Rights and people (never break these)
 
