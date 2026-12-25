@@ -13,7 +13,7 @@ const posts = c.filter((i) => i.status !== 'retired' && /^\d{4}-/.test(i.date)).
   for (const f of imgs) if (!have(f + '.jpg')) missing.add(f + '.jpg');
   if (reel && !have(i.id.toLowerCase() + '.mp4')) missing.add(i.id.toLowerCase() + '.mp4');
   return { id: i.id, date: i.date, time: i.time, desk: i.desk, format: i.format, line: (reel ? lines.join('\n') : vis[base(i.visuals?.[0] || '')]?.text) || i.title.replace(/^Story: /, ''), caption: i.caption_tr || '', imgs, ...(reel ? { video: i.id.toLowerCase() } : {}),
-    status: i.status, ...(i.ask ? { ask: i.ask } : {}), ...((i.needs || []).length ? { needs: i.needs } : {}), ...(i.audio ? { music: `${i.audio.title}, ${i.audio.artist}` } : {}), ...(i.after ? { after: i.after } : {}), ...(i.gate?.note ? { gate: i.gate.note } : {}),
+    status: i.status, ...(i.ask ? { ask: i.ask } : {}), ...((i.needs || []).length ? { needs: i.needs } : {}), ...(i.audio ? { music: `${i.audio.title}, ${i.audio.artist}`, ...(/^\d+$/.test(i.audio.id) ? { song: String(i.audio.id) } : {}) } : {}), ...(i.after ? { after: i.after } : {}), ...(i.gate?.note ? { gate: i.gate.note } : {}),
     ...(n ? { link: n.permalink, n: { likes: n.likes, comments: n.comments, reach: n.reach, views: n.views, shares: n.shares, saves: n.saves } } : st ? { n: st } : {}) };
 });
 const md = fs.readFileSync(D + 'lessons.md', 'utf8').split(/^## /m).slice(1).map((s) => { const [h, ...r] = s.split('\n'); return { from: h.replace(/\s*\(.*/, ''), items: r.filter((l) => l.startsWith('- ')).map((l) => l.slice(2)) }; });

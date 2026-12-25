@@ -49,9 +49,10 @@ When a trending song in the library fits the joke by itself, take it: that is th
 5. `gh api -X POST .../workflows/try-audio.yml/dispatches -f ref=main -f 'inputs[ids]=N20'`: Instagram must answer OK. It never publishes.
 6. Not the same piece twice within 10 Reels. The Music table in `clients/doksanland/learned.md` shows which pieces get sent: with "fair" trust or better it beats the table above.
 7. No boosting a Reel with music as an ad without a new check (the songs are cleared for posts).
-8. We measure but can't hear. For a piece not in this table, give Bertuğ the link `https://www.instagram.com/reels/audio/<id>/` in the shift's last message.
+8. We measure but can't hear. The control room (Planner, "Music of the coming Reels") links every song to `https://www.instagram.com/reels/audio/<id>/`; for a piece not in this table, say so in the shift's last message.
    His ear wins: write what he says here.
 
 ## His ear so far
 
+- 25 Dec 2026, about the morning shift: "the music is good for 3 reels". He did not name them; most likely the three new pieces: Sugar Plum Fairy (N22), Dance of the Reed Flutes (N25), The Swan (N26).
 - Plucked, synthesised tune: "really bad". Gone for good.

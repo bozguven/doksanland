@@ -13,7 +13,7 @@ Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 
    Speed rules: `gundem.md`.
 4. **Fill the calendar** to the format shares in the brief: a Clip Reel every day. Five candidates per slot, keep one, and be hard:
    would a stranger send it to one named kind of person? Look at the calendar as a whole: no two posts a day with the same animal, desk or joke.
-5. **Clips and photos:** web search on pexels.com, register in `clips.json` / `photos.json` (open the page: author and licence), push, look at the
+5. **Clips and photos:** web search on pexels.com. Look at many clips first without registering them: `gh api -X POST repos/bozguven/doksanland/actions/workflows/clip-look.yml/dispatches -f ref=main -f 'inputs[clips]=<pexels ids with spaces>'`, sheets on the branch `clip-look`. **Never make a branch of your own: a shift cannot delete branches.** Then register in `clips.json` / `photos.json` (open the page: author and licence), push, look at the
    contact sheet (`clip-look`), then recipe + `visuals.json`, push. `render` puts everything on `previews`. Open **every** image and several frames of
    every Reel at a readable size. Text on a face or on the joke, a broken line, a child, a phone number, a plate: fix it.
    **Hikâye:** one "Şu an" story for each of the next days (`.claude/agents/hikaye.md`).

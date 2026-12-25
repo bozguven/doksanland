@@ -2,6 +2,8 @@
 name: clip-look
 on:
   workflow_dispatch:
+    inputs:
+      clips: { description: 'candidates to look at before choosing: Pexels video ids separated by spaces (nothing is registered, no extra branch needed)', default: '' }
   push:
     branches: [main]
     paths: ['clients/doksanland/clips.json', '.github/workflows/clip-look.yml']
@@ -14,9 +16,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
-      - run: |
+      - env:
+          IDS: ${{ github.event.inputs.clips }}
+        run: |
           mkdir -p look raw
-          node -e 'const c=require("./clients/doksanland/clips.json").clips;for(const k in c)console.log(k,c[k].url||`https://www.pexels.com/download/video/${c[k].id}/`)' | while read K U; do
+          node -e 'const ids=(process.env.IDS||"").split(/\s+/).filter(x=>/^\d+$/.test(x));if(ids.length){for(const i of ids)console.log("c"+i,`https://www.pexels.com/download/video/${i}/`);process.exit()}const c=require("./clients/doksanland/clips.json").clips;for(const k in c)console.log(k,c[k].url||`https://www.pexels.com/download/video/${c[k].id}/`)' | while read K U; do
             C=$(curl -sL -A "Mozilla/5.0" -o raw/$K.mp4 -w '%{http_code} %{content_type} %{size_download} %{url_effective}' "$U"); echo "$K $C"
             ffprobe -v error -show_entries stream=codec_type,width,height,duration -of csv=p=0 raw/$K.mp4 < /dev/null | tr '\n' ' '; echo
             D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 raw/$K.mp4 < /dev/null); [ -n "$D" ] && ffmpeg -y -v error -i raw/$K.mp4 -vf "fps=8/$D,scale=270:-2,tile=8x1" -frames:v 1 look/$K.jpg < /dev/null || true
