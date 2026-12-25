@@ -1,6 +1,7 @@
 // Jobs that are not posts: follows, tests, renewals, monthly checks, and proof that every shift really ran. File: clients/doksanland/jobs.json (Paris time).
 //   node tools/jobs.mjs                       what is coming and what is late. Read it before telling Bertuğ what comes next
 //   node tools/jobs.mjs done <id> ["result"]  it happened (a repeating job moves to its next date)
+//   node tools/jobs.mjs end <id> ["result"]   a repeating job is finished for good
 //   node tools/jobs.mjs ran "<shift name>"    last step of every shift, name as in room.json
 //   node tools/jobs.mjs move <id> "2026-12-26 11:24"
 import fs from 'node:fs';
@@ -26,10 +27,11 @@ if (process.argv[1]?.endsWith('jobs.mjs')) {
   } else if (cmd) {
     if (!x) throw new Error('unknown job: ' + id);
     if (cmd === 'move') { if (!/^\d{4}-\d\d-\d\d \d\d:\d\d$/.test(arg || '')) throw new Error('time as "2026-12-26 11:24"'); x.at = arg; x.state = 'planned'; }
+    else if (cmd === 'end') { x.last = paris(); x.state = 'done'; if (arg) x.result = arg; }
     else if (cmd === 'done') {
       x.last = paris(); if (arg) x.result = arg;
       if (x.repeat) { const [n, u] = x.repeat.split(' '), d = new Date(x.at.replace(' ', 'T') + ':00Z'); do { u.startsWith('month') ? d.setUTCMonth(d.getUTCMonth() + +n) : d.setUTCDate(d.getUTCDate() + +n); } while (d.toISOString().slice(0, 16).replace('T', ' ') <= paris()); x.at = d.toISOString().slice(0, 16).replace('T', ' '); } else x.state = 'done';
-    } else throw new Error('commands: done | ran | move');
+    } else throw new Error('commands: done | end | ran | move');
     save();
   }
   for (const k of j.jobs.filter((k) => k.state === 'planned').sort((a, b) => a.at.localeCompare(b.at))) console.log(`${k.at}  ${k.id}: ${k.name}${k.needs ? ` (needs: ${k.needs})` : ''}`);
