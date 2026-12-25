@@ -93,7 +93,7 @@ function caption(i) {
   return s.trim();
 }
 const rj = (f, d) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'clients', CLIENT, f), 'utf8')); } catch { return d; } };
-const VIS = Object.fromEntries(rj('visuals.json', []).map((v) => [v.id, v])), PHO = rj('photos.json', {}).photos || {};
+const VIS = Object.fromEntries(rj('visuals.json', []).map((v) => [v.id, v])), PHO = rj('photos.json', {}).photos || {}, CLI = rj('clips.json', {}).clips || {}, ASK = Object.fromEntries((rj('permissions.json', {}).asks || []).map((a) => [a.id, a]));
 function blockers(i) {
   const b = [];
   if (i.status !== 'approved') b.push(`status ${i.status}`);
@@ -109,6 +109,9 @@ function blockers(i) {
     if (/^CC BY/.test(PHO[x.photo]?.license || '') && !/CC BY/.test(x.by || '')) b.push(`${x.id}: the licence asks for the photographer's name on the story`);
     if (x.by && !/^CC BY/.test(PHO[x.photo]?.license || '') && x.by.trim() !== 'Fotoğraf temsili') b.push(`${x.id}: a credit on the picture that no licence asks for`);
   }
+  // Something that is not ours and has no free licence: only with a written yes (permission-mail.md)
+  for (const x of (i.visuals || []).map((q) => VIS[String(q).replace(/^video:/, '')] || VIS[q])) for (const m of [PHO[x?.photo], CLI[x?.clip]].filter(Boolean)) if (m.permission ? ASK[m.permission]?.status !== 'yes' : /^permission/i.test(m.license || '')) b.push(`${x.id}: no written permission yet (${m.permission || 'no request named'})`);
+  for (const p of i.permissions || []) if (ASK[p]?.status !== 'yes') b.push(`no written permission yet (${p})`);
   if (isAI(i) && i.format !== 'story' && !/yapay zek/i.test(i.caption_tr || '')) b.push('an AI picture, but the caption does not say so ("Görsel: yapay zekâ")');
   if (!targets(i).length) b.push('no Instagram/Facebook target or no media');
   for (const t of targets(i)) for (const f of t.files || [t.file]) if (!fs.existsSync(path.join(OUT, f))) b.push(`missing file ${f}`);

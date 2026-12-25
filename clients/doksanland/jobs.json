@@ -93,6 +93,15 @@
    "needs": "Bertuğ, 10 minutes",
    "how": "GitHub token doksanland-cron, used by cron-job.org (setup.md)",
    "state": "planned"
+  },
+  {
+   "id": "send-hbo",
+   "name": "Send the permission mail to HBO Max Türkiye (Harry Potter series)",
+   "desk": "haklar-guvenlik",
+   "at": "2026-12-28 11:18",
+   "needs": "Bertuğ: press Send on the draft in Gmail",
+   "how": "permission-mail.md. When it is in Sent: node tools/permissions.mjs hbo-harry-potter sent, and this job is done",
+   "state": "planned"
   }
  ],
  "ran": {

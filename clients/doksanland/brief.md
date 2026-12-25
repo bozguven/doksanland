@@ -122,7 +122,7 @@ Sound: small life, grand music, from Instagram's own cleared library through its
 
 1. **Free licence:** Pexels, Unsplash, Pixabay; Wikimedia Commons and Openverse with CC0, public domain or CC BY.
    Not CC BY-SA (we would have to share our post under it), not NC, not ND.
-2. **Permission:** the owner said yes in writing. Bertuğ asks; note the date and what was agreed.
+2. **Permission:** the owner said yes in writing, by the mail in `permission-mail.md`. Haklar ve Güvenlik writes it and watches for the answer, Bertuğ presses Send. All requests: `permissions.json`; without a `yes` there the publisher refuses the post.
 3. **Sent by followers:** "arşivini gönder". The sender owns it and agrees we may post it. No children's faces.
 4. **Ours:** photos Bertuğ takes.
 
@@ -130,6 +130,18 @@ Credit the photographer in the post's caption every time, even when the licence 
 permission: a photo found on Instagram, X or in the press is not used until the owner says yes.
 AI-made images are never passed off as real photos: the publisher sets Instagram's AI label by itself and the caption says `Görsel: yapay zekâ`. No real or famous people, known characters, brands or children in them, and never on a news post. A stock photo on a news post is called "temsili" in the caption.
 No TV stills, film frames, ad clips or commercial music. A brand visible in a street photo is fine; a logo as decoration is not.
+
+## Parody (Bertuğ, 25 December 2026)
+
+He asked a lawyer: parody is fine in Türkiye. So a parody needs no request and runs on autopilot like any other post. **Everything that is not a parody is asked for first.** What counts as a parody here:
+
+1. **Our own joke, in our own words, about** a film, a series, an ad, a brand's habit or something famous. It says something of its own; it does not only show the thing.
+2. **On our own picture:** a real licensed photo, or an AI scene from Yapay. The film or series may be named in the line or the caption.
+3. **Never inside it:** a still, poster, clip or music from the original; its characters, costumes, logo or lettering drawn again, also not by AI; a real person's face or a made-up quote of one. That is a copy or a person, not a joke, and needs a written yes.
+4. Not for an ad or a deal, and never politics, religion or a private person.
+5. In doubt whether it is a parody: it is not. Ask for the right, or drop it.
+
+Why the line is there: Turkish copyright law has no article that names parody; it rests on interpretation (see `permission-mail.md`), faces are protected separately, and Instagram takes posts down by its own rules.
 
 ## People
 
@@ -158,7 +170,7 @@ Bertuğ in the conversation: "this projject needs less of me and must bbe fully 
 3. `node tools/campaign.mjs autopilot <ids>` approves only what has that pass, no open `needs`, no `[DOĞRULANACAK]`, and for news two opened sources.
 4. It is in the control room before it goes out: made items at least 6 hours, news at least 20 minutes.
 
-**Still only with his own yes in the chat:** someone else's work without a licence · any deal or paid post · ads · a named private person ·
+**Still only with his own yes in the chat:** someone else's work without a licence or a written yes from its owner · sending a mail to anybody · any deal or paid post · ads · a named private person ·
 anything near an off-limits topic · deleting a post · changing these rules.
 
 **Any stop from him wins, at once:** in the chat, or as a hold in the control room. `PUBLISH_ENABLED=false` halts everything, replies too.

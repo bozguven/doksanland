@@ -506,5 +506,33 @@
   "photo": "tombala",
   "text": "Perşembe, 17:26.\nTombalanın bir taşı\nyine eksik.",
   "at": "top"
+ },
+ {
+  "id": "n35-1",
+  "format": "post",
+  "photo": "ai-dondurma-muze",
+  "text": "İçinden dondurma\nçıkan ilk\ndondurma kutusu",
+  "at": "top"
+ },
+ {
+  "id": "n39-1",
+  "format": "post",
+  "photo": "ai-kedi-yonetici",
+  "text": "Toplantıya\nbir tek o geldi.\nYönetici seçildi.",
+  "at": "top",
+  "blur": [
+   [
+    0,
+    13.5,
+    8,
+    9
+   ],
+   [
+    13.5,
+    17,
+    8,
+    7
+   ]
+  ]
  }
 ]

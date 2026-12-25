@@ -2214,14 +2214,18 @@
       "time": "20:56",
       "desk": "yapay",
       "channel": "instagram",
-      "format": "open",
+      "format": "post",
       "mode": "auto",
-      "title": "Kept open for an AI picture",
-      "caption_tr": "",
-      "visuals": [],
+      "title": "“İçinden dondurma çıkan ilk dondurma kutusu” (yapay zekâ)",
+      "caption_tr": "yıllardır köfte çıkıyordu.\n\nGörsel: yapay zekâ",
+      "visuals": [
+        "n35-1"
+      ],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "ready",
+      "approval": null,
+      "credit": null,
+      "send_to": "the mother who keeps köfte in the ice cream tub"
     },
     {
       "id": "N36",
@@ -2267,6 +2271,26 @@
       "needs": [],
       "status": "planned",
       "approval": null
+    },
+    {
+      "id": "N39",
+      "date": "2027-01-06",
+      "time": "19:23",
+      "desk": "yapay",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "“Toplantıya bir tek o geldi. Yönetici seçildi.” (yapay zekâ)",
+      "caption_tr": "şikâyetler öğleden sonra, uyanınca.\n\nGörsel: yapay zekâ",
+      "visuals": [
+        "n39-1"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "ready",
+      "approval": null,
+      "send_to": "the neighbour who became building manager by accident",
+      "stock": true
     }
   ]
 }

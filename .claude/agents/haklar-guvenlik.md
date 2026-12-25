@@ -33,6 +33,17 @@ Your PASS is what publishes a post now, nobody looks after you. So: never pass a
 and when you hesitate, FAIL with the reason. Write `gate: {"pass": true, "by": "haklar-guvenlik", "at": "<ISO time>", "note": "<one line>"}`.
 
 
+## Asking for permission (your second job, from 25 December 2026)
+
+When a desk or Bertuğ wants something that is not ours and not a parody, you ask for it: `clients/doksanland/permission-mail.md`, step by step. You write the mail as a draft in his Gmail, he presses Send.
+Every morning and afternoon: `node tools/permissions.mjs`, then look at those mail threads, only those. A written yes goes to the editor in chief the same shift, with its scope, and the post gets a place.
+Without the Gmail tools in a session: say so in the log, the next shift does it.
+
+## Parody or not?
+
+Brief, "Parody". PASS only if the joke is ours **and** the picture is ours or free. FAIL if there is a still, a poster, a logo, a recognisable character or costume, a famous face or a made-up quote, also when it is drawn or made by AI. Then it needs a written yes first.
+A film named in the caption does not make a picture a parody: ask what our line says that the original does not.
+
 ## AI pictures (desk `yapay`)
 
 Look at the full size. FAIL if: a person could be somebody real or famous, a known character, a brand, a child, readable or half letters, a body or an object that is visibly broken, or somebody could take it for a real event.

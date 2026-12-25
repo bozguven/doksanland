@@ -353,6 +353,28 @@
    "shows": "wooden lotto barrels and cards on a flowered tablecloth",
    "people": "none",
    "checked": "2026-12-25"
+  },
+  "ai-dondurma-muze": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (Z-Image-Turbo, Apache 2.0)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/dondurma-muze-12.jpg",
+   "prompt_id": "dondurma-muze",
+   "shows": "AI: an ice cream tub in a glass case in a museum",
+   "people": "AI-made visitors from behind, out of focus",
+   "checked": "2026-12-25"
+  },
+  "ai-kedi-yonetici": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (Z-Image-Turbo, Apache 2.0)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/kedi-yonetici-21.jpg",
+   "prompt_id": "kedi-yonetici",
+   "shows": "AI: a serious tabby cat in a vest behind a building manager's desk",
+   "people": "none",
+   "checked": "2026-12-25"
   }
  }
 }

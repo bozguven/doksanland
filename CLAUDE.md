@@ -27,6 +27,8 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
   Others' work without a licence, deals, ads, named private people and borderline topics always need his yes. Any stop from him wins.
 - **Never invent facts.** Unconfirmed → `[DOĞRULANACAK]`; the publisher refuses text that holds it.
 - **AI pictures** only from the desk `yapay` (`ai.json`, `ai-image.yml`, branch `ai-images`): always with Instagram's AI label, never real people, known characters, brands or children.
+- **Parody or permission (Bertuğ, 25 Dec 2026):** our own joke about something famous, on our own picture, needs no permission (brief, "Parody"). Everything else that is not ours is asked for by mail first:
+  `clients/doksanland/permission-mail.md`, list in `permissions.json` (`node tools/permissions.mjs`). An agent writes the draft, Bertuğ sends it.
 - **Photos:** real photos first. Each one is in `photos.json` with source, licence and author, or it does not render. Found on social
   media = permission first; a credit is not a permission. No TV stills, ad clips or real children. Music only through Instagram's Audio API.
 - **Off-limits:** party politics, religion, NSFW/alcohol, economy/crisis/price comparisons, mocking people.
@@ -46,6 +48,7 @@ clients/doksanland/
   clips.json        every video clip we may use: source, licence, author
   visuals.json      every image: the photo, the line on it, the layout
   learned.md        our numbers by desk, format, music, hour (tools/learn.mjs, after every count)
+  permissions.json  every request to use somebody's work, and its answer (tools/permissions.mjs, rules in permission-mail.md)
   jobs.json         every promised job that is not a post, and when each shift last ran (tools/jobs.mjs)
   room.json         shift times and account status shown in the control room
   lessons.md        the shared notebook: what to do differently next time
