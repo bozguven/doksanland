@@ -15,6 +15,7 @@ render.mjs injects one entry of visuals.json as window.CARD and screenshots .car
   blur    [[x,y,w,h], ...] in % of the card: softens a phone number, a plate, a private name in the photo
   by_dark true when the photo is bright at the bottom left: the tiny line turns dark
   by      stories only, one tiny line at the bottom: when the licence asks for a name (CC BY), or "Fotoğraf temsili" when a news photo could be taken for the real event. Never a Pexels name
+  down    pixels: moves the line and the wordmark lower (Reels: up to 140), when they would lie on a face
   layer   "photo" | "text": used by the Reel tool to get the two layers apart
 -->
 <html lang="tr"><head><meta charset="utf-8"><style>
@@ -63,8 +64,8 @@ const e=(s='')=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt
 document.documentElement.style.background=document.body.style.background='transparent';
 document.body.innerHTML=`<div class="card ${c.format||'post'} at-${c.at||'bottom'} ${c.type||'duz'} L-${c.layer||'all'}${c.clip?' clip':''}">
 <img class="ph" src="${e(c.photo_url)}" style="object-position:${e(c.focus||'50% 50%')};transform:scale(${+c.zoom||1});transform-origin:${e(c.focus||'50% 50%')}">
-${(c.blur||[]).map(([x,y,w,h])=>`<div class="bl" style="left:${+x}%;top:${+y}%;width:${+w}%;height:${+h}%"></div>`).join('')}<div class="sh"></div>${c.text?`<div class="tx"><div class="t">${e(c.text)}</div>${c.sub?`<div class="sub">${e(c.sub)}</div>`:''}</div>`:''}
-<div class="ft"><i></i>DOKSANLAND${c.credit?`<span class="r">Kaynak: ${e(c.credit)}</span>`:c.count&&!c.stamp?`<span class="r">${e(c.count)}</span>`:''}</div>
+${(c.blur||[]).map(([x,y,w,h])=>`<div class="bl" style="left:${+x}%;top:${+y}%;width:${+w}%;height:${+h}%"></div>`).join('')}<div class="sh"></div>${c.text?`<div class="tx"${c.down?` style="transform:translateY(${+c.down}px)"`:''}><div class="t">${e(c.text)}</div>${c.sub?`<div class="sub">${e(c.sub)}</div>`:''}</div>`:''}
+<div class="ft"${c.down?` style="transform:translateY(${+c.down}px)"`:''}><i></i>DOKSANLAND${c.credit?`<span class="r">Kaynak: ${e(c.credit)}</span>`:c.count&&!c.stamp?`<span class="r">${e(c.count)}</span>`:''}</div>
 ${c.by?`<div class="by${c.by_dark?' dk':''}">${e(c.by)}</div>`:''}
 ${c.stamp&&!c.credit?`<div class="st">${e(c.stamp)}</div>`:''}</div>`;
 const im=document.querySelector('.ph');

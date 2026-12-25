@@ -452,7 +452,8 @@
   "text": "“Birini mi\nbekliyorduk?”",
   "at": "bottom",
   "type": "duz",
-  "layer": "text"
+  "layer": "text",
+  "down": 140
  },
  {
   "id": "n26-1-text",
@@ -477,7 +478,27 @@
   "text": "Çarşamba, 15:43.\nBir an cuma sandım.",
   "at": "bottom",
   "focus": "46% 42%",
-  "zoom": 1.32
+  "zoom": 1.32,
+  "blur": [
+   [
+    -14,
+    60,
+    84,
+    42
+   ],
+   [
+    -14,
+    62,
+    80,
+    38
+   ],
+   [
+    -10,
+    66,
+    72,
+    32
+   ]
+  ]
  },
  {
   "id": "n29-1",
