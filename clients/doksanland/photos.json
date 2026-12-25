@@ -387,6 +387,83 @@
    "shows": "AI: a serious tabby cat in a vest behind a building manager's desk with tea, keys and half a simit",
    "people": "none",
    "checked": "2026-12-25"
+  },
+  "pencere-a": {
+   "source": "pexels",
+   "id": 10659974,
+   "by": "Bayram Er",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/10659974/",
+   "url": "https://images.pexels.com/photos/10659974/pexels-photo-10659974.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "dark building, one lit window",
+   "people": "none",
+   "checked": "2026-12-25"
+  },
+  "pencere-b": {
+   "source": "pexels",
+   "id": 16824915,
+   "by": "Ramon Karolan",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/16824915/",
+   "url": "https://images.pexels.com/photos/16824915/pexels-photo-16824915.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "dark building, one lit window",
+   "people": "none",
+   "checked": "2026-12-25"
+  },
+  "pencere-c": {
+   "source": "pexels",
+   "id": 15065468,
+   "by": "Isaac Mitchell",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/15065468/",
+   "url": "https://images.pexels.com/photos/15065468/pexels-photo-15065468.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "building at night, few lit windows",
+   "people": "none",
+   "checked": "2026-12-25"
+  },
+  "ofis-a": {
+   "source": "pexels",
+   "id": 5483236,
+   "by": "cottonbro studio",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/5483236/",
+   "url": "https://images.pexels.com/photos/5483236/pexels-photo-5483236.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "empty office, rows of desks",
+   "people": "none",
+   "checked": "2026-12-25"
+  },
+  "ofis-b": {
+   "source": "pexels",
+   "id": 5483245,
+   "by": "cottonbro studio",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/5483245/",
+   "url": "https://images.pexels.com/photos/5483245/pexels-photo-5483245.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "empty office, desks and chairs",
+   "people": "none",
+   "checked": "2026-12-25"
+  },
+  "valiz-a": {
+   "source": "pexels",
+   "id": 28113968,
+   "by": "Svetlana Bützberger",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/28113968/",
+   "url": "https://images.pexels.com/photos/28113968/pexels-photo-28113968.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "cat asleep in an open suitcase",
+   "people": "none",
+   "checked": "2026-12-25"
+  },
+  "ai-atki": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (MAI-Image-2.7 through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/atki-b-mai-r.jpg",
+   "prompt_id": "atki-b",
+   "shows": "AI: five seagulls with red scarves on a ferry railing, the sixth without one",
+   "people": "none",
+   "checked": "2026-12-25"
   }
  }
 }
