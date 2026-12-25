@@ -1547,7 +1547,7 @@
       ],
       "after": "N02",
       "needs": [],
-      "status": "approved",
+      "status": "retired",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-24T18:20:00+03:00"
@@ -1558,7 +1558,7 @@
         "at": "2026-12-24T18:17:35Z",
         "note": "New picture without the credit box, checked again; photographer named in the post or tiny at the bottom"
       },
-      "note": "Fallback: Bertuğ said yes (24 Dec 2026) to the same story with a link sticker through Business Suite at 11:36 Paris. If that one is live, this item is retired."
+      "note": "25 Dec 2026, 11:39 Paris: posted by hand through Business Suite with a link sticker to N02, as the test Bertuğ approved. The automatic copy is retired so it does not go out twice."
     },
     {
       "id": "N03S",
