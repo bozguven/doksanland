@@ -78,7 +78,7 @@
   },
   {
    "id": "meta-access",
-   "name": "Renew the Instagram access, it ends on 24 March",
+   "name": "Renew the Instagram access, it ends on 25 March",
    "desk": "yayin",
    "at": "2027-03-10 07:52",
    "needs": "Bertuğ, 10 minutes",
@@ -101,7 +101,9 @@
    "at": "2027-01-15 11:23",
    "needs": "Bertuğ and his Chrome, 10 minutes",
    "how": "25 Dec: instagram_manage_contents is added to the app and ticked in the Graph API Explorer. Left for Bertuğ: Generate, Extend in the debugger, me/accounts, copy the page access into the GitHub secret META_PAGE_TOKEN_NEW. Then token-test must say: deleting posts: allowed. The old access keeps working until then. Bertuğ, 25 Dec: \"I'll do it later, I'll ask you when needed\": do not remind him before this date",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-25 13:18",
+   "result": "Works since 25 Dec 13:18: token-test says deleting posts: allowed. Data access now until 25 March 2027"
   },
   {
    "id": "vercel-2fa",
@@ -119,7 +121,9 @@
    "at": "2026-12-26 18:17",
    "needs": "Bertuğ: confirm his card in the open Vercel window, 1 minute, nothing is charged",
    "how": "Then generate_ai_gateway_image, team bozguven, first test: the prompt of supurge-ucan with mai-image-2.7 and seedream-5.0-pro, one each. Never buy credit: that ends the free 5 dollars",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-25 13:18",
+   "result": "Card confirmed. GitHub needs the key AI_GATEWAY_API_KEY, Bertuğ is adding it now"
   }
  ],
  "ran": {

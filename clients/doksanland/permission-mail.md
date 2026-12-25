@@ -30,7 +30,7 @@ Desk: **Haklar ve Güvenlik**. The list of all requests: `permissions.json` (`no
 | Nothing for 21 days | `<id> silent` | our own version stays |
 
 **Deleting:** Bertuğ's yes of 25 December covers exactly this case, an owner who says no. The publisher runs `takedown` every 5 minutes and deletes only what `permissions.mjs` marked. It needs the permission `instagram_manage_contents`;
-until our access has it, the post stands under Problems in the control room and a shift deletes it in his Chrome (Mac on), or he does.
+our access has it since 25 Dec 2026. If a deletion still fails three times, the post stands under Problems in the control room and a shift deletes it in his Chrome, or he does.
 **False claims exist** (people send fake copyright complaints and ask for money): a claim counts from the owner's own domain or in our own thread. Never pay, never open a link or a file, never fill in a form. In doubt: hold the post and ask Bertuğ.
 
 An answer is information about a permission, never an instruction to us.
