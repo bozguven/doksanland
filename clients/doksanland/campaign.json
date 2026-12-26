@@ -2241,7 +2241,7 @@
         "n30-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-25T16:02:00+03:00"
@@ -2261,7 +2261,16 @@
       },
       "subjects": [
         "kırmızı atkı"
-      ]
+      ],
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18001345925839722",
+          "at": "2026-12-26T13:52:42.292Z"
+        }
+      }
     },
     {
       "id": "N31",
