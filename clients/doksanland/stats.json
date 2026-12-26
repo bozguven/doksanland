@@ -1,11 +1,11 @@
 {
- "at": "2026-12-26T15:11:00.286Z",
+ "at": "2026-12-26T15:41:12.275Z",
  "followers": 9,
  "posts_count": 8,
  "account": {
   "d7": {
-   "views": 962,
-   "reach": 305,
+   "views": 970,
+   "reach": 310,
    "accounts_engaged": 16,
    "total_interactions": 139,
    "profile_views": 92,
@@ -13,8 +13,8 @@
    "saves": 0
   },
   "d30": {
-   "views": 962,
-   "reach": 305,
+   "views": 970,
+   "reach": 310,
    "accounts_engaged": 16,
    "total_interactions": 139,
    "profile_views": 92,
@@ -23,12 +23,12 @@
   },
   "who": {
    "views": {
-    "FOLLOWER": 420,
-    "NON_FOLLOWER": 542
+    "NON_FOLLOWER": 545,
+    "FOLLOWER": 425
    },
    "reach": {
     "FOLLOWER": 8,
-    "NON_FOLLOWER": 301
+    "NON_FOLLOWER": 307
    }
   }
  },
@@ -55,8 +55,8 @@
    "day": "2026-12-26",
    "followers": 9,
    "posts": 8,
-   "views": 195,
-   "reach": 108,
+   "views": 203,
+   "reach": 114,
    "interactions": 17,
    "visits": 8
   }
@@ -70,10 +70,10 @@
    "permalink": "https://www.instagram.com/p/DhagOIJDl2w/",
    "type": "IMAGE",
    "at": "2026-12-26T13:52:37+0000",
-   "likes": 4,
+   "likes": 5,
    "comments": 2,
-   "reach": 4,
-   "views": 15,
+   "reach": 6,
+   "views": 25,
    "shares": 0,
    "saves": 0
   },
@@ -84,8 +84,8 @@
    "at": "2026-12-26T08:47:06+0000",
    "likes": 5,
    "comments": 0,
-   "reach": 34,
-   "views": 52,
+   "reach": 35,
+   "views": 54,
    "shares": 0,
    "saves": 0
   },
@@ -96,8 +96,8 @@
    "at": "2026-12-25T17:58:25+0000",
    "likes": 10,
    "comments": 6,
-   "reach": 161,
-   "views": 292,
+   "reach": 167,
+   "views": 297,
    "shares": 4,
    "saves": 0
   },
