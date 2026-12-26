@@ -3014,6 +3014,39 @@
         "note": "Pexels: Esra Nurdoğan, free licence; both names blurred, unreadable at full size; paid in tea, no money; phrase confirmed by two page titles only, pages not opened; no repeat in 14 days"
       },
       "ask": "The price list for directions is on hold since this morning. Change something, or drop it?"
+    },
+    {
+      "id": "N53",
+      "date": "2026-12-27",
+      "time": "11:38",
+      "desk": "trend",
+      "channel": "instagram",
+      "format": "carousel",
+      "mode": "auto",
+      "title": "“Sana ne mesajlar geliyordur.” “Gelirken ekmek al.” (Afgan tazısı)",
+      "caption_tr": "aldı. ucu yolda bitti.\n\nFotoğraflar: Mladen Šćekić, Luiz Woellner Fotografia / Pexels",
+      "visuals": [
+        "n53-1",
+        "n53-2",
+        "n53-3"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "send_to": "the good-looking friend whose phone only ever says: buy bread",
+      "sources": [
+        "https://onedio.com/haber/sana-ne-mesajlar-geliyordur-kalibiyla-kendisine-gelen-en-absurt-mesajlari-paylasan-kullanicilar-1405740",
+        "https://onedio.com/haber/sana-ne-mesajlar-geliyordur-kalibiyla-kendisine-gelen-en-absurt-mesajlari-paylasan-twitter-kullanicilari-1064375",
+        "https://www.uludagsozluk.com/k/eve-ekmek-al%C4%B1n%C4%B1rken-anne-ile-girilen-diyaloglar/",
+        "https://eksisozluk.com/gelirken-ekmek-al--2363720"
+      ],
+      "subjects": [
+        "sana ne mesajlar",
+        "=ekmek"
+      ],
+      "dies": "2026-12-28",
+      "notes": "Trend on X, Onedio list of 26 Dec 2026, 14:51: people answer the compliment with the absurd messages they really get. An old sentence that came back (Onedio had it years ago too), so the post must work without the trend, and it does. Our twist: a dog that looks like a film star gets the message every Turkish home sends. None of the shared messages is used. The message: a text from a mother in almost these words was read at uludagsozluk; the exact phrase has its own title at eksisozluk and others (titles seen, not opened) and is also the name of a book by Şermin Yaşar: we use the everyday sentence, nothing of the book. First plan was a Reel: eight horse clips looked at, none good; three photos of two dogs tell it better. Takes the place of N52 (on hold)."
     }
   ]
 }
