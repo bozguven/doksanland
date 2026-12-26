@@ -727,5 +727,31 @@
     5.4
    ]
   ]
+ },
+ {
+  "id": "n53-1",
+  "format": "post",
+  "photo": "tazi-ruzgar",
+  "text": "Sana ne mesajlar\ngeliyordur.",
+  "at": "bottom",
+  "count": "1/3"
+ },
+ {
+  "id": "n53-2",
+  "format": "post",
+  "photo": "tazi-duvar",
+  "text": "“Gelirken ekmek al.”",
+  "at": "top",
+  "focus": "50% 62%",
+  "count": "2/3"
+ },
+ {
+  "id": "n53-3",
+  "format": "post",
+  "photo": "tazi-duvar-yan",
+  "text": "“Aldın mı?”",
+  "at": "top",
+  "focus": "50% 62%",
+  "count": "3/3"
  }
 ]

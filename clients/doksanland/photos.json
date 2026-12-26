@@ -585,6 +585,39 @@
    "shows": "old corner shop with a white awning, closed, empty pavement in front",
    "people": "none",
    "checked": "2026-12-26"
+  },
+  "tazi-ruzgar": {
+   "source": "pexels",
+   "id": 5029639,
+   "by": "Mladen Šćekić",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/close-up-shot-of-long-coated-dog-5029639/",
+   "url": "https://images.pexels.com/photos/5029639/pexels-photo-5029639.jpeg?auto=compress&cs=tinysrgb&w=2200",
+   "shows": "Afghan hound with its long hair flying, a hand holds the hair up like at a photo shoot",
+   "people": "an adult hand at the edge, blurred shapes behind",
+   "checked": "2026-12-26"
+  },
+  "tazi-duvar": {
+   "source": "pexels",
+   "id": 17039012,
+   "by": "Luiz Woellner Fotografia",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/sitting-afghan-hound-17039012/",
+   "url": "https://images.pexels.com/photos/17039012/pexels-photo-17039012.jpeg?auto=compress&cs=tinysrgb&w=2200",
+   "shows": "Afghan hound sitting in front of a bare wall, looks straight into the camera",
+   "people": "none",
+   "checked": "2026-12-26"
+  },
+  "tazi-duvar-yan": {
+   "source": "pexels",
+   "id": 17039016,
+   "by": "Luiz Woellner Fotografia",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/afghan-hound-dog-17039016/",
+   "url": "https://images.pexels.com/photos/17039016/pexels-photo-17039016.jpeg?auto=compress&cs=tinysrgb&w=2200",
+   "shows": "the same Afghan hound, looks away to the side",
+   "people": "none",
+   "checked": "2026-12-26"
   }
  }
 }
