@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!-- Doksanland chat template: one line on top, a group chat below. Our own design, never the look of a real messenger.
   photo   the sticker (transparent PNG, key in photos.json)      text  the line, "\n" breaks
-  chat    list: {day:"mart 2023"} a small date · {say:"..."} somebody writes · {me:"..."} we write · {sticker:260} the sticker, height in pixels -->
+  chat    list: {day:"mart 2023"} a small date · {group:"aile grubu"} name of a group, when the joke needs it · {say:"..."} somebody writes · {me:"..."} we write · {sticker:260} the sticker, height in pixels -->
 <html lang="tr"><head><meta charset="utf-8"><style>
 @font-face{font-family:Archivo;font-weight:700;src:url(fonts/archivo-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD}
 @font-face{font-family:Archivo;font-weight:700;src:url(fonts/archivo-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
@@ -12,14 +12,16 @@
 .t{font:900 78px/1.05 Archivo;letter-spacing:-.025em;word-spacing:.07em;white-space:pre-line}
 .ch{margin-top:14px;display:flex;flex-direction:column;align-items:flex-start;gap:9px}
 .d{align-self:center;font:700 24px/1 Archivo;color:#9fb0d0;padding:9px 0 1px}
+.g{font:700 34px/1 Archivo;color:#ffd23f;padding:14px 0 3px 6px}
 .s,.m{font:700 36px/1.25 Archivo;padding:17px 28px 19px;border-radius:30px;max-width:760px}
 .s{background:#f4f1ea;color:#1b1b1b;border-bottom-left-radius:8px}
 .m{position:absolute;right:72px;bottom:52px;background:#ffd23f;color:#1b1b1b;border-bottom-right-radius:8px}
 .k{display:block;filter:drop-shadow(0 5px 10px #0006);margin-left:6px}
 .ft{position:absolute;left:72px;bottom:62px;display:flex;align-items:center;font:900 27px/1 Archivo;letter-spacing:.2em}
+.ft.r{left:auto;right:72px}
 .ft i{width:20px;height:20px;border-radius:50%;background:#ffd23f;margin-right:14px}
 </style></head><body><script>
 const c=window.CARD,e=(s='')=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
-document.body.innerHTML=`<div class="card"><div class="t">${e(c.text)}</div><div class="ch">${c.chat.map(x=>x.day?`<div class="d">${e(x.day)}</div>`:x.say?`<div class="s">${e(x.say)}</div>`:x.me?`<div class="m">${e(x.me)}</div>`:`<img class="k" src="${e(c.photo_url)}" style="height:${+x.sticker||240}px">`).join('')}</div><div class="ft"><i></i>DOKSANLAND</div></div>`;
+document.body.innerHTML=`<div class="card"><div class="t">${e(c.text)}</div><div class="ch">${c.chat.map(x=>x.group?`<div class="g">${e(x.group)}</div>`:x.day?`<div class="d">${e(x.day)}</div>`:x.say?`<div class="s">${e(x.say)}</div>`:x.me?`<div class="m">${e(x.me)}</div>`:`<img class="k" src="${e(c.photo_url)}" style="height:${+x.sticker||240}px">`).join('')}</div><div class="ft${c.foot==='right'?' r':''}"><i></i>DOKSANLAND</div></div>`;
 Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode())]).then(()=>document.body.dataset.ready='1',()=>document.body.dataset.ready='0');
 </script></body></html>

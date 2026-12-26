@@ -23,6 +23,7 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 - **A detail that makes you wonder.** "12 aunts": why twelve? While you think, you do not laugh. A number only when the number is the joke. (26 Dec 2026)
 - **Formal or bookkeeping words** ("karşılığı"). She wants the feeling itself: relief, "sonunda!". (26 Dec 2026)
 - **A good child.** The teenager wants the plate, his room and his computer, not homework. The person in the scene must want something real. (26 Dec 2026)
+- **A closing remark after the joke.** The picture has already said it, one more sentence takes it away. And a headline that only reports what happened is weaker than one that complains about it as her own permanent fate. (26 Dec 2026, group sticker)
 - Our line explaining the story. One silly truth about the thing in the picture is stronger.
 
 ## How we work with her
@@ -37,3 +38,4 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 - Test, 26 Dec 2026: one spoken sentence, "so small, as if it had lost square metres". Ours keeps her sentence and shows a goldfish that no longer fits into its castle. Her answer: better, but in her head it was a castle that looks real, with a building machine in front. Second version: a castle behind a blue site fence with crane, digger and green netting, and her own words as the line. Her answer: "we got close", she would have laughed at first sight. What was missing: without the line the castle looks like Rumeli Hisarı, nobody thinks of a school for wizards.
 - The castle after urban renewal: our picture drew her description word for word and the line became a headline. Out. The laugh was "so small, as if", said like a friend says it. (26 Dec 2026)
 - Plate from the tea party: our first version did not make her laugh (number, homework, formal word). Second version with her own line. Her answer: nice, but the plate was an example. Waits as a draft, Bertuğ decides.
+- Group sticker (N54): first version not very funny to her. Second version: a headline in her way of talking, three groups instead of three years, no closing bubble. (26 Dec 2026)

@@ -791,5 +791,41 @@
     "me": "silin artık şunu"
    }
   ]
+ },
+ {
+  "id": "n54-2",
+  "format": "post",
+  "photo": "ai-sticker",
+  "text": "Benim her grupta\nsticker olma işi.",
+  "chat": [
+   {
+    "group": "aile grubu"
+   },
+   {
+    "say": "akşam yemeğe kim geliyor?"
+   },
+   {
+    "sticker": 196
+   },
+   {
+    "group": "iş grubu"
+   },
+   {
+    "say": "arkadaşlar yarın sunum var"
+   },
+   {
+    "sticker": 196
+   },
+   {
+    "group": "apartman grubu"
+   },
+   {
+    "say": "asansör yine bozuk"
+   },
+   {
+    "sticker": 196
+   }
+  ],
+  "foot": "right"
  }
 ]

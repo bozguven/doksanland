@@ -198,9 +198,10 @@
    "n": 37,
    "day": "2026-12-26",
    "who": "konuk",
-   "state": "idea",
-   "idea": "You send a photo to the group and three seconds later it is a sticker. Everybody knows it. We asked her which half is funnier: the instant regret, or that the sticker comes back years later. Wait for her answer, then make it",
-   "decided": "2026-12-26"
+   "state": "made",
+   "idea": "You send a photo to the group and it is a sticker for ever. Second version after her feedback: the same sticker in the family, work and building groups. Draft",
+   "decided": "2026-12-26",
+   "post": "N54"
   },
   {
    "n": 39,
@@ -216,6 +217,14 @@
    "who": "konuk",
    "state": "note",
    "idea": "Her answer about the group sticker: the funny half is that it keeps turning up in the chat, now and then, in the middle of other talk. We make that one",
+   "decided": "2026-12-26"
+  },
+  {
+   "n": 41,
+   "day": "2026-12-26",
+   "who": "konuk",
+   "state": "note",
+   "idea": "Feedback on the first picture of N54: not very funny yet. The headline should sound like a personal complaint, and the closing bubble is not needed. Used for the second version",
    "decided": "2026-12-26"
   }
  ]
