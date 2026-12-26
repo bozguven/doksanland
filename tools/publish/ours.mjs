@@ -1,4 +1,4 @@
-// Is a message of our second chooser meant for the page? She sometimes just chats in the same conversation, and that is none of our business.
+// Small text checks for the messages of our two choosers. `ours` (is it about our work?) is not a filter any more since 26 Dec 2026.
 // Used by suggest.mjs (reader, on GitHub) and tools/suggest.mjs (the list for the desk). Works with and without Turkish letters, big or small.
 const flat = (t) => String(t || '').toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i');
 // begins with one of the three words: always a message of its own, never joined to a share before it

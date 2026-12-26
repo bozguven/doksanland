@@ -189,7 +189,9 @@
    "desk": "yonetmen",
    "at": "2027-01-04 07:52",
    "how": "morning shift: search for collapse and earthquake news of the last week, look at clashes in radar.json. Clean: empty needs, status ready, new haklar-guvenlik check, autopilot, upload. Not clean: one more week",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-26 02:05",
+   "result": "The post is out, Bertuğ did not like it"
   }
  ],
  "ran": {

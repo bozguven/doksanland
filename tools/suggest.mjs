@@ -3,7 +3,7 @@
 //   node tools/suggest.mjs add "<our idea>" [konuk]   a pick that Bertuğ sent in the chat instead of Instagram
 //   node tools/suggest.mjs <n> idea|made|later|no|note "<our own words>" [post id]     what became of it. PUBLIC file: never a name, a user name, a link or words of the original
 //   node tools/suggest.mjs say oneri|konuk "<short Turkish answer>"   a direct message to that chooser (rules in konuk.md). Nothing of it is written into the repository
-import fs from 'node:fs'; import { execFileSync } from 'node:child_process'; import { ours, goodReply } from './publish/ours.mjs';
+import fs from 'node:fs'; import { execFileSync } from 'node:child_process'; import { goodReply } from './publish/ours.mjs';
 const F = 'clients/doksanland/suggestions.json', R = 'bozguven/doksanland', d = JSON.parse(fs.readFileSync(F, 'utf8')), save = () => fs.writeFileSync(F, JSON.stringify(d, null, 1) + '\n'), a = process.argv.slice(2), today = new Date().toISOString().slice(0, 10), gh = (...x) => execFileSync('gh', ['api', ...x], { maxBuffer: 1e8 });
 const clean = (t) => { if (!t || /@\w|https?:|instagram\.com/i.test(t)) { console.error('Our own words only: no names, no links. This file is public.'); process.exit(1); } return t; };
 if (a[0] === 'add') { const n = `c${1 + d.picks.filter((p) => /^c/.test(p.n)).length}`; d.picks.push({ n, day: today, state: 'idea', idea: clean(a[1]), ...(a[2] === 'konuk' ? { who: 'konuk' } : {}) }); save(); console.log(`${n} written down`); }
@@ -18,9 +18,9 @@ else if (a[0] === 'say') {
     const rel = JSON.parse(gh(`repos/${R}/releases?per_page=30`)).find((x) => x.draft && x.name === 'inbox'), get = (n) => { const x = rel.assets.find((y) => y.name === n); return x && gh('-H', 'Accept: application/octet-stream', `repos/${R}/releases/assets/${x.id}`); };
     const box = JSON.parse(get('suggestions.json') || '{"list":[]}'); for (const t of (box.unread || []).filter((t) => Date.now() - Date.parse(t) < 864e5)) console.log(`LEFT UNREAD desk konuk (${t}): did not look meant for us. Tell Bertuğ in one line, he can ask her`);
     for (const o of (box.out || []).slice(-6)) console.log(`ANSWER to ${o.who} (${o.at.slice(0, 16)}): ${o.sent ? 'sent' : o.skip ? 'NOT sent, ' + o.skip : 'waiting'}`);
-    L = box.list.filter((x) => !d.picks.some((p) => p.n === x.n) && !(x.who === 'konuk' && x.text && !x.share && !x.file && !x.links.length && !ours(x.text))); fs.mkdirSync('out/picks', { recursive: true });   // ordinary chat is not a pick
+    L = box.list.filter((x) => !d.picks.some((p) => p.n === x.n)); fs.mkdirSync('out/picks', { recursive: true });
     fs.writeFileSync('out/picks/who.json', JSON.stringify(Object.fromEntries(L.map((x) => [x.n, x.who || 'oneri']))));
-    for (const x of L) { if (x.file) fs.writeFileSync('out/picks/' + x.file, get(x.file)); console.log(`NEW ${x.n} desk ${x.who || 'oneri'} (${x.at}) ${x.text || ''} ${x.links.join(' ')} ${x.file ? 'out/picks/' + x.file : x.hidden ? 'NOT VISIBLE: Instagram does not hand it over, ask for a screenshot' : 'no picture'}`); }
+    for (const x of L) { if (x.file) fs.writeFileSync('out/picks/' + x.file, get(x.file)); console.log(`${Date.now() - Date.parse(x.till || x.at) < 18e4 ? 'STILL WRITING' : 'NEW'} ${x.n} desk ${x.who || 'oneri'} (${x.at}) ${x.text || ''} ${x.links.join(' ')} ${x.file ? 'out/picks/' + x.file : x.hidden ? 'NOT VISIBLE: Instagram does not hand it over, ask for a screenshot' : 'no picture'}`); }
   } catch (e) { console.log('the private inbox could not be read: ' + e.message.slice(0, 120)); }
   for (const p of d.picks.filter((x) => ['idea', 'later'].includes(x.state))) console.log(`${p.state.toUpperCase()} ${p.n} desk ${p.who || 'oneri'} (${p.day}): ${p.idea}`); if (!L.length) console.log('nothing new');
 }

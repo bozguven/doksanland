@@ -2,7 +2,7 @@
 // It opens only their conversations. All other messages of the page are never read. Nothing of the content goes into a log or this public repository:
 //   draft release "inbox" (private)   suggestions.json (the list) · pick-<n>.jpg|mp4 (the picture, deleted after 14 days or when decided)
 //   clients/doksanland/suggestions.json (public)   only our own words: number, idea, decision (tools/suggest.mjs)
-import fs from 'node:fs'; import { createHash } from 'node:crypto'; import { ours, marked, goodReply, urgent } from './ours.mjs';
+import fs from 'node:fs'; import { createHash } from 'node:crypto'; import { marked, goodReply, urgent } from './ours.mjs';
 const T = process.env.META_PAGE_TOKEN, R = process.env.GITHUB_REPOSITORY, GH = process.env.GH_TOKEN, G = 'https://graph.facebook.com/v25.0', DAYS = 14, H = { Authorization: `Bearer ${GH}`, Accept: 'application/vnd.github+json' };
 const meta = async (u, p = {}) => { const x = new URL(u.startsWith('http') ? u : `${G}/${u}`); for (const [k, v] of Object.entries(p)) x.searchParams.set(k, v); const j = await (await fetch(x, { headers: { Authorization: `OAuth ${T}` } })).json(); if (j.error) throw new Error(`${j.error.code} ${String(j.error.message).slice(0, 160)}`); return j; };
 const gh = async (m, u, body, type = 'application/json') => { const r = await fetch(u.startsWith('http') ? u : `https://api.github.com/repos/${R}/${u}`, { method: m, headers: { ...H, 'Content-Type': type }, body }); if (!r.ok) throw new Error(`GitHub ${r.status}`); return r.status === 204 ? null : r.json(); };
@@ -14,6 +14,7 @@ const WHO = { oneri: 'a2524fa91fe3f24c468b4365b3c1cb827ab03562a044ee02936030248a
 const print = (name) => createHash('sha256').update(`doksanland:${name}`).digest('hex');
 const box = await read('suggestions.json', { next: 1, seen: [], list: [] }), before = JSON.stringify(box);
 const START = Date.parse('2026-12-25T21:36:00Z');   // the day she became a chooser: older messages are never opened
+const decided = JSON.parse(fs.readFileSync('clients/doksanland/suggestions.json', 'utf8')).picks.map((p) => p.n);
 box.threads ||= box.thread ? { oneri: box.thread } : {}; delete box.thread;
 if (box.v !== 2) { box.v = 2; box.list = box.list.filter((x) => x.who !== 'konuk'); box.fresh = true; }   // 25 Dec 2026: read her first shares again, an error had thrown some away
 const me = await meta('me', { fields: 'id' }).catch(() => null);
@@ -31,6 +32,11 @@ for (const [who, mark] of Object.entries(WHO)) try {
     const walk = (o) => { if (typeof o === 'string') { if (/^https:\/\//.test(o)) (/instagram\.com\/(p|reel|reels|stories|share)\//.test(o) ? web.add(o) : media.push(o)); } else if (o && typeof o === 'object') Object.values(o).forEach(walk); };
     walk(d.attachments); walk(d.shares); walk(d.story); for (const l of text.match(/https:\/\/\S+/g) || []) web.add(l);
     let file = ''; for (const u of media) { try { const r = await fetch(u, { signal: AbortSignal.timeout(40000) }), t = r.headers.get('content-type') || '', e = /jpe?g|webp|png/.test(t) ? 'jpg' : /mp4|video/.test(t) ? 'mp4' : ''; if (!r.ok || !e) continue; const b = Buffer.from(await r.arrayBuffer()); if (b.length > 40e6) continue; file = `pick-${n}.${e}`; await put(file, b, t); break; } catch {} }
+    // People write to a friend in pieces ("abi şu dizide" / "o kadar küçük yapmışlar ki" / "sanki"): what comes within 3 minutes of the last piece is one thought
+    { const w = Date.parse(d.created_time), L = box.list.filter((x) => (x.who || 'oneri') === who).at(-1), more = !!(file || web.size || !text.trim());
+      if (L && !decided.includes(L.n) && w - Date.parse(L.till || L.at) <= 18e4 && !marked(text) && !(more && L.share)) {
+        if (text) L.text = [L.text, text].filter(Boolean).join(' / '); if (more) Object.assign(L, { share: true, file, links: [...web], hidden: !file && !web.size });
+        L.till = d.created_time; box.seen.push(m.id); box.next--; console.log(`${who}: one more piece of the same thought`); continue; } }
     // a comment comes as a message of its own: it belongs to the last share before it (up to 10 minutes), or to a share that follows within 90 seconds
     const share = !!(file || web.size || !text.trim()), when = Date.parse(d.created_time), mine = box.list.filter((x) => (x.who || 'oneri') === who), last = mine.at(-1), gap = last ? when - Date.parse(last.at) : Infinity;
     if (last && !share && last.share && gap <= 6e5 && !marked(text)) { last.text = [last.text, text].filter(Boolean).join(' / '); box.seen.push(m.id); box.next--; console.log(`${who}: joined to the pick before it`); continue; }
@@ -40,11 +46,10 @@ for (const [who, mark] of Object.entries(WHO)) try {
   }
   if (!ids.length) console.log(`${who}: nothing new`);
 } catch (e) { console.log(`${who}: messages could not be read: ${e.message}`); }
-// Ordinary chat is none of our business: from the second chooser only a share counts (with the words next to it), or a text about our work (ours.mjs). Of the rest only the time is kept, so the desk can say that something was left unread
-const chat = (x) => x.who === 'konuk' && (Date.parse(x.at) < START || (x.text && !x.share && !x.file && !x.links.length && !ours(x.text) && Date.now() - Date.parse(x.at) > 12e4));
+// Since 26 Dec 2026 the second chooser writes to us the way she writes to a friend, without any special words (Bertuğ told her so): everything she writes here is meant for us, the desk decides what it is. Only what is older than the day she started stays out
+const chat = (x) => x.who === 'konuk' && Date.parse(x.at) < START;
 // An idea that only works today: words like "bugün", "gündem", "trend", "acil". It does not wait for the next shift: the news and trend desk is woken (at most twice a day, 08:30 to 21:30 in Türkiye)
-const decided = JSON.parse(fs.readFileSync('clients/doksanland/suggestions.json', 'utf8')).picks.map((p) => p.n);
-const hot = box.list.filter((x) => !decided.includes(x.n) && urgent(x.text) && (x.who !== 'konuk' || x.share || ours(x.text)) && !x.woke && Date.now() - Date.parse(x.at) < 6 * 36e5 && !chat(x)), tr = new Date(Date.now() + 3 * 36e5).toISOString().slice(11, 16); box.woke = (box.woke || []).filter((t) => Date.now() - t < 864e5);
+const hot = box.list.filter((x) => !decided.includes(x.n) && urgent(x.text) && !x.woke && Date.now() - Date.parse(x.at) < 6 * 36e5 && !chat(x)), tr = new Date(Date.now() + 3 * 36e5).toISOString().slice(11, 16); box.woke = (box.woke || []).filter((t) => Date.now() - t < 864e5);
 if (hot.length && tr > '08:30' && tr < '21:30' && box.woke.length < 2) { await gh('POST', 'releases', JSON.stringify({ tag_name: `news-pick-${Math.floor(Date.now() / 1e3)}`, target_commitish: 'main', name: 'A pick for today', prerelease: true, body: 'One of our two choosers has an idea for today. node tools/suggest.mjs shows it.' })); box.woke.push(Date.now()); for (const x of hot) x.woke = true; console.log('waking the news desk: a pick for today'); }
 const talk = box.list.filter(chat); for (const x of talk) if (x.file) await drop(x.file); box.list = box.list.filter((x) => !chat(x)); if (talk.length) box.unread = [...(box.unread || []), ...talk.map((x) => x.at)].slice(-10); if (talk.length) console.log(`${talk.length} ordinary messages thrown away`);
 // tidy up: decided or old
