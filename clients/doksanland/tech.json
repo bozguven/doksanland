@@ -1,27 +1,17 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-26T01:21:58.114Z",
- "errors": 3,
+ "at": "2026-12-26T01:36:32.402Z",
+ "errors": 1,
  "findings": [
   {
    "level": "note",
-   "what": "Reel N23: second choice not accepted by Instagram",
-   "fix": "Choose another song (.claude/skills/ses), then try-audio"
-  },
-  {
-   "level": "error",
-   "what": "Reel N24: song and second choice not accepted by Instagram",
+   "what": "Reel N24: second choice not accepted by Instagram",
    "fix": "Choose another song (.claude/skills/ses), then try-audio"
   },
   {
    "level": "error",
    "what": "Reel N25: song and second choice not accepted by Instagram",
    "fix": "Choose another song (.claude/skills/ses), then try-audio"
-  },
-  {
-   "level": "error",
-   "what": "the job tech failed the last time (2026-12-26T00:54)",
-   "fix": "https://github.com/bozguven/doksanland/actions/runs/51873807601"
   }
  ],
  "numbers": {
@@ -31,12 +21,12 @@
  },
  "jobs": {
   "ai-image-pro": {
-   "runs": 11,
+   "runs": 12,
    "failed": 0,
    "last": "success"
   },
   "ai-image": {
-   "runs": 14,
+   "runs": 15,
    "failed": 0,
    "last": "success"
   },
@@ -51,7 +41,7 @@
    "last": "success"
   },
   "community": {
-   "runs": 326,
+   "runs": 327,
    "failed": 0,
    "last": "success"
   },
@@ -61,22 +51,22 @@
    "last": "success"
   },
   "photo-search": {
-   "runs": 18,
+   "runs": 21,
    "failed": 0,
    "last": "success"
   },
   "publish": {
-   "runs": 295,
+   "runs": 296,
    "failed": 0,
    "last": "success"
   },
   "radar": {
-   "runs": 300,
+   "runs": 301,
    "failed": 0,
    "last": "success"
   },
   "render": {
-   "runs": 22,
+   "runs": 25,
    "failed": 1,
    "last": "success"
   },
@@ -86,9 +76,9 @@
    "last": "success"
   },
   "tech": {
-   "runs": 11,
+   "runs": 12,
    "failed": 2,
-   "last": "failure"
+   "last": "success"
   },
   "token-test": {
    "runs": 3,
@@ -96,7 +86,7 @@
    "last": "success"
   },
   "trends": {
-   "runs": 37,
+   "runs": 38,
    "failed": 0,
    "last": "success"
   },
