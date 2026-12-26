@@ -1,33 +1,33 @@
 {
- "at": "2026-12-26T17:11:00.038Z",
+ "at": "2026-12-26T17:40:57.587Z",
  "followers": 9,
  "posts_count": 9,
  "account": {
   "d7": {
-   "views": 1047,
-   "reach": 324,
+   "views": 1106,
+   "reach": 329,
    "accounts_engaged": 17,
-   "total_interactions": 144,
-   "profile_views": 95,
+   "total_interactions": 147,
+   "profile_views": 98,
    "shares": 48,
    "saves": 1
   },
   "d30": {
-   "views": 1047,
-   "reach": 324,
+   "views": 1106,
+   "reach": 329,
    "accounts_engaged": 17,
-   "total_interactions": 144,
-   "profile_views": 95,
+   "total_interactions": 147,
+   "profile_views": 98,
    "shares": 48,
    "saves": 1
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 569,
-    "FOLLOWER": 478
+    "FOLLOWER": 520,
+    "NON_FOLLOWER": 586
    },
    "reach": {
-    "NON_FOLLOWER": 321,
+    "NON_FOLLOWER": 326,
     "FOLLOWER": 8
    }
   }
@@ -55,10 +55,10 @@
    "day": "2026-12-26",
    "followers": 9,
    "posts": 9,
-   "views": 280,
-   "reach": 131,
-   "interactions": 22,
-   "visits": 11
+   "views": 339,
+   "reach": 137,
+   "interactions": 25,
+   "visits": 14
   }
  ],
  "people": {
@@ -70,11 +70,11 @@
    "permalink": "https://www.instagram.com/p/DhazI9iJQC9/",
    "type": "CAROUSEL_ALBUM",
    "at": "2026-12-26T16:38:04+0000",
-   "likes": 3,
+   "likes": 6,
    "comments": 0,
-   "reach": 5,
-   "views": 19,
-   "shares": 0,
+   "reach": 8,
+   "views": 36,
+   "shares": 1,
    "saves": 0
   },
   {
@@ -85,7 +85,7 @@
    "likes": 5,
    "comments": 2,
    "reach": 8,
-   "views": 38,
+   "views": 42,
    "shares": 0,
    "saves": 0
   },
@@ -96,8 +96,8 @@
    "at": "2026-12-26T08:47:06+0000",
    "likes": 5,
    "comments": 0,
-   "reach": 45,
-   "views": 67,
+   "reach": 47,
+   "views": 69,
    "shares": 0,
    "saves": 1
   },
@@ -108,8 +108,8 @@
    "at": "2026-12-25T17:58:25+0000",
    "likes": 10,
    "comments": 6,
-   "reach": 175,
-   "views": 313,
+   "reach": 178,
+   "views": 324,
    "shares": 4,
    "saves": 0
   },
@@ -121,7 +121,7 @@
    "likes": 7,
    "comments": 0,
    "reach": 11,
-   "views": 70,
+   "views": 74,
    "shares": 1,
    "saves": 0
   },
@@ -133,7 +133,7 @@
    "likes": 7,
    "comments": 0,
    "reach": 10,
-   "views": 39,
+   "views": 40,
    "shares": 6,
    "saves": 0
   },
@@ -191,8 +191,8 @@
   },
   "N19": {
    "at": "2026-12-26T10:25:42+0000",
-   "reach": 7,
-   "views": 12,
+   "reach": 8,
+   "views": 13,
    "shares": 0,
    "replies": 0
   }
