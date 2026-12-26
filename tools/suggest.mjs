@@ -17,7 +17,7 @@ else if (a[0] === 'say') {
   let L = []; try {
     const rel = JSON.parse(gh(`repos/${R}/releases?per_page=30`)).find((x) => x.draft && x.name === 'inbox'), get = (n) => { const x = rel.assets.find((y) => y.name === n); return x && gh('-H', 'Accept: application/octet-stream', `repos/${R}/releases/assets/${x.id}`); };
     const box = JSON.parse(get('suggestions.json') || '{"list":[]}'); for (const t of (box.unread || []).filter((t) => Date.now() - Date.parse(t) < 864e5)) console.log(`LEFT UNREAD desk konuk (${t}): did not look meant for us. Tell Bertuğ in one line, he can ask her`);
-    for (const o of (box.out || []).slice(-6)) console.log(`ANSWER to ${o.who} (${o.at.slice(0, 16)}): ${o.sent ? 'sent' : o.skip ? 'NOT sent, ' + o.skip : 'waiting'}`);
+    for (const o of (box.out || []).slice(-6)) console.log(`ANSWER to ${o.who} (${o.at.slice(0, 16)}): ${o.sent ? 'sent' : o.skip ? 'NOT sent, ' + o.skip : 'waiting'} · we wrote: ${o.text}${o.pic ? ` [picture ${o.pic}]` : ''}`);
     L = box.list.filter((x) => !d.picks.some((p) => p.n === x.n)); fs.mkdirSync('out/picks', { recursive: true });
     fs.writeFileSync('out/picks/who.json', JSON.stringify(Object.fromEntries(L.map((x) => [x.n, x.who || 'oneri']))));
     for (const x of L) { if (x.file) fs.writeFileSync('out/picks/' + x.file, get(x.file)); console.log(`${Date.now() - Date.parse(x.till || x.at) < 18e4 ? 'STILL WRITING' : 'NEW'} ${x.n} desk ${x.who || 'oneri'} (${x.at}) ${x.text || ''} ${x.links.join(' ')} ${x.file ? 'out/picks/' + x.file : x.hidden ? 'NOT VISIBLE: Instagram does not hand it over, ask for a screenshot' : 'no picture'}`); }

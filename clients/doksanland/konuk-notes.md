@@ -14,6 +14,9 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 
 - **She sees a scene that looks real:** something grand in the middle of an ordinary Turkish everyday thing, shown dead seriously. The object that everybody knows (blue site fence, crane, green netting) carries the joke. A cute symbol (a fish in a toy castle) is one step too far away. (26 Dec 2026)
 
+- **An ordinary photo read in a silly way:** strangers in bright raincoats, one tall woman in a group. The picture is normal, one line changes what you see. She sends this kind most often. (26 Dec 2026)
+- **Group chat life:** a photo becomes a sticker in three seconds. "So true" is her highest praise. (26 Dec 2026)
+
 ## What takes the laugh away
 
 - **A picture that means something else without the line.** She covers the text and asks what it is. (26 Dec 2026)
@@ -26,7 +29,7 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 
 - Her explanation next to a share says where the joke is. Start from that sentence, not from the picture.
 - Has she offered a line of her own? Try it first. It is usually shorter than ours.
-- She sees drafts through Bertuğ. Her comment changes the draft; it is never an approval.
+- She sees drafts and questions by direct message from the page (since 26 Dec 2026). Her comment changes the draft; it is never an approval.
 - By direct message she writes as to a friend: no special words, no instructions, sometimes only a Reel. Everything counts, the picture is our job.
 
 ## What became of it
