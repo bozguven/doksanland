@@ -42,6 +42,10 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 - 24 Dec 2026: posting at 8:30 or 13:00 is "robotic". Every post has its own minute.
 - 24 Dec 2026: the İstanbulkart machine says "Yetersiz Bakiye". Real-life wording is looked up, always.
 
+## Spelling
+
+- 26 Dec 2026, Bertuğ: no hats on letters any more. "yapay zeka", never with a circumflex. Nobody writes them today, it looks old and stiff.
+
 ## From the second chooser (good for every desk)
 
 - 26 Dec 2026, Bertuğ about the castle post (N45): "hic istenilen degil", "it doesn't give us good content". We illustrated a description. A post tells one thing the way a friend tells it ("o kadar küçük yapmışlar ki, sanki…"); the picture adds something of its own, it does not draw the sentence.

@@ -151,7 +151,7 @@ if (cmd === 'today') {
   save(c);
 } else if (cmd === 'stories') {
   // Off since 25 Dec 2026: no big page repeats a post as a story you cannot tap (brief, "Stories"). Only for a special case: stories --copies
-  if (!process.argv.includes('--copies')) { console.log('Copies of posts as stories are off (brief, "Stories"). Our own stories: desk Hikâye.'); process.exit(0); }
+  if (!process.argv.includes('--copies')) { console.log('Copies of posts as stories are off (brief, "Stories"). Our own stories: desk Hikaye.'); process.exit(0); }
   const vf = path.join(ROOT, 'clients', CLIENT, 'visuals.json'), vis = JSON.parse(fs.readFileSync(vf, 'utf8'));
   for (const i of [...c.items]) {
     if (!['ready', 'approved', 'published'].includes(i.status) || ['story', 'reel'].includes(i.format) || i.no_story || c.items.some((x) => x.id === i.id + 'S')) continue;
@@ -296,7 +296,7 @@ ${Object.entries(label).map(([m, l]) => `<button aria-pressed="false" data-f="${
 ${c.decisions ? `<section class="decide">${c.decisions.done ? `<h2>${esc(c.decisions.title)}</h2><ul class="done">${c.decisions.done.map((x) => `<li>${mark(x)}</li>`).join('')}</ul><h2>${esc(c.decisions.title_open || 'Açık kalanlar')}</h2>` : `<h2>${esc(c.decisions.title)}</h2>`}<ol>${c.decisions.items.map((x) => `<li>${mark(x)}</li>`).join('')}</ol></section>` : ''}
 ${c.channel_plan_fr ? `<section class="decide" style="background:#eef0fa"><h2>Kanallar</h2><ul style="margin:0;padding-left:20px">${c.channel_plan_fr.map(([k, v]) => `<li><b>${esc(k)}</b> : ${mark(v)}</li>`).join('')}</ul></section>` : ''}
 ${order.map((d) => `<section class="day"><h2>${fmtDay(d)}</h2><div class="grid">${days[d].map(card).join('\n')}</div></section>`).join('\n')}
-<div class="legend"><span><b>Otomatik</b>: onaydan sonra GitHub yayıncısı Instagram'a kendisi gönderir.</span><span><b>Elle</b>: çıkartmalı hikâye (anket, soru, link), telefondan paylaşılır.</span><span><b>Meta reklam</b>: duraklatılmış oluşturulur, bir kişi başlatır.</span></div>
+<div class="legend"><span><b>Otomatik</b>: onaydan sonra GitHub yayıncısı Instagram'a kendisi gönderir.</span><span><b>Elle</b>: çıkartmalı hikaye (anket, soru, link), telefondan paylaşılır.</span><span><b>Meta reklam</b>: duraklatılmış oluşturulur, bir kişi başlatır.</span></div>
 </main>
 <div class="lb" role="dialog" aria-modal="true" aria-label="Önizleme"><span class="cap"></span><button class="x" aria-label="Kapat">✕</button><button class="prev" aria-label="Önceki">‹</button><button class="next" aria-label="Sonraki">›</button><div class="stage" style="display:contents"></div></div>
 <script>

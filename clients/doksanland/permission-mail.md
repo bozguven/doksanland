@@ -52,7 +52,7 @@ Ben [ad soyad]. Instagram'da @doksanland adlı Türkçe mizah sayfasını hazır
 [eser] için bir paylaşım hazırlamak istiyoruz. Bunun için [tam olarak ne: hangi fotoğraf, en fazla kaç görsel] kullanma izninizi rica ediyoruz.
 
 Nasıl kullanacağız:
-- Yalnızca @doksanland'da, bir gönderi ve bir hikâye olarak
+- Yalnızca @doksanland'da, bir gönderi ve bir hikaye olarak
 - Üzerine kendi kısa cümlemizi yazarak, başka bir değişiklik yapmadan
 - Adınızı açıklamada istediğiniz şekilde belirterek
 - Satış, reklam veya sponsorluk olmadan

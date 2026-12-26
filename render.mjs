@@ -5,6 +5,7 @@ import { createRequire } from 'node:module';
 import { readFileSync, mkdirSync, existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { plain } from './tools/publish/ours.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const { chromium } = createRequire(import.meta.url)('playwright');
@@ -35,6 +36,7 @@ for (const v of visuals) {
   const page = await browser.newPage({ viewport: { width: 1080, height }, deviceScaleFactor: 1 });
   try {
     if (v.clip && !clips[v.clip]?.license) throw new Error(`clip "${v.clip}" has no licence in clips.json`);
+    for (const k of Object.keys(v)) if (typeof v[k] === 'string') v[k] = plain(v[k]); // no hats on letters
     const card = v.photo ? { ...v, photo_url: photoUrl(v.photo) } : v.clip ? { ...v, layer: 'text' } : v;
     await page.addInitScript((c) => { window.CARD = c; }, card);
     await page.goto(pathToFileURL(resolve(here, 'templates', v.photo || v.clip ? 'photo.html' : 'card.html')).href);

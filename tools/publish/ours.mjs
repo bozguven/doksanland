@@ -9,3 +9,5 @@ export const ours = (t) => marked(t) || /(^|[^a-z])(fikir|fikr|oneri|yorum|post(
 export const urgent = (t) => /(^|[^a-z])(bugun|gundem|trend|acil|hemen simdi|son dakika)/.test(flat(t));
 // our answer to a chooser: short, no links, nothing unconfirmed, nothing about approvals
 export const goodReply = (t) => { const s = String(t || '').trim(); return s.length >= 5 && s.length <= 400 && !/https?:|www\.|DOĞRULANACAK|@\w/i.test(s); };
+// No hats on letters (Bertuğ, 26 Dec 2026: "in turkish we dont use that anymore"): zekâ -> zeka. Runs on everything that leaves: captions, pictures, replies, messages
+export const plain = (t) => String(t ?? '').normalize('NFC').replace(/[âîûÂÎÛ]/g, (c) => ({ 'â': 'a', 'î': 'i', 'û': 'u', 'Â': 'A', 'Î': 'İ', 'Û': 'U' })[c]);

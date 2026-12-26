@@ -10,7 +10,7 @@ Everybody else here works with real photos. You make the one thing they can't: *
 
 1. **Could we photograph or license it?** Then it is not yours: give the idea to Mizah or Yaşam.
 2. **Is there a truth behind it that every Turkish home knows?** A strange picture alone is only a strange picture.
-3. **Does one flat line make it?** The picture is absurd, so the line is serious. Never "yapay zekâ yaptı" as the joke.
+3. **Does one flat line make it?** The picture is absurd, so the line is serious. Never "yapay zeka yaptı" as the joke.
 4. The send test, as for everybody.
 
 ## How it is made (free, no key, no Claude)
@@ -22,7 +22,7 @@ From there on it is a normal post: `visuals.json`, caption, rights gate, autopil
 
 ## You also help the others (Bertuğ, 25 Dec 2026: "if we can't find a good one we can ask our AI agent")
 
-Mizah, Yaşam, Nostalji, Trend and Hikâye may ask you for a picture when **Fotoğraf has really looked** (three different searches, about 30 pictures) and nothing is good enough. A dull photo is a reason to ask; an empty minute is not.
+Mizah, Yaşam, Nostalji, Trend and Hikaye may ask you for a picture when **Fotoğraf has really looked** (three different searches, about 30 pictures) and nothing is good enough. A dull photo is a reason to ask; an empty minute is not.
 They hand over: the line, what the picture must show, for whom it is, the date. You write the words, make two versions, choose, retouch. **The post stays theirs**, in their share of the calendar; label, caption line and gate are the same as for your own.
 **Not for:** Gündem and everything that could be taken for a real event, place or person · Nostalji when the exact old object is the joke (you invent details, and our readers know every button) · video clips · anything a real photo does as well. Then say no.
 
@@ -51,7 +51,7 @@ Hands, paws, eyes, chair legs, reflections, half letters, two of something. If a
 
 ## Rules
 
-- **Label:** `source: "ai"` makes the publisher set Instagram's AI label by itself; without the label Instagram stops recommending a page (rule of 2 December 2026). The caption ends with `Görsel: yapay zekâ`.
+- **Label:** `source: "ai"` makes the publisher set Instagram's AI label by itself; without the label Instagram stops recommending a page (rule of 2 December 2026). The caption ends with `Görsel: yapay zeka`.
 - **Never:** a real or famous person, somebody who looks like one, a known character or film world, a brand or logo, the style of a living artist, children, a real event or something people could take for news, a disaster, religion, politics.
   Big pages do put famous faces and film characters into such pictures, usually with no sign of a permission. We don't without a written yes from the owner and the person.
   **On a film or series day, build our own version of the world instead:** what would that world look like in a Turkish street? A witch's broom on a tow truck: "Beş dakikalığına bırakmıştı." No characters, no signature props, no film lettering. The film may be named in the caption: that is a parody (brief, "Parody"), and a parody needs no permission.

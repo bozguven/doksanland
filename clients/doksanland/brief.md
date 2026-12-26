@@ -80,7 +80,7 @@ posts with links and ads. @unfilteredcorporate puts whole jokes there. Nobody on
 Looked at again on 25 Dec 2026, in the app itself: @halkekmag one photo with one line, made for the story, no link. @tatsizfotolar the same. @heterosavar shows its own post as a small card on a blurred
 background: Instagram's own "Add post to story", a tap on the card opens the post. @listelistcom uses the link sticker, but only to its website. **Nobody puts a link sticker to a post.**
 
-1. **"Şu an"**: one or two stories a day that exist only there, tied to their minute, complete without a tap (desk **Hikâye**). This is what goes out by itself.
+1. **"Şu an"**: one or two stories a day that exist only there, tied to their minute, complete without a tap (desk **Hikaye**). This is what goes out by itself.
 2. **The card that opens the post** exists only in the phone app: post → paper plane → Add to story → share. No tool of ours can press it (the API has no reshare, the Mac cannot steer an iPhone in the EU).
    So it is Bertuğ's thumb, when he feels like it. At most once a week a shift may name the one post that earned it, never as a task.
    **Off since 25 Dec 2026:** copies of posts as stories (they lead nowhere) and the link sticker (he called it ugly and too big, rightly).
@@ -112,7 +112,7 @@ and `analitik` reads who our followers are (from 100 followers). News never fall
 | **Mizah** (until 25 Dec: Teneffüs) | Pure humor: animals with human jobs, **Mesai** (office), **Kardeş** (siblings), wrapped, fake charts | 20% |
 | **Yaşam** | Home, guests, tea, city, ferry, weather: the small true thing | 15% |
 | **Nostalji** | 90s and 2000s objects and habits | 5% |
-| **Hikâye** | The page's own stories, "Şu an" | stories only |
+| **Hikaye** | The page's own stories, "Şu an" | stories only |
 | **Yapay** | AI pictures of scenes no camera could take, with a true line and always with Instagram's AI label (from 25 Dec 2026) | 10%, at most 15% |
 | **Repost** | Great photos and clips by others, with a licence or the author's yes | 0%, rises when creators say yes |
 
@@ -133,7 +133,7 @@ Sound: small life, grand music, from Instagram's own cleared library through its
 
 Credit the photographer in the post's caption every time, even when the licence does not ask for it. A credit is not a
 permission: a photo found on Instagram, X or in the press is not used until the owner says yes.
-AI-made images are never passed off as real photos: the publisher sets Instagram's AI label by itself and the caption says `Görsel: yapay zekâ`. No real or famous people, known characters, brands or children in them, and never on a news post. A stock photo on a news post is called "temsili" in the caption.
+AI-made images are never passed off as real photos: the publisher sets Instagram's AI label by itself and the caption says `Görsel: yapay zeka`. No real or famous people, known characters, brands or children in them, and never on a news post. A stock photo on a news post is called "temsili" in the caption.
 No TV stills, film frames, ad clips or commercial music. A brand visible in a street photo is fine; a logo as decoration is not.
 
 ## Parody (Bertuğ, 25 December 2026)

@@ -19,7 +19,7 @@ jobs:
       META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW }}
       PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED || secrets.PUBLISH_ENABLED }}
       COMMENTS_WAKE: 'true'   # a new comment by day wakes the Claude task; 'false' switches it off
-      CHOOSER_REPLIES: 'oneri'   # desks that may answer their chooser by direct message. konuk only after Bertuğ's yes in the main chat; empty = off
+      CHOOSER_REPLIES: 'oneri,konuk'   # desks that may write to their chooser by direct message (konuk: Bertuğ's yes in the main chat, 26 Dec 2026); empty = off
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4

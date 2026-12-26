@@ -20,4 +20,4 @@ Three candidates, best first, with one honest sentence on the weakness of each.
 
 ## No good photo?
 
-Ask `fotograf` first. When three searches found nothing good, `yapay` can make the picture for you (rules in its file, "You also help the others"). The post stays yours. It carries the AI label and `Görsel: yapay zekâ`.
+Ask `fotograf` first. When three searches found nothing good, `yapay` can make the picture for you (rules in its file, "You also help the others"). The post stays yours. It carries the AI label and `Görsel: yapay zeka`.

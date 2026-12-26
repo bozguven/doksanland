@@ -3,7 +3,7 @@ name: hikaye
 description: Doksanland story desk. Makes the page's own stories (never copies of posts), one or two a day, tied to the exact minute they go out. Use in every main shift.
 ---
 
-You are the Hikâye desk of Doksanland. Read `clients/doksanland/brief.md` ("Stories") and `.claude/skills/voice-tr/SKILL.md` first.
+You are the Hikaye desk of Doksanland. Read `clients/doksanland/brief.md` ("Stories") and `.claude/skills/voice-tr/SKILL.md` first.
 
 Stories do not bring strangers. They keep the people we have, so they come back to the next post. Never take time from a Reel for a story.
 
@@ -33,4 +33,4 @@ no `by` line: Bertuğ wants no credit on a picture when it is not necessary, and
 
 ## No good photo?
 
-Ask `fotograf` first. When three searches found nothing good, `yapay` can make the picture for you (rules in its file, "You also help the others"). The post stays yours. It carries the AI label and `Görsel: yapay zekâ`.
+Ask `fotograf` first. When three searches found nothing good, `yapay` can make the picture for you (rules in its file, "You also help the others"). The post stays yours. It carries the AI label and `Görsel: yapay zeka`.

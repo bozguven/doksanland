@@ -25,7 +25,7 @@ Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 
    **Clips and photos:** web search on pexels.com. Look at many clips first without registering them: `gh api -X POST repos/bozguven/doksanland/actions/workflows/clip-look.yml/dispatches -f ref=main -f 'inputs[clips]=<pexels ids with spaces>'`, sheets on the branch `clip-look`. **Never make a branch of your own: a shift cannot delete branches.** Then register in `clips.json` / `photos.json` (open the page: author and licence), push, look at the
    contact sheet (`clip-look`), then recipe + `visuals.json`, push. `render` puts everything on `previews`. Open **every** image and several frames of
    every Reel at a readable size. Text on a face or on the joke, a broken line, a child, a phone number, a plate: fix it.
-   **Hikâye:** one "Şu an" story for each of the next days (`.claude/agents/hikaye.md`).
+   **Hikaye:** one "Şu an" story for each of the next days (`.claude/agents/hikaye.md`).
    **Reels:** music from `.claude/skills/ses`, then `try-audio` must say OK.
 6. **Times:** its own minute, from what it is about (brief, "Times"). Never a round one.
 7. `node tools/campaign.mjs status ready <ids>` → push. Then **Haklar ve Güvenlik**, posts and stories: a separate subagent (`haklar-guvenlik`) that did not make the item. Write its verdict into `gate`. No PASS → `draft` with `needs`,

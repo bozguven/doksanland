@@ -2,7 +2,7 @@
 // It opens only their conversations. All other messages of the page are never read. Nothing of the content goes into a log or this public repository:
 //   draft release "inbox" (private)   suggestions.json (the list) · pick-<n>.jpg|mp4 (the picture, deleted after 14 days or when decided)
 //   clients/doksanland/suggestions.json (public)   only our own words: number, idea, decision (tools/suggest.mjs)
-import fs from 'node:fs'; import { createHash } from 'node:crypto'; import { marked, goodReply, urgent } from './ours.mjs';
+import fs from 'node:fs'; import { createHash } from 'node:crypto'; import { marked, goodReply, urgent, plain } from './ours.mjs';
 const T = process.env.META_PAGE_TOKEN, R = process.env.GITHUB_REPOSITORY, GH = process.env.GH_TOKEN, G = 'https://graph.facebook.com/v25.0', DAYS = 14, H = { Authorization: `Bearer ${GH}`, Accept: 'application/vnd.github+json' };
 const meta = async (u, p = {}) => { const x = new URL(u.startsWith('http') ? u : `${G}/${u}`); for (const [k, v] of Object.entries(p)) x.searchParams.set(k, v); const j = await (await fetch(x, { headers: { Authorization: `OAuth ${T}` } })).json(); if (j.error) throw new Error(`${j.error.code} ${String(j.error.message).slice(0, 160)}`); return j; };
 const gh = async (m, u, body, type = 'application/json') => { const r = await fetch(u.startsWith('http') ? u : `https://api.github.com/repos/${R}/${u}`, { method: m, headers: { ...H, 'Content-Type': type }, body }); if (!r.ok) throw new Error(`GitHub ${r.status}`); return r.status === 204 ? null : r.json(); };
@@ -56,9 +56,9 @@ const talk = box.list.filter(chat); for (const x of talk) if (x.file) await drop
 const done = JSON.parse(fs.readFileSync('clients/doksanland/suggestions.json', 'utf8')).picks.filter((p) => ['no', 'made', 'note'].includes(p.state)).map((p) => p.n);
 for (const x of box.list) if (x.file && (done.includes(x.n) || Date.now() - Date.parse(x.at) > DAYS * 864e5)) { await drop(x.file); x.file = ''; }
 // Short answers to the choosers, written by their desk (tools/suggest.mjs say). Only to these two people, only after they wrote to us (Instagram: within 24 hours), never at night,
-// at most one in 3 hours and two a day. CHOOSER_REPLIES in community.yml names the desks that may answer; PUBLISH_ENABLED=false stops this too. The text never goes into a log.
+// never two in a row: the next one goes out only after they wrote again. At most five a day. With `pic` a draft from control-room/p goes first. CHOOSER_REPLIES in community.yml names the desks that may answer; PUBLISH_ENABLED=false stops this too. The text never goes into a log.
 box.out ||= []; let say = null; try { say = JSON.parse(JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8')).inputs?.say || 'null'); } catch {}
-if (say?.id && WHO[say.who] && !box.out.some((x) => x.id === say.id)) box.out.push({ id: say.id, who: say.who, text: String(say.text || ''), at: new Date().toISOString() });
+if (say?.id && WHO[say.who] && !box.out.some((x) => x.id === say.id)) box.out.push({ id: say.id, who: say.who, text: plain(say.text), pic: /^[a-z0-9-]{2,30}$/.test(say.pic || '') && fs.existsSync(`control-room/p/${say.pic}.jpg`) ? say.pic : undefined, at: new Date().toISOString() });
 const may = (process.env.CHOOSER_REPLIES || '').split(',').map((x) => x.trim()), clock = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date());
 for (const o of box.out.filter((x) => !x.sent && !x.skip)) try {
   const last = box.out.filter((x) => x.who === o.who && x.sent).map((x) => Date.parse(x.sent)), hrs = (t) => (Date.now() - t) / 36e5;
@@ -66,11 +66,14 @@ for (const o of box.out.filter((x) => !x.sent && !x.skip)) try {
   else if (!may.includes(o.who) || process.env.PUBLISH_ENABLED !== 'true') { o.skip = 'answers to this chooser are switched off'; }
   else if (hrs(Date.parse(o.at)) > 23) { o.skip = 'waited too long'; }
   else if (o.who !== 'oneri' && (clock < 9 || clock >= 22)) { console.log(`${o.who}: an answer waits for the morning`); continue; }
-  else if (o.who !== 'oneri' && (last.some((t) => hrs(t) < 3) || last.filter((t) => hrs(t) < 24).length >= 2)) { console.log(`${o.who}: an answer waits, one was sent a short while ago`); continue; }
+  else if (o.who !== 'oneri' && last.filter((t) => hrs(t) < 24).length >= 5) { console.log(`${o.who}: an answer waits, five were sent today`); continue; }
   else {
     const m = ((await meta(box.threads[o.who], { fields: 'messages.limit(20){id,created_time,from}' })).messages?.data || []).filter((x) => x.from?.username && print(x.from.username) === WHO[o.who])[0];
+    if (m && last.length && Date.parse(m.created_time) < Math.max(...last)) { console.log(`${o.who}: an answer waits until the chooser writes again`); continue; }
     if (!m || hrs(Date.parse(m.created_time)) > 23.5) o.skip = 'more than 24 hours since the last message: Instagram does not allow it';
-    else { const r = await (await fetch(`${G}/me/messages`, { method: 'POST', headers: { Authorization: `OAuth ${T}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ recipient: { id: m.from.id }, messaging_type: 'RESPONSE', message: { text: o.text } }) })).json();
+    else { const send = async (message) => (await fetch(`${G}/me/messages`, { method: 'POST', headers: { Authorization: `OAuth ${T}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ recipient: { id: m.from.id }, messaging_type: 'RESPONSE', message }) })).json();
+      let r = o.pic ? await send({ attachment: { type: 'image', payload: { url: `https://raw.githubusercontent.com/${process.env.GITHUB_REPOSITORY}/main/control-room/p/${o.pic}.jpg` } } }) : {};
+      if (!r.error) r = await send({ text: o.text });
       if (r.error) o.skip = `Instagram says no: ${r.error.code}/${r.error.error_subcode || 0} ${String(r.error.message).slice(0, 140)}`; else o.sent = new Date().toISOString(); }
   }
   console.log(`${o.who}: answer ${o.sent ? 'sent' : `not sent, ${o.skip}`}`);

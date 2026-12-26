@@ -4,6 +4,7 @@
 // With COMMENTS_WAKE=true (community.yml) a new comment by day wakes Claude (task "Doksanland gündem alarmı") through a release, at most 6 times a day, 25 minutes apart. No text in it.
 // New replies come in as the workflow input "replies": [{"comment_id":"...","message":"..."}]
 import fs from 'node:fs';
+import { plain } from './ours.mjs';
 const T = process.env.META_PAGE_TOKEN, R = process.env.GITHUB_REPOSITORY, GH = process.env.GH_TOKEN, G = 'https://graph.facebook.com/v25.0';
 const LIVE = process.env.PUBLISH_ENABLED === 'true', MAX = 6;
 const meta = async (method, u, p = {}) => { const x = new URL(`${G}/${u}`); if (method === 'GET') for (const [k, v] of Object.entries(p)) x.searchParams.set(k, v);
@@ -31,7 +32,7 @@ let add = []; try { add = JSON.parse(JSON.parse(fs.readFileSync(process.env.GITH
 for (const r of Array.isArray(add) ? add.slice(0, 20) : []) if (r.comment_id && !q.replies.some((x) => x.comment_id === r.comment_id)) q.replies.push({ comment_id: String(r.comment_id), message: String(r.message || '') });
 let n = 0;
 for (const r of q.replies.filter((x) => !x.sent && !x.skip)) {
-  const t = (r.message || '').trim();
+  const t = plain(r.message).trim();
   if (!open.some((x) => x.id === r.comment_id)) r.skip = 'already answered, hidden or gone';
   else if (!t || t.length > 160 || /https?:|www\.|DOĞRULANACAK/i.test(t)) r.skip = 'text refused';
   else if (LIVE && n < MAX) {

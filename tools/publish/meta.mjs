@@ -22,6 +22,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { plain } from './ours.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const CLIENT = process.env.ZINAI_CLIENT || 'doksanland';
@@ -86,7 +87,7 @@ function targets(i) {
 }
 function caption(i) {
   // Doksanland captions are Turkish (caption_tr); a curated item's credit line is added if the caption lacks it
-  const parts = [i.caption_fr, i.caption_tr].filter(Boolean);
+  const parts = [i.caption_fr, plain(i.caption_tr)].filter(Boolean);
   let s = parts.join('\n\n· · ·\n\n');
   if (i.credit && !s.includes(i.credit)) s += `\n\nKaynak: ${i.credit}`;
   if (i.hashtags) s += `\n\n${i.hashtags}`;
@@ -116,7 +117,7 @@ function blockers(i) {
   // Something that is not ours and has no free licence: only with a written yes (permission-mail.md)
   for (const x of (i.visuals || []).map((q) => VIS[String(q).replace(/^video:/, '')] || VIS[q])) for (const m of [PHO[x?.photo], CLI[x?.clip]].filter(Boolean)) if (m.permission ? ASK[m.permission]?.status !== 'yes' : /^permission/i.test(m.license || '')) b.push(`${x.id}: no written permission yet (${m.permission || 'no request named'})`);
   for (const p of i.permissions || []) if (ASK[p]?.status !== 'yes') b.push(`no written permission yet (${p})`);
-  if (isAI(i) && i.format !== 'story' && !/yapay zek/i.test(i.caption_tr || '')) b.push('an AI picture, but the caption does not say so ("Görsel: yapay zekâ")');
+  if (isAI(i) && i.format !== 'story' && !/yapay zek/i.test(i.caption_tr || '')) b.push('an AI picture, but the caption does not say so ("Görsel: yapay zeka")');
   if (!targets(i).length) b.push('no Instagram/Facebook target or no media');
   for (const t of targets(i)) for (const f of t.files || [t.file]) if (!fs.existsSync(path.join(OUT, f))) b.push(`missing file ${f}`);
   return [...new Set(b)];
