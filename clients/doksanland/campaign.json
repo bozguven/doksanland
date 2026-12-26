@@ -2251,8 +2251,11 @@
         "video:reel-n31"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-26T10:44:39+03:00"
+      },
       "sources": [
         "https://www.ntv.com.tr/gundem/tdk-yilin-kelimesini-seciyor-halk-oylamasi-basladi-1756957",
         "https://tr.euronews.com/2026/12/23/tdk-2026-yilinin-kelimesi-icin-bes-aday-belirledi"
@@ -2271,7 +2274,13 @@
         "source": "Instagram Audio API"
       },
       "notes": "The joke is on us and our word, not on TDK. Kept for Sunday: the vote is open until Tuesday, today already has three posts.",
-      "credit": null
+      "credit": null,
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-26T10:44:39+03:00",
+        "note": "Five words and vote end (Tue 29 Dec, 17.30) match NTV and Euronews; Pexels page: Attila Oláh, free licence; new render seen every second, face free; both songs OK; no clash in 14 days"
+      }
     },
     {
       "id": "N32",
@@ -2330,8 +2339,11 @@
         "n33-6"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-26T10:44:39+03:00"
+      },
       "sources": [
         "https://www.cottgroup.com/tr/blog/calisma-hayati/item/resmi-tatil-gunleri-ve-mesai-hesaplama",
         "https://www.haber32.com.tr/2027-resmi-tatil-takvimi-bayramlar-hangi-gune-denk-geliyor-kopru-gunleriyle-kac-gun-tatil-yapilabilir"
@@ -2343,7 +2355,13 @@
       ],
       "fixed": "the Monday before 1 January (a Friday)",
       "notes": "Dates checked at two sources and by weekday. Only what the calendar does to work; no joke about the days themselves or about the feast. 15 July is left out on purpose.",
-      "credit": null
+      "credit": null,
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-26T10:44:39+03:00",
+        "note": "Dates match CottGroup and calendar; 6 new slides seen, no names or people; 4 of 6 Pexels authors read by the gate, Ospina and Croes by the desk only; calendar facts, no joke on the feast"
+      }
     },
     {
       "id": "N34",
@@ -2359,8 +2377,11 @@
         "n34-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-26T10:44:39+03:00"
+      },
       "credit": null,
       "sources": [
         "https://mansethaber.com/haber/yilbasi-oncesi-uzum-satislari-hareketlendi-12-uzum-gelenegi-yeniden-gundemde",
@@ -2372,7 +2393,13 @@
         "=üzüm ritüel"
       ],
       "fixed": "before New Year's Eve",
-      "notes": "Ritual of New Year's Eve, back in the news since 21 Dec 2026; it rises until the 31st, so three days ahead is right. First version was a clip with a dog and a person who may be a child: refused by the rights gate."
+      "notes": "Ritual of New Year's Eve, back in the news since 21 Dec 2026; it rises until the 31st, so three days ahead is right. First version was a clip with a dog and a person who may be a child: refused by the rights gate.",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-26T10:44:39+03:00",
+        "note": "New photo, no person; Pexels page: Helena Jankovičová Kováčová, free licence; ritual under the table confirmed at mansethaber (21 Dec); text off the face; no same joke in 14 days"
+      }
     },
     {
       "id": "N35",
@@ -2434,8 +2461,11 @@
         "video:reel-n37"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-26T10:44:39+03:00"
+      },
       "send_to": "the father or colleague who makes this joke every 31 December",
       "subjects": [
         "=fırtına",
@@ -2458,7 +2488,13 @@
       "sources": [
         "https://cnnturk.com/turkiye/galeri/dikkat-meteoroloji-haritayi-guncelledi-kuvvetli-yagis-uyarisi-2113592",
         "https://www.birgun.net/haber/meteoroloji-den-yurt-genelinde-yagis-uyarisi-337104"
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-26T10:44:39+03:00",
+        "note": "Forecast words found at CNN Türk (2024) and BirGün (2021); Pexels author and free licence read; new render seen, no plates or names; both songs OK. Check storm news on 30 Dec before it goes out"
+      }
     },
     {
       "id": "N38",
@@ -2801,7 +2837,7 @@
       "visuals": [
         "video:reel-n47"
       ],
-      "status": "draft",
+      "status": "approved",
       "send_to": "the friend who starts running on 2 January and shares every run",
       "subjects": [
         "=salyangoz",
@@ -2819,7 +2855,16 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "approval": null
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-26T10:44:39+03:00"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-26T10:44:39+03:00",
+        "note": "Pexels page: Street Donkey, free licence; new render seen every second, nothing readable, no people; both songs OK; no factual claim; Saturday right; N07 now on 3 Jan, no snail in 14 days"
+      }
     },
     {
       "id": "N48",
@@ -2831,11 +2876,20 @@
       "visuals": [
         "n48-1"
       ],
-      "status": "draft",
+      "status": "approved",
       "channel": "instagram",
       "mode": "auto",
       "needs": [],
-      "approval": null
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-26T10:44:39+03:00"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-26T10:44:39+03:00",
+        "note": "1 Jan 2027 is a Friday, 10:34 equals time; new render seen at full size: no clock, brand or person; no credit on the picture, as the rule wants; Pexels page not opened by the gate"
+      }
     },
     {
       "id": "N49",

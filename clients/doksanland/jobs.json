@@ -202,6 +202,14 @@
    "at": "2027-01-04 07:52",
    "how": "morning shift: collapse and earthquake news of the last week. Clean and his yes is there: empty needs, status ready, haklar-guvenlik, autopilot, upload",
    "state": "planned"
+  },
+  {
+   "id": "storm-check",
+   "name": "Any deadly storm or flood in the news? Then stop the \"seneye görüşürüz\" weather Reel (N37) before 19:46 Turkish time",
+   "desk": "gundem",
+   "at": "2026-12-30 14:37",
+   "how": "radar clashes and one web search. Bad news: move is impossible (it only works on 30 Dec), so status retired, and leave the place open for today's talk",
+   "state": "planned"
   }
  ],
  "ran": {
