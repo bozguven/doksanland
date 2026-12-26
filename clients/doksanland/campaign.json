@@ -1986,7 +1986,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-25T10:34:34+03:00"
@@ -2015,7 +2015,17 @@
       "subjects": [
         "=kar istanbul",
         "=kar yağış"
-      ]
+      ],
+      "attempts": {
+        "instagram_reel": 1
+      },
+      "published": {
+        "instagram_reel": {
+          "id": "18054745403829739",
+          "at": "2026-12-26T08:47:11.451Z",
+          "sound": "MUSIC"
+        }
+      }
     },
     {
       "id": "N24",
