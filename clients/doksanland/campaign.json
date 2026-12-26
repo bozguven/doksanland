@@ -3079,10 +3079,10 @@
       "title": "“Benim her grupta sticker olma işi.” (üç grup, aynı sticker, yapay zeka)",
       "caption_tr": "üye olmadığım gruplarda da varmışım.\n\nGörsel: yapay zeka",
       "visuals": [
-        "n54-2"
+        "n54-3"
       ],
       "needs": [
-        "opinion of our second chooser, then haklar-guvenlik; the editor in chief picks the day"
+        "haklar-guvenlik; the editor in chief picks the day"
       ],
       "status": "draft",
       "approval": null,
@@ -3092,7 +3092,7 @@
         "çıkartma"
       ],
       "send_to": "the group that still uses your worst photo",
-      "notes": "Version two after her feedback: the headline says it like a friend, the same sticker sits in three different groups, the closing bubble that explained the joke is gone. Own chat design (templates/chat.html), no messenger copied, no names."
+      "notes": "Version three: same picture, the words in the three groups are livelier; version two already made her laugh, no more rounds. The headline says it like a friend, the same sticker sits in three different groups, the closing bubble that explained the joke is gone. Own chat design (templates/chat.html), no messenger copied, no names."
     }
   ]
 }

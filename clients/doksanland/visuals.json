@@ -827,5 +827,41 @@
    }
   ],
   "foot": "right"
+ },
+ {
+  "id": "n54-3",
+  "format": "post",
+  "photo": "ai-sticker",
+  "text": "Benim her grupta\nsticker olma işi.",
+  "chat": [
+   {
+    "group": "aile grubu"
+   },
+   {
+    "say": "annemin 70 punto klavyesi"
+   },
+   {
+    "sticker": 196
+   },
+   {
+    "group": "iş grubu"
+   },
+   {
+    "say": "pazartesi modu"
+   },
+   {
+    "sticker": 196
+   },
+   {
+    "group": "apartman grubu"
+   },
+   {
+    "say": "ne zaman toplanıyoruz?"
+   },
+   {
+    "sticker": 196
+   }
+  ],
+  "foot": "right"
  }
 ]
