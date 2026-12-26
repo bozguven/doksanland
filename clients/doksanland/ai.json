@@ -158,6 +158,20 @@
     "mai"
    ],
    "prompt": "Realistic documentary photograph, vertical 4:5, slightly from above. Close view: on a computer desk, filling the lower two thirds, stands an old white porcelain plate with a thin gold rim and small faded flowers, piled far too full: a big square of soft cake with shiny chocolate sauce leans directly against a heap of dark green stuffed vine leaves, and the chocolate sauce runs visibly over two of the vine leaves; next to them two thin crisp fried cheese rolls, a spoonful of reddish bulgur salad and a round bun with black seeds, everything touching everything. A fork is just lifting one vine leaf with chocolate sauce on it. Out of focus behind it a keyboard with a soft glow, headphones and a small glass of tea. Evening in a small ordinary Turkish teenager's bedroom, warm lamp light mixed with the soft blue glow of the screen, 35mm, slight film grain, homely and appetising. The upper third is a plain, softly lit wall. Plain unmarked surfaces."
+  },
+  {
+   "id": "donusum-a",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Realistic documentary photograph, vertical 4:5, eye level from across the street, overcast winter afternoon in an ordinary residential side street in Istanbul, 35mm, slight film grain, completely serious mood. In the middle stands a brand new, narrow five-storey apartment block with a cheap smooth beige facade, white plastic windows, glass balconies with laundry racks and a satellite dish. On its flat roof, far too small for it, sit three short round medieval stone towers with pointed dark slate roofs, squeezed between a solar water heater and a chimney. The entrance is a heavy old wooden castle door with iron fittings set into the modern wall, with a small intercom panel beside it. An owl sits calmly on a balcony railing. On the pavement in front, a few empty white plastic chairs stand in a circle around a folding table with small tulip-shaped tea glasses. The upper third is plain pale grey sky. All surfaces plain and unmarked."
+  },
+  {
+   "id": "donusum-b",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Realistic documentary photograph, vertical 4:5, eye level from across the street, overcast winter afternoon in an ordinary residential side street in Istanbul, 35mm, slight film grain, completely serious mood. Squeezed between two ordinary old apartment buildings stands a very narrow new apartment block that was once a stone castle: the ground floor is still old grey castle stone with an arched wooden door, above it four floors of cheap modern beige facade with white plastic windows and glass balconies, and on top two tiny round stone turrets with pointed slate roofs next to a satellite dish and a solar water heater. A brown owl sits on the satellite dish. In front of the door a small folding table with tulip-shaped tea glasses and a teapot, and five empty white plastic chairs in a circle. The upper third is plain pale grey sky. All surfaces plain and unmarked."
   }
  ]
 }
