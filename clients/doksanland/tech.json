@@ -1,8 +1,14 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-26T18:26:21.721Z",
- "errors": 0,
- "findings": [],
+ "at": "2026-12-26T19:52:21.528Z",
+ "errors": 1,
+ "findings": [
+  {
+   "level": "error",
+   "what": "the job tech failed the last time (2026-12-26T18:25)",
+   "fix": "https://github.com/bozguven/doksanland/actions/runs/51989600053"
+  }
+ ],
  "numbers": {
   "posts_ready_3_days": 10,
   "stock": 6,
@@ -10,12 +16,12 @@
  },
  "jobs": {
   "ai-image-pro": {
-   "runs": 6,
+   "runs": 7,
    "failed": 0,
    "last": "success"
   },
   "ai-image": {
-   "runs": 6,
+   "runs": 7,
    "failed": 0,
    "last": "success"
   },
@@ -40,22 +46,22 @@
    "last": "success"
   },
   "photo-search": {
-   "runs": 13,
+   "runs": 14,
    "failed": 0,
    "last": "success"
   },
   "publish": {
-   "runs": 292,
+   "runs": 293,
    "failed": 1,
    "last": "success"
   },
   "radar": {
-   "runs": 294,
+   "runs": 295,
    "failed": 0,
    "last": "success"
   },
   "render": {
-   "runs": 18,
+   "runs": 20,
    "failed": 0,
    "last": "success"
   },
@@ -65,9 +71,9 @@
    "last": "success"
   },
   "tech": {
-   "runs": 10,
-   "failed": 2,
-   "last": "success"
+   "runs": 11,
+   "failed": 3,
+   "last": "failure"
   },
   "token-test": {
    "runs": 0,
