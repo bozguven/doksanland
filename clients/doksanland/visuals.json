@@ -701,8 +701,9 @@
   "id": "n34-1",
   "format": "post",
   "photo": "kedi-masaalti",
-  "text": "12 üzümle masanın\naltına girdim.\n“Rezervasyonunuz\nvar mıydı?”",
+  "text": "12 üzümle masanın altına girdim.\n“Rezervasyonunuz var mıydı?”",
   "at": "bottom",
-  "focus": "72% 50%"
+  "focus": "72% 50%",
+  "type": "altyazi"
  }
 ]
