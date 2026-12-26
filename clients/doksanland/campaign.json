@@ -2938,6 +2938,31 @@
       "credit": null,
       "needs": [],
       "approval": null
+    },
+    {
+      "id": "N52",
+      "date": "2026-12-27",
+      "time": "12:07",
+      "desk": "oneri",
+      "pick": "c1",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Yol tarifi tarifesi (bakkal)",
+      "caption_tr": "en çok sonuncusu satılıyor. iadesi yok.\n\nFotoğraf: Esra Nurdoğan / Pexels",
+      "visuals": [
+        "n52-1"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "send_to": "the friend who stops to ask the way instead of opening the map",
+      "subjects": [
+        "yol tarif",
+        "=navigasyon"
+      ],
+      "notes": "Bertuğ's idea of 25 Dec: the corner shop's price list for directions. Paid in tea, never in money: prices are off-limits. Other place, other words than the sign he saw."
     }
   ]
 }

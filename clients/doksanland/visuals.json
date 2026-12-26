@@ -705,5 +705,13 @@
   "at": "bottom",
   "focus": "72% 50%",
   "type": "altyazi"
+ },
+ {
+  "id": "n52-1",
+  "format": "post",
+  "photo": "bakkal-kapali",
+  "text": "Yol tarifi tarifesi",
+  "sub": "Sağdan ikinci sokak: 1 çay\nFırını geçince sol: 2 çay\n“Düz git, kime sorsan gösterir”: 5 çay",
+  "at": "bottom"
  }
 ]
