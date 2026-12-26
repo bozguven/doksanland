@@ -9,6 +9,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 26 Dec 2026: "Am i the chief editor why youre asking me?" Five drafts were put before him as questions. Decide, write down why, tell him the result. Only what the brief keeps for him is a question.
 - 25 Dec 2026: the second chooser explains why something is funny and who would send it to whom. That is exactly the send test: two good ideas from words alone, without seeing the picture.
 - 25 Dec 2026: a second chooser, a friend: "she is quite funny and good thoughts". New desk `konuk`, same way as `oneri`. She gives ideas; approval and stops stay with Bertuğ.
 - 25 Dec 2026: he shares funny things from his own account by direct message, "editor decides if you guys wanna use it somewhere sometime", outside the usual shares. New desk `oneri`. First pick: a sign that charges money for asking the way; our price list for directions: "good idea".

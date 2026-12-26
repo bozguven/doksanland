@@ -197,10 +197,10 @@
   },
   {
    "id": "fish-check",
-   "name": "Second chooser's fish post (N46): if Bertuğ said yes and there is no sad news about buildings, out at 17:26 Paris",
+   "name": "Castle post (N46): no sad news about buildings or an earthquake? Then approve it, out at 17:26 Paris",
    "desk": "yonetmen",
    "at": "2027-01-04 07:52",
-   "how": "morning shift: collapse and earthquake news of the last week. Clean and his yes is there: empty needs, status ready, haklar-guvenlik, autopilot, upload",
+   "how": "One news search and the radar clashes. Clear: remove the open need, autopilot, upload, plan. Bad news: move it at least a week. The editor said yes on 26 Dec, Bertuğ is not asked",
    "state": "planned"
   },
   {
@@ -218,7 +218,9 @@
    "at": "2026-12-26 21:17",
    "needs": "Bertuğ, in the main chat",
    "how": "He said on 26 Dec: today we work alone, at the end of the day we check everything together. Bring: what went out and its numbers, sound of every Reel, what the shifts decided or changed (also templates and tools), what failed, comments, and his open decisions: N42 (30 Dec), N43 (2 Jan), N46 (4 Jan), N44. His sentence is no approval of these four: they stay drafts until he says yes to each.",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-26 21:35",
+   "result": "Overview given in the chat; Bertuğ: the editor decides, he is not asked about drafts"
   },
   {
    "id": "chat-wake",

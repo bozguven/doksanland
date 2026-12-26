@@ -2710,20 +2710,17 @@
       "visuals": [
         "n42-1"
       ],
-      "needs": [
-        "Bertuğ looks at it first"
-      ],
+      "needs": [],
       "status": "draft",
       "credit": null,
       "pick": 17,
       "approval": null,
       "send_to": "the colleague at the next desk",
-      "notes": "Trial post of the second chooser, made for Bertuğ to look at (chat, 26 Dec 00:17). Date is only a proposal. Shifts leave it alone until he has decided in the main chat; then rights gate as always.",
+      "notes": "Pick of the second chooser. The editor in chief said yes on 26 Dec (Bertuğ: the editor decides). Next: rights gate.",
       "subjects": [
         "yılbaşı hediye"
       ],
-      "fixed": "last days of the year",
-      "ask": "One mandarin with a ribbon on every desk: may it go out on 30 December?"
+      "fixed": "last days of the year"
     },
     {
       "id": "N43",
@@ -2738,15 +2735,13 @@
       "visuals": [
         "n43-1"
       ],
-      "needs": [
-        "Bertuğ looks at it first"
-      ],
+      "needs": [],
       "status": "draft",
       "credit": null,
       "pick": 18,
       "approval": null,
       "send_to": "the friend who just got a \"naber\" from an ex",
-      "notes": "Trial post of the second chooser, made for Bertuğ to look at (chat, 26 Dec 00:17). Date is only a proposal. Shifts leave it alone until he has decided in the main chat; then rights gate as always.",
+      "notes": "Pick of the second chooser. The editor in chief said yes on 26 Dec (Bertuğ: the editor decides). Next: rights gate.",
       "subjects": [
         "eski sevgili"
       ],
@@ -2757,8 +2752,7 @@
           "on": "2026-12-26T07:36",
           "why": "Saturday night suits it, and N07 needs Sunday evening"
         }
-      ],
-      "ask": "The donkey and the hay, for the ex who writes “naber”: may it go out on 2 January?"
+      ]
     },
     {
       "id": "N44",
@@ -2776,12 +2770,12 @@
       "needs": [
         "Bertuğ decides: the plate was her example of what is funny, not a wish for a post"
       ],
-      "status": "draft",
+      "status": "retired",
       "credit": null,
       "pick": 22,
       "approval": null,
       "send_to": "the friend whose mother hosted a \"gün\"",
-      "notes": "Trial post of the second chooser, made for Bertuğ to look at (chat, 26 Dec 00:17). Date is only a proposal. Shifts leave it alone until he has decided in the main chat; then rights gate as always. Second version after her feedback: her own line, the computer instead of homework, no number.",
+      "notes": "Trial post of the second chooser, made for Bertuğ to look at (chat, 26 Dec 00:17). Date is only a proposal. Shifts leave it alone until he has decided in the main chat; then rights gate as always. Second version after her feedback: her own line, the computer instead of homework, no number. Dropped by the editor in chief on 26 Dec: it was her example of what is funny, not a wish for a post.",
       "subjects": [
         "gün tabağı",
         "kısır"
@@ -2850,7 +2844,6 @@
         "n46-2"
       ],
       "needs": [
-        "Bertuğ says yes to this test post",
         "4 January, morning: no news of a collapsed building or an earthquake",
         "new check by haklar-guvenlik: second picture"
       ],
@@ -2869,9 +2862,8 @@
         "https://onedio.com/haber/hbo-max-in-harry-potter-dizisi-yayinlandi-kimi-filmleri-sildi-atti-kimi-40-dakikada-pes-edip-kapatti-1405557"
       ],
       "send_to": "the friend who watched the new series and grew up with the films",
-      "notes": "Her spoken sentence, our own picture: the resident no longer fits in. An opinion as a joke, not a fact about the set. Second version after her feedback: a castle that looks real and a building machine, her own words. First version (n46-1, fish in the castle) is kept as a spare. Second feedback: close, she would have laughed at first sight. Two rounds are done, the editor in chief decides.",
-      "gate": null,
-      "ask": "The castle on the building site, second version: may it go out on 4 January?"
+      "notes": "Her spoken sentence, our own picture: the resident no longer fits in. An opinion as a joke, not a fact about the set. Second version after her feedback: a castle that looks real and a building machine, her own words. First version (n46-1, fish in the castle) is kept as a spare. Second feedback: close, she would have laughed at first sight. Two rounds are done, the editor in chief decides. The editor in chief said yes on 26 Dec, under the condition in needs.",
+      "gate": null
     },
     {
       "id": "N47",
@@ -3004,14 +2996,14 @@
       "needs": [
         "HOLD: Bertuğ"
       ],
-      "status": "draft",
+      "status": "retired",
       "approval": null,
       "send_to": "the friend who stops to ask the way instead of opening the map",
       "subjects": [
         "yol tarif",
         "=navigasyon"
       ],
-      "notes": "Bertuğ's pick of 25 Dec; he called our version, the corner shop's price list for directions, a good idea. Same mechanism as the sign he saw, our own list, line and photo; nobody here compared them side by side. Paid in tea, never in money: prices are off-limits. Names on the building and in the window are blurred. HOLD by Bertuğ in the control room, 26 Dec 11:35 Istanbul time.",
+      "notes": "Bertuğ's pick of 25 Dec; he called our version, the corner shop's price list for directions, a good idea. Same mechanism as the sign he saw, our own list, line and photo; nobody here compared them side by side. Paid in tea, never in money: prices are off-limits. Names on the building and in the window are blurred. HOLD by Bertuğ in the control room, 26 Dec 11:35 Istanbul time. Dropped by the editor in chief on 26 Dec: his hold is a stop.",
       "sources": [
         "https://eksisozluk.com/kime-sorsan-gosterir--128881",
         "https://www.egitimler.info/zeka-sorulari/kime-sorsan-gosterir-sozu-hangi-durumda-kullanilir/"
@@ -3021,8 +3013,7 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-26T10:55:46+03:00",
         "note": "Pexels: Esra Nurdoğan, free licence; both names blurred, unreadable at full size; paid in tea, no money; phrase confirmed by two page titles only, pages not opened; no repeat in 14 days"
-      },
-      "ask": "The price list for directions is on hold since this morning. Change something, or drop it?"
+      }
     },
     {
       "id": "N53",
