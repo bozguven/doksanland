@@ -19,6 +19,8 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 
 - **Every small text is a joke of its own.** We had filled the three groups with ordinary messages; she puts something everybody knows into each one. No filler lines in a chat picture. (26 Dec 2026)
 
+- **A chat must look like an open phone,** one group a slide, recognised at first sight. A drawing of a chat is not enough. We give her the layout, never the brand of the messenger. (26 Dec 2026)
+
 ## What takes the laugh away
 
 - **A picture that means something else without the line.** She covers the text and asks what it is. (26 Dec 2026)
