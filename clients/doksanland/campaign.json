@@ -2983,18 +2983,17 @@
         "n52-1"
       ],
       "credit": null,
-      "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-26T10:55:46+03:00"
-      },
+      "needs": [
+        "HOLD: Bertuğ"
+      ],
+      "status": "draft",
+      "approval": null,
       "send_to": "the friend who stops to ask the way instead of opening the map",
       "subjects": [
         "yol tarif",
         "=navigasyon"
       ],
-      "notes": "Bertuğ's pick of 25 Dec; he called our version, the corner shop's price list for directions, a good idea. Same mechanism as the sign he saw, our own list, line and photo; nobody here compared them side by side. Paid in tea, never in money: prices are off-limits. Names on the building and in the window are blurred.",
+      "notes": "Bertuğ's pick of 25 Dec; he called our version, the corner shop's price list for directions, a good idea. Same mechanism as the sign he saw, our own list, line and photo; nobody here compared them side by side. Paid in tea, never in money: prices are off-limits. Names on the building and in the window are blurred. HOLD by Bertuğ in the control room, 26 Dec 11:35 Istanbul time.",
       "sources": [
         "https://eksisozluk.com/kime-sorsan-gosterir--128881",
         "https://www.egitimler.info/zeka-sorulari/kime-sorsan-gosterir-sozu-hangi-durumda-kullanilir/"
@@ -3004,7 +3003,8 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-26T10:55:46+03:00",
         "note": "Pexels: Esra Nurdoğan, free licence; both names blurred, unreadable at full size; paid in tea, no money; phrase confirmed by two page titles only, pages not opened; no repeat in 14 days"
-      }
+      },
+      "ask": "The price list for directions is on hold since this morning. Change something, or drop it?"
     }
   ]
 }
