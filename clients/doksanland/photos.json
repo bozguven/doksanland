@@ -618,6 +618,17 @@
    "shows": "the same Afghan hound, looks away to the side",
    "people": "none",
    "checked": "2026-12-26"
+  },
+  "ai-sticker": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (MAI-Image-2.7 through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/sticker-b-r.png",
+   "prompt_id": "sticker-b",
+   "shows": "AI: a ginger cat in the middle of a sneeze, cut out like a sticker",
+   "people": "none recognisable",
+   "checked": "2026-12-26"
   }
  }
 }

@@ -753,5 +753,43 @@
   "at": "top",
   "focus": "50% 62%",
   "count": "3/3"
+ },
+ {
+  "id": "n54-1",
+  "format": "post",
+  "photo": "ai-sticker",
+  "text": "Gruba bir kere\nfoto attım.",
+  "chat": [
+   {
+    "day": "mart 2023"
+   },
+   {
+    "say": "akşam kaçta buluşuyoruz?"
+   },
+   {
+    "sticker": 184
+   },
+   {
+    "day": "kasım 2024"
+   },
+   {
+    "say": "arkadaşlar yarın sunum var"
+   },
+   {
+    "sticker": 184
+   },
+   {
+    "day": "bugün"
+   },
+   {
+    "say": "herkese günaydın"
+   },
+   {
+    "sticker": 184
+   },
+   {
+    "me": "silin artık şunu"
+   }
+  ]
  }
 ]

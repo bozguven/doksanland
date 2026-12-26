@@ -39,7 +39,7 @@ for (const v of visuals) {
     for (const k of Object.keys(v)) if (typeof v[k] === 'string') v[k] = plain(v[k]); // no hats on letters
     const card = v.photo ? { ...v, photo_url: photoUrl(v.photo) } : v.clip ? { ...v, layer: 'text' } : v;
     await page.addInitScript((c) => { window.CARD = c; }, card);
-    await page.goto(pathToFileURL(resolve(here, 'templates', v.photo || v.clip ? 'photo.html' : 'card.html')).href);
+    await page.goto(pathToFileURL(resolve(here, 'templates', v.chat ? 'chat.html' : v.photo || v.clip ? 'photo.html' : 'card.html')).href);
     await page.waitForSelector('body[data-ready]', { timeout: 45000, state: 'attached' });
     if (await page.evaluate(() => document.body.dataset.ready) !== '1') throw new Error('photo did not load');
     const el = page.locator('.card');

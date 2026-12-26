@@ -3066,6 +3066,33 @@
         "at": "2026-12-26T17:00:05+03:00",
         "note": "Three slides opened at 1080x1350 and zoomed: adult hand only, no child, name or plate found; three Pexels pages opened, free, authors match; Onedio (26 Dec) opened, trend phrase exact; bread sentence confirmed by a page title only, page not opened; originals at 2200 px blocked, compared with 700 px copies; reddish streak under the dog’s eye read as tear staining; no repeat in 14 days"
       }
+    },
+    {
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "id": "N54",
+      "date": "2027-01-02",
+      "time": "17:23",
+      "desk": "konuk",
+      "pick": 37,
+      "title": "“Gruba bir kere foto attım.” (her konuda çıkan sticker, yapay zeka)",
+      "caption_tr": "yüzümü benden çok kullandılar.\n\nGörsel: yapay zeka",
+      "visuals": [
+        "n54-1"
+      ],
+      "needs": [
+        "opinion of our second chooser, then haklar-guvenlik; the editor in chief picks the day"
+      ],
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "subjects": [
+        "whatsapp sticker",
+        "çıkartma"
+      ],
+      "send_to": "the group that still uses your worst photo",
+      "notes": "She chose the half: the sticker keeps turning up in the middle of other talk. Own chat design (templates/chat.html), no messenger copied, no names."
     }
   ]
 }
