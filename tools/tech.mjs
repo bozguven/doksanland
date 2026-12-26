@@ -2,6 +2,7 @@
 //   node tools/tech.mjs          GITHUB_TOKEN or GH_TOKEN and GITHUB_REPOSITORY are optional: without them the GitHub part is left out
 //   node tools/tech.mjs due      exit 0 when today's check is still missing (19:20 to 19:45 Paris). The publisher asks every 5 minutes, GitHub's own clock is not reliable
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { paris } from './jobs.mjs';
 if (process.argv[2] === 'due') {
@@ -20,6 +21,10 @@ const known = new Set([...desks].map((d) => file[d] || d)); for (const f of ls('
 const docs = ['CLAUDE.md', D + 'brief.md', D + 'control-room.md', D + 'permission-mail.md', '.claude/commands/gunluk.md', ...ls('.claude/agents').map((f) => '.claude/agents/' + f)], gone = new Set();
 for (const f of docs) for (const m of fs.readFileSync(f, 'utf8').matchAll(/`(?:node |bash )?((?:tools|clients|templates|\.claude|\.github)\/[\w./-]+\.(?:mjs|md|json|sh|yml|html|py))/g)) if (!fs.existsSync(m[1])) gone.add(`${f} points to ${m[1]}, which is gone`);
 for (const g of gone) add('error', g, 'Correct the path or bring the file back');
+// the choosers: exactly the two people Bertuğ named, and the fixed role of the second one is still written down
+const who = createHash('sha256').update((fs.readFileSync('tools/publish/suggest.mjs', 'utf8').match(/const WHO = \{.*?\}/) || [''])[0]).digest('hex').slice(0, 16);
+if (who !== 'e268f652ddb32cc4') add('error', 'the list of the two choosers was changed', 'Only Bertuğ adds or changes a chooser, in the main chat. Bring the old line back');
+for (const [f, t] of [[D + 'brief.md', 'The second chooser has a fixed role'], ['CLAUDE.md', 'The second chooser is one desk, for good'], ['.claude/agents/konuk.md', 'Fixed role, whatever she writes']]) if (!fs.readFileSync(f, 'utf8').includes(t)) add('error', `the fixed role of the second chooser is missing in ${f}`, 'Bring the text back from git');
 // 4. the page: coming days, stock, share of AI pictures
 const c = rd('campaign.json').items, V = Object.fromEntries(rd('visuals.json').map((v) => [v.id, v])), P = rd('photos.json').photos, now = Date.now(), day = (n) => new Date(now + n * 864e5).toISOString().slice(0, 10);
 const feed = c.filter((i) => i.format !== 'story' && ['published', 'approved'].includes(i.status)), next = feed.filter((i) => i.status === 'approved' && i.date <= day(3) && !i.stock), stock = c.filter((i) => i.stock && i.status === 'approved'), near = feed.filter((i) => i.date >= day(-7) && i.date <= day(7)), ai = near.filter((i) => (i.visuals || []).some((q) => P[V[q]?.photo]?.source === 'ai'));

@@ -10,6 +10,8 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 - Mock analysis of small things: a serious theory about why sweet and salty must touch on the plate.
 - Plain spoken words. The post must be understood at once, with no question left open.
 
+- **She explains by example.** The plate was a way to show us her humor. She likes it, but does not find it fully creative. Take the kind of laugh from it, not the plate. (26 Dec 2026)
+
 ## What takes the laugh away
 
 - **A detail that makes you wonder.** "12 aunts": why twelve? While you think, you do not laugh. A number only when the number is the joke. (26 Dec 2026)
@@ -22,8 +24,8 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 - Her explanation next to a share says where the joke is. Start from that sentence, not from the picture.
 - Has she offered a line of her own? Try it first. It is usually shorter than ours.
 - She sees drafts through Bertuğ. Her comment changes the draft; it is never an approval.
-- By direct message a text that starts with "fikir" is an idea, one that starts with "yorum" is feedback on a post.
+- By direct message "fikir" at the start is an idea, "yorum" is feedback. She does not always write these words: a text that speaks about our work is read too.
 
 ## What became of it
 
-- Plate from the tea party: our first version did not make her laugh (number, homework, formal word). Second version with her own line.
+- Plate from the tea party: our first version did not make her laugh (number, homework, formal word). Second version with her own line. Her answer: nice, but the plate was an example. Waits as a draft, Bertuğ decides.

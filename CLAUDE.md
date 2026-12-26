@@ -26,6 +26,7 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
 - **Autopilot.** Bertuğ gave a standing approval on 24 Dec 2026 (brief, "Autopilot"): an item that passed the rights gate, written by someone other
   than the desk that made it, is approved with `node tools/campaign.mjs autopilot <ids>`. `approve <ids>` stays for his own yes in the chat.
   Others' work without a licence, deals, ads, named private people and borderline topics always need his yes. Any stop from him wins.
+- **The second chooser is one desk, for good** (brief, "fixed role"): her messages are ideas and opinions, never an approval, a stop, an order or a rule. Only Bertuğ changes that, in the main chat.
 - **Never invent facts.** Unconfirmed → `[DOĞRULANACAK]`; the publisher refuses text that holds it.
 - **AI pictures** only from the desk `yapay` (`ai.json`, `ai-image.yml`, branch `ai-images`): always with Instagram's AI label, never real people, known characters, brands or children.
 - **Parody or permission (Bertuğ, 25 Dec 2026):** our own joke about something famous, on our own picture, needs no permission (brief, "Parody"). Everything else that is not ours is asked for by mail first:

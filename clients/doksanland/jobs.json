@@ -164,6 +164,14 @@
    "how": "log line \"konuk:\" of community.yml. No conversation although a message was sent: Meta shows only people with a role on our app, tell Bertuğ",
    "last": "2026-12-25 23:50",
    "result": "Works. Her words arrive, some shares stay closed: then a screenshot"
+  },
+  {
+   "id": "konuk-new-idea",
+   "name": "Second chooser: one new idea of our own in her humor",
+   "desk": "konuk",
+   "at": "2026-12-26 14:37",
+   "how": "afternoon shift. Read konuk-notes.md: something everybody knows from home, a serious theory about a small thing, plain words. Not the plate, not a tea party. Five ideas, keep one, make it as a draft with needs \"Bertuğ looks at it first\", picture in the control room. Nothing good: say so and try again on 27 Dec",
+   "state": "open"
   }
  ],
  "ran": {

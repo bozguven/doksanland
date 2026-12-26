@@ -117,6 +117,7 @@ if (cmd === 'today') {
     // Picks of the two choosers: extra posts, so they never push out the plan
     const PICK = ['oneri', 'konuk'], week = (d) => { const t = new Date(d + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() - (t.getUTCDay() + 6) % 7); return t.toISOString().slice(0, 10); };
     if (PICK.includes(i.desk)) { const on = c.items.filter((x) => x !== i && x.format !== 'story' && ['approved', 'published', 'publishing'].includes(x.status));
+      if (!/^haklar/.test(i.gate?.by || '')) no.push('a pick needs the pass of haklar-guvenlik itself');
       if (!i.pick) no.push('"pick" is missing: which pick is it?');
       if (on.some((x) => PICK.includes(x.desk) && x.date === i.date)) no.push('there is already a pick on this day');
       if (on.filter((x) => x.desk === i.desk && week(x.date) === week(i.date)).length >= 3) no.push('three picks of this chooser in this week already');

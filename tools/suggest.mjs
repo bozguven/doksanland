@@ -1,18 +1,19 @@
 // The picks of Bertuğ (desk oneri) and of our second chooser (desk konuk): .claude/agents/oneri.md, konuk.md.
 //   node tools/suggest.mjs                         new picks: downloads them from the private inbox to out/picks and shows what waits (needs gh)
 //   node tools/suggest.mjs add "<our idea>" [konuk]   a pick that Bertuğ sent in the chat instead of Instagram
-//   node tools/suggest.mjs <n> idea|made|later|no "<our own words>" [post id]     what became of it. PUBLIC file: never a name, a user name, a link or words of the original
-import fs from 'node:fs'; import { execFileSync } from 'node:child_process';
+//   node tools/suggest.mjs <n> idea|made|later|no|note "<our own words>" [post id]     what became of it. PUBLIC file: never a name, a user name, a link or words of the original
+import fs from 'node:fs'; import { execFileSync } from 'node:child_process'; import { ours } from './publish/ours.mjs';
 const F = 'clients/doksanland/suggestions.json', R = 'bozguven/doksanland', d = JSON.parse(fs.readFileSync(F, 'utf8')), save = () => fs.writeFileSync(F, JSON.stringify(d, null, 1) + '\n'), a = process.argv.slice(2), today = new Date().toISOString().slice(0, 10), gh = (...x) => execFileSync('gh', ['api', ...x], { maxBuffer: 1e8 });
 const clean = (t) => { if (!t || /@\w|https?:|instagram\.com/i.test(t)) { console.error('Our own words only: no names, no links. This file is public.'); process.exit(1); } return t; };
 if (a[0] === 'add') { const n = `c${1 + d.picks.filter((p) => /^c/.test(p.n)).length}`; d.picks.push({ n, day: today, state: 'idea', idea: clean(a[1]), ...(a[2] === 'konuk' ? { who: 'konuk' } : {}) }); save(); console.log(`${n} written down`); }
 else if (a[0]) {
-  if (!['idea', 'made', 'later', 'no'].includes(a[1])) { console.error('state: idea, made, later or no'); process.exit(1); }
+  if (!['idea', 'made', 'later', 'no', 'note'].includes(a[1])) { console.error('state: idea, made, later, no, or note (feedback or a lesson, not a post)'); process.exit(1); }
   const n = /^\d+$/.test(a[0]) ? +a[0] : a[0]; let p = d.picks.find((x) => x.n === n); if (!p) { let who; try { who = JSON.parse(fs.readFileSync('out/picks/who.json', 'utf8'))[n]; } catch {} d.picks.push(p = { n, day: today, ...(who === 'konuk' ? { who } : {}) }); } Object.assign(p, { state: a[1], idea: clean(a[2]), decided: today, ...(a[3] ? { post: a[3] } : {}) }); save(); console.log(`pick ${n}: ${a[1]}`);
 } else {
   let L = []; try {
     const rel = JSON.parse(gh(`repos/${R}/releases?per_page=30`)).find((x) => x.draft && x.name === 'inbox'), get = (n) => { const x = rel.assets.find((y) => y.name === n); return x && gh('-H', 'Accept: application/octet-stream', `repos/${R}/releases/assets/${x.id}`); };
-    L = JSON.parse(get('suggestions.json') || '{"list":[]}').list.filter((x) => !d.picks.some((p) => p.n === x.n) && !(x.who === 'konuk' && x.text && !x.share && !x.file && !x.links.length && !/^\s*(fikir|öneri|yorum)/i.test(x.text))); fs.mkdirSync('out/picks', { recursive: true });   // ordinary chat is not a pick
+    const box = JSON.parse(get('suggestions.json') || '{"list":[]}'); for (const t of (box.unread || []).filter((t) => Date.now() - Date.parse(t) < 864e5)) console.log(`LEFT UNREAD desk konuk (${t}): did not look meant for us. Tell Bertuğ in one line, he can ask her`);
+    L = box.list.filter((x) => !d.picks.some((p) => p.n === x.n) && !(x.who === 'konuk' && x.text && !x.share && !x.file && !x.links.length && !ours(x.text))); fs.mkdirSync('out/picks', { recursive: true });   // ordinary chat is not a pick
     fs.writeFileSync('out/picks/who.json', JSON.stringify(Object.fromEntries(L.map((x) => [x.n, x.who || 'oneri']))));
     for (const x of L) { if (x.file) fs.writeFileSync('out/picks/' + x.file, get(x.file)); console.log(`NEW ${x.n} desk ${x.who || 'oneri'} (${x.at}) ${x.text || ''} ${x.links.join(' ')} ${x.file ? 'out/picks/' + x.file : x.hidden ? 'NOT VISIBLE: Instagram does not hand it over, ask for a screenshot' : 'no picture'}`); }
   } catch (e) { console.log('the private inbox could not be read: ' + e.message.slice(0, 120)); }
