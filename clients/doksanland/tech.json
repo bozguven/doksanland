@@ -1,12 +1,11 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-26T19:52:21.528Z",
- "errors": 1,
+ "at": "2026-12-26T20:05:01.533Z",
+ "errors": 0,
  "findings": [
   {
-   "level": "error",
-   "what": "the job tech failed the last time (2026-12-26T18:25)",
-   "fix": "https://github.com/bozguven/doksanland/actions/runs/51989600053"
+   "level": "note",
+   "what": "the job tech failed 3 times in 24 hours, but works again"
   }
  ],
  "numbers": {
@@ -73,7 +72,7 @@
   "tech": {
    "runs": 11,
    "failed": 3,
-   "last": "failure"
+   "last": "success"
   },
   "token-test": {
    "runs": 0,
