@@ -664,26 +664,6 @@
   "layer": "text"
  },
  {
-  "id": "n34-1-text",
-  "format": "story",
-  "clip": "shiba-masa",
-  "text": "12 üzümle masanın\naltına girdim.",
-  "at": "bottom",
-  "type": "duz",
-  "layer": "text",
-  "down": 130
- },
- {
-  "id": "n34-2-text",
-  "format": "story",
-  "clip": "shiba-masa",
-  "text": "“Rezervasyonunuz\nvar mıydı?”",
-  "at": "bottom",
-  "type": "duz",
-  "layer": "text",
-  "down": 130
- },
- {
   "id": "n37-1-text",
   "format": "story",
   "clip": "bulut-kasaba",
@@ -716,5 +696,13 @@
   "photo": "supurge-hali",
   "text": "Cuma, 10:34.\nSüpürge açıldı. Uyku bitti.",
   "at": "top"
+ },
+ {
+  "id": "n34-1",
+  "format": "post",
+  "photo": "kedi-masaalti",
+  "text": "12 üzümle masanın\naltına girdim.\n“Rezervasyonunuz\nvar mıydı?”",
+  "at": "bottom",
+  "focus": "72% 50%"
  }
 ]

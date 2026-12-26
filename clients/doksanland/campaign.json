@@ -1,7 +1,7 @@
 {
   "client": "doksanland",
   "timezone": "Europe/Istanbul",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "Restart 24 Dec 2026 with real photos. D-items are retired. N-items are the launch set; nothing publishes unless status is 'approved'.",
   "items": [
     {
@@ -1154,8 +1154,8 @@
     },
     {
       "id": "N07",
-      "date": "2027-01-02",
-      "time": "21:08",
+      "date": "2027-01-03",
+      "time": "20:08",
       "desk": "nostalji",
       "channel": "instagram",
       "format": "post",
@@ -1188,9 +1188,16 @@
         ],
         "at": "bottom"
       },
-      "stock": true,
       "subjects": [
         "reklam arası"
+      ],
+      "moved": [
+        {
+          "from": "2027-01-02 21:08",
+          "to": "2027-01-03 20:08",
+          "on": "2026-12-26T07:36",
+          "why": "the snail's first run (N47) is on 2 January: two koşusu lines on one day look like a repeat"
+        }
       ]
     },
     {
@@ -2239,7 +2246,7 @@
       "format": "reel",
       "mode": "auto",
       "title": "TDK 2026’nın kelimesini seçiyor. “Bizim adayımız: neyse.” (fok)",
-      "caption_tr": "oylama salı 17.30'a kadar açık. gerekçemizi de yazacaktık, boş ver.\n\nKaynak: TDK'nin 23 Aralık duyurusu (NTV, Euronews)\nVideo: Attila Oláh / Pexels",
+      "caption_tr": "oylama salı 17.30'a kadar açık. gerekçemizi de yazacaktık, boş ver.\n\nKaynak: TDK'nin 23 Aralık'ta başlayan oylaması (NTV, Euronews)\nVideo: Attila Oláh / Pexels",
       "visuals": [
         "video:reel-n31"
       ],
@@ -2344,12 +2351,12 @@
       "time": "12:34",
       "desk": "trend",
       "channel": "instagram",
-      "format": "reel",
+      "format": "post",
       "mode": "auto",
-      "title": "12 üzümle masanın altı: “Rezervasyonunuz var mıydı?” (shiba)",
-      "caption_tr": "yılbaşı gecesi masanın altında 12 üzüm yiyecekler için bilgi: orası dolu.\nüzüm köpeklere zararlı, ona verme.\n\nVideo: cottonbro studio / Pexels",
+      "title": "12 üzümle masanın altına girdim. “Rezervasyonunuz var mıydı?” (kedi)",
+      "caption_tr": "yılbaşı gecesi masanın altında 12 üzüm yiyecekler için bilgi: orası dolu.\n\nFotoğraf: Helena Jankovičová Kováčová / Pexels",
       "visuals": [
-        "video:reel-n34"
+        "n34-1"
       ],
       "needs": [],
       "status": "draft",
@@ -2365,14 +2372,7 @@
         "=üzüm ritüel"
       ],
       "fixed": "before New Year's Eve",
-      "audio": {
-        "id": "2124222354497919",
-        "title": "Waltz of the Flowers",
-        "artist": "Mike Block",
-        "alt": "4650417888346814",
-        "source": "Instagram Audio API"
-      },
-      "notes": "Ritual of New Year's Eve, back in the news since 21 Dec 2026; it rises until the 31st, so three days ahead is right."
+      "notes": "Ritual of New Year's Eve, back in the news since 21 Dec 2026; it rises until the 31st, so three days ahead is right. First version was a clip with a dog and a person who may be a child: refused by the rights gate."
     },
     {
       "id": "N35",
@@ -2440,18 +2440,25 @@
       "subjects": [
         "=fırtına",
         "sağanak",
-        "sel felaket"
+        "sel felaket",
+        "=hortum",
+        "heyelan",
+        "turuncu kod"
       ],
       "fixed": "30 December, the evening before the last day of the year",
       "audio": {
         "id": "6012407292219496",
         "title": "Ride Of The Valkyries",
         "artist": "Mike Block",
-        "alt": "412971409445783",
+        "alt": "786163562672337",
         "source": "Instagram Audio API"
       },
-      "notes": "Weather report language, no MGM name or logo. A deadly storm or flood on 29 or 30 Dec: move or take it out.",
-      "credit": null
+      "notes": "Weather report language, no MGM name or logo. A deadly storm or flood on 29 or 30 Dec: move or take it out. Wording as in real forecasts: \"yurt genelinde\", \"doğu kesimlerde yer yer kuvvetli\", \"bekleniyor\".",
+      "credit": null,
+      "sources": [
+        "https://cnnturk.com/turkiye/galeri/dikkat-meteoroloji-haritayi-guncelledi-kuvvetli-yagis-uyarisi-2113592",
+        "https://www.birgun.net/haber/meteoroloji-den-yurt-genelinde-yagis-uyarisi-337104"
+      ]
     },
     {
       "id": "N38",
@@ -2639,7 +2646,7 @@
     },
     {
       "id": "N43",
-      "date": "2027-01-03",
+      "date": "2027-01-02",
       "time": "21:43",
       "desk": "konuk",
       "channel": "instagram",
@@ -2661,6 +2668,14 @@
       "notes": "Trial post of the second chooser, made for Bertuğ to look at (chat, 26 Dec 00:17). Date is only a proposal. Shifts leave it alone until he has decided in the main chat; then rights gate as always.",
       "subjects": [
         "eski sevgili"
+      ],
+      "moved": [
+        {
+          "from": "2027-01-03 21:43",
+          "to": "2027-01-02 21:43",
+          "on": "2026-12-26T07:36",
+          "why": "Saturday night suits it, and N07 needs Sunday evening"
+        }
       ]
     },
     {
@@ -2797,7 +2812,7 @@
         "id": "3570420086580709",
         "title": "Ode To Joy",
         "artist": "Mike Block",
-        "alt": "452136139871082",
+        "alt": "1158755602470949",
         "source": "Instagram Audio API"
       },
       "channel": "instagram",
