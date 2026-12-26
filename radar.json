@@ -1,0 +1,934 @@
+{
+ "at": "2026-12-26T12:06:07.584Z",
+ "health": {
+  "knowyourmeme": "0 of 5",
+  "upi-odd": "0 of 25",
+  "onedio-goygoy": "3 of 35",
+  "onedio-tv": "23 of 195",
+  "trends": "4 of 10",
+  "webtekno": "7 of 50",
+  "goodnews": "5 of 50",
+  "shiftdelete": "35 of 50",
+  "webrazzi": "1 of 20",
+  "bigumigu": "1 of 10",
+  "listelist": "1 of 10",
+  "x": "40 topics"
+ },
+ "wakes": [
+  "2026-12-24T17:51:04.866Z",
+  "2026-12-24T19:25:41.987Z",
+  "2026-12-25T04:31:14.827Z",
+  "2026-12-25T06:35:45.093Z",
+  "2026-12-25T08:35:44.523Z",
+  "2026-12-25T10:05:52.793Z",
+  "2026-12-25T15:25:46.960Z",
+  "2026-12-25T19:45:59.935Z",
+  "2026-12-26T04:31:07.711Z",
+  "2026-12-26T11:55:49.240Z"
+ ],
+ "wake_log": [
+  {
+   "at": "2026-12-25T15:25:46.960Z",
+   "why": [
+    "sınav"
+   ]
+  },
+  {
+   "at": "2026-12-25T19:45:59.935Z",
+   "why": [
+    "ankara"
+   ]
+  },
+  {
+   "at": "2026-12-26T04:31:07.711Z",
+   "why": [
+    "Our post N46 (2027-01-04) fits today: Harry Potter Dizisinin Yayın Takvimi Netleşti: 3. Bö"
+   ]
+  },
+  {
+   "at": "2026-12-26T11:55:49.240Z",
+   "why": [
+    "ziraat kupası kura çekimi"
+   ]
+  }
+ ],
+ "told": [
+  "güneşli günler oyuncuları",
+  "Sevdiğim Sensin'in Dicle'si Helin Kandemir'den Veda Paylaşımı: \"Hoşçakal Sarı Papatyam\"",
+  "Harry Potter Dizisi Başlamadan Kadroya El Attılar: Erdal Bakkal'dan Pargalı'ya Yerli Severus Snape Önerileri!",
+  "وضعیت هوای فردا",
+  "погода завтра",
+  "sakarya hava durumu",
+  "weather",
+  "25 aralık ne günü",
+  "Harry Potter dizisi HBO Max'te yayınlandı",
+  "taşıt",
+  "epic games store",
+  "sınav",
+  "ankara",
+  "fit:N46:2026-12-26",
+  "ziraat kupası kura çekimi"
+ ],
+ "x": {
+  "at": 1798286767584,
+  "topics": [
+   "#TamAnaParaHisseSerbestFonlara",
+   "#PPFMevduattirAraliktaOde",
+   "#BilalErdoganCBfonzedeyiDuy",
+   "İzmir",
+   "#Uludağ",
+   "#Cumartesi",
+   "TMSFiadeleriHizlandir",
+   "Burger King",
+   "Simit Sarayı",
+   "Deniz Baysal",
+   "Rekabet Kurumu",
+   "Kislyak",
+   "Mesut Özil",
+   "Zehra Güneş",
+   "Yarısı Bizden",
+   "Veysi Aktaş",
+   "Canan İve",
+   "Türkiye'den S-400",
+   "100 Bin Parça Mutluluk",
+   "Güvencesizler Çalıştayı",
+   "Gündoğdu",
+   "Celta Vigo",
+   "Uğur Esat",
+   "Abraham",
+   "Tavuk Dünyası",
+   "Konak",
+   "Demirtaş",
+   "27 Aralık Pazar",
+   "Boxing Day",
+   "CSKA Moskova",
+   "Susma",
+   "Kuba",
+   "Bronny James",
+   "Romelu Lukaku",
+   "Aston Villa",
+   "26 Aralık",
+   "Can Uzun",
+   "LeBron James",
+   "Fabrizio Romano"
+  ]
+ },
+ "fits": [
+  {
+   "id": "N46",
+   "date": "2027-01-04",
+   "post": "“Hogwarts da kentsel dönüşüme girmiş abi.” (şantiyedeki şato, yapay zekâ)",
+   "strong": true,
+   "why": [
+    "harry potter dizisi 1 bölüm"
+   ]
+  }
+ ],
+ "clashes": [],
+ "leads": [
+  {
+   "src": "fit",
+   "title": "Our post N46 (2027-01-04) fits today: harry potter dizisi 1 bölüm",
+   "mark": "fit:N46:2026-12-26",
+   "at": "2026-12-26T12:06:07.584Z",
+   "sources": [
+    "fit"
+   ],
+   "searches": 0,
+   "hot": true,
+   "also": []
+  },
+  {
+   "src": "trends",
+   "title": "ziraat kupası kura çekimi",
+   "about": "Ziraat Türkiye Kupası son 16 turu kuraları çekildi! Beşiktaş, Fenerbahçe, Galatasaray ve Trabzonspor'un rakipleri belli oldu",
+   "link": "https://www.hurriyet.com.tr/sporarena/canli-ziraat-turkiye-kupasi-son-16-turu-kura-cekimi-basladi-besiktas-fenerbahce-galatasaray-ve-trabzonsporun-rakipleri-belli-oluyor-43426218",
+   "at": "2026-12-26T11:40:00.000Z",
+   "searches": 10000,
+   "sources": [
+    "trends"
+   ],
+   "hot": true,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "trends",
+   "title": "harry potter dizisi 1 bölüm",
+   "about": "'Harry Potter' dizisine ilk yorumlar karışık: Beş İngiliz gazetesi puanladı",
+   "link": "https://www.diken.com.tr/harry-potter-dizisine-ilk-yorumlar-karisik-bes-ingiliz-gazetesi-puanladi/",
+   "at": "2026-12-26T10:30:00.000Z",
+   "searches": 2000,
+   "sources": [
+    "trends"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "trends",
+   "title": "aston villa - leeds united",
+   "about": "Aston Villa vs Leeds United Prediction, Betting Tips, Odds & Lineups (26 Dec 2026)",
+   "link": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/aston-villa-vs-leeds-united-prediction-26-12-2026/",
+   "at": "2026-12-26T11:40:00.000Z",
+   "searches": 1000,
+   "sources": [
+    "trends"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "trends",
+   "title": "ankara elektrik kesintisi",
+   "about": "Ankara elektrik kesintisi 26-27 Aralık: 22 ilçenin saatleri",
+   "link": "https://www.sporx.com/ankara-elektrik-kesintisi-26-27-aralik-cankaya-kecioren-yenimahalle-ve-mamak-ta-elektrikler-ne-zaman-gelecek-SXHBQ1188199SXQ",
+   "at": "2026-12-26T11:20:00.000Z",
+   "searches": 100,
+   "sources": [
+    "trends"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-goygoy",
+   "title": "'Sana Ne Mesajlar Geliyordur' Kalıbıyla Kendisine Gelen En Absürt Mesajları Paylaşan Kullanıcılar",
+   "link": "https://onedio.com/haber/sana-ne-mesajlar-geliyordur-kalibiyla-kendisine-gelen-en-absurt-mesajlari-paylasan-kullanicilar-1405740",
+   "at": "2026-12-26T11:51:38.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-goygoy"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Lossless Scaling LSFG 4 yayınlandı",
+   "link": "https://shiftdelete.net/lossless-scaling-lsfg-4-yayinlandi",
+   "at": "2026-12-26T11:42:07.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "Esra Erol'da 19 Yaşındaki Enes'in Terk Ettiği Gülşah'ın Son Durumu Ortaya Çıktı",
+   "link": "https://onedio.com/haber/esra-erol-da-19-yasindaki-enes-in-terk-ettigi-gulsah-in-son-durumu-ortaya-cikti-1405783",
+   "at": "2026-12-26T11:34:15.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Modem nereye konmalı? Wi-Fi 7 ve mesh rehberi",
+   "link": "https://shiftdelete.net/modem-nereye-konmali-wi-fi-7-mesh",
+   "at": "2026-12-26T11:22:43.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "5 Ay Yarıştı, Ceketi Giyemedi: MasterChef Enes Hayallerinden Vazgeçmediğini Yazdı",
+   "link": "https://onedio.com/haber/5-ay-yaristi-ceketi-giyemedi-masterchef-enes-hayallerinden-vazgecmedigini-yazdi-1405777",
+   "at": "2026-12-26T11:13:07.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "goodnews",
+   "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+   "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-26-2026/",
+   "at": "2026-12-26T11:00:00.000Z",
+   "searches": 0,
+   "sources": [
+    "goodnews"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "\"Feride\" Naz Çağla Irmak'ın Taşacak Bu Deniz Vedasına Seyirciden \"Hikâyesi Yarım Kaldı\" Tepkisi",
+   "link": "https://onedio.com/haber/feride-naz-cagla-irmak-in-tasacak-bu-deniz-vedasina-seyirciden-hikayesi-yarim-kaldi-tepkisi-1405770",
+   "at": "2026-12-26T10:59:45.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "Marge 17 Yıl Önce 2027 Dedi, Tarih Yaklaşıyor: Simpsonlar'ın Yeni Yıl İçin Konuşulan 8 Kehaneti",
+   "link": "https://onedio.com/haber/marge-17-yil-once-2027-dedi-tarih-yaklasiyor-simpsonlar-in-yeni-yil-icin-konusulan-8-kehaneti-1405739",
+   "at": "2026-12-26T10:54:12.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "Ali Rıza Bey ile Firdevs Yöreoğlu Evlenseydi Ne Olurdu? Halil Ergün ve Nebahat Çehre Yanıtladı",
+   "link": "https://onedio.com/haber/ali-riza-bey-ile-firdevs-yoreoglu-evlenseydi-ne-olurdu-halil-ergun-ve-nebahat-cehre-yanitladi-1405750",
+   "at": "2026-12-26T10:31:57.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "MasterChef'te Son Ceketi 1 Puanla Kaçıran Tolgahan Sessizliğini Bozdu",
+   "link": "https://onedio.com/haber/masterchef-te-son-ceketi-1-puanla-kaciran-tolgahan-sessizligini-bozdu-1405759",
+   "at": "2026-12-26T10:26:29.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": [
+    "onedio-tv: MasterChef'te İki Kez Kıl Payı Kaçıran İsim Beyaz Ceketi Kaptı, İlk 5 Tamamlandı"
+   ]
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Windows Sandbox nasıl açılır ve kullanılır?",
+   "link": "https://shiftdelete.net/windows-sandbox-nasil-acilir",
+   "at": "2026-12-26T10:12:20.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Apple iade süresi yılbaşı için 20 Ocak'a uzadı",
+   "link": "https://shiftdelete.net/apple-iade-suresi-yilbasi-20-ocak",
+   "at": "2026-12-26T09:47:38.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "GSS borcu olan hastaneye gidebilir mi?",
+   "link": "https://shiftdelete.net/gss-borcu-olan-hastaneye-gidebilir-mi",
+   "at": "2026-12-26T09:22:24.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "Susuz Yaz, 4. Bölümden Haftanın En Çok Reyting Alan Dizisi Oldu, Taşacak Bu Deniz Zirveye Veda Etti",
+   "link": "https://onedio.com/haber/susuz-yaz-4-bolumden-haftanin-en-cok-reyting-alan-dizisi-oldu-tasacak-bu-deniz-zirveye-veda-etti-1405725",
+   "at": "2026-12-26T09:15:09.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": [
+    "onedio-tv: Taşacak Bu Deniz Zirveyi Bırakmadı, Kızılcık Şerbeti 7'yi Aştı: 25 Aralık Cuma Reyting Sonuçları"
+   ]
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Yeni telefon alınca ilk ayarlar nasıl yapılır",
+   "link": "https://shiftdelete.net/yeni-telefon-alinca-ilk-ayarlar",
+   "at": "2026-12-26T08:42:46.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Samsung Aralık güncellemesi alan modeller",
+   "link": "https://shiftdelete.net/samsung-aralik-guncellemesi-alan-modeller-turkiye",
+   "at": "2026-12-26T08:29:49.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Render Ne Demek? Render Almak Ne İşe Yarar?",
+   "link": "https://shiftdelete.net/render-ne-demek",
+   "at": "2026-12-26T08:18:29.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Take-Two SixM için marka başvurusu yaptı",
+   "link": "https://shiftdelete.net/take-two-sixm-marka-basvurusu-gta-6",
+   "at": "2026-12-26T08:07:43.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "webtekno",
+   "title": "Dolabın İçinde Görünmeyen Davlumbaz: Entegre Modeller Mutfak Tasarımına Nasıl Uyum Sağlıyor?",
+   "link": "https://www.webtekno.com/dolap-icinde-gizlenen-tam-entegre-davlumbaz-tasarimi-h229645.html",
+   "at": "2026-12-26T07:45:07.000Z",
+   "searches": 0,
+   "sources": [
+    "webtekno"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "webtekno",
+   "title": "Davlumbazın Etrafındaki Boş Alan Kullanışlı Bir Saklama Alanına Dönüşebilir mi?",
+   "link": "https://www.webtekno.com/entegre-davlumbaz-yanlarinda-depolama-alani-h229639.html",
+   "at": "2026-12-26T07:44:47.000Z",
+   "searches": 0,
+   "sources": [
+    "webtekno"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "PlayStation Portal'da Steam Link çalıştırıldı",
+   "link": "https://shiftdelete.net/playstation-portal-steam-link-calistirildi",
+   "at": "2026-12-26T07:39:50.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "MasterChef'te Ceketi Alan Tolğa \"Hamurcu\" Eleştirilerine Sert Çıktı",
+   "link": "https://onedio.com/haber/masterchef-te-ceketi-alan-tolga-hamurcu-elestirilerine-sert-cikti-yorumlariniz-hic-umurumda-degil-1405702",
+   "at": "2026-12-26T07:39:17.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "iPhone şarja takılıyken pil neden azalır?",
+   "link": "https://shiftdelete.net/iphone-sarja-takiliyken-pil-neden-azalir",
+   "at": "2026-12-26T07:23:18.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "Alemin Kıralı'nın Oben'i Birsu Demir Çocuk Oyunculuk Yıllarını Anlattı: \"Eve Ağlaya Ağlaya Geldiğim Oldu\"",
+   "link": "https://onedio.com/haber/alemin-kirali-nin-oben-i-birsu-demir-cocuk-oyunculuk-yillarini-anlatti-eve-aglaya-aglaya-geldigim-oldu-1405684",
+   "at": "2026-12-26T06:39:36.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "e-Devlet barkodlu belge doğrulama nasıl yapılır",
+   "link": "https://shiftdelete.net/e-devlet-barkodlu-belge-dogrulama-nasil-yapilir",
+   "at": "2026-12-26T06:27:47.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "Güller ve Günahlar Sahnesine \"Yılın En Kötü Oyunculuğu\" Denince Cemre Baysel Sessiz Kalmadı",
+   "link": "https://onedio.com/haber/guller-ve-gunahlar-sahnesine-yilin-en-kotu-oyunculugu-denince-cemre-baysel-sessiz-kalmadi-1405678",
+   "at": "2026-12-26T06:15:53.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "Çirkin'in Engin'i Baran Bölükbaşı Ekrana Dönüyor: Vahide Perçin'in Yeni Dizisine Katıldı",
+   "link": "https://onedio.com/haber/cirkin-in-engin-i-baran-bolukbasi-ekrana-donuyor-vahide-percin-in-yeni-dizisine-katildi-1405681",
+   "at": "2026-12-26T06:08:00.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": [
+    "onedio-tv: Vahide Perçin'li Bir Gün Unutursam'ın Kadrosuna Ünlü Oyuncu Doktor Rolüyle Katıldı"
+   ]
+  },
+  {
+   "src": "onedio-tv",
+   "title": "Müge Anlı'nın 311 Bölümünü Analiz Etti: Karısını Arayan 38 Kocadan 34'ünün Eşi Kayıp Değilmiş!",
+   "link": "https://onedio.com/haber/muge-anli-nin-311-bolumunu-analiz-etti-karisini-arayan-38-kocadan-34-unun-esi-kayip-degilmis-1405674",
+   "at": "2026-12-26T05:34:37.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Rafadan Tayfa Gordion vizyona girdi",
+   "link": "https://shiftdelete.net/rafadan-tayfa-gordion-vizyona-girdi",
+   "at": "2026-12-26T04:43:59.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Oppo Pad 6 F Avrupa'da satışa çıktı",
+   "link": "https://shiftdelete.net/oppo-pad-6-f-satisa-cikti",
+   "at": "2026-12-26T04:04:32.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "Fotoğraf Kabininden Çıkan Son Karede Ozan Yoktu: Antep Gelini'nin İlk Teaserı Yayınlandı!",
+   "link": "https://onedio.com/haber/fotograf-kabininden-cikan-son-karede-ozan-yoktu-antep-gelini-nin-ilk-teaseri-yayinlandi-1405652",
+   "at": "2026-12-25T20:22:19.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Yazılı Pusulası denemeyi yapay zekayla puanlıyor",
+   "link": "https://shiftdelete.net/yazili-pusulasi-denemeyi-yapay-zekayla-puanliyor",
+   "at": "2026-12-25T19:46:49.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "goodnews",
+   "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+   "link": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+   "at": "2026-12-25T19:00:31.000Z",
+   "searches": 0,
+   "sources": [
+    "goodnews"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "listelist",
+   "title": "Yılbaşı Menüsü: 2027’ye Merhaba Derken Sofranızı Şenlendirecek 8 Lezzet",
+   "link": "https://listelist.com/yilbasi-menusu/",
+   "at": "2026-12-25T18:50:03.000Z",
+   "searches": 0,
+   "sources": [
+    "listelist"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Claude şifre kaydetme özelliği beta olarak geldi",
+   "link": "https://shiftdelete.net/claude-sifre-kaydetme-otomatik-giris",
+   "at": "2026-12-25T18:18:34.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Yüksek Performanslı Hangi Oyun Laptopu Alınmalı?",
+   "link": "https://shiftdelete.net/yuksek-performansli-hangi-oyun-laptopu-alinmali-casper-excalibur-g920",
+   "at": "2026-12-25T18:02:37.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": [
+    "shiftdelete: Soğutma Performansı En İyi Oyun Laptopları Hangileri?"
+   ]
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Pluribus 2. sezon daha fazla bölümle geliyor",
+   "link": "https://shiftdelete.net/pluribus-2-sezon-10-bolum",
+   "at": "2026-12-25T17:29:48.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Windows 11 RAM iyileştirmesi Ocak'ta geliyor",
+   "link": "https://shiftdelete.net/windows-11-ram-iyilestirmesi-ocak",
+   "at": "2026-12-25T17:03:12.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "HyperOS 4.1 Beta çıktı: İşte 3 yeni özellik",
+   "link": "https://shiftdelete.net/hyperos-4-1-beta-yeni-ozellikler",
+   "at": "2026-12-25T16:46:12.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-goygoy",
+   "title": "Zenginlik Hissiyatı Veren Durumlardan Yatağın Yaptığı Cilveye Son 24 Saatin Viral Tweetleri",
+   "link": "https://onedio.com/haber/zenginlik-hissiyati-veren-durumlardan-yatagin-yaptigi-cilveye-son-24-saatin-viral-tweetleri-1405596",
+   "at": "2026-12-25T16:46:00.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-goygoy"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "10 Dizinin Final Reytinginden Müge Anlı'daki Dolandırıcılığa TV Dünyasında Bugün Yaşananlar",
+   "link": "https://onedio.com/haber/10-dizinin-final-reytinginden-muge-anli-daki-dolandiriciliga-tv-dunyasinda-bugun-yasananlar-1405617",
+   "at": "2026-12-25T16:46:00.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "goodnews",
+   "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+   "link": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+   "at": "2026-12-25T16:30:16.000Z",
+   "searches": 0,
+   "sources": [
+    "goodnews"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "iPhone 20 ince tasarımla Air'ın yerini alabilir",
+   "link": "https://shiftdelete.net/iphone-20-ince-tasarim-air-yerini-alabilir",
+   "at": "2026-12-25T16:09:59.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Geniş katlanabilir Honor yakında gelebilir",
+   "link": "https://shiftdelete.net/honor-genis-katlanabilir-subat-kamera-tasarimi",
+   "at": "2026-12-25T15:46:48.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "\"Hiç Öğrenmek İstemiyorum\" Dedi: Müge Anlı, Biplenen Sözler Karşısında Yüzünü Kapattı",
+   "link": "https://onedio.com/haber/hic-ogrenmek-istemiyorum-dedi-muge-anli-biplenen-sozler-karsisinda-yuzunu-kapatti-1405610",
+   "at": "2026-12-25T15:31:00.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "iPhone Air 2'nin satış beklentisi düşük olabilir",
+   "link": "https://shiftdelete.net/iphone-air-2-satis-beklentisi-dusuk",
+   "at": "2026-12-25T15:29:57.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "EntryNav2 ile CarPlay BMW otomobillere geliyor",
+   "link": "https://shiftdelete.net/entrynav2-carplay-bmw-acik-kaynak",
+   "at": "2026-12-25T15:08:37.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "webtekno",
+   "title": "Microsoft Doğruladı: Windows 11'de SSD Performansı Artacak",
+   "link": "https://www.webtekno.com/windows-11-ssd-performansi-artacak-h231250.html",
+   "at": "2026-12-25T15:01:41.000Z",
+   "searches": 0,
+   "sources": [
+    "webtekno"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "PlayStation Portal Wi-Fi üzerinden kırıldı",
+   "link": "https://shiftdelete.net/playstation-portal-wi-fi-uzerinden-kirildi",
+   "at": "2026-12-25T14:52:04.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "webtekno",
+   "title": "Otomatik Araçta El Freni Nasıl Kullanılır?",
+   "link": "https://www.webtekno.com/otomatik-arac-el-freni-nasil-kullanilir-h230752.html",
+   "at": "2026-12-25T14:50:01.000Z",
+   "searches": 0,
+   "sources": [
+    "webtekno"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Lenovo Yoga 7i 2'si 1 Arada Aura Edition İnceleme",
+   "link": "https://shiftdelete.net/lenovo-yoga-7i-2-si-1-arada-aura-edition-inceleme",
+   "at": "2026-12-25T14:30:00.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "webrazzi",
+   "title": "Google, Antigravity kullanıcılarının Gemini kullanım limitlerini sıfırladı",
+   "link": "https://webrazzi.com/2026/12/25/google-antigravity-kullanicilarinin-gemini-kullanim-limitlerini-sifirladi/",
+   "at": "2026-12-25T14:30:00.000Z",
+   "searches": 0,
+   "sources": [
+    "webrazzi"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Xbox Game Pass'e ocakta gelecek ilk 6 oyun",
+   "link": "https://shiftdelete.net/xbox-game-pass-ocak-2027-ilk-oyunlari",
+   "at": "2026-12-25T14:29:07.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "onedio-tv",
+   "title": "\"Sönmez\" Aliye Uzunatağan'ın Kızılcık Şerbeti'nden Ayrılığındaki İkinci Neden Ortaya Çıktı",
+   "link": "https://onedio.com/haber/sonmez-aliye-uzunatagan-in-kizilcik-serbeti-nden-ayriligindaki-ikinci-neden-ortaya-cikti-1405585",
+   "at": "2026-12-25T14:16:00.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "goodnews",
+   "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+   "link": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+   "at": "2026-12-25T14:00:48.000Z",
+   "searches": 0,
+   "sources": [
+    "goodnews"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "shiftdelete",
+   "title": "iPhone 18, 18e ve iPhone Air 2 sızdı",
+   "link": "https://shiftdelete.net/iphone-18-18e-ve-air-2-maket-fotografi",
+   "at": "2026-12-25T13:58:55.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete"
+   ],
+   "hot": false,
+   "huge": false,
+   "also": []
+  }
+ ]
+}
