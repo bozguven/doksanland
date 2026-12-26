@@ -207,6 +207,20 @@
     "mai"
    ],
    "prompt": "Vertical 4:5 photograph of a home aquarium, seen straight through the glass. The upper 40 percent is only calm blue-green water. Below, on fine gravel, one tiny cheap grey stone-look aquarium castle ornament with small towers. Around it, much larger than the castle, five orange goldfish wait in a tidy queue in front of its little arched gate, all looking at the castle, one of them turning its blank face to the camera. Real amateur photograph, 35mm, natural light, slight grain, completely serious, funny only because it is so matter-of-fact. All surfaces plain, no writing, no logos, no people."
+  },
+  {
+   "id": "santiye-a",
+   "models": [
+    "mai"
+   ],
+   "prompt": "A real, weathered medieval stone castle of our own invention, broad and low with four stout round corner towers with slate cone roofs, standing in the middle of an ordinary Istanbul neighbourhood between apartment blocks. It is being torn down for urban renewal: a big yellow excavator stands right in front with its long arm raised and its bucket resting on the battlements, one corner tower is wrapped in scaffolding and green safety netting, a pile of old stones and rubble, and a fence of plain corrugated blue metal sheets runs along the pavement. Realistic news photograph, vertical 4:5, overcast winter daylight, 35mm, slight film grain, completely serious. The upper 40 percent is only plain grey sky. Plain unmarked surfaces: no writing, no signs, no logos, no number plates, no people."
+  },
+  {
+   "id": "santiye-b",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Seen from an ordinary Istanbul street: behind a fence of plain corrugated blue metal sheets rises an old grey stone castle of our own invention with several round towers and slate cone roofs. Half of it is covered by scaffolding and green safety netting, a tall yellow tower crane stands beside it, and a yellow excavator waits with its bucket on the ground in front of the open gate in the fence. Ordinary apartment blocks left and right. Realistic news photograph, vertical 4:5, overcast winter daylight, 35mm, slight film grain, completely serious. The upper 40 percent is only plain grey sky. Plain unmarked surfaces: no writing, no signs, no logos, no number plates, no people."
   }
  ]
 }
