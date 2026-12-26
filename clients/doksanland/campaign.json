@@ -2611,6 +2611,36 @@
         "gün tabağı",
         "kısır"
       ]
+    },
+    {
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "id": "N45",
+      "date": "2026-12-26",
+      "time": "21:26",
+      "desk": "konuk",
+      "pick": 25,
+      "title": "“Hogwarts kentsel dönüşümden çıktı.” (Harry Potter parodisi, yapay zekâ)",
+      "caption_tr": "eskiden şatoydu, şimdi 3+1. ilk apartman toplantısı bu akşam, çaylar demlendi.\n\nGörsel: yapay zekâ",
+      "visuals": [
+        "n45-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "today": "The new series started on 25 December and everybody compares it with the old films this weekend",
+      "subjects": [
+        "hogwarts",
+        "harry potter"
+      ],
+      "sources": [
+        "https://www.alanyapostasi.com.tr/harry-potter-dizisi-hayranlari-ikiye-bolundu",
+        "https://www.tgrthaber.com/medya/harry-potter-dizisinin-ilk-goruntuleri-ortaligi-karistirdi-hayranlar-ikiye-bolundu-3376415"
+      ],
+      "send_to": "the friend who watched the first episode and says the old castle was bigger",
+      "notes": "Idea of our second chooser, built the same night. Parody: our own joke, our own building. No character, no castle of the films, no logo. That the new castle looks smaller is an opinion we could not confirm: we do not claim it."
     }
   ]
 }
