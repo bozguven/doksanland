@@ -1,32 +1,21 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-26T01:36:32.402Z",
- "errors": 1,
- "findings": [
-  {
-   "level": "note",
-   "what": "Reel N24: second choice not accepted by Instagram",
-   "fix": "Choose another song (.claude/skills/ses), then try-audio"
-  },
-  {
-   "level": "error",
-   "what": "Reel N25: song and second choice not accepted by Instagram",
-   "fix": "Choose another song (.claude/skills/ses), then try-audio"
-  }
- ],
+ "at": "2026-12-26T18:26:21.721Z",
+ "errors": 0,
+ "findings": [],
  "numbers": {
-  "posts_ready_3_days": 9,
-  "stock": 7,
-  "ai_share": 20
+  "posts_ready_3_days": 10,
+  "stock": 6,
+  "ai_share": 16
  },
  "jobs": {
   "ai-image-pro": {
-   "runs": 12,
+   "runs": 6,
    "failed": 0,
    "last": "success"
   },
   "ai-image": {
-   "runs": 15,
+   "runs": 6,
    "failed": 0,
    "last": "success"
   },
@@ -36,12 +25,12 @@
    "last": "success"
   },
   "clip-look": {
-   "runs": 6,
+   "runs": 7,
    "failed": 0,
    "last": "success"
   },
   "community": {
-   "runs": 327,
+   "runs": 319,
    "failed": 0,
    "last": "success"
   },
@@ -51,48 +40,48 @@
    "last": "success"
   },
   "photo-search": {
-   "runs": 21,
+   "runs": 13,
    "failed": 0,
    "last": "success"
   },
   "publish": {
-   "runs": 296,
-   "failed": 0,
+   "runs": 292,
+   "failed": 1,
    "last": "success"
   },
   "radar": {
-   "runs": 301,
+   "runs": 294,
    "failed": 0,
    "last": "success"
   },
   "render": {
-   "runs": 25,
-   "failed": 1,
+   "runs": 18,
+   "failed": 0,
    "last": "success"
   },
   "stats": {
-   "runs": 55,
+   "runs": 49,
    "failed": 0,
    "last": "success"
   },
   "tech": {
-   "runs": 12,
+   "runs": 10,
    "failed": 2,
    "last": "success"
   },
   "token-test": {
-   "runs": 3,
+   "runs": 0,
    "failed": 0,
    "last": "success"
   },
   "trends": {
-   "runs": 38,
+   "runs": 48,
    "failed": 0,
    "last": "success"
   },
   "try-audio": {
-   "runs": 5,
-   "failed": 0,
+   "runs": 4,
+   "failed": 1,
    "last": "success"
   }
  }
