@@ -186,6 +186,27 @@
     "mai"
    ],
    "prompt": "Realistic documentary photograph, vertical 4:5, eye level from across the street, overcast winter afternoon in an ordinary residential side street in Istanbul, 35mm, slight film grain, completely serious mood. The upper 40 percent of the picture is nothing but plain pale grey sky. In the lower part, squeezed between two ordinary old apartment buildings, stands a very narrow four-storey apartment block that was once a stone castle: the ground floor is still old grey castle stone with an arched wooden door, above it three floors of cheap modern beige facade with white plastic windows and glass balconies, and on top two tiny round stone turrets with pointed slate roofs next to a satellite dish. A large brown owl sits on the satellite dish. In front of the door on an empty clean pavement stands a small folding table with tulip-shaped tea glasses and a steel teapot, with five empty white plastic chairs in a circle. The street is empty: no cars, no people. All surfaces are plain and unmarked, no writing anywhere."
+  },
+  {
+   "id": "metrekare-a",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Vertical 4:5 photograph of a home aquarium, seen straight through the glass. The upper 40 percent is only calm blue-green water with a few bubbles. Below, on fine gravel, stands a tiny cheap grey stone-look aquarium castle ornament with two small towers and an arched gate, no bigger than a teacup. A big fat orange goldfish has tried to move in and is stuck: its whole round head fills the gate completely and sticks out, looking straight into the camera with a blank, resigned face, while its tail comes out of the back of the castle. Real amateur photograph, 35mm, natural light, slight grain, completely serious, funny only because it is so matter-of-fact. All surfaces plain, no writing, no logos, no people."
+  },
+  {
+   "id": "metrekare-b",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Vertical 4:5 photograph in an ordinary Turkish living room with a patterned carpet and a radiator, soft winter daylight. The upper 40 percent is a plain cream wall. On the carpet stands a small handmade castle of brown cardboard with two crooked round towers and cut battlements, far too small. A large chubby grey tabby cat sits inside it: the cat's big head comes out at the top between the towers, one paw hangs out of the little cardboard gate, the walls bulge outward, and it stares straight into the camera with a deadpan, slightly offended face. Real amateur photograph, 35mm, natural light, slight grain, completely serious, funny only because it is so matter-of-fact. All surfaces plain, no writing, no logos, no people."
+  },
+  {
+   "id": "metrekare-c",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Vertical 4:5 photograph of a home aquarium, seen straight through the glass. The upper 40 percent is only calm blue-green water. Below, on fine gravel, one tiny cheap grey stone-look aquarium castle ornament with small towers. Around it, much larger than the castle, five orange goldfish wait in a tidy queue in front of its little arched gate, all looking at the castle, one of them turning its blank face to the camera. Real amateur photograph, 35mm, natural light, slight grain, completely serious, funny only because it is so matter-of-fact. All surfaces plain, no writing, no logos, no people."
   }
  ]
 }
