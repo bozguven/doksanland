@@ -9,6 +9,7 @@
 //   node tools/campaign.mjs approve <ids...>          ONLY after Bertuğ says yes in the conversation
 //   node tools/campaign.mjs autopilot <ids...>        Bertuğ's standing approval (24 Dec 2026): only items that passed the rights gate
 //   node tools/campaign.mjs stories                   makes the page's own story for every ready or approved post that has none; the rights gate checks it too
+//   node tools/campaign.mjs move <id> <YYYY-MM-DD> <HH:MM> "<why>"   the editor in chief moves a post (Istanbul time), its own story comes along
 //   node tools/campaign.mjs status <status> <ids...>  scheduled | done | created-paused | retired ...
 //   node tools/campaign.mjs board                     builds out/<client>/board/index.html (+ img/)
 //   node tools/campaign.mjs pack <ids...>             upload packs for Meta Business Suite / Buffer / phone (approved items)
@@ -72,6 +73,25 @@ if (cmd === 'today') {
     s.status = 'retired'; s.notes = x ? `nothing ready, ${x.id} from the stock went out instead` : 'nothing good enough, place closed'; changed = true; console.log(`${s.id}: ${s.notes}`);
   }
   if (changed) save(c);
+} else if (cmd === 'move') {
+  // "Today first": a post goes out on the day it belongs to. Only the editor in chief moves posts, always with a reason that Bertuğ can read.
+  const [id, date, time, ...w] = args, why = w.join(' ').trim(), i = c.items.find((x) => x.id === String(id).toUpperCase()), no = [], at = (x) => Date.parse(`${x.date}T${x.time}:00+03:00`), to = { date, time }, t = at(to);
+  const PICK = ['oneri', 'konuk'], day = c.items.filter((x) => x !== i && x.format !== 'story' && x.date === date && ['approved', 'publishing', 'published', 'ready'].includes(x.status));
+  if (!i) no.push('unknown id'); else {
+    if (!['approved', 'ready', 'draft'].includes(i.status)) no.push(`status is ${i.status}`);
+    if (i.format === 'story') no.push('a story shows its own time on the picture: make a new one');
+    if (i.fixed) no.push(`it belongs to its day (${i.fixed})`);
+    if (!/^\d{4}-\d\d-\d\d$/.test(date || '') || !/^\d\d:\d\d$/.test(time || '') || !t) no.push('date and time as 2026-12-27 14:36'); else {
+      if (t - Date.now() < 20 * 6e4) no.push('at least 20 minutes from now, so Bertuğ can still stop it');
+      if (+time.slice(3) % 15 === 0) no.push('no round minute');
+      if (day.length >= 4) no.push('the day already has four posts: move one of them away first');
+      const near = day.find((x) => Math.abs(at(x) - t) < 60 * 6e4); if (near) no.push(`${near.id} goes out at ${near.time}, less than an hour away`);
+      if (PICK.includes(i.desk) && day.some((x) => PICK.includes(x.desk))) no.push('there is already a pick on this day'); }
+    if (why.length < 10) no.push('the reason is missing'); }
+  if (no.length) { console.error(`${id} NOT moved: ${no.join(' · ')}`); process.exit(1); }
+  const d = t - at(i); (i.moved ||= []).push({ from: `${i.date} ${i.time}`, to: `${date} ${time}`, on: new Date().toISOString().slice(0, 16), why });
+  for (const s of c.items.filter((x) => x.after === i.id && ['approved', 'ready', 'draft'].includes(x.status))) { const n = new Date(at(s) + d + 3 * 36e5); s.date = n.toISOString().slice(0, 10); s.time = n.toISOString().slice(11, 16); }
+  i.date = date; i.time = time; delete i.stock; save(c); console.log(`${i.id} -> ${date} ${time}. Read line and caption once more: still true on this day? Then node tools/publish/meta.mjs plan, commit, push.`);
 } else if (cmd === 'mix') {
   const mix = JSON.parse(fs.readFileSync(path.join(ROOT, 'clients', CLIENT, 'room.json'), 'utf8')).mix, day = (n) => new Date(Date.now() + n * 864e5).toISOString().slice(0, 10);
   const Q = c.items.filter((i) => i.format !== 'story' && ['published', 'approved', 'ready', 'planned'].includes(i.status) && i.date >= day(-7) && i.date <= day(7)), P = Q.filter((i) => !['oneri', 'konuk'].includes(i.desk));   // the choosers' picks stay outside the shares
@@ -123,8 +143,8 @@ if (cmd === 'today') {
       if (on.filter((x) => x.desk === i.desk && week(x.date) === week(i.date)).length >= 3) no.push('three picks of this chooser in this week already');
       if (on.filter((x) => x.date === i.date).length >= 4) no.push('the day already has four posts'); }
     if (i.mode !== 'auto') no.push(`mode ${i.mode}`);
-    const h = (new Date(`${i.date}T${i.time}:00+03:00`) - Date.now()) / 36e5, min = i.desk === 'gundem' ? 1 / 3 : 6; // Türkiye is UTC+3 all year
-    if (!i.after && h < min) no.push(`goes out in ${h.toFixed(1)} h, Bertuğ must be able to see it ${min < 1 ? '20 minutes' : '6 hours'} before`);
+    const h = (new Date(`${i.date}T${i.time}:00+03:00`) - Date.now()) / 36e5, min = i.desk === 'gundem' ? 1 / 3 : i.today && (i.sources || []).length ? 1 : 6; // `today`: why it only works today. Türkiye is UTC+3 all year
+    if (!i.after && h < min) no.push(`goes out in ${h.toFixed(1)} h, Bertuğ must be able to see it ${min < 1 ? '20 minutes' : min === 1 ? 'one hour' : '6 hours'} before`);
     if (no.length) { console.error(`${id} NOT approved: ${no.join(' · ')}`); process.exitCode = 1; continue; }
     i.status = 'approved'; i.approval = { standing: '2026-12-24', gate: i.gate.at }; console.log(`${id} -> approved (standing)`);
   }

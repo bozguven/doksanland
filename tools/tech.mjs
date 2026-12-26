@@ -35,6 +35,8 @@ const twice = {}; for (const [k, p] of Object.entries(P)) if (p.source === 'pexe
 // 5. notebook sizes: too long means nobody reads it
 for (const [f, max] of [['lessons.md', 14000], ['brief.md', 26000]]) { const n = fs.statSync(D + f).size; if (n > max) add('note', `${f} is long (${Math.round(n / 1000)} KB)`, 'Merge old lines, keep the meaning'); }
 for (const i of c) { const r = i.published?.instagram_reel; if (i.audio?.id && r && !r.deleted && r.sound && r.sound !== 'MUSIC' && !i.silent_ok && now - Date.parse(r.at) < 3 * 864e5) add('error', `the Reel ${i.id} is live without its song`, 'See .claude/skills/ses, step 5'); }
+// the songs of the coming Reels, asked at Instagram a minute ago (tech.yml)
+if (fs.existsSync('songs-check.json')) { const S = JSON.parse(fs.readFileSync('songs-check.json', 'utf8')); for (const id of new Set(S.map((x) => x.id))) { const L = S.filter((x) => x.id === id), bad = L.filter((x) => !x.ok); if (bad.length) add(bad.length === L.length ? 'error' : 'note', `Reel ${id}: ${bad.map((x) => x.name).join(' and ')} not accepted by Instagram`, 'Choose another song (.claude/skills/ses), then try-audio'); } }
 // what we use: warn before something runs out
 const U = fs.existsSync(D + 'usage.json') ? rd('usage.json').services || {} : {};
 if (U.vercel?.left != null && U.vercel.left < 1) add('error', `only $${U.vercel.left} of the free picture credit is left`, 'No new AI pictures until it renews. Buying credit is only for Bertuğ to decide');

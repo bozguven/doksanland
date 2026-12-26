@@ -3,7 +3,7 @@
 // A headline here is a lead, never a source: the news desk opens the original.
 // When something is hot it wakes the editor on duty (news and trends together) through a GitHub release (radar.yml). At most 6 times a day, and part of that is kept for the evening.
 // Every wake is written down with its reason (wake_log): the control room shows it.
-import { writeFileSync, appendFileSync, existsSync, readFileSync } from 'node:fs';
+import { writeFileSync, appendFileSync, existsSync, readFileSync } from 'node:fs'; import { about } from './topics.mjs';
 const FEEDS = [
   ['trends', 'https://trends.google.com/trending/rss?geo=TR'],
   ['onedio-goygoy', 'https://onedio.com/Publisher/publisher-goygoy.rss'],
@@ -38,7 +38,7 @@ const un = (s = '') => s.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, '
 const tag = (x, t) => un(x.match(new RegExp(`<${t}(?:\\s[^>]*)?>([\\s\\S]*?)</${t}>`))?.[1]);
 const num = (s) => parseInt((s || '0').replace(/\D/g, ''), 10) || 0;
 
-const now = Date.now(), items = [], health = {};
+const now = Date.now(), items = [], dropped = [], health = {};
 await Promise.all(FEEDS.map(async ([src, url]) => {
   try {
     const r = await fetch(url, { signal: AbortSignal.timeout(20000), headers: { 'user-agent': 'doksanland-radar (github.com/bozguven/doksanland)' } });
@@ -47,7 +47,8 @@ await Promise.all(FEEDS.map(async ([src, url]) => {
     for (const x of list) {
       const title = tag(x, 'title'), at = Date.parse(tag(x, 'pubDate')) || now;
       const news = [...x.matchAll(/<ht:news_item_title>([\s\S]*?)<\/ht:news_item_title>/g)].map((m) => un(m[1]));
-      if (!title || now - at > 24 * 36e5 || off([title, ...news].join(' '))) continue;
+      if (!title || now - at > 24 * 36e5) continue;
+      if (off([title, ...news].join(' '))) { dropped.push({ src, title: title.slice(0, 160), about: news[0]?.slice(0, 160), searches: num(tag(x, 'ht:approx_traffic')) }); continue; }
       kept++;
       items.push({ src, title: title.slice(0, 160), about: news[0]?.slice(0, 160), link: tag(x, 'ht:news_item_url') || tag(x, 'link'), at: new Date(at).toISOString(), searches: num(tag(x, 'ht:approx_traffic')) || undefined });
     }
@@ -84,10 +85,19 @@ if (existsSync('trends-in.json')) try {
     leads.unshift({ src: 'instagram', title: `A post of @${r.page} runs ${Math.round(r.times_normal)} times above normal`, link: r.link, at: new Date(now - r.days * 864e5).toISOString(), sources: ['instagram'], searches: 0, hot: true, also: [] });
 } catch {}
 
+// Today first: does today's talk fit a post that waits for a later day? Then the editor may pull it forward (campaign.mjs move). `fits`
+// And the other way round: a sad or off-limits headline about the subject of a post of the next two days. Then the editor looks whether it still fits. `clashes`
+const cal = (() => { try { return JSON.parse(readFileSync('clients/doksanland/campaign.json', 'utf8')).items.filter((i) => i.subjects?.length && i.format !== 'story' && ['approved', 'ready', 'draft'].includes(i.status)); } catch { return []; } })();
+const voices = (l) => new Set(l.map((i) => TECH.has(i.src) ? 'tech' : i.src.split('-')[0])).size, trDay = (n = 0) => new Date(now + 3 * 36e5 + n * 864e5).toISOString().slice(0, 10);
+const against = (list, i) => { const m = list.filter((l) => about(i.subjects, `${l.title} ${l.about || ''}`)); return m.length ? { id: i.id, date: i.date, post: i.title, strong: voices(m) >= 2 || Math.max(...m.map((l) => l.searches || 0)) >= 1000, why: [...new Set(m.map((l) => l.title))].slice(0, 3) } : null; };
+const talk = [...items, ...x.topics.map((t) => ({ src: 'x', title: t.replace(/#/g, '') }))];
+const fits = cal.filter((i) => !i.fixed && i.date > trDay()).map((i) => against(talk, i)).filter(Boolean), clashes = cal.filter((i) => i.date >= trDay() && i.date <= trDay(2)).map((i) => against(dropped, i)).filter(Boolean);
+for (const [k, L] of [['fit', fits], ['clash', clashes]]) for (const f of L.filter((f) => f.strong)) leads.unshift({ src: k, title: k === 'fit' ? `Our post ${f.id} (${f.date}) fits today: ${f.why[0]}` : `Look at our post ${f.id} (${f.date}) again: ${f.why[0]}`, mark: `${k}:${f.id}:${trDay()}`, at: new Date(now).toISOString(), sources: [k], searches: 0, hot: true, also: f.why.slice(1) });
+
 // Wake the news desk? Only for a hot lead it has not been told about, by day in Türkiye, with room between two wakes.
 const told = new Set(old.told || []), ist = new Date(now + 3 * 36e5), day = ist.toISOString().slice(0, 10), min = ist.getUTCHours() * 60 + ist.getUTCMinutes();
 let wake_log = (old.wake_log || []).slice(-20), wakes = (old.wakes || []).filter((w) => now - Date.parse(w) < 48 * 36e5);
-const mark = (l) => l.src === 'instagram' ? l.link : l.title, fresh = leads.filter((l) => l.hot && !told.has(mark(l))), huge = fresh.some((l) => l.huge);
+const mark = (l) => l.mark || (l.src === 'instagram' ? l.link : l.title), fresh = leads.filter((l) => l.hot && !told.has(mark(l))), huge = fresh.some((l) => l.huge);
 const today = wakes.filter((w) => new Date(Date.parse(w) + 3 * 36e5).toISOString().slice(0, 10) === day).length;
 const why = !fresh.length ? 'nothing new and hot' : min < 450 || min > 1410 ? 'night in Türkiye' : today >= MAX_WAKES ? `${MAX_WAKES} wakes today already` : today >= share(min) && !huge ? 'the wakes until now are used, the rest is kept for later today'
   : wakes.length && now - Date.parse(wakes.at(-1)) < GAP_MIN * 6e4 && !huge ? 'woken a short while ago' : '';
@@ -96,5 +106,5 @@ if (!why) {
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, 'wake=true\n');
   console.log(`Waking the news desk for: ${fresh.map((l) => l.title).join(' | ')}`); wakes.push(new Date(now).toISOString()); for (const l of fresh) told.add(mark(l)); wake_log.push({ at: wakes.at(-1), why: fresh.slice(0, 3).map((l) => l.title.slice(0, 90)) });
 } else console.log(`News desk not woken: ${why}`);
-writeFileSync('radar.json', JSON.stringify({ at: new Date(now).toISOString(), health, wakes, wake_log, told: [...told].slice(-200), x, leads }, null, 1));
+writeFileSync('radar.json', JSON.stringify({ at: new Date(now).toISOString(), health, wakes, wake_log, told: [...told].slice(-200), x, fits, clashes, leads }, null, 1));
 console.log(JSON.stringify(health)); for (const l of leads.slice(0, 30)) console.log(l.hot ? 'HOT' : '   ', l.searches || '', l.sources.join('+'), '|', l.title, l.about ? `(${l.about})` : '');

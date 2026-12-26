@@ -6,7 +6,7 @@ on:
       wake: { description: 'true = wake the news desk now (a test, or Bertuğ asks for it)', default: 'false' }
   push:
     branches: [main]
-    paths: ['tools/radar.mjs', '.github/workflows/radar.yml']
+    paths: ['tools/radar.mjs', 'tools/topics.mjs', '.github/workflows/radar.yml']
 permissions:
   contents: write
 concurrency:

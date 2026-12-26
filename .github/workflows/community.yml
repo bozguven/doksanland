@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       replies: { description: 'JSON list of {comment_id, message}', default: '[]' }
+      say: { description: 'JSON {id, who, text}: a short answer to one of our two choosers (tools/suggest.mjs say)', default: '' }
 permissions:
   contents: write
 concurrency:
@@ -18,6 +19,7 @@ jobs:
       META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW }}
       PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED || secrets.PUBLISH_ENABLED }}
       COMMENTS_WAKE: 'true'   # a new comment by day wakes the Claude task; 'false' switches it off
+      CHOOSER_REPLIES: 'oneri'   # desks that may answer their chooser by direct message. konuk only after Bertuğ's yes in the main chat; empty = off
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4

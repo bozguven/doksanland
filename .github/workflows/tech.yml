@@ -14,7 +14,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -25,6 +25,13 @@ jobs:
           AI_GATEWAY_API_KEY: ${{ secrets.AI_GATEWAY_API_KEY }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW || secrets.META_PAGE_TOKEN }}
         run: node tools/usage.mjs
+      - name: Are the songs of the next Reels still accepted? (never publishes)
+        continue-on-error: true
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW || secrets.META_PAGE_TOKEN }}
+        run: |
+          mkdir -p out/doksanland && git fetch -q origin publish-media && git archive FETCH_HEAD | tar -x -C out/doksanland
+          node tools/publish/meta.mjs try-audio --soon
       - env: { GITHUB_TOKEN: '${{ github.token }}' }
         run: node tools/tech.mjs
       - run: |

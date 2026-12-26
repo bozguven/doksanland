@@ -1056,7 +1056,11 @@
       "approval": {
         "bertug": "2026-12-24"
       },
-      "notes": "Moved from 25 Dec: today's talk (N22, N23) comes first. The orange camera date on the cover follows the new day."
+      "notes": "Moved from 25 Dec: today's talk (N22, N23) comes first. The orange camera date on the cover follows the new day.",
+      "subjects": [
+        "=ev telefon",
+        "sabit hat"
+      ]
     },
     {
       "id": "N04",
@@ -1121,7 +1125,11 @@
         "by": "Fotoğraf: “Noname blank compact cassette, loose tape”\nTim Reckmann, CC BY 2.0, kırpıldı, yazı eklendi\ncreativecommons.org/licenses/by/2.0"
       },
       "notes": "Moved from 26 Dec: N03 (same desk) took that evening.",
-      "stock": true
+      "stock": true,
+      "subjects": [
+        "walkman",
+        "kasetçalar"
+      ]
     },
     {
       "id": "N06",
@@ -1180,7 +1188,10 @@
         ],
         "at": "bottom"
       },
-      "stock": true
+      "stock": true,
+      "subjects": [
+        "reklam arası"
+      ]
     },
     {
       "id": "N08",
@@ -1201,7 +1212,12 @@
       "approval": {
         "bertug": "2026-12-24"
       },
-      "stock": true
+      "stock": true,
+      "subjects": [
+        "=soba",
+        "sobalı",
+        "=sobadan"
+      ]
     },
     {
       "id": "N09",
@@ -1222,7 +1238,10 @@
       "approval": {
         "bertug": "2026-12-24"
       },
-      "stock": true
+      "stock": true,
+      "subjects": [
+        "mandalina"
+      ]
     },
     {
       "id": "N10",
@@ -1242,7 +1261,11 @@
       "status": "approved",
       "approval": {
         "bertug": "2026-12-24"
-      }
+      },
+      "subjects": [
+        "kaplumbağa"
+      ],
+      "fixed": "before New Year"
     },
     {
       "id": "N11",
@@ -1263,7 +1286,11 @@
       "approval": {
         "bertug": "2026-12-24"
       },
-      "stock": true
+      "stock": true,
+      "subjects": [
+        "sesli mesaj",
+        "telefonda konuş"
+      ]
     },
     {
       "id": "N12",
@@ -1286,7 +1313,12 @@
       "status": "approved",
       "approval": {
         "bertug": "2026-12-24"
-      }
+      },
+      "subjects": [
+        "=kedi",
+        "kediler"
+      ],
+      "fixed": "last days of the year"
     },
     {
       "id": "N14",
@@ -1325,7 +1357,10 @@
           "by": "haklar-guvenlik",
           "at": "2026-12-24T20:20:00+03:00"
         }
-      }
+      },
+      "subjects": [
+        "misafir bardağ"
+      ]
     },
     {
       "id": "N13",
@@ -1456,7 +1491,11 @@
           "at": "2026-12-24T20:20:00+03:00"
         }
       },
-      "notes": "Moved from 26 Dec: Sunday is visiting day."
+      "notes": "Moved from 26 Dec: Sunday is visiting day.",
+      "subjects": [
+        "misafir",
+        "çay demle"
+      ]
     },
     {
       "id": "N17",
@@ -1496,7 +1535,10 @@
           "at": "2026-12-24T20:20:00+03:00"
         }
       },
-      "stock": true
+      "stock": true,
+      "subjects": [
+        "ördek"
+      ]
     },
     {
       "id": "N01S",
@@ -1962,7 +2004,11 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-25T10:34:34+03:00",
         "note": "WABetaInfo and Sporx/AKOM opened; stop it if it snows in Istanbul before 26 Dec 11:46"
-      }
+      },
+      "subjects": [
+        "=kar istanbul",
+        "=kar yağış"
+      ]
     },
     {
       "id": "N24",
@@ -2032,7 +2078,10 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-25T10:34:34+03:00",
         "note": "Round 2: line 2 lies below the faces; author read on the Pexels page"
-      }
+      },
+      "subjects": [
+        "kapı zili"
+      ]
     },
     {
       "id": "N26",
@@ -2067,7 +2116,8 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-25T10:34:34+03:00",
         "note": "Round 2: author read on the Pexels page"
-      }
+      },
+      "fixed": "New Year's Eve"
     },
     {
       "id": "N27",
@@ -2175,7 +2225,10 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-25T16:02:00+03:00",
         "note": "Onedio opened; joke on the gull without a scarf, not on the women; AI original checked at full size; AI credit and source ai present"
-      }
+      },
+      "subjects": [
+        "kırmızı atkı"
+      ]
     },
     {
       "id": "N31",
@@ -2287,7 +2340,10 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-25T15:28:17+03:00",
         "note": "New MAI picture checked at full size; no brand, letters, children or known face; line clear of the tub; AI credit and source ai present; no duplicate in 14 days"
-      }
+      },
+      "subjects": [
+        "dondurma kutu"
+      ]
     },
     {
       "id": "N36",
@@ -2350,7 +2406,11 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-25T16:02:00+03:00",
         "note": "NTV opened: full working day; cottonbro confirmed; recheck administrative leave on 30 and 31 Dec"
-      }
+      },
+      "subjects": [
+        "yarım gün"
+      ],
+      "fixed": "31 December"
     },
     {
       "id": "N39",
@@ -2379,7 +2439,11 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-25T15:30:37+03:00",
         "note": "Round 3, new MAI picture without telephone or meters checked at full size; no letters, brand, people or broken objects; line clear of the cat; AI credit and source ai present; no duplicate in 14 days"
-      }
+      },
+      "subjects": [
+        "=kedi müdür",
+        "=kedi toplantı"
+      ]
     },
     {
       "id": "N40",
@@ -2489,7 +2553,11 @@
       "pick": 17,
       "approval": null,
       "send_to": "the colleague at the next desk",
-      "notes": "Trial post of the second chooser, made for Bertuğ to look at (chat, 26 Dec 00:17). Date is only a proposal. Shifts leave it alone until he has decided in the main chat; then rights gate as always."
+      "notes": "Trial post of the second chooser, made for Bertuğ to look at (chat, 26 Dec 00:17). Date is only a proposal. Shifts leave it alone until he has decided in the main chat; then rights gate as always.",
+      "subjects": [
+        "yılbaşı hediye"
+      ],
+      "fixed": "last days of the year"
     },
     {
       "id": "N43",
@@ -2512,7 +2580,10 @@
       "pick": 18,
       "approval": null,
       "send_to": "the friend who just got a \"naber\" from an ex",
-      "notes": "Trial post of the second chooser, made for Bertuğ to look at (chat, 26 Dec 00:17). Date is only a proposal. Shifts leave it alone until he has decided in the main chat; then rights gate as always."
+      "notes": "Trial post of the second chooser, made for Bertuğ to look at (chat, 26 Dec 00:17). Date is only a proposal. Shifts leave it alone until he has decided in the main chat; then rights gate as always.",
+      "subjects": [
+        "eski sevgili"
+      ]
     },
     {
       "id": "N44",
@@ -2535,7 +2606,11 @@
       "pick": 22,
       "approval": null,
       "send_to": "the friend whose mother hosted a \"gün\"",
-      "notes": "Trial post of the second chooser, made for Bertuğ to look at (chat, 26 Dec 00:17). Date is only a proposal. Shifts leave it alone until he has decided in the main chat; then rights gate as always. Second version after her feedback: her own line, the computer instead of homework, no number."
+      "notes": "Trial post of the second chooser, made for Bertuğ to look at (chat, 26 Dec 00:17). Date is only a proposal. Shifts leave it alone until he has decided in the main chat; then rights gate as always. Second version after her feedback: her own line, the computer instead of homework, no number.",
+      "subjects": [
+        "gün tabağı",
+        "kısır"
+      ]
     }
   ]
 }

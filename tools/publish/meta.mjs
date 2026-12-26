@@ -102,6 +102,8 @@ function blockers(i) {
   for (const x of i.blocked_by || []) b.push(`blocked: ${x}`);
   for (const x of i.needs || []) b.push(`needs: ${x}`);
   if (i.after && c.items.find((x) => x.id === i.after)?.status !== 'published') b.push(`waits for ${i.after}`);
+  // Its own sound is the joke: then the file must really have a sound track
+  if (i.format === 'reel' && i.own_sound && !i.audio?.id) for (const t of targets(i)) { const f = path.join(OUT, t.file || ''); if (t.file && fs.existsSync(f) && !fs.readFileSync(f).includes('soun')) b.push(`${t.file} has no sound in it`); }
   if (i.format === 'reel' && !i.audio?.id && !i.own_sound) b.push('no sound chosen (audio or own_sound, see .claude/skills/ses)');
   // Safety stop: the last Reel lost its song, so no other Reel with a song goes out until one with audio.proof has shown that it works again
   if (i.format === 'reel' && i.audio?.id && !i.audio.proof && songs().at(-1) && songs().at(-1).published.instagram_reel.sound !== 'MUSIC') b.push(`the last Reel (${songs().at(-1).id}) went out without its song`);
@@ -266,16 +268,16 @@ if (cmd === 'plan') {
   }
   for (const id of ['N13', 'N22']) { const m = c.items.find((x) => x.id === id)?.published?.instagram_reel?.id; if (m) for (const fl of ['media_url', 'media_audio_type']) await api('GET', m, { fields: fl }).then((r) => log(`${id} ${fl}: ${r[fl] === undefined ? 'left out' : fl === 'media_url' ? 'given' : JSON.stringify(r[fl]).slice(0, 160)}`), (e) => log(`${id} ${fl}: ${e.message.slice(0, 130)}`)); }
 } else if (cmd === 'try-audio') {
-  // Uploads each approved Reel with its song and waits until Instagram accepts it. Never publishes: the container just expires after 24 hours.
-  const { ig } = await ids();
-  for (const i of c.items.filter((x) => x.format === 'reel' && x.audio?.id && (args.length ? args.includes(x.id) : x.status === 'approved'))) {
-    try {
-      const k = (await api('POST', `${ig}/media`, { media_type: 'REELS', upload_type: 'resumable', caption: 'test', audio_configuration: { audio_id: String(i.audio.id), audio_volume: i.audio.volume || 100, video_volume: i.audio.video_volume || 1 } })).id;
-      const data = bytes(targets(i)[0].file);
-      await api('POST', `https://rupload.facebook.com/ig-api-upload/${V}/${k}`, {}, { offset: '0', file_size: String(data.length), 'Content-Type': 'application/octet-stream' }, data);
-      await igWait(k); log(`OK   ${i.id} "${i.audio.title}" accepted (not published)`);
-    } catch (e) { log(`FAIL ${i.id} "${i.audio.title}": ${e.message}`); process.exitCode = 1; }
+  // Sends each approved Reel with its song exactly the way the publisher does (Instagram fetches the video) and waits until it is accepted. Never publishes: the container expires after 24 hours.
+  //   try-audio [ids]     try-audio --soon   only the Reels of the next 3 days, result in songs-check.json for the daily health check
+  const { ig } = await ids(), soon = args.includes('--soon'), want = args.filter((x) => !x.startsWith('--')), res = [];
+  for (const i of c.items.filter((x) => x.format === 'reel' && x.audio?.id && (want.length ? want.includes(x.id) : x.status === 'approved') && (!soon || Date.parse(x.date) < Date.now() + 3 * 864e5))) {
+    for (const [name, song] of [['song', i.audio.id], ['second choice', i.audio.alt]].filter((x) => x[1])) try {
+      const k = (await api('POST', `${ig}/media`, { media_type: 'REELS', video_url: `${RAW}/${targets(i)[0].file}`, caption: 'test', audio_configuration: { audio_id: String(song), audio_volume: i.audio.volume || 100, video_volume: i.audio.video_volume || 1 } })).id;
+      await igWait(k); log(`OK   ${i.id} ${name}${name === 'song' ? ` "${i.audio.title}"` : ''} accepted (not published)`); res.push({ id: i.id, name, ok: true });
+    } catch (e) { log(`FAIL ${i.id} ${name}: ${e.message}`); res.push({ id: i.id, name, ok: false, why: e.message.slice(0, 120) }); if (!soon) process.exitCode = 1; }
   }
+  if (soon) fs.writeFileSync('songs-check.json', JSON.stringify(res));
 } else if (cmd === 'try-label') {
   // Does Instagram accept our AI label? Makes a container from one public JPEG, waits, never publishes: it expires by itself after a day.
   const { ig } = await ids(), f = args[0] || 'n02-1.jpg';
@@ -354,6 +356,7 @@ if (cmd === 'plan') {
   for (const { i } of P) if (i.after && !c.items.some((x) => x.id === i.after)) out.push({ id: i.id, text: `its post ${i.after} does not exist` });
   const F = P.filter(({ i }) => i.format !== 'story'); F.forEach((x, k) => { if (k && x.t - F[k - 1].t < 60 * 6e4) out.push({ id: x.i.id, text: `less than an hour after ${F[k - 1].i.id}` }); });
   for (const i of c.items) if (['failed', 'missed'].includes(i.status) && now - parisToDate(i.date, i.time) < 3 * 864e5) out.push({ id: i.id, text: 'did not go out' });
+  for (const i of songs()) { const r = i.published.instagram_reel; if (r.sound !== 'MUSIC' && !i.silent_ok && !r.deleted && now - Date.parse(r.at) < 3 * 864e5) out.push({ id: i.id, text: 'is live without its song', fix: 'No other Reel with a song goes out until this is solved. Write to Claude in the main chat.' }); }
   for (const i of c.items) if (i.takedown?.state === 'due') out.push({ id: i.id, text: `must be deleted now: ${i.takedown.reason}`, fix: 'The publisher tries it three times. If it stays here, delete it by hand on Instagram.' });
   try { out.push(...(await import('../jobs.mjs')).late()); } catch (e) { out.push({ id: 'Job list', text: 'cannot be read: ' + e.message }); }
   const a = path.join(ROOT, 'out', 'control'); fs.mkdirSync(a, { recursive: true }); fs.writeFileSync(path.join(a, 'problems.json'), JSON.stringify(out));

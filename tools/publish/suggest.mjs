@@ -2,7 +2,7 @@
 // It opens only their conversations. All other messages of the page are never read. Nothing of the content goes into a log or this public repository:
 //   draft release "inbox" (private)   suggestions.json (the list) · pick-<n>.jpg|mp4 (the picture, deleted after 14 days or when decided)
 //   clients/doksanland/suggestions.json (public)   only our own words: number, idea, decision (tools/suggest.mjs)
-import fs from 'node:fs'; import { createHash } from 'node:crypto'; import { ours, marked } from './ours.mjs';
+import fs from 'node:fs'; import { createHash } from 'node:crypto'; import { ours, marked, goodReply, urgent } from './ours.mjs';
 const T = process.env.META_PAGE_TOKEN, R = process.env.GITHUB_REPOSITORY, GH = process.env.GH_TOKEN, G = 'https://graph.facebook.com/v25.0', DAYS = 14, H = { Authorization: `Bearer ${GH}`, Accept: 'application/vnd.github+json' };
 const meta = async (u, p = {}) => { const x = new URL(u.startsWith('http') ? u : `${G}/${u}`); for (const [k, v] of Object.entries(p)) x.searchParams.set(k, v); const j = await (await fetch(x, { headers: { Authorization: `OAuth ${T}` } })).json(); if (j.error) throw new Error(`${j.error.code} ${String(j.error.message).slice(0, 160)}`); return j; };
 const gh = async (m, u, body, type = 'application/json') => { const r = await fetch(u.startsWith('http') ? u : `https://api.github.com/repos/${R}/${u}`, { method: m, headers: { ...H, 'Content-Type': type }, body }); if (!r.ok) throw new Error(`GitHub ${r.status}`); return r.status === 204 ? null : r.json(); };
@@ -42,10 +42,34 @@ for (const [who, mark] of Object.entries(WHO)) try {
 } catch (e) { console.log(`${who}: messages could not be read: ${e.message}`); }
 // Ordinary chat is none of our business: from the second chooser only a share counts (with the words next to it), or a text about our work (ours.mjs). Of the rest only the time is kept, so the desk can say that something was left unread
 const chat = (x) => x.who === 'konuk' && (Date.parse(x.at) < START || (x.text && !x.share && !x.file && !x.links.length && !ours(x.text) && Date.now() - Date.parse(x.at) > 12e4));
+// An idea that only works today: words like "bugün", "gündem", "trend", "acil". It does not wait for the next shift: the news and trend desk is woken (at most twice a day, 08:30 to 21:30 in Türkiye)
+const hot = box.list.filter((x) => urgent(x.text) && (x.who !== 'konuk' || x.share || ours(x.text)) && !x.woke && Date.now() - Date.parse(x.at) < 6 * 36e5 && !chat(x)), tr = new Date(Date.now() + 3 * 36e5).toISOString().slice(11, 16); box.woke = (box.woke || []).filter((t) => Date.now() - t < 864e5);
+if (hot.length && tr > '08:30' && tr < '21:30' && box.woke.length < 2) { await gh('POST', 'releases', JSON.stringify({ tag_name: `news-pick-${Math.floor(Date.now() / 1e3)}`, target_commitish: 'main', name: 'A pick for today', prerelease: true, body: 'One of our two choosers has an idea for today. node tools/suggest.mjs shows it.' })); box.woke.push(Date.now()); for (const x of hot) x.woke = true; console.log('waking the news desk: a pick for today'); }
 const talk = box.list.filter(chat); for (const x of talk) if (x.file) await drop(x.file); box.list = box.list.filter((x) => !chat(x)); if (talk.length) box.unread = [...(box.unread || []), ...talk.map((x) => x.at)].slice(-10); if (talk.length) console.log(`${talk.length} ordinary messages thrown away`);
 // tidy up: decided or old
 const done = JSON.parse(fs.readFileSync('clients/doksanland/suggestions.json', 'utf8')).picks.filter((p) => ['no', 'made', 'note'].includes(p.state)).map((p) => p.n);
 for (const x of box.list) if (x.file && (done.includes(x.n) || Date.now() - Date.parse(x.at) > DAYS * 864e5)) { await drop(x.file); x.file = ''; }
+// Short answers to the choosers, written by their desk (tools/suggest.mjs say). Only to these two people, only after they wrote to us (Instagram: within 24 hours), never at night,
+// at most one in 3 hours and two a day. CHOOSER_REPLIES in community.yml names the desks that may answer; PUBLISH_ENABLED=false stops this too. The text never goes into a log.
+box.out ||= []; let say = null; try { say = JSON.parse(JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8')).inputs?.say || 'null'); } catch {}
+if (say?.id && WHO[say.who] && !box.out.some((x) => x.id === say.id)) box.out.push({ id: say.id, who: say.who, text: String(say.text || ''), at: new Date().toISOString() });
+const may = (process.env.CHOOSER_REPLIES || '').split(',').map((x) => x.trim()), clock = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date());
+for (const o of box.out.filter((x) => !x.sent && !x.skip)) try {
+  const last = box.out.filter((x) => x.who === o.who && x.sent).map((x) => Date.parse(x.sent)), hrs = (t) => (Date.now() - t) / 36e5;
+  if (!goodReply(o.text)) { o.skip = 'text refused'; }
+  else if (!may.includes(o.who) || process.env.PUBLISH_ENABLED !== 'true') { o.skip = 'answers to this chooser are switched off'; }
+  else if (hrs(Date.parse(o.at)) > 23) { o.skip = 'waited too long'; }
+  else if (o.who !== 'oneri' && (clock < 9 || clock >= 22)) { console.log(`${o.who}: an answer waits for the morning`); continue; }
+  else if (o.who !== 'oneri' && (last.some((t) => hrs(t) < 3) || last.filter((t) => hrs(t) < 24).length >= 2)) { console.log(`${o.who}: an answer waits, one was sent a short while ago`); continue; }
+  else {
+    const m = ((await meta(box.threads[o.who], { fields: 'messages.limit(20){id,created_time,from}' })).messages?.data || []).filter((x) => x.from?.username && print(x.from.username) === WHO[o.who])[0];
+    if (!m || hrs(Date.parse(m.created_time)) > 23.5) o.skip = 'more than 24 hours since the last message: Instagram does not allow it';
+    else { const r = await (await fetch(`${G}/me/messages`, { method: 'POST', headers: { Authorization: `OAuth ${T}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ recipient: { id: m.from.id }, messaging_type: 'RESPONSE', message: { text: o.text } }) })).json();
+      if (r.error) o.skip = `Instagram says no: ${r.error.code}/${r.error.error_subcode || 0} ${String(r.error.message).slice(0, 140)}`; else o.sent = new Date().toISOString(); }
+  }
+  console.log(`${o.who}: answer ${o.sent ? 'sent' : `not sent, ${o.skip}`}`);
+} catch (e) { console.log(`${o.who}: answer not sent, ${e.message}`); }
+box.out = box.out.slice(-40);
 box.list = box.list.slice(-60); box.seen = box.seen.slice(-200);
 if (box.fresh) { delete box.fresh; }
 if (JSON.stringify(box) !== before) await put('suggestions.json', JSON.stringify(box), 'application/json');
