@@ -269,11 +269,12 @@ if (cmd === 'plan') {
   for (const id of ['N13', 'N22']) { const m = c.items.find((x) => x.id === id)?.published?.instagram_reel?.id; if (m) for (const fl of ['media_url', 'media_audio_type']) await api('GET', m, { fields: fl }).then((r) => log(`${id} ${fl}: ${r[fl] === undefined ? 'left out' : fl === 'media_url' ? 'given' : JSON.stringify(r[fl]).slice(0, 160)}`), (e) => log(`${id} ${fl}: ${e.message.slice(0, 130)}`)); }
 } else if (cmd === 'try-audio') {
   // Sends each approved Reel with its song exactly the way the publisher does (Instagram fetches the video) and waits until it is accepted. Never publishes: the container expires after 24 hours.
+  //   A draft is not on publish-media yet: its video comes from the branch previews (run render first).
   //   try-audio [ids]     try-audio --soon   only the Reels of the next 3 days, result in songs-check.json for the daily health check
   const { ig } = await ids(), soon = args.includes('--soon'), want = args.filter((x) => !x.startsWith('--')), res = [];
   for (const i of c.items.filter((x) => x.format === 'reel' && x.audio?.id && (want.length ? want.includes(x.id) : x.status === 'approved') && (!soon || Date.parse(x.date) < Date.now() + 3 * 864e5))) {
     for (const [name, song] of [['song', i.audio.id], ['second choice', i.audio.alt]].filter((x) => x[1])) try {
-      const k = (await api('POST', `${ig}/media`, { media_type: 'REELS', video_url: `${RAW}/${targets(i)[0].file}`, caption: 'test', audio_configuration: { audio_id: String(song), audio_volume: i.audio.volume || 100, video_volume: i.audio.video_volume || 1 } })).id;
+      const k = (await api('POST', `${ig}/media`, { media_type: 'REELS', video_url: `${i.status === 'approved' ? RAW : RAW.replace('publish-media', 'previews')}/${targets(i)[0].file}`, caption: 'test', audio_configuration: { audio_id: String(song), audio_volume: i.audio.volume || 100, video_volume: i.audio.video_volume || 1 } })).id;
       await igWait(k); log(`OK   ${i.id} ${name}${name === 'song' ? ` "${i.audio.title}"` : ''} accepted (not published)`); res.push({ id: i.id, name, ok: true });
     } catch (e) { log(`FAIL ${i.id} ${name}: ${e.message}`); res.push({ id: i.id, name, ok: false, why: e.message.slice(0, 120) }); if (!soon) process.exitCode = 1; }
   }
