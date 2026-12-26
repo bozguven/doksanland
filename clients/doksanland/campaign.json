@@ -2949,7 +2949,7 @@
       "format": "post",
       "mode": "auto",
       "title": "Yol tarifi tarifesi (bakkal)",
-      "caption_tr": "en çok sonuncusu satılıyor. iadesi yok.\n\nFotoğraf: Esra Nurdoğan / Pexels",
+      "caption_tr": "en çok sonuncusu satılıyor. bugünlük tükendi.\n\nFotoğraf: Esra Nurdoğan / Pexels",
       "visuals": [
         "n52-1"
       ],
@@ -2962,7 +2962,11 @@
         "yol tarif",
         "=navigasyon"
       ],
-      "notes": "Bertuğ's idea of 25 Dec: the corner shop's price list for directions. Paid in tea, never in money: prices are off-limits. Other place, other words than the sign he saw."
+      "notes": "Bertuğ's pick of 25 Dec; he called our version, the corner shop's price list for directions, a good idea. Same mechanism as the sign he saw, our own list, line and photo; nobody here compared them side by side. Paid in tea, never in money: prices are off-limits. Names on the building and in the window are blurred.",
+      "sources": [
+        "https://eksisozluk.com/kime-sorsan-gosterir--128881",
+        "https://www.egitimler.info/zeka-sorulari/kime-sorsan-gosterir-sozu-hangi-durumda-kullanilir/"
+      ]
     }
   ]
 }
