@@ -24,8 +24,9 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 - Her explanation next to a share says where the joke is. Start from that sentence, not from the picture.
 - Has she offered a line of her own? Try it first. It is usually shorter than ours.
 - She sees drafts through Bertuğ. Her comment changes the draft; it is never an approval.
-- By direct message "fikir" at the start is an idea, "yorum" is feedback. She does not always write these words: a text that speaks about our work is read too.
+- By direct message she writes as to a friend: no special words, no instructions, sometimes only a Reel. Everything counts, the picture is our job.
 
 ## What became of it
 
+- The castle after urban renewal: our picture drew her description word for word and the line became a headline. Out. The laugh was "so small, as if", said like a friend says it. (26 Dec 2026)
 - Plate from the tea party: our first version did not make her laugh (number, homework, formal word). Second version with her own line. Her answer: nice, but the plate was an example. Waits as a draft, Bertuğ decides.

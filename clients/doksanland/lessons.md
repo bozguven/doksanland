@@ -44,6 +44,8 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From the second chooser (good for every desk)
 
+- 26 Dec 2026, Bertuğ about the castle post (N45): "hic istenilen degil", "it doesn't give us good content". We illustrated a description. A post tells one thing the way a friend tells it ("o kadar küçük yapmışlar ki, sanki…"); the picture adds something of its own, it does not draw the sentence.
+
 - 26 Dec 2026: nothing in a line may make the reader ask "why that?". A random number, a formal word, a detail that does not fit: he thinks and does not laugh. Say the silly truth in the words people use at the table.
 
 - 26 Dec 2026, Bertuğ: a trendy idea goes out on its day, and a waiting post is pulled forward when the news makes it fit. Until then the radar did the opposite: "we have that already", and woke nobody.
