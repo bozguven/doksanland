@@ -2659,6 +2659,40 @@
           "why": "Sad news about a collapsed building this week. The next episodes come on 4 January"
         }
       ]
+    },
+    {
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "id": "N46",
+      "date": "2026-12-26",
+      "time": "21:26",
+      "desk": "konuk",
+      "pick": 26,
+      "title": "“Hogwarts'ı o kadar küçük yapmışlar ki” (kaleye sığmayan balık, yapay zekâ)",
+      "caption_tr": "yeni harry potter dizisi. net kaç metrekare diye sorduk, cevap veren olmadı.\n\nGörsel: yapay zekâ",
+      "visuals": [
+        "n46-1"
+      ],
+      "needs": [
+        "Bertuğ looks at it first (test with our second chooser)"
+      ],
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "today": "The new series started on 25 December and viewers compare it with the films",
+      "subjects": [
+        "hogwarts",
+        "harry potter",
+        "kentsel dönüşüm",
+        "bina çök"
+      ],
+      "sources": [
+        "https://help.hbomax.com/tr-tr/Answer/Detail/000002823",
+        "https://onedio.com/haber/hbo-max-in-harry-potter-dizisi-yayinlandi-kimi-filmleri-sildi-atti-kimi-40-dakikada-pes-edip-kapatti-1405557"
+      ],
+      "send_to": "the friend who watched the new series and grew up with the films",
+      "notes": "Her spoken sentence, our own picture: the resident no longer fits in. An opinion as a joke, not a fact about the set."
     }
   ]
 }
