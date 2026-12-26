@@ -172,6 +172,14 @@
    "at": "2026-12-26 14:37",
    "how": "afternoon shift. She said more creative ideas of hers are coming: those come first. None yet? Then one of our own. Read konuk-notes.md: something everybody knows from home, a serious theory about a small thing, plain words. Not the plate, not a tea party. Five ideas, keep one, make it as a draft with needs \"Bertuğ looks at it first\", picture in the control room. Nothing good: say so and try again on 27 Dec",
    "state": "planned"
+  },
+  {
+   "id": "editor-lock",
+   "name": "Ask Bertuğ again: should the system block a post without the editor's yes?",
+   "desk": "yonetmen",
+   "followers": 10000,
+   "state": "waiting",
+   "how": "Ask him in the last message of the shift, in plain words: today the editor in chief decides whether a post is good enough, by a written rule. The rights check is locked in the code (campaign.mjs autopilot), the editor's yes is not. Should it be locked too, with one short reason in the control room? He said on 26 Dec 2026: keep the editor as the decider for now, remind me at 10K. Then jobs.mjs done editor-lock with his answer"
   }
  ],
  "ran": {
