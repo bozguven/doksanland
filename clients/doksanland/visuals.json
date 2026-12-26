@@ -670,7 +670,8 @@
   "text": "12 üzümle masanın\naltına girdim.",
   "at": "bottom",
   "type": "duz",
-  "layer": "text"
+  "layer": "text",
+  "down": 130
  },
  {
   "id": "n34-2-text",
@@ -679,7 +680,8 @@
   "text": "“Rezervasyonunuz\nvar mıydı?”",
   "at": "bottom",
   "type": "duz",
-  "layer": "text"
+  "layer": "text",
+  "down": 130
  },
  {
   "id": "n37-1-text",

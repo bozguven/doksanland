@@ -3,7 +3,7 @@
  "clip": "shiba-masa",
  "start": 1,
  "sec": 9,
- "focus": 0.39,
+ "focus": 0.4,
  "lines": [
   {
    "v": "n34-1-text",
@@ -15,5 +15,7 @@
    "from": 3.2,
    "to": 10
   }
- ]
+ ],
+ "zoom": 1.18,
+ "focus_y": 0
 }
