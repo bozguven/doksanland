@@ -50,6 +50,8 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From the rights gate (what failed, so nobody does it twice)
 
+- 26 Dec 2026: before a joke about buildings, contractors or renovation, search for collapse and earthquake news of the last week. In general: `subjects` also holds the everyday subject of the joke, not only the film in it, or the radar cannot see a clash.
+
 - 25 Dec 2026: a story is as old as its first announcement, not as the Turkish article. WhatsApp's quantum protection was in Turkish feeds on the 25th, Meta said it on the 21st; the "today" dog in the Antalya bus was from October. Open the source and read the date before writing a line.
 - 25 Dec 2026: an office cat with a sleeping punchline seven days after another one (N39, N12). Before an animal joke, look 14 days both ways for the same animal, the same place and the same punchline, across all desks. And `ready` comes after the PASS, not before.
 - 25 Dec 2026: store the full Pexels link with the title in it (`/video/<title>-<id>/`), not `/video/<id>/`: the short one is refused, and then nobody can read the author's name.

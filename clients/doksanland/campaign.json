@@ -2617,8 +2617,8 @@
       "format": "post",
       "mode": "auto",
       "id": "N45",
-      "date": "2026-12-26",
-      "time": "21:26",
+      "date": "2027-01-04",
+      "time": "19:26",
       "desk": "konuk",
       "pick": 25,
       "title": "“Hogwarts kentsel dönüşümden çıktı.” (Harry Potter parodisi, yapay zekâ)",
@@ -2626,21 +2626,39 @@
       "visuals": [
         "n45-1"
       ],
-      "needs": [],
+      "needs": [
+        "4 January, morning: no news of a collapsed building, then the rights gate again"
+      ],
       "status": "draft",
       "approval": null,
       "credit": null,
-      "today": "The new series started on 25 December and everybody compares it with the old films this weekend",
       "subjects": [
         "hogwarts",
-        "harry potter"
+        "harry potter",
+        "kentsel dönüşüm",
+        "müteahhit",
+        "bina çök"
       ],
       "sources": [
-        "https://www.alanyapostasi.com.tr/harry-potter-dizisi-hayranlari-ikiye-bolundu",
-        "https://www.tgrthaber.com/medya/harry-potter-dizisinin-ilk-goruntuleri-ortaligi-karistirdi-hayranlar-ikiye-bolundu-3376415"
+        "https://help.hbomax.com/tr-tr/Answer/Detail/000002823",
+        "https://onedio.com/haber/hbo-max-in-harry-potter-dizisi-yayinlandi-kimi-filmleri-sildi-atti-kimi-40-dakikada-pes-edip-kapatti-1405557"
       ],
       "send_to": "the friend who watched the first episode and says the old castle was bigger",
-      "notes": "Idea of our second chooser, built the same night. Parody: our own joke, our own building. No character, no castle of the films, no logo. That the new castle looks smaller is an opinion we could not confirm: we do not claim it."
+      "notes": "Idea of our second chooser, built the same night. Parody: our own joke, our own building. No character, no castle of the films, no logo. That the new castle looks smaller is an opinion we could not confirm: we do not claim it.",
+      "gate": {
+        "pass": false,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-26T02:05:00+01:00",
+        "note": "Not on 26 December: an apartment block in Konya collapsed on 21 December, the arrest was in the news on the 25th. Picture and parody are fine. Move to 4 January (new episodes), without the contractor line"
+      },
+      "moved": [
+        {
+          "from": "2026-12-26 21:26",
+          "to": "2027-01-04 19:26",
+          "on": "2026-12-26T01:05",
+          "why": "Sad news about a collapsed building this week. The next episodes come on 4 January"
+        }
+      ]
     }
   ]
 }

@@ -180,6 +180,14 @@
    "followers": 10000,
    "state": "waiting",
    "how": "Ask him in the last message of the shift, in plain words: today the editor in chief decides whether a post is good enough, by a written rule. The rights check is locked in the code (campaign.mjs autopilot), the editor's yes is not. Should it be locked too, with one short reason in the control room? He said on 26 Dec 2026: keep the editor as the decider for now, remind me at 10K. Then jobs.mjs done editor-lock with his answer"
+  },
+  {
+   "id": "castle-check",
+   "name": "Second chooser's castle post (N45): is there still sad news about buildings? If not, rights gate and out at 17:26 Paris",
+   "desk": "yonetmen",
+   "at": "2027-01-04 07:52",
+   "how": "morning shift: search for collapse and earthquake news of the last week, look at clashes in radar.json. Clean: empty needs, status ready, new haklar-guvenlik check, autopilot, upload. Not clean: one more week",
+   "state": "planned"
   }
  ],
  "ran": {

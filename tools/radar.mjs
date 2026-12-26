@@ -25,7 +25,7 @@ const DULL = /[^\u0000-\u024F\u1E00-\u1EFF\u2000-\u206F\s]|hava durumu|\bhava\b|
 // The brief's off-limits list plus what never suits us. Beginnings of words; "=word" means exactly that word.
 const OFF = ('siyas seçim parti =chp =akp =mhp =dem erdoğan imamoğlu bakan cumhurbaş milletvek meclis belediye trump putin netanyahu israil gazze filistin ukrayna rusya ' +
   'savaş asker şehit terör bomba saldırı silah =öldü =ölü öldür ölüm =vefat vefat hayatını cenaze cinayet intihar tecavüz taciz istismar gözaltı tutuk =dava davası mahkeme hapis =kaza kazası kazada ' +
-  'deprem yangın =sel patlama =zam zammı enflasyon dolar =euro altın faiz borsa bitcoin kripto maaş asgari emekli kredi vergi fiyat indirim kampanya ekonomi kriz =tl ' +
+  'deprem yangın =sel =çöktü =çöken =çökme çökmüş yaralı enkaz patlama =zam zammı enflasyon dolar =euro altın faiz borsa bitcoin kripto maaş asgari emekli kredi vergi fiyat indirim kampanya ekonomi kriz =tl ' +
   '=din namaz =cami camii kuran diyanet =hac umre kilise =papa =bira birası şarap =rakı viski alkol =seks cinsel porno çıplak kumar bahis iddaa ifşa boşan aldat ' +
   'piyango =loto çekiliş burç =maç maçı şifresiz ' +
   'election president minister =war killed dead death murder shooting arrest lawsuit rape abuse nsfw porn =sex church =pope').split(' ');
