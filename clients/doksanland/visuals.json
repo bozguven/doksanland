@@ -863,5 +863,78 @@
    }
   ],
   "foot": "right"
+ },
+ {
+  "id": "n54-c1",
+  "format": "post",
+  "photo": "ai-sticker",
+  "screen": {
+   "name": "Aile grubu",
+   "who": "Annem, Babam, Ablam, Sen"
+  },
+  "chat": [
+   {
+    "day": "Bugün"
+   },
+   {
+    "from": "Ablam",
+    "say": "annemin 70 punto klavyesi",
+    "at": "20:41"
+   },
+   {
+    "from": "Annem",
+    "sticker": 400,
+    "at": "20:42"
+   }
+  ],
+  "text": "Benim her grupta\nsticker olma işi."
+ },
+ {
+  "id": "n54-c2",
+  "format": "post",
+  "photo": "ai-sticker",
+  "screen": {
+   "name": "İş grubu",
+   "who": "Muhasebe, Satış, Müdür, Sen"
+  },
+  "chat": [
+   {
+    "day": "Pazartesi"
+   },
+   {
+    "from": "Muhasebe",
+    "say": "pazartesi modu",
+    "at": "09:02"
+   },
+   {
+    "from": "Müdür",
+    "sticker": 520,
+    "at": "09:03"
+   }
+  ]
+ },
+ {
+  "id": "n54-c3",
+  "format": "post",
+  "photo": "ai-sticker",
+  "screen": {
+   "name": "Apartman grubu",
+   "who": "Yönetici, Daire 2, Daire 4, Sen"
+  },
+  "chat": [
+   {
+    "day": "Bugün"
+   },
+   {
+    "from": "Daire 4",
+    "say": "ne zaman toplanıyoruz?",
+    "at": "19:16"
+   },
+   {
+    "from": "Yönetici",
+    "sticker": 520,
+    "at": "19:24"
+   }
+  ]
  }
 ]

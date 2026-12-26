@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 <!-- Doksanland chat template: one line on top, a group chat below. Our own design, never the look of a real messenger.
   photo   the sticker (transparent PNG, key in photos.json)      text  the line, "\n" breaks
-  chat    list: {day:"mart 2023"} a small date · {group:"aile grubu"} name of a group, when the joke needs it · {say:"..."} somebody writes · {me:"..."} we write · {sticker:260} the sticker, height in pixels -->
+  chat    list: {day:"mart 2023"} a small date · {group:"aile grubu"} name of a group, when the joke needs it · {say:"..."} somebody writes · {me:"..."} we write · {sticker:260} the sticker, height in pixels
+  screen  {name, who}: the whole slide is one open group chat, for carousels: name of the group, who is in it. Then every line of the chat may have from (the sender) and at ("09:02").
+          Realistic, but our own colours: no logo, no green, no wallpaper or icons of a real messenger -->
 <html lang="tr"><head><meta charset="utf-8"><style>
 @font-face{font-family:Archivo;font-weight:700;src:url(fonts/archivo-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD}
 @font-face{font-family:Archivo;font-weight:700;src:url(fonts/archivo-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
@@ -20,8 +22,24 @@
 .ft{position:absolute;left:72px;bottom:62px;display:flex;align-items:center;font:900 27px/1 Archivo;letter-spacing:.2em}
 .ft.r{left:auto;right:72px}
 .ft i{width:20px;height:20px;border-radius:50%;background:#ffd23f;margin-right:14px}
+.scr{padding:0;background:#dfe6f2;color:#1b1b1b;display:flex;flex-direction:column}
+.scr .top{background:#17233b;color:#fff;padding:52px 60px 40px}
+.scr .bar{display:flex;align-items:center;gap:26px;background:#24365c;color:#fff;padding:24px 48px;box-shadow:0 3px 10px #0003;z-index:1}
+.scr .bar svg{flex:none}.scr .bar u{flex:none;width:96px;height:96px;border-radius:50%;background:#ffd23f;color:#17233b;text-decoration:none;font:900 48px/96px Archivo;text-align:center}
+.scr .bar b{display:block;font:700 44px/1.15 Archivo}.scr .bar small{display:block;font:700 28px/1.3 Archivo;color:#b9c7e2}
+.scr .ch{flex:1;margin:0;padding:0 48px 36px;justify-content:flex-end;gap:18px}
+.scr .d{background:#fff;color:#55617a;font-size:28px;padding:13px 26px;border-radius:16px;margin-bottom:auto;margin-top:30px}
+.b{background:#fff;border-radius:28px;border-top-left-radius:6px;padding:20px 30px 16px;max-width:900px;box-shadow:0 2px 4px #0002}
+.b em,.kk em{display:block;font:700 32px/1.2 Archivo;font-style:normal;color:#2c5fc4;margin-bottom:6px}
+.b p{font:700 54px/1.2 Archivo}.b time{display:block;text-align:right;font:700 26px/1 Archivo;color:#7d889d;margin-top:8px}
+.kk{position:relative}.kk em{display:inline-block;background:#fff;border-radius:16px;padding:9px 20px;color:#c4432c}.kk img{display:block;filter:drop-shadow(0 5px 10px #0004)}
+.kk time{position:absolute;right:-70px;bottom:8px;background:#fff;color:#55617a;font:700 26px/1 Archivo;padding:10px 16px;border-radius:14px}
+.scr .in{display:flex;align-items:center;gap:22px;padding:0 48px 40px}.scr .in span{flex:1;background:#fff;border-radius:50px;padding:27px 38px;font:700 34px/1 Archivo;color:#8a94a8}
+.scr .in i{width:92px;height:92px;border-radius:50%;background:#24365c;display:grid;place-items:center}
 </style></head><body><script>
 const c=window.CARD,e=(s='')=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
-document.body.innerHTML=`<div class="card"><div class="t">${e(c.text)}</div><div class="ch">${c.chat.map(x=>x.group?`<div class="g">${e(x.group)}</div>`:x.day?`<div class="d">${e(x.day)}</div>`:x.say?`<div class="s">${e(x.say)}</div>`:x.me?`<div class="m">${e(x.me)}</div>`:`<img class="k" src="${e(c.photo_url)}" style="height:${+x.sticker||240}px">`).join('')}</div><div class="ft${c.foot==='right'?' r':''}"><i></i>DOKSANLAND</div></div>`;
+const S=c.screen,line=x=>x.day?`<div class="d">${e(x.day)}</div>`:x.say?`<div class="b"><em>${e(x.from)}</em><p>${e(x.say)}</p><time>${e(x.at)}</time></div>`:`<div class="kk"><em>${e(x.from)}</em><img src="${e(c.photo_url)}" style="height:${+x.sticker||400}px"><time>${e(x.at)}</time></div>`;
+if(S)document.body.innerHTML=`<div class="card scr">${c.text?`<div class="top"><div class="t">${e(c.text)}</div></div>`:''}<div class="bar"><svg width="30" height="50" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M25 5 5 25 25 45"/></svg><u>${e(S.name[0])}</u><div><b>${e(S.name)}</b><small>${e(S.who)}</small></div></div><div class="ch">${c.chat.map(line).join('')}</div><div class="in"><span>Mesaj yaz</span><i><svg width="40" height="40" fill="#fff"><path d="M5 4 38 20 5 36 10 20z"/></svg></i></div></div>`;
+else document.body.innerHTML=`<div class="card"><div class="t">${e(c.text)}</div><div class="ch">${c.chat.map(x=>x.group?`<div class="g">${e(x.group)}</div>`:x.day?`<div class="d">${e(x.day)}</div>`:x.say?`<div class="s">${e(x.say)}</div>`:x.me?`<div class="m">${e(x.me)}</div>`:`<img class="k" src="${e(c.photo_url)}" style="height:${+x.sticker||240}px">`).join('')}</div><div class="ft${c.foot==='right'?' r':''}"><i></i>DOKSANLAND</div></div>`;
 Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode())]).then(()=>document.body.dataset.ready='1',()=>document.body.dataset.ready='0');
 </script></body></html>
