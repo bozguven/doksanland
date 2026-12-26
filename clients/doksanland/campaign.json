@@ -3032,8 +3032,11 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-26T17:00:05+03:00"
+      },
       "send_to": "the good-looking friend whose phone only ever says: buy bread",
       "sources": [
         "https://onedio.com/haber/sana-ne-mesajlar-geliyordur-kalibiyla-kendisine-gelen-en-absurt-mesajlari-paylasan-kullanicilar-1405740",
@@ -3043,10 +3046,17 @@
       ],
       "subjects": [
         "sana ne mesajlar",
-        "=ekmek"
+        "=ekmek",
+        "=köpek"
       ],
       "dies": "2026-12-28",
-      "notes": "Trend on X, Onedio list of 26 Dec 2026, 14:51: people answer the compliment with the absurd messages they really get. An old sentence that came back (Onedio had it years ago too), so the post must work without the trend, and it does. Our twist: a dog that looks like a film star gets the message every Turkish home sends. None of the shared messages is used. The message: a text from a mother in almost these words was read at uludagsozluk; the exact phrase has its own title at eksisozluk and others (titles seen, not opened) and is also the name of a book by Şermin Yaşar: we use the everyday sentence, nothing of the book. First plan was a Reel: eight horse clips looked at, none good; three photos of two dogs tell it better. Takes the place of N52 (on hold)."
+      "notes": "Trend on X, Onedio list of 26 Dec 2026, 14:51: people answer the compliment with the absurd messages they really get. An old sentence that came back (Onedio had it years ago too), so the post must work without the trend, and it does. Our twist: a dog that looks like a film star gets the message every Turkish home sends. None of the shared messages is used. The message: a text from a mother in almost these words was read at uludagsozluk; the exact phrase has its own title at eksisozluk and others (titles seen, not opened) and is also the name of a book by Şermin Yaşar: we use the everyday sentence, nothing of the book. First plan was a Reel: eight horse clips looked at, none good; three photos of two dogs tell it better. Takes the place of N52 (on hold).",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-26T17:00:05+03:00",
+        "note": "Three slides opened at 1080x1350 and zoomed: adult hand only, no child, name or plate found; three Pexels pages opened, free, authors match; Onedio (26 Dec) opened, trend phrase exact; bread sentence confirmed by a page title only, page not opened; originals at 2200 px blocked, compared with 700 px copies; reddish streak under the dog’s eye read as tear staining; no repeat in 14 days"
+      }
     }
   ]
 }
