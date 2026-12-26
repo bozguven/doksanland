@@ -28,5 +28,6 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 
 ## What became of it
 
+- Test, 26 Dec 2026: one spoken sentence, "so small, as if it had lost square metres". Ours keeps her sentence and shows a goldfish that no longer fits into its castle. The word that makes it funny was "metrekare kaybı". Waits for her and Bertuğ's opinion.
 - The castle after urban renewal: our picture drew her description word for word and the line became a headline. Out. The laugh was "so small, as if", said like a friend says it. (26 Dec 2026)
 - Plate from the tea party: our first version did not make her laugh (number, homework, formal word). Second version with her own line. Her answer: nice, but the plate was an example. Waits as a draft, Bertuğ decides.

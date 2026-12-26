@@ -192,6 +192,14 @@
    "state": "done",
    "last": "2026-12-26 02:05",
    "result": "The post is out, Bertuğ did not like it"
+  },
+  {
+   "id": "fish-check",
+   "name": "Second chooser's fish post (N46): if Bertuğ said yes and there is no sad news about buildings, out at 17:26 Paris",
+   "desk": "yonetmen",
+   "at": "2027-01-04 07:52",
+   "how": "morning shift: collapse and earthquake news of the last week. Clean and his yes is there: empty needs, status ready, haklar-guvenlik, autopilot, upload",
+   "state": "planned"
   }
  ],
  "ran": {
