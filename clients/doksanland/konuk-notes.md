@@ -12,6 +12,8 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 
 - **She explains by example.** The plate was a way to show us her humor. She likes it, but does not find it fully creative. Take the kind of laugh from it, not the plate. (26 Dec 2026)
 
+- **She sees a scene that looks real:** something grand in the middle of an ordinary Turkish everyday thing, shown dead seriously. The object that everybody knows (blue site fence, crane, green netting) carries the joke. A cute symbol (a fish in a toy castle) is one step too far away. (26 Dec 2026)
+
 ## What takes the laugh away
 
 - **A detail that makes you wonder.** "12 aunts": why twelve? While you think, you do not laugh. A number only when the number is the joke. (26 Dec 2026)
@@ -28,6 +30,6 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 
 ## What became of it
 
-- Test, 26 Dec 2026: one spoken sentence, "so small, as if it had lost square metres". Ours keeps her sentence and shows a goldfish that no longer fits into its castle. The word that makes it funny was "metrekare kaybı". Waits for her and Bertuğ's opinion.
+- Test, 26 Dec 2026: one spoken sentence, "so small, as if it had lost square metres". Ours keeps her sentence and shows a goldfish that no longer fits into its castle. Her answer: better, but in her head it was a castle that looks real, with a building machine in front. Second version: a castle behind a blue site fence with crane, digger and green netting, and her own words as the line.
 - The castle after urban renewal: our picture drew her description word for word and the line became a headline. Out. The laugh was "so small, as if", said like a friend says it. (26 Dec 2026)
 - Plate from the tea party: our first version did not make her laugh (number, homework, formal word). Second version with her own line. Her answer: nice, but the plate was an example. Waits as a draft, Bertuğ decides.
