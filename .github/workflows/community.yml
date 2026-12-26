@@ -20,7 +20,7 @@ jobs:
       PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED || secrets.PUBLISH_ENABLED }}
       COMMENTS_WAKE: 'true'   # a new comment by day wakes the Claude task; 'false' switches it off
       CHOOSER_REPLIES: 'oneri,konuk'   # desks that may write to their chooser by direct message (konuk: Bertuğ's yes in the main chat, 26 Dec 2026); empty = off
-      CHAT_WAKE: 'false'   # 'true': a message of the second chooser wakes her desk within minutes. On after Bertuğ has put the new text into the alarm task
+      CHAT_WAKE: 'true'   # a message of the second chooser wakes her desk within minutes (Bertuğ, 26 Dec 2026). 'false' switches it off
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4

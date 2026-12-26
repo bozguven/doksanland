@@ -222,11 +222,10 @@
   },
   {
    "id": "chat-wake",
-   "name": "Fast answers to the second chooser: switch on and test",
+   "name": "Fast answers to the second chooser: switched on, check the first real run",
    "desk": "konuk",
    "at": "2026-12-27 12:07",
-   "needs": "Bertuğ, 2 minutes: paste the new text into the alarm task",
-   "how": "After he says it is pasted: CHAT_WAKE 'true' in community.yml, push, wait for her next message, check that the run answered",
+   "how": "Bertuğ pasted the text on 26 Dec 2026, 20:51, and it is complete; CHAT_WAKE is true. After her next message: was there a release chat-, did the run start, does tools/suggest.mjs show the item decided and an ANSWER sent? If the run could not send, find out why",
    "state": "planned"
   }
  ],
