@@ -2678,7 +2678,8 @@
       "subjects": [
         "yılbaşı hediye"
       ],
-      "fixed": "last days of the year"
+      "fixed": "last days of the year",
+      "ask": "One mandarin with a ribbon on every desk: may it go out on 30 December?"
     },
     {
       "id": "N43",
@@ -2712,7 +2713,8 @@
           "on": "2026-12-26T07:36",
           "why": "Saturday night suits it, and N07 needs Sunday evening"
         }
-      ]
+      ],
+      "ask": "The donkey and the hay, for the ex who writes “naber”: may it go out on 2 January?"
     },
     {
       "id": "N44",
@@ -2824,7 +2826,8 @@
       ],
       "send_to": "the friend who watched the new series and grew up with the films",
       "notes": "Her spoken sentence, our own picture: the resident no longer fits in. An opinion as a joke, not a fact about the set. Second version after her feedback: a castle that looks real and a building machine, her own words. First version (n46-1, fish in the castle) is kept as a spare. Second feedback: close, she would have laughed at first sight. Two rounds are done, the editor in chief decides.",
-      "gate": null
+      "gate": null,
+      "ask": "The castle on the building site, second version: may it go out on 4 January?"
     },
     {
       "id": "N47",
@@ -2955,8 +2958,11 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-26T10:55:46+03:00"
+      },
       "send_to": "the friend who stops to ask the way instead of opening the map",
       "subjects": [
         "yol tarif",
@@ -2966,7 +2972,13 @@
       "sources": [
         "https://eksisozluk.com/kime-sorsan-gosterir--128881",
         "https://www.egitimler.info/zeka-sorulari/kime-sorsan-gosterir-sozu-hangi-durumda-kullanilir/"
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-26T10:55:46+03:00",
+        "note": "Pexels: Esra Nurdoğan, free licence; both names blurred, unreadable at full size; paid in tea, no money; phrase confirmed by two page titles only, pages not opened; no repeat in 14 days"
+      }
     }
   ]
 }
