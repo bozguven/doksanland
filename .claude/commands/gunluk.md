@@ -11,6 +11,7 @@ Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 
 1. Read `CLAUDE.md`, `clients/doksanland/brief.md`, `.claude/skills/voice-tr/SKILL.md`, `campaign.json`, `learned.md`, `lessons.md`, and the desk files you use.
 2. **What worked?** Read `learned.md` (numbers) and `lessons.md` (what to do about them), and use them for every choice below: more of the best series, less of the worst.
    **On Mondays** start a separate `analitik` subagent first; its lessons count from this shift on. Say in the log which lesson you used.
+   **Fits and clashes:** `fits` and `clashes` in radar.json (`genel-yayin-yonetmeni.md`, "Today first"): does a waiting post belong to today, or does one of the next two days no longer fit? The editor in chief moves it.
 3. **Gündem:** is there one strange or warm story of today, confirmed at its original source and one more? Then it goes out today, as soon as it is checked.
    No good story is a fine answer. Never fill the slot with a weak one.
    Speed rules: `gundem.md`.

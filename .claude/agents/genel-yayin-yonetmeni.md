@@ -28,6 +28,12 @@ magazine. Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.
 Every plan starts with the question: **what is this day, and what does everybody talk about on it?** A release, a holiday, a first snow, a big search ("31 Aralık yarım gün mü?").
 - Look at the coming 8 days, not only at the next 4, and write the known days down as posts: public holidays, series and film starts, the day before a long weekend.
 - A finished post that belongs to a day goes out **on that day** (the flying broom on the day the series starts, not two days later). Timeless posts make room: they move to a later day or into the stock, they are never thrown away. After a move, check that the post is still true on its new day.
+- **Moving posts is your job, no other desk does it** (Bertuğ, 26 Dec 2026: a nostalgia post about a Mac mini waits for five days from now, today Apple shows a new one → it goes out today). The free news radar compares every headline with the `subjects` of our waiting posts, every 5 minutes:
+  `git fetch -q origin radar && git show FETCH_HEAD:radar.json`: `fits` = a post that today's talk is about, `clashes` = a sad or serious headline about the subject of a post of the next two days. Look at both in every shift; a strong one also wakes the news desk by itself.
+  A fit: `node tools/campaign.mjs move <id> <date> <HH:MM> "<why>"`. Is the day full, a timeless post makes room first. Read line and caption once more; changed one word? Then the rights gate again.
+  A clash: read the news, and if a joke about it would hurt anybody today, move the post at least a week away, or take it out.
+- Every new post gets `subjects` (one to three short phrases, `=word` for exactly this word), and `fixed: "<why>"` when it only works on its own day.
+- A post that only works today (any desk, also a pick): `today: "<why>"` and its `sources`. Then one hour before is enough for autopilot instead of six. Everything else stays: rights gate, your decision, and he can stop it.
 - Religious feasts: only what they do to work, traffic, tea and family. Never the faith.
 - At most two posts about the same subject on one day, with another one between them.
 

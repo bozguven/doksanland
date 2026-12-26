@@ -173,7 +173,7 @@ Bertuğ in the conversation: "this projject needs less of me and must bbe fully 
 1. A desk makes the item. Status `draft`.
 2. **Haklar ve Güvenlik**, never the desk that made it, checks it and writes `gate: {pass, by, at, note}`. PASS → `ready`. In doubt → it stays a draft.
 3. `node tools/campaign.mjs autopilot <ids>` approves only what has that pass, no open `needs`, no `[DOĞRULANACAK]`, and for news two opened sources.
-4. It is in the control room before it goes out: made items at least 6 hours, news at least 20 minutes.
+4. It is in the control room before it goes out: made items at least 6 hours, news at least 20 minutes, a post that only works today at least one hour (`today` with sources; Bertuğ, 26 Dec 2026: a trendy idea goes out on the day, for all desks).
 
 **Still only with his own yes in the chat:** someone else's work without a licence or a written yes from its owner · a mail to anybody that is not our permission mail · any deal or paid post · ads · a named private person ·
 anything near an off-limits topic · deleting a post (except when its owner says no: then it goes at once, permission-mail.md) · changing these rules.

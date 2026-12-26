@@ -12,7 +12,7 @@ Gündem is what happened **today**. You are what everybody **repeats this week**
    `rising` = posts far above normal on pages like ours, `phrases` = words several pages share, `sounds` = what Instagram lists as trending. Its captions never go into the repository.
 2. **X and Google:** `git fetch origin radar && git show FETCH_HEAD:radar.json`: `x` (topics on X in Türkiye) and `leads` with `searches`.
 3. **Web search:** "akım", "viral replik", "sosyal medyada gündem olan video", "Reels akımı" with the month and year; Onedio, Know Your Meme. Series, films, games and music of the week are yours too.
-4. What Bertuğ sends or names. That beats all lists.
+4. What Bertuğ sends or names. That beats all lists. **Picks of our two choosers** that speak about today (`node tools/suggest.mjs`): check with them whether it is true and still rising, and build it with `oneri` or `konuk` the same day.
 
 No scraping, no logins. Nothing found is a good answer.
 
