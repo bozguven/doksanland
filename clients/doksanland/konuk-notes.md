@@ -16,6 +16,7 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 
 ## What takes the laugh away
 
+- **A picture that means something else without the line.** She covers the text and asks what it is. (26 Dec 2026)
 - **A detail that makes you wonder.** "12 aunts": why twelve? While you think, you do not laugh. A number only when the number is the joke. (26 Dec 2026)
 - **Formal or bookkeeping words** ("karşılığı"). She wants the feeling itself: relief, "sonunda!". (26 Dec 2026)
 - **A good child.** The teenager wants the plate, his room and his computer, not homework. The person in the scene must want something real. (26 Dec 2026)
@@ -30,6 +31,6 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 
 ## What became of it
 
-- Test, 26 Dec 2026: one spoken sentence, "so small, as if it had lost square metres". Ours keeps her sentence and shows a goldfish that no longer fits into its castle. Her answer: better, but in her head it was a castle that looks real, with a building machine in front. Second version: a castle behind a blue site fence with crane, digger and green netting, and her own words as the line.
+- Test, 26 Dec 2026: one spoken sentence, "so small, as if it had lost square metres". Ours keeps her sentence and shows a goldfish that no longer fits into its castle. Her answer: better, but in her head it was a castle that looks real, with a building machine in front. Second version: a castle behind a blue site fence with crane, digger and green netting, and her own words as the line. Her answer: "we got close", she would have laughed at first sight. What was missing: without the line the castle looks like Rumeli Hisarı, nobody thinks of a school for wizards.
 - The castle after urban renewal: our picture drew her description word for word and the line became a headline. Out. The laugh was "so small, as if", said like a friend says it. (26 Dec 2026)
 - Plate from the tea party: our first version did not make her laugh (number, homework, formal word). Second version with her own line. Her answer: nice, but the plate was an example. Waits as a draft, Bertuğ decides.
