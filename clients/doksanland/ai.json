@@ -221,6 +221,20 @@
     "mai"
    ],
    "prompt": "Seen from an ordinary Istanbul street: behind a fence of plain corrugated blue metal sheets rises an old grey stone castle of our own invention with several round towers and slate cone roofs. Half of it is covered by scaffolding and green safety netting, a tall yellow tower crane stands beside it, and a yellow excavator waits with its bucket on the ground in front of the open gate in the fence. Ordinary apartment blocks left and right. Realistic news photograph, vertical 4:5, overcast winter daylight, 35mm, slight film grain, completely serious. The upper 40 percent is only plain grey sky. Plain unmarked surfaces: no writing, no signs, no logos, no number plates, no people."
+  },
+  {
+   "id": "sticker-a",
+   "models": [
+    "mai"
+   ],
+   "prompt": "A photo sticker, square picture: a fluffy white alpaca's head and neck, eyes half closed in opposite directions, mouth open sideways while chewing, one blade of grass on the lip, cut out of a bad real snapshot taken with direct flash, with a thick clean white outline all around the cut-out, centred, whole, with some room around it, on one perfectly flat plain pure green background. Real photographic fur, realistic, funny because it is such an unlucky moment. No text, no emoji, no other objects."
+  },
+  {
+   "id": "sticker-b",
+   "models": [
+    "mai"
+   ],
+   "prompt": "A photo sticker, square picture: a chubby ginger cat's head and shoulders, caught in the middle of a sneeze, eyes squeezed shut, mouth crooked, whiskers everywhere, cut out of a bad real snapshot taken with direct flash, with a thick clean white outline all around the cut-out, centred, whole, with some room around it, on one perfectly flat plain pure green background. Real photographic fur, realistic, funny because it is such an unlucky moment. No text, no emoji, no other objects."
   }
  ]
 }
