@@ -35,8 +35,12 @@ jobs:
       - env: { GITHUB_TOKEN: '${{ github.token }}' }
         run: node tools/tech.mjs
       - run: |
-          git config user.name doksanland-tech; git config user.email tech@users.noreply.github.com   # the rebase needs a name too
-          git add clients/doksanland/tech.json clients/doksanland/usage.json && git diff --cached --quiet && exit 0
-          git -c user.name=doksanland-tech -c user.email=tech@users.noreply.github.com commit -qm "health check [skip ci]"
-          for n in 1 2 3 4; do git pull --rebase -q && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep 4; done
+          git config user.name doksanland-tech; git config user.email tech@users.noreply.github.com
+          # no rebase: our two files are put on top of the newest main as they are, so two checks at once cannot get into a conflict
+          for n in 1 2 3 4; do
+            git fetch -q origin main && git reset -q FETCH_HEAD && git add clients/doksanland/tech.json clients/doksanland/usage.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "health check [skip ci]" && git push -q origin HEAD:main && exit 0
+            sleep 4
+          done
           echo 'could not save'; exit 1

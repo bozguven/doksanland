@@ -7,7 +7,11 @@ import { execFileSync } from 'node:child_process';
 import { paris } from './jobs.mjs';
 if (process.argv[2] === 'due') {
   const now = process.argv[3] || paris(); let last = ''; try { last = paris(new Date(JSON.parse(fs.readFileSync('clients/doksanland/tech.json', 'utf8')).at)); } catch {} // no readable result = due
-  process.exit(now.slice(11) >= '19:20' && now.slice(11) < '19:45' && last < `${now.slice(0, 10)} 19:20` ? 0 : 1);
+  if (!(now.slice(11) >= '19:20' && now.slice(11) < '19:45' && last < `${now.slice(0, 10)} 19:20`)) process.exit(1);
+  // The check takes up to 10 minutes and tech.json changes only at its end. One that waits or runs counts as today's: on 26 Dec 2026 the publisher started two
+  const t = process.env.GITHUB_TOKEN || process.env.GH_TOKEN, r = process.env.GITHUB_REPOSITORY || 'bozguven/doksanland';
+  if (t) try { const runs = (await (await fetch(`https://api.github.com/repos/${r}/actions/workflows/tech.yml/runs?per_page=5`, { headers: { Authorization: `Bearer ${t}`, Accept: 'application/vnd.github+json' } })).json()).workflow_runs || []; if (runs.some((x) => x.status !== 'completed')) process.exit(1); } catch {} // no answer = start it, a second one does no harm
+  process.exit(0);
 }
 const D = 'clients/doksanland/', F = [], add = (level, what, fix) => F.push({ level, what, ...(fix ? { fix } : {}) }), rd = (f) => JSON.parse(fs.readFileSync(D + f, 'utf8')), ls = (d) => fs.readdirSync(d);
 // 1. every data file can be read, every tool can start
