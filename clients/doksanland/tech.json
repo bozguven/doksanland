@@ -1,6 +1,6 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-26T20:05:01.533Z",
+ "at": "2026-12-26T22:07:00.932Z",
  "errors": 0,
  "findings": [
   {
@@ -11,7 +11,7 @@
  "numbers": {
   "posts_ready_3_days": 10,
   "stock": 6,
-  "ai_share": 16
+  "ai_share": 19
  },
  "jobs": {
   "ai-image-pro": {
@@ -35,7 +35,7 @@
    "last": "success"
   },
   "community": {
-   "runs": 319,
+   "runs": 320,
    "failed": 0,
    "last": "success"
   },
@@ -45,32 +45,32 @@
    "last": "success"
   },
   "photo-search": {
-   "runs": 14,
+   "runs": 15,
    "failed": 0,
    "last": "success"
   },
   "publish": {
-   "runs": 293,
+   "runs": 292,
    "failed": 1,
    "last": "success"
   },
   "radar": {
-   "runs": 295,
+   "runs": 294,
    "failed": 0,
    "last": "success"
   },
   "render": {
-   "runs": 20,
+   "runs": 24,
    "failed": 0,
    "last": "success"
   },
   "stats": {
-   "runs": 49,
+   "runs": 48,
    "failed": 0,
    "last": "success"
   },
   "tech": {
-   "runs": 11,
+   "runs": 12,
    "failed": 3,
    "last": "success"
   },
