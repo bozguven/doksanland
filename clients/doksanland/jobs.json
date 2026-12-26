@@ -134,7 +134,9 @@
    "name": "Does it snow in Istanbul? Then stop the snow Reel (N23) before 11:46 Turkish time",
    "at": "2026-12-26 07:52",
    "desk": "gundem",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-26 07:53",
+   "result": "No snow in Istanbul: rain, 9 degrees, none expected on 26 and 27 Dec (Cumhuriyet/MGM and Haberton). N23 stays at 11:46"
   },
   {
    "id": "half-day-check",
