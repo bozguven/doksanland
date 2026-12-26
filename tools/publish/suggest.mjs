@@ -49,14 +49,14 @@ for (const [who, mark] of Object.entries(WHO)) try {
 // Since 26 Dec 2026 the second chooser writes to us the way she writes to a friend, without any special words (Bertuğ told her so): everything she writes here is meant for us, the desk decides what it is. Only what is older than the day she started stays out
 const chat = (x) => x.who === 'konuk' && Date.parse(x.at) < START;
 // An idea that only works today: words like "bugün", "gündem", "trend", "acil". It does not wait for the next shift: the news and trend desk is woken (at most twice a day, 08:30 to 21:30 in Türkiye)
-const hot = box.list.filter((x) => !decided.includes(x.n) && urgent(x.text) && !x.woke && Date.now() - Date.parse(x.at) < 6 * 36e5 && !chat(x)), tr = new Date(Date.now() + 3 * 36e5).toISOString().slice(11, 16); box.woke = (box.woke || []).filter((t) => Date.now() - t < 864e5);
+const hot = box.list.filter((x) => !decided.includes(x.n) && urgent(x.text) && !(x.who === 'konuk' && process.env.CHAT_WAKE === 'true') && !x.woke && Date.now() - Date.parse(x.at) < 6 * 36e5 && !chat(x)), tr = new Date(Date.now() + 3 * 36e5).toISOString().slice(11, 16); box.woke = (box.woke || []).filter((t) => Date.now() - t < 864e5);
 if (hot.length && tr > '08:30' && tr < '21:30' && box.woke.length < 2) { await gh('POST', 'releases', JSON.stringify({ tag_name: `news-pick-${Math.floor(Date.now() / 1e3)}`, target_commitish: 'main', name: 'A pick for today', prerelease: true, body: 'One of our two choosers has an idea for today. node tools/suggest.mjs shows it.' })); box.woke.push(Date.now()); for (const x of hot) x.woke = true; console.log('waking the news desk: a pick for today'); }
 const talk = box.list.filter(chat); for (const x of talk) if (x.file) await drop(x.file); box.list = box.list.filter((x) => !chat(x)); if (talk.length) box.unread = [...(box.unread || []), ...talk.map((x) => x.at)].slice(-10); if (talk.length) console.log(`${talk.length} ordinary messages thrown away`);
 // tidy up: decided or old
 const done = JSON.parse(fs.readFileSync('clients/doksanland/suggestions.json', 'utf8')).picks.filter((p) => ['no', 'made', 'note'].includes(p.state)).map((p) => p.n);
 for (const x of box.list) if (x.file && (done.includes(x.n) || Date.now() - Date.parse(x.at) > DAYS * 864e5)) { await drop(x.file); x.file = ''; }
 // Short answers to the choosers, written by their desk (tools/suggest.mjs say). Only to these two people, only after they wrote to us (Instagram: within 24 hours), never at night,
-// never two in a row: the next one goes out only after they wrote again. At most five a day. With `pic` a draft from control-room/p goes first. CHOOSER_REPLIES in community.yml names the desks that may answer; PUBLISH_ENABLED=false stops this too. The text never goes into a log.
+// never two in a row: the next one goes out only after they wrote again. At most eight a day. With `pic` a draft from control-room/p goes first. CHOOSER_REPLIES in community.yml names the desks that may answer; PUBLISH_ENABLED=false stops this too. The text never goes into a log.
 box.out ||= []; let say = null; try { say = JSON.parse(JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8')).inputs?.say || 'null'); } catch {}
 if (say?.id && WHO[say.who] && !box.out.some((x) => x.id === say.id)) box.out.push({ id: say.id, who: say.who, text: plain(say.text), pic: /^[a-z0-9-]{2,30}$/.test(say.pic || '') && fs.existsSync(`control-room/p/${say.pic}.jpg`) ? say.pic : undefined, at: new Date().toISOString() });
 const may = (process.env.CHOOSER_REPLIES || '').split(',').map((x) => x.trim()), clock = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date());
@@ -66,7 +66,7 @@ for (const o of box.out.filter((x) => !x.sent && !x.skip)) try {
   else if (!may.includes(o.who) || process.env.PUBLISH_ENABLED !== 'true') { o.skip = 'answers to this chooser are switched off'; }
   else if (hrs(Date.parse(o.at)) > 23) { o.skip = 'waited too long'; }
   else if (o.who !== 'oneri' && (clock < 9 || clock >= 22)) { console.log(`${o.who}: an answer waits for the morning`); continue; }
-  else if (o.who !== 'oneri' && last.filter((t) => hrs(t) < 24).length >= 5) { console.log(`${o.who}: an answer waits, five were sent today`); continue; }
+  else if (o.who !== 'oneri' && last.filter((t) => hrs(t) < 24).length >= 8) { console.log(`${o.who}: an answer waits, eight were sent today`); continue; }
   else {
     const m = ((await meta(box.threads[o.who], { fields: 'messages.limit(20){id,created_time,from}' })).messages?.data || []).filter((x) => x.from?.username && print(x.from.username) === WHO[o.who])[0];
     if (m && last.length && Date.parse(m.created_time) < Math.max(...last)) { console.log(`${o.who}: an answer waits until the chooser writes again`); continue; }
@@ -81,4 +81,13 @@ for (const o of box.out.filter((x) => !x.sent && !x.skip)) try {
 box.out = box.out.slice(-40);
 box.list = box.list.slice(-60); box.seen = box.seen.slice(-200);
 if (box.fresh) { delete box.fresh; }
+// She wrote: wake her desk within minutes (Bertuğ, 26 Dec 2026: "conversation on instant base"). After 3 quiet minutes, 09:00 to 22:00 in Paris, at most six times a day. CHAT_WAKE=false in community.yml switches it off
+box.rang = (box.rang || []).filter((t) => Date.now() - t < 864e5);
+const waiting = box.list.filter((x) => x.who === 'konuk' && !x.rang && !decided.includes(x.n) && Date.now() - Date.parse(x.till || x.at) < 13 * 36e5), quiet = waiting.every((x) => Date.now() - Date.parse(x.till || x.at) >= 18e4);
+const ring = process.env.CHAT_WAKE === 'true' && process.env.PUBLISH_ENABLED === 'true' && waiting.length > 0 && quiet && clock >= 9 && clock < 22 && box.rang.length < 6;
+if (ring) { box.rang.push(Date.now()); for (const x of waiting) x.rang = true; }
 if (JSON.stringify(box) !== before) await put('suggestions.json', JSON.stringify(box), 'application/json');
+if (ring) {
+  for (const r of (await gh('GET', 'releases?per_page=30')).filter((x) => x.tag_name.startsWith('chat-'))) { await gh('DELETE', `releases/${r.id}`); await gh('DELETE', `git/refs/tags/${r.tag_name}`).catch(() => 0); }
+  await gh('POST', 'releases', JSON.stringify({ tag_name: `chat-${Math.floor(Date.now() / 1e3)}`, target_commitish: 'main', name: 'A chooser wrote', prerelease: true, body: 'A message is waiting for the desk konuk. node tools/suggest.mjs shows it.' })); console.log(`waking the desk konuk (${box.rang.length} of 6 today)`);
+}

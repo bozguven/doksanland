@@ -219,6 +219,15 @@
    "needs": "Bertuğ, in the main chat",
    "how": "He said on 26 Dec: today we work alone, at the end of the day we check everything together. Bring: what went out and its numbers, sound of every Reel, what the shifts decided or changed (also templates and tools), what failed, comments, and his open decisions: N42 (30 Dec), N43 (2 Jan), N46 (4 Jan), N44. His sentence is no approval of these four: they stay drafts until he says yes to each.",
    "state": "planned"
+  },
+  {
+   "id": "chat-wake",
+   "name": "Fast answers to the second chooser: switch on and test",
+   "desk": "konuk",
+   "at": "2026-12-27 12:07",
+   "needs": "Bertuğ, 2 minutes: paste the new text into the alarm task",
+   "how": "After he says it is pasted: CHAT_WAKE 'true' in community.yml, push, wait for her next message, check that the run answered",
+   "state": "planned"
   }
  ],
  "ran": {
