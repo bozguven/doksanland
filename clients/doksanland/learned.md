@@ -1,8 +1,8 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-26T20:41:07.410Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-26T21:10:56.249Z. Do not edit by hand: judgement goes into lessons.md.
 
-Posts old enough to count: 6. Followers: 9. "Sends" = shares per 1,000 people reached, the number that decides.
+Posts old enough to count: 6. Followers: 10. "Sends" = shares per 1,000 people reached, the number that decides.
 
 Middle post: 159.7 sends, 0.0 saves, 366.7 likes per 1,000 reached.
 
@@ -12,7 +12,7 @@ Middle post: 159.7 sends, 0.0 saves, 366.7 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | gundem | 2 | 414.3 | 0.0 | 23 | hint only |
 | mizah | 2 | 247.3 | 0.0 | 64 | hint only |
-| yapay | 2 | 56.0 | 0.0 | 101 | hint only |
+| yapay | 2 | 55.8 | 0.0 | 103 | hint only |
 
 ## Format
 
@@ -47,5 +47,5 @@ Middle post: 159.7 sends, 0.0 saves, 366.7 likes per 1,000 reached.
 
 ## Weakest
 
-- N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 21.1 sends, reach 190
+- N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 20.6 sends, reach 194
 
