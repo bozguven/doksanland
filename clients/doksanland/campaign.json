@@ -1852,7 +1852,7 @@
         "n19-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "publishing",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-24T19:16:00+03:00"
@@ -1862,7 +1862,17 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-24T20:10:00Z",
         "note": "No credit on the picture (Pexels does not ask for one); author and licence in photos.json; checked again"
-      }
+      },
+      "attempts": {
+        "instagram_story": 1
+      },
+      "publish_errors": [
+        {
+          "key": "instagram_story",
+          "at": "2026-12-26T10:24:43.921Z",
+          "error": "POST /v25.0/17841433053146837/media_publish: The requested resource does not exist"
+        }
+      ]
     },
     {
       "id": "N20",
