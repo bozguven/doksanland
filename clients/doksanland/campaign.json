@@ -2711,16 +2711,25 @@
         "n42-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "credit": null,
       "pick": 17,
-      "approval": null,
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-26T23:43:21+03:00"
+      },
       "send_to": "the colleague at the next desk",
       "notes": "Pick of the second chooser. The editor in chief said yes on 26 Dec (Bertuğ: the editor decides). Next: rights gate.",
       "subjects": [
         "yılbaşı hediye"
       ],
-      "fixed": "last days of the year"
+      "fixed": "last days of the year",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-26T23:43:21+03:00",
+        "note": "Retouched original and new render seen at full size: badges, stickers and letters gone, no visible spots. No recognisable face, AI source and caption line set, Wednesday right, no duplicate."
+      }
     },
     {
       "id": "N43",
@@ -2736,10 +2745,13 @@
         "n43-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "credit": null,
       "pick": 18,
-      "approval": null,
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-26T23:43:21+03:00"
+      },
       "send_to": "the friend who just got a \"naber\" from an ex",
       "notes": "Pick of the second chooser. The editor in chief said yes on 26 Dec (Bertuğ: the editor decides). Next: rights gate.",
       "subjects": [
@@ -2758,7 +2770,13 @@
           "on": "2026-12-26T20:39",
           "why": "away from the donkey on the cover of N33 and from the other pick (N54) on 2 January; a Saturday night again"
         }
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-26T23:43:21+03:00",
+        "note": "Sat 16 Jan 2027 checked: no other donkey, proverb or ex joke within 14 days, no other chooser pick that day. Pexels licence and author read on the page, proverb wording found in several sources."
+      }
     },
     {
       "id": "N44",
@@ -2850,8 +2868,7 @@
         "n46-2"
       ],
       "needs": [
-        "4 January, morning: no news of a collapsed building or an earthquake",
-        "new check by haklar-guvenlik: second picture"
+        "4 January, morning: no news of a collapsed building or an earthquake"
       ],
       "status": "draft",
       "approval": null,
@@ -2869,7 +2886,12 @@
       ],
       "send_to": "the friend who watched the new series and grew up with the films",
       "notes": "Her spoken sentence, our own picture: the resident no longer fits in. An opinion as a joke, not a fact about the set. Second version after her feedback: a castle that looks real and a building machine, her own words. First version (n46-1, fish in the castle) is kept as a spare. Second feedback: close, she would have laughed at first sight. Two rounds are done, the editor in chief decides. The editor in chief said yes on 26 Dec, under the condition in needs. Caption changed on 26 Dec: no statement about the series any more, no source supported it.",
-      "gate": null
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-26T23:43:21+03:00",
+        "note": "Own castle, no film design or logo, only the name used. New caption makes no claim about the series. AI source and label line set, Monday right. News check on 4 Jan stays open in needs."
+      }
     },
     {
       "id": "N47",
