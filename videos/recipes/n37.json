@@ -1,0 +1,20 @@
+{
+ "id": "n37",
+ "clip": "bulut-kasaba",
+ "start": 0,
+ "sec": 9,
+ "speed": 2.6,
+ "focus": 0.5,
+ "lines": [
+  {
+   "v": "n37-1-text",
+   "from": 0,
+   "to": 4.6
+  },
+  {
+   "v": "n37-2-text",
+   "from": 4.6,
+   "to": 10
+  }
+ ]
+}

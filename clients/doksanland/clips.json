@@ -120,6 +120,46 @@
    "shows": "brown dog leaning on a post, eyes closing",
    "people": "none",
    "checked": "2026-12-25"
+  },
+  "fok-uyku": {
+   "source": "pexels",
+   "id": 2474636,
+   "by": "Attila Oláh",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/a-seal-sleeping-on-sand-2474636/",
+   "shows": "big seal rolls over on the sand and goes on sleeping, face to the camera",
+   "people": "none",
+   "checked": "2026-12-26"
+  },
+  "shiba-masa": {
+   "source": "pexels",
+   "id": 5998009,
+   "by": "cottonbro studio",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/petting-a-pet-dog-under-the-table-5998009/",
+   "shows": "shiba dog sitting upright under a dining table between people's legs, a hand pats its head",
+   "people": "legs and hands only, no faces",
+   "checked": "2026-12-26"
+  },
+  "bulut-kasaba": {
+   "source": "pexels",
+   "id": 13309970,
+   "by": "CESAR A RAMIREZ VALLEJO TRAPHITHO",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/dark-clouds-over-town-13309970/",
+   "shows": "dark storm clouds and a rain shaft over a town",
+   "people": "none",
+   "checked": "2026-12-26"
+  },
+  "salyangoz-yol": {
+   "source": "pexels",
+   "id": 5171539,
+   "by": "Street Donkey",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/snail-slowly-crawling-on-the-ground-5171539/",
+   "shows": "snail crawling across a path",
+   "people": "none",
+   "checked": "2026-12-26"
   }
  }
 }

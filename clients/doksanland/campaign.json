@@ -2234,16 +2234,37 @@
       "id": "N31",
       "date": "2026-12-27",
       "time": "17:41",
-      "desk": "trend",
+      "desk": "gundem",
       "channel": "instagram",
-      "format": "open",
+      "format": "reel",
       "mode": "auto",
-      "title": "Kept open for a trend",
-      "caption_tr": "",
-      "visuals": [],
+      "title": "TDK 2026’nın kelimesini seçiyor. “Bizim adayımız: neyse.” (fok)",
+      "caption_tr": "oylama salı 17.30'a kadar açık. gerekçemizi de yazacaktık, boş ver.\n\nKaynak: TDK'nin 23 Aralık duyurusu (NTV, Euronews)\nVideo: Attila Oláh / Pexels",
+      "visuals": [
+        "video:reel-n31"
+      ],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "draft",
+      "approval": null,
+      "sources": [
+        "https://www.ntv.com.tr/gundem/tdk-yilin-kelimesini-seciyor-halk-oylamasi-basladi-1756957",
+        "https://tr.euronews.com/2026/12/23/tdk-2026-yilinin-kelimesi-icin-bes-aday-belirledi"
+      ],
+      "send_to": "the friend who ends every story with \"neyse\"",
+      "subjects": [
+        "yılın kelimesi",
+        "=tdk"
+      ],
+      "fixed": "TDK vote ends on 29 Dec, 17:30",
+      "audio": {
+        "id": "265496222344353",
+        "title": "Pomp And Circumstance",
+        "artist": "Mike Block",
+        "alt": "4650417888346814",
+        "source": "Instagram Audio API"
+      },
+      "notes": "The joke is on us and our word, not on TDK. Kept for Sunday: the vote is open until Tuesday, today already has three posts.",
+      "credit": null
     },
     {
       "id": "N32",
@@ -2286,17 +2307,36 @@
     {
       "id": "N33",
       "date": "2026-12-28",
-      "time": "19:24",
+      "time": "10:43",
       "desk": "gundem",
       "channel": "instagram",
-      "format": "open",
+      "format": "carousel",
       "mode": "auto",
-      "title": "Kept open for today's talk",
-      "caption_tr": "",
-      "visuals": [],
+      "title": "2027 tatillerine baktık (hayvan yüzleriyle takvim)",
+      "caption_tr": "19 Mayıs, Kurban Bayramı'nın dördüncü gününe denk geliyor.\nbunu ağustosta fark eden bir iş arkadaşımız vardı, izne çıktı.\n\nKaynak: CottGroup, 2027 resmî tatil günleri\nFotoğraflar: Magda Ehlers, sandrine cornille, David Selbert, Camilo Ospina, Ant Armada, Steshka Croes / Pexels",
+      "visuals": [
+        "n33-1",
+        "n33-2",
+        "n33-3",
+        "n33-4",
+        "n33-5",
+        "n33-6"
+      ],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "draft",
+      "approval": null,
+      "sources": [
+        "https://www.cottgroup.com/tr/blog/calisma-hayati/item/resmi-tatil-gunleri-ve-mesai-hesaplama",
+        "https://www.haber32.com.tr/2027-resmi-tatil-takvimi-bayramlar-hangi-gune-denk-geliyor-kopru-gunleriyle-kac-gun-tatil-yapilabilir"
+      ],
+      "send_to": "the colleague who has already planned the leave days of 2027",
+      "subjects": [
+        "resmi tatil",
+        "2027 tatil"
+      ],
+      "fixed": "the Monday before 1 January (a Friday)",
+      "notes": "Dates checked at two sources and by weekday. Only what the calendar does to work; no joke about the days themselves or about the feast. 15 July is left out on purpose.",
+      "credit": null
     },
     {
       "id": "N34",
@@ -2304,15 +2344,35 @@
       "time": "12:34",
       "desk": "trend",
       "channel": "instagram",
-      "format": "open",
+      "format": "reel",
       "mode": "auto",
-      "title": "Kept open for a trend",
-      "caption_tr": "",
-      "visuals": [],
+      "title": "12 üzümle masanın altı: “Rezervasyonunuz var mıydı?” (shiba)",
+      "caption_tr": "yılbaşı gecesi masanın altında 12 üzüm yiyecekler için bilgi: orası dolu.\nüzüm köpeklere zararlı, ona verme.\n\nVideo: cottonbro studio / Pexels",
+      "visuals": [
+        "video:reel-n34"
+      ],
       "needs": [],
-      "status": "planned",
+      "status": "draft",
       "approval": null,
-      "credit": null
+      "credit": null,
+      "sources": [
+        "https://mansethaber.com/haber/yilbasi-oncesi-uzum-satislari-hareketlendi-12-uzum-gelenegi-yeniden-gundemde",
+        "https://hthayat.haberturk.com/yeni-yil-gecesi-masa-altinda-12-uzum-yeme-ritueli-1084601"
+      ],
+      "send_to": "the friend who will be under the table with 12 grapes on New Year's Eve",
+      "subjects": [
+        "12 üzüm",
+        "=üzüm ritüel"
+      ],
+      "fixed": "before New Year's Eve",
+      "audio": {
+        "id": "2124222354497919",
+        "title": "Waltz of the Flowers",
+        "artist": "Mike Block",
+        "alt": "4650417888346814",
+        "source": "Instagram Audio API"
+      },
+      "notes": "Ritual of New Year's Eve, back in the news since 21 Dec 2026; it rises until the 31st, so three days ahead is right."
     },
     {
       "id": "N35",
@@ -2366,14 +2426,32 @@
       "time": "19:46",
       "desk": "gundem",
       "channel": "instagram",
-      "format": "open",
+      "format": "reel",
       "mode": "auto",
-      "title": "Kept open for today's talk",
-      "caption_tr": "",
-      "visuals": [],
+      "title": "Yarın yurt genelinde “seneye görüşürüz” şakası bekleniyor.",
+      "caption_tr": "gülmezsen tekrar ediyor.\n\nVideo: CESAR A RAMIREZ VALLEJO TRAPHITHO / Pexels",
+      "visuals": [
+        "video:reel-n37"
+      ],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "draft",
+      "approval": null,
+      "send_to": "the father or colleague who makes this joke every 31 December",
+      "subjects": [
+        "=fırtına",
+        "sağanak",
+        "sel felaket"
+      ],
+      "fixed": "30 December, the evening before the last day of the year",
+      "audio": {
+        "id": "6012407292219496",
+        "title": "Ride Of The Valkyries",
+        "artist": "Mike Block",
+        "alt": "412971409445783",
+        "source": "Instagram Audio API"
+      },
+      "notes": "Weather report language, no MGM name or logo. A deadly storm or flood on 29 or 30 Dec: move or take it out.",
+      "credit": null
     },
     {
       "id": "N38",
@@ -2696,6 +2774,101 @@
       "send_to": "the friend who watched the new series and grew up with the films",
       "notes": "Her spoken sentence, our own picture: the resident no longer fits in. An opinion as a joke, not a fact about the set. Second version after her feedback: a castle that looks real and a building machine, her own words. First version (n46-1, fish in the castle) is kept as a spare. Second feedback: close, she would have laughed at first sight. Two rounds are done, the editor in chief decides.",
       "gate": null
+    },
+    {
+      "id": "N47",
+      "date": "2027-01-02",
+      "time": "11:27",
+      "desk": "mizah",
+      "format": "reel",
+      "title": "Yeni yılın ilk koşusu. (salyangoz)",
+      "caption_tr": "uygulama 40 santim yazdı. yine de paylaştı.\n\nVideo: Street Donkey / Pexels",
+      "visuals": [
+        "video:reel-n47"
+      ],
+      "status": "draft",
+      "send_to": "the friend who starts running on 2 January and shares every run",
+      "subjects": [
+        "=salyangoz",
+        "yeni yıl karar"
+      ],
+      "fixed": "first weekend of January",
+      "audio": {
+        "id": "3570420086580709",
+        "title": "Ode To Joy",
+        "artist": "Mike Block",
+        "alt": "452136139871082",
+        "source": "Instagram Audio API"
+      },
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "approval": null
+    },
+    {
+      "id": "N48",
+      "date": "2027-01-01",
+      "time": "10:34",
+      "desk": "hikaye",
+      "format": "story",
+      "title": "Cuma, 10:34. Süpürge açıldı. Uyku bitti.",
+      "visuals": [
+        "n48-1"
+      ],
+      "status": "draft",
+      "channel": "instagram",
+      "mode": "auto",
+      "needs": [],
+      "approval": null
+    },
+    {
+      "id": "N49",
+      "date": "2027-01-01",
+      "time": "14:23",
+      "desk": "trend",
+      "format": "open",
+      "title": "Kept open for a trend",
+      "caption_tr": "",
+      "visuals": [],
+      "status": "planned",
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "approval": null
+    },
+    {
+      "id": "N50",
+      "date": "2027-01-02",
+      "time": "17:36",
+      "desk": "gundem",
+      "format": "open",
+      "title": "Kept open for today's talk",
+      "caption_tr": "",
+      "visuals": [],
+      "status": "planned",
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "approval": null
+    },
+    {
+      "id": "N51",
+      "date": "2027-01-03",
+      "time": "16:47",
+      "desk": "gundem",
+      "format": "open",
+      "title": "Kept open for today's talk",
+      "caption_tr": "",
+      "visuals": [],
+      "status": "planned",
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "approval": null
     }
   ]
 }

@@ -486,6 +486,83 @@
    "shows": "AI: an old castle of our own invention behind a blue site fence between Istanbul apartment blocks, half in green netting, with a crane and a digger. Not the castle of the films",
    "people": "none recognisable",
    "checked": "2026-12-26"
+  },
+  "esek-pencere": {
+   "source": "pexels",
+   "id": 39275650,
+   "by": "Magda Ehlers",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/curious-donkey-peering-into-car-window-39275650/",
+   "url": "https://images.pexels.com/photos/39275650/pexels-photo-39275650.jpeg?auto=compress&cs=tinysrgb&w=3000",
+   "shows": "donkey looking in through a car window, open field behind it",
+   "people": "none",
+   "checked": "2026-12-26"
+  },
+  "devekusu-gulen": {
+   "source": "pexels",
+   "id": 26050534,
+   "by": "sandrine cornille",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/head-of-ostrich-26050534/",
+   "url": "https://images.pexels.com/photos/26050534/pexels-photo-26050534.jpeg?auto=compress&cs=tinysrgb&w=3000",
+   "shows": "head of an ostrich from the front, looks like a restrained smile",
+   "people": "none",
+   "checked": "2026-12-26"
+  },
+  "rakun-kollar": {
+   "source": "pexels",
+   "id": 36129985,
+   "by": "David Selbert",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/playful-raccoon-standing-outdoors-with-tongue-out-36129985/",
+   "url": "https://images.pexels.com/photos/36129985/pexels-photo-36129985.jpeg?auto=compress&cs=tinysrgb&w=3000",
+   "shows": "raccoon standing on a manhole cover, arms up, tongue out",
+   "people": "none",
+   "checked": "2026-12-26"
+  },
+  "buldog-ciddi": {
+   "source": "pexels",
+   "id": 5288556,
+   "by": "Camilo Ospina",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/serious-bulldog-sitting-on-soft-sofa-5288556/",
+   "url": "https://images.pexels.com/photos/5288556/pexels-photo-5288556.jpeg?auto=compress&cs=tinysrgb&w=2200",
+   "shows": "very serious bulldog in front of a grey wall",
+   "people": "none",
+   "checked": "2026-12-26"
+  },
+  "pug-uzgun": {
+   "source": "pexels",
+   "id": 18050554,
+   "by": "Ant Armada",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/closeup-of-a-sad-dog-lying-on-a-floor-18050554/",
+   "url": "https://images.pexels.com/photos/18050554/pexels-photo-18050554.jpeg?auto=compress&cs=tinysrgb&w=2200",
+   "shows": "sad pug with its chin on the floor",
+   "people": "none",
+   "checked": "2026-12-26"
+  },
+  "pug-mutlu": {
+   "source": "pexels",
+   "id": 1289557,
+   "by": "Steshka Croes",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/tired-pug-resting-on-floor-1289557/",
+   "url": "https://images.pexels.com/photos/1289557/pexels-photo-1289557.jpeg?auto=compress&cs=tinysrgb&w=3000",
+   "shows": "pug sitting against a white wall, mouth open, looks happy",
+   "people": "none",
+   "checked": "2026-12-26"
+  },
+  "supurge-hali": {
+   "source": "pexels",
+   "id": 4107277,
+   "by": "cottonbro studio",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/yellow-and-black-vacuum-cleaner-4107277/",
+   "url": "https://images.pexels.com/photos/4107277/pexels-photo-4107277.jpeg?auto=compress&cs=tinysrgb&w=2200",
+   "shows": "yellow vacuum cleaner on a patterned carpet, TV unit behind it",
+   "people": "none",
+   "checked": "2026-12-26"
   }
  }
 }

@@ -1,0 +1,19 @@
+{
+ "id": "n31",
+ "clip": "fok-uyku",
+ "start": 0,
+ "sec": 7.9,
+ "focus": 0.8,
+ "lines": [
+  {
+   "v": "n31-1-text",
+   "from": 0,
+   "to": 4.2
+  },
+  {
+   "v": "n31-2-text",
+   "from": 4.2,
+   "to": 9
+  }
+ ]
+}

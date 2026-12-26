@@ -7,6 +7,7 @@ Recipe: {"id":"n13","clip":"penguen-ekip","start":0,"sec":9,"focus":0.5,"zoom":1
          "lines":[{"v":"n13-1-text","from":0,"to":9}]}
   clip        key in clients/doksanland/clips.json (no licence there = no Reel); focus 0..1 = which part of a wide clip
   boomerang   true: plays start..start+src_sec forwards, then backwards, until sec is full (for a short good moment)
+  speed       2.6 = the clip runs 2.6 times faster (slow clouds, a slow walk); not together with boomerang or clip_audio
   clip_audio  volume of the clip's own sound, only when that sound is the joke. Music is NOT put in here: Instagram adds it when the Reel goes out
               (campaign.json "audio", see .claude/skills/ses). Without clip_audio the file is silent.
 The clip is fetched from its source every time and never committed: we only publish our edit.
@@ -25,9 +26,9 @@ if r.get('boomerang'):
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(r.get('start', 0)), '-t', str(n0), '-i', str(tmp), '-an', '-filter_complex',
         '[0:v]fps=30,scale=1620:-2,split[a][b];[b]reverse[c];[a][c]concat=n=2:v=1,setpts=N/30/TB[v]', '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', str(part)], check=True)
     a = ['ffmpeg', '-y', '-loglevel', 'error', '-stream_loop', '-1', '-t', str(sec), '-i', str(part)]; has_audio = False
-else: a = ['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(r.get('start', 0)), '-t', str(sec), '-i', str(tmp)]
+else: a = ['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(r.get('start', 0)), '-t', str(sec * r.get('speed', 1)), '-i', str(tmp)]
 z = r.get('zoom', 1); W, H = round(1080 * z / 2) * 2, round(1920 * z / 2) * 2
-fc = [f"[0:v]fps=30,scale={W}:{H}:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{r.get('focus', .5)}:(ih-1920)*{r.get('focus_y', .5)},setsar=1[b0]"]; n = 1
+fc = [f"[0:v]setpts=PTS/{r.get('speed', 1)},fps=30,scale={W}:{H}:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{r.get('focus', .5)}:(ih-1920)*{r.get('focus_y', .5)},setsar=1[b0]"]; n = 1
 for k, l in enumerate(r['lines']):
     a += ['-i', str(out / f"{l['v']}.png")]; fc.append(f"[b{k}][{n}]overlay=enable='gte(t,{l['from']})*lt(t,{l['to']})'[b{k+1}]"); n += 1
 fc.append(f"[b{len(r['lines'])}]format=yuv420p[v]"); mix = []
