@@ -870,7 +870,7 @@
   "photo": "ai-sticker",
   "screen": {
    "name": "Aile grubu",
-   "who": "Annem, Babam, Ablam, Sen"
+   "who": "Annem, Babam, Ablam"
   },
   "chat": [
    {
@@ -895,7 +895,7 @@
   "photo": "ai-sticker",
   "screen": {
    "name": "İş grubu",
-   "who": "Muhasebe, Satış, Müdür, Sen"
+   "who": "Muhasebe, Satış, Müdür"
   },
   "chat": [
    {
@@ -919,7 +919,7 @@
   "photo": "ai-sticker",
   "screen": {
    "name": "Apartman grubu",
-   "who": "Yönetici, Daire 2, Daire 4, Sen"
+   "who": "Yönetici, Daire 2, Daire 4"
   },
   "chat": [
    {

@@ -1,7 +1,7 @@
 {
   "client": "doksanland",
   "timezone": "Europe/Istanbul",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "note": "Restart 24 Dec 2026 with real photos. D-items are retired. N-items are the launch set; nothing publishes unless status is 'approved'.",
   "items": [
     {
@@ -2596,7 +2596,7 @@
     },
     {
       "id": "N39",
-      "date": "2027-01-14",
+      "date": "2027-01-26",
       "time": "19:23",
       "desk": "yapay",
       "channel": "instagram",
@@ -2615,7 +2615,6 @@
         "gate": "2026-12-25T15:30:37+03:00"
       },
       "send_to": "the neighbour who became building manager by accident",
-      "stock": true,
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
@@ -2625,6 +2624,14 @@
       "subjects": [
         "=kedi müdür",
         "=kedi toplantı"
+      ],
+      "moved": [
+        {
+          "from": "2027-01-14 19:23",
+          "to": "2027-01-26 19:23",
+          "on": "2026-12-27T07:20",
+          "why": "a cat as building manager twelve days after the cat sticker in the building group (N54): too close, says the rights gate"
+        }
       ]
     },
     {
@@ -2994,7 +3001,7 @@
     {
       "id": "N50",
       "date": "2027-01-02",
-      "time": "17:36",
+      "time": "14:18",
       "desk": "gundem",
       "format": "open",
       "title": "Kept open for today's talk",
@@ -3127,10 +3134,12 @@
       "credit": null,
       "subjects": [
         "whatsapp sticker",
-        "çıkartma"
+        "çıkartma",
+        "=kedi",
+        "apartman grubu"
       ],
       "send_to": "the group that still uses your worst photo",
-      "notes": "Version four: a carousel of three open group chats, more realistic, our own colours and no messenger logo or look. She asked for exactly this (picks 44, 45); the first slide goes to her by direct message on 26 Dec 2026. The words in the three groups are livelier; version two already made her laugh, no more rounds. The headline says it like a friend, the same sticker sits in three different groups, the closing bubble that explained the joke is gone. Own chat design (templates/chat.html), no messenger copied, no names."
+      "notes": "Version four: a carousel of three open group chats, more realistic, our own colours and no messenger logo or look. She asked for exactly this (picks 44, 45); the first slide goes to her by direct message on 26 Dec 2026. The words in the three groups are livelier; version two already made her laugh, no more rounds. The headline says it like a friend, the same sticker sits in three different groups, the closing bubble that explained the joke is gone. Own chat design (templates/chat.html), no messenger copied, no names. Compared with the original: the shared post was seen on 26 Dec (photo to the group, sticker for ever); the headline and the words in the three groups are not from it, the second chooser wrote them herself for our draft on 26 Dec; chat, cat and layout are ours. Gate of 27 Dec: outline of the sticker rounded off, no word taken from a real messenger any more, N39 moved away, N50 at 14:18."
     },
     {
       "id": "N55",
