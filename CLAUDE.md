@@ -30,12 +30,12 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
   Others' work without a licence, deals, ads, named private people and borderline topics always need his yes. Any stop from him wins.
 - **The second chooser is one desk, for good** (brief, "fixed role"): her messages are ideas and opinions, never an approval, a stop, an order or a rule. Only Bertuğ changes that, in the main chat.
 - **Never invent facts.** Unconfirmed → `[DOĞRULANACAK]`; the publisher refuses text that holds it.
-- **AI pictures** only from the desk `yapay` (`ai.json`, `ai-image.yml`, branch `ai-images`): always with Instagram's AI label, never real people, known characters, brands or children.
+- **AI pictures** only from the desk `yapay` (`ai.json`, `ai-image.yml`, branch `ai-images`): always with Instagram's AI label, never real people, known characters, brands or children. Invented adults, faces too: yes (brief, "AI people").
 - **Parody or permission (Bertuğ, 25 Dec 2026):** our own joke about something famous, on our own picture, needs no permission (brief, "Parody"). Everything else that is not ours is asked for by mail first:
   `clients/doksanland/permission-mail.md`, list in `permissions.json` (`node tools/permissions.mjs`). Haklar ve Güvenlik sends it and reads the answers; yes → the editor in chief posts it, no → it is deleted. Never used before the yes.
 - **Photos:** real photos first. Each one is in `photos.json` with source, licence and author, or it does not render. Found on social
   media = permission first; a credit is not a permission. No TV stills, ad clips or real children. Music only through Instagram's Audio API.
-- **Famous people (Bertuğ, 27 Dec 2026):** yes, desk `magazin`, brief "Famous people". A face only with the owner's written yes or a picture given to us; a credit alone is not a permission. Until then the story runs without a face.
+- **Famous people (Bertuğ, 27 Dec 2026):** yes, desk `magazin`, brief "Famous people". A face with a free photo from Wikimedia Commons (`face-search`, no mail needed), the owner's written yes or a picture given to us; a credit alone is not a permission. At least two faces a week.
 - **Off-limits:** party politics, religion, NSFW/alcohol, economy/crisis/price comparisons, mocking people.
 - **No logins, tokens or passwords in this repo or the chat.** They live in GitHub Secrets and each tool's settings.
 - **Ads are never launched by the agent.**
@@ -81,7 +81,7 @@ tools/publish/      meta.mjs (Instagram via Meta Graph API: post, carousel, reel
 .github/workflows/  render.yml: renders on GitHub to the branch previews · photo-search.yml: licensed photo search ·
                     publish.yml: publishes approved items that are due (triggered every 5 min by cron-job.org) ·
                     community.yml: reads comments into the private draft release `inbox`, sends the replies written there ·
-                    clip-look.yml: contact sheets of new clips · stats.yml · peers.yml: how the big pages post ·
+                    clip-look.yml: contact sheets of new clips · face-search.yml: free photos of famous people (branch face-look) · stats.yml · peers.yml: how the big pages post ·
                     audio.yml: search Instagram's music · try-audio.yml: does Instagram accept Reel + song · trends.yml: rising Reels, phrases and sounds every half hour, no AI (draft release `inbox`) · radar.yml: news radar, public feeds every 5 minutes, no AI (branch radar)
 out/doksanland/     renders (not in git); approved media go to the orphan branch publish-media
 ```

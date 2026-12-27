@@ -1,27 +1,15 @@
-# One famous person a line. Push, then look at the branch face-look. Replace the names every time.
-Mariah Carey
-Macaulay Culkin
-Timothée Chalamet
-Zendaya
+# One famous person a line, at most 15. Push, then look at the branch face-look. Replace the names every time.
 Robert Downey Jr.
-Dwayne Johnson
-Jack Black
-Kevin Hart
-Robert Pattinson
-Keanu Reeves
-Ata Demirer
 Melissa Vargas
 Zehra Güneş
-Ebrar Karakurt
 Arda Güler
-Kenan Yıldız
-Alperen Şengün
-Kıvanç Tatlıtuğ
-Haluk Bilginer
-Cem Yılmaz
-Tarkan | singer
-Ajda Pekkan
-Barış Manço
+Ata Demirer
 Hadise
-Danilo Zanna
-Çağatay Ulusoy
+Tarkan | singer
+Acun Ilıcalı
+Cem Yılmaz
+Haluk Bilginer
+Alperen Şengün
+Burak Özçivit
+Jack Black
+Dwayne Johnson

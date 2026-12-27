@@ -15,21 +15,25 @@ Read `clients/doksanland/brief.md` ("Famous people"), `.claude/skills/voice-tr/S
 - Two sources opened that day, the original first (producer, channel, label, their own account). Quotes word for word, with the source, or none.
 - **Never:** love affairs and break-ups, weight, age, face or surgery, illness, pregnancy, children, family fights, courts, police, money, politics, religion, alcohol, deaths, paparazzi, "iddia edildi". Never a famous person beside a product.
 
-## The picture: four ways, in this order
+## The picture: five ways, in this order
+
+0. **A free photo of the face (every day, no mail).** Names into `clients/doksanland/face-requests.txt` (at most 15), push, two or three minutes later the branch `face-look` holds a contact sheet per person and `faces.json` with author, licence, page and date.
+   Choose the photo first, then the line: a hat, a look, a pose is half of the joke. Register: `source: "commons"`, `by`, `license`, `page`, `url`, `person`, `occasion` (what public event, when), `checked`; on the post `hook` (what is happening now) and two `sources`.
+   Search every name of the week: whoever has a premiere, a match, a song, a TV night. Is the person in the photo really the person? Compare the title and the description of the page. Rules: brief, "Famous people", 2 (a).
 
 1. **A press picture with a yes.** The producer, channel, label or agency gives it in writing. Look two to four weeks ahead (film calendar, series, albums, festivals), so the answer is there in time.
    You name the work, the owner and the address on the owner's own site; `haklar-guvenlik` sends the mail. At most three new ones a day.
 2. **A picture the famous person or their team sends us** for this use, or one Bertuğ took himself or bought.
 3. **Instagram's own Repost button** for their public post. It shows their name by itself. Only with Bertuğ's yes for that post, and his Mac on.
-4. **No face.** The story on our own looks (note, cover, numbers, notice, receipt) or a real photo of an object or a place. This never waits: make it the same day.
+4. **No face, when 0 gave nothing.** The story on our own looks (note, cover, numbers, notice, receipt) or a real photo of an object or a place. This never waits: make it the same day.
 
-**Never:** a photo from Google, a newspaper, an agency or somebody's Instagram, a screenshot, a film or TV frame, an AI face or a changed face. The name of the photographer under it does not make it ours.
-In `photos.json` every picture with a famous face has `person: "<name>"` and either `permission: "<id>"` or `supplied: "<who gave it, what right, date>"`. Without one of them the publisher refuses the post.
+**Never:** a photo from Google, Flickr or Openverse without the check of Commons, a newspaper, an agency or somebody's Instagram, a screenshot, a film or TV frame, an AI face or a changed face. The name of the photographer under it does not make it ours.
+In `photos.json` every picture with a famous face has `person: "<name>"` and `occasion` with a free licence, `permission: "<id>"` or `supplied: "<who gave it, what right, date>"`. Without one of them the publisher refuses the post.
 
 ## Every morning
 
 1. Films, series, music and TV of the next 28 days. One new request a day if somebody is worth it. Already asked? See `node tools/permissions.mjs`.
-2. One idea for the next open place of `magazin`, without a face, so the desk never stands still.
+2. One idea for the next open place of `magazin`, with a face from way 0. Two posts with a famous face a week is the minimum; fewer than that is written into the log with the reason.
 3. A yes has come: the post is made that day, with the credit exactly as the owner wants it.
 
 ## Clip hunt (Bertuğ, 27 Dec 2026: "an agent go out looking to find this video somewhere where we can use it")

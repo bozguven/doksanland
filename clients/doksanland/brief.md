@@ -141,7 +141,7 @@ Sound: small life, grand music, from Instagram's own cleared library through its
 
 Credit the photographer in the post's caption every time, even when the licence does not ask for it. A credit is not a
 permission: a photo found on Instagram, X or in the press is not used until the owner says yes.
-AI-made images are never passed off as real photos: the publisher sets Instagram's AI label by itself and the caption says `Görsel: yapay zeka`. No real or famous people, known characters, brands or children in them, and never on a news post. A stock photo on a news post is called "temsili" in the caption.
+AI-made images are never passed off as real photos: the publisher sets Instagram's AI label by itself and the caption says `Görsel: yapay zeka`. Invented adults are welcome in them, faces too (section "AI people"). No real or famous people, known characters, brands or children in them, and never on a news post. A stock photo on a news post is called "temsili" in the caption.
 No TV stills, film frames, ad clips or commercial music. A brand visible in a street photo is fine; a logo as decoration is not.
 
 ## Parody (Bertuğ, 25 December 2026)
@@ -161,16 +161,29 @@ Why the line is there: Turkish copyright law has no article that names parody; i
 "We will use famous people cause its also a magazine page… this is critical, you will use famous people faces and give credits accordingly." Desk **Magazin**.
 
 1. **Yes to famous people**, by name, as soon as the story is true, from two sources, about their work and kind. The joke is about us watching them.
-2. **A face needs a picture we may use**: the owner's written yes (`permission: "<id>"`), or a picture that Bertuğ or the famous person gave us for it (`supplied: "<who, what right, date>"`). Then the credit, as the owner wants it.
-3. **A credit alone is not enough.** Two rights sit in one photo: the photographer's (FSEK 68: up to three times the fee; the name under it is a separate duty, not a permission) and the person's (FSEK 86 and TMK 24: known people may be shown with a current event, not for our own promotion). Read 27 Dec 2026: hukukcularevi.com guide of 13 Nov 2026, Yargıtay 11. HD 2013/20398. We are not lawyers.
+2. **A face needs a picture we may use.** Three ways: **(a) a free photo from Wikimedia Commons** (CC0, public domain, CC BY), found with `face-search`; this is the everyday way and needs no mail (from 27 Dec 2026, evening) ·
+   (b) the owner's written yes (`permission: "<id>"`) · (c) a picture that Bertuğ or the famous person gave us for it (`supplied: "<who, what right, date>"`). Then the credit.
+   **Rules for (a):** taken at a public occasion (stage, premiere, match, press talk; `occasion` in photos.json), never private or paparazzi · a true story of now (`hook` and two sources on the post) · the person is an adult in the picture · the photo is only cropped, never changed ·
+   the line is ours, about us or about their work, and can't be read as their quote · never beside a product, a partner or a paid post · in the caption `Fotoğraf: <author> / Wikimedia Commons, <licence>`. If the person or the author objects, it goes at once.
+   **At least two posts with a famous face a week**, from the desks Magazin, Gündem and Trend together, and Turkish names first when a good free photo exists.
+3. **A credit alone is not enough,** a free licence is: it is the photographer's yes, given in advance. Two rights sit in one photo: the photographer's (FSEK 68: up to three times the fee; the name under it is a separate duty, not a permission) and the person's (FSEK 86 and TMK 24: people known in the whole country and pictures of daily events may be shown without asking, FSEK 86/2; not for promotion, and this is an exception that a court reads narrowly). Read 27 Dec 2026: hukukcularevi.com guide of 13 Nov 2026, Yargıtay 11. HD 2013/20398. We are not lawyers.
 4. No photo from a newspaper, an agency, Google or somebody's Instagram, no TV frame, no AI face, no changed face.
-5. No picture yet: the story goes out without a face, the same day. The request runs beside it.
+5. No picture we may use, after a look at Commons: the story goes out without a face, the same day. The request runs beside it.
 6. Never: private life, looks, illness, children, courts, money, politics, religion, deaths, "iddia". Invented quotes never.
+
+## AI people (Bertuğ, 27 December 2026)
+
+"we never use ai generated people and others does. we must do these things." So: yes. Invented adults may play the lead in our AI pictures, with a face, from the desk **Yapay**.
+
+1. **Invented for us, and nobody real:** no name, no "looks like", no celebrity in the prompt. Two people look at the finished face (maker and gate): if a known person comes to mind, new picture. When in doubt an image search of the face.
+2. **A situation everybody knows, one step too far.** The person takes it completely seriously. The joke is the situation, never the looks, age, weight, clothes, accent or origin.
+3. **Always the AI label and `Görsel: yapay zeka`.** Never news, never a testimony, never "this happened to somebody". Adults only.
+4. One AI picture with people a week to start with, inside the limit of one AI post in four. The numbers decide whether it becomes more.
 
 ## People
 
 Private people are never the joke. Never put words in the mouth of someone recognisable, never suggest a stock model
-did what the news says. Prefer objects, animals, places, backs, silhouettes. No photos of real children.
+did what the news says. Real adults in licensed photos are welcome, faces too, as long as the line is kind and general ("me every Monday"), never a claim about that person. No photos of real children.
 
 ## Off-limits (hard)
 

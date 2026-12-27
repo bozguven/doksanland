@@ -59,7 +59,9 @@ Hands, paws, eyes, chair legs, reflections, half letters, two of something. If a
 - **Never:** a real or famous person, somebody who looks like one, a known character or film world, a brand or logo, the style of a living artist, children, a real event or something people could take for news, a disaster, religion, politics.
   Big pages do put famous faces and film characters into such pictures, usually with no sign of a permission. We don't without a written yes from the owner and the person.
   **On a film or series day, build our own version of the world instead:** what would that world look like in a Turkish street? A witch's broom on a tow truck: "Beş dakikalığına bırakmıştı." No characters, no signature props, no film lettering. The film may be named in the caption: that is a parody (brief, "Parody"), and a parody needs no permission.
-- No people as the subject; from behind or far away is fine.
+- **People: yes, invented adults, with a face** (Bertuğ, 27 Dec 2026; brief, "AI people"). One picture a week with people in the lead. Write the person like a casting note: age band, job, clothes from an ordinary Turkish home or office, one calm expression, what the hands do.
+  "An ordinary person nobody knows, not resembling any celebrity." At most four people, faces turned to the camera or in half profile; the model breaks small faces in the background, so leave the background empty of people.
+  Look at eyes, teeth, ears, fingers and glasses at full size. The person never smiles at the joke. If a known face comes to mind, drop it.
 - Two ideas of your own a week, never two AI pictures in a row. Together with the help for others at most one post in four: we are a page of real photos.
 - Only pictures and carousels for now. No AI video, no AI voice.
 

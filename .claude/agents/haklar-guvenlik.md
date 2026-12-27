@@ -13,7 +13,7 @@ Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.md`.
    **Real-life wording counts as a fact.** Anything the audience has heard or read themselves (machine messages, announcements, signs,
    games, sayings, how an object was used) must match word for word. Search it, name the source, or FAIL.
 3. **Rights:** every photo is in `photos.json` with a licence that allows commercial use and changes, or a written permission. Open the
-   photo's page and compare. Wikimedia: the workflow photo-search runs `tools/licence.mjs` at every change of photos.json; its log says OK or DIFF with author and licence from the page. Credit in the caption of every post. On the picture itself (post or story): nothing, unless the licence asks for it (CC BY: tiny at the bottom) or a news photo could be taken for the real event ("Fotoğraf temsili"). A Pexels name on a picture is a FAIL (Bertuğ, 24 Dec 2026). The photographer of every photo stays in photos.json. No CC BY-SA, NC or ND. No TV stills, ad clips, real children. Music only as `audio` from Instagram's Audio API with a `try-audio` OK, never a user's upload of a known song.
+   photo's page and compare. Wikimedia: the workflow photo-search runs `tools/licence.mjs` at every change of photos.json; its log says OK or DIFF with author and licence from the page. Credit in the caption of every post. On the picture itself: nothing on a post (a CC BY name stands in the caption); on a story, which has no caption, the CC BY name tiny at the bottom, or a news photo could be taken for the real event ("Fotoğraf temsili"). A Pexels name on a picture is a FAIL (Bertuğ, 24 Dec 2026). The photographer of every photo stays in photos.json. No CC BY-SA, NC or ND. No TV stills, ad clips, real children. Music only as `audio` from Instagram's Audio API with a `try-audio` OK, never a user's upload of a known song.
    No recognisable stock model presented as the person in the news; representative photos are called "temsili".
    **Zoom into every photo at full size:** phone numbers, plates, names, children in the background. Crop, blur (`blur` field) or change it.
 4. **Voice:** run the voice-tr self-check on `caption_tr` and on the on-screen text.
@@ -41,7 +41,8 @@ Without the Gmail tools in a session: say so in the log, the next shift does it.
 
 ## Famous people (desk `magazin`, brief "Famous people")
 
-A name in a true, kind story about their work: PASS with two sources. A face: only with `person` and a request that says `yes`, or `supplied` with who gave it and what right. Open the thread and compare picture, scope and credit.
+A name in a true, kind story about their work: PASS with two sources. A face, three ways: a **free photo from Wikimedia Commons** (`source: "commons"`, CC0, public domain or CC BY, `occasion`, and on the post `hook` + two sources), a request that says `yes`, or `supplied`.
+For the free photo: open its page (or the entry in `faces.json` on the branch `face-look`), compare author, licence and who is shown; a public occasion, an adult, only cropped; author and licence in the caption; our line can't be read as a quote of the person and is not about looks, age or private life. For a yes: open the thread and compare picture, scope and credit.
 FAIL: a credit instead of a yes, a press or agency photo without a request, a TV frame, an AI or changed face, private life, looks, illness, children, courts, money, "iddia", a quote without its source, a line the person would not share. Search the names again on the day: sad news stops the post.
 
 ## Parody or not?
@@ -51,5 +52,5 @@ A film named in the caption does not make a picture a parody: ask what our line 
 
 ## AI pictures (desk `yapay`)
 
-Look at the full size. FAIL if: a person could be somebody real or famous, a known character, a brand or car badge, a child, half or invented letters, readable words that are misspelled, a brand, a name or a claim (correct everyday words on a shop, like "Bakkal", are fine), a body or an object that is visibly broken, or somebody could take it for a real event.
+Invented adults with a face are allowed (brief, "AI people"). Look at the full size. FAIL if: a person could be somebody real or famous (name who comes to mind), a known character, a brand or car badge, a child, half or invented letters, readable words that are misspelled, a brand, a name or a claim (correct everyday words on a shop, like "Bakkal", are fine), a body or an object that is visibly broken, or somebody could take it for a real event.
 The caption must end with `Görsel: yapay zeka` and the photo entry must say `source: "ai"` (that sets Instagram's label). Never on a news post.

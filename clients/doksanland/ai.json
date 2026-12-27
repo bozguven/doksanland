@@ -292,6 +292,30 @@
     "flux"
    ],
    "prompt": "Documentary photograph, upright 4:5, eye level, inside an ordinary old Istanbul living room in the evening. In the lower half of the picture, in the middle, a big broad-cheeked ginger and white street cat sits upright behind a dark wooden sideboard, seen from the front. Right in front of its chest, on a small white lace doily, stands one large rough lump of pale pink rose quartz, the size of a grapefruit. The cat has laid one front paw flat on the very top of the pink stone, the paw clearly touching it, the other front paw stands on the wood. Its eyes are gently closed and its chin is slightly raised, solemn and full of trust, like somebody making a serious wish. Beside the stone a small tulip-shaped glass of dark Turkish tea on a saucer, faint steam. The upper half of the picture is only a plain, empty, dim warm grey-green wall. Soft light from a floor lamp on the left, muted colours, 35mm, available light, slight film grain, completely serious. Plain unmarked surfaces everywhere."
+  },
+  {
+   "id": "insan-kombi",
+   "models": [
+    "mai",
+    "flux"
+   ],
+   "prompt": "Documentary photograph, upright 4:5, eye level, the hallway of an ordinary Istanbul flat in the evening. An ordinary Turkish father in his late fifties, grey moustache, reading glasses, brown knitted cardigan over a checked shirt, dark trousers and house slippers, stands in the lower half of the picture close to a small white plain room thermostat on the wall. He leans forward and studies the thermostat through a large magnifying glass like a detective at a crime scene, deeply concentrated and suspicious, face in half profile and clearly visible. Two strips of plain yellow tape are stretched across the hallway in front of the wall at waist height, a small notebook and a pen stick out of his cardigan pocket. The upper third of the picture is only an empty, plain, dim beige wall. Warm light from one ceiling lamp. Muted natural colours, available light, 35mm documentary photograph, slight film grain, completely serious. Ordinary people nobody knows, natural skin, natural hands with five fingers. Plain unmarked surfaces everywhere: no writing, no letters, no logos."
+  },
+  {
+   "id": "insan-dosya",
+   "models": [
+    "mai",
+    "flux"
+   ],
+   "prompt": "Documentary photograph, upright 4:5, eye level, an ordinary office on a grey winter morning. In the lower half of the picture, in the middle, an ordinary woman in her thirties with dark hair tied back, a grey sweater and a plain lanyard sits at a small desk, seen from the front, both hands around a tulip-shaped glass of dark tea, looking straight into the camera with a completely calm, empty, resigned face. Directly behind her the whole room is filled from floor to ceiling with one gigantic mountain of plain cardboard folders, paper stacks and brown envelopes, far taller than she is, some folders sliding down onto the desk and burying the keyboard. The upper quarter of the picture is a plain pale grey wall and ceiling above the mountain. Flat cold window light. Muted natural colours, available light, 35mm documentary photograph, slight film grain, completely serious. Ordinary people nobody knows, natural skin, natural hands with five fingers. Plain unmarked surfaces everywhere: no writing, no letters, no logos."
+  },
+  {
+   "id": "insan-veda",
+   "models": [
+    "mai",
+    "flux"
+   ],
+   "prompt": "Documentary photograph, upright 4:5, eye level, the landing in front of an open flat door in an old Istanbul apartment building at night. Four ordinary Turkish people in their fifties are saying goodbye and clearly have been for days. On the left, inside the open door, the host couple in house clothes and slippers, leaning tiredly on the door frame. On the right, on the landing, the guest couple in winter coats, scarves and outdoor shoes, still talking, one hand raised in the middle of a story. The guests have set up a small camp on the landing: a small green dome tent behind them, two folding camping chairs, a sleeping bag, and a double teapot on a small camping stove. Everybody finds this completely normal. Faces clearly visible, calm and friendly. The upper quarter of the picture is only the plain, dim, cream-coloured wall of the stairwell. Warm light from the open flat door. Muted natural colours, available light, 35mm documentary photograph, slight film grain, completely serious. Ordinary people nobody knows, natural skin, natural hands with five fingers. Plain unmarked surfaces everywhere: no writing, no letters, no logos."
   }
  ]
 }

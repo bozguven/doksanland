@@ -9,6 +9,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 27 Dec 2026, evening: "we never used real faces on our posts… other pages use these and we are far away from it" and "we never use ai generated people and others does". True, and our own rules did it: a face was allowed only after a written yes, and AI pictures had to be "without people". Nobody had looked at Wikimedia Commons, where photographers give free photos of famous people. Changed the same evening: brief, "Famous people" 2 (a) and "AI people".
 - 27 Dec 2026, evening: "there is an editor in chief who must decide but [the second chooser] sends a dm and pushes to publish… then suddenly its there". One run had played the desks and the editor. The decision is a separate step now, blind to whose idea it is, with a reason in the control room.
 - 27 Dec 2026, evening: "nothing open show for this week". Every day until New Year was filled with four finished posts. Now three at most, and one evening place a day stays open.
 - 27 Dec 2026, evening: "we have already did some posts… before… styles… but i still see these posts". A post made before a lesson is measured against the lesson, or it goes. Being finished is no reason to publish.
