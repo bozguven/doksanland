@@ -1167,7 +1167,7 @@
     },
     {
       "id": "N73",
-      "date": "2027-01-07",
+      "date": "2027-01-14",
       "time": "12:17",
       "desk": "konuk",
       "pick": 66,
@@ -1201,8 +1201,8 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:19Z",
-        "why": "The question comes at lunch too, and the road sign breaks the row of photos and clips in this week. The evening stays free for the talk of the day.",
+        "at": "2026-12-27T22:23Z",
+        "why": "The sign is still the best way to tell the lunch question, but we made a joke about the same question on 25 December. Three weeks later, at lunch on a working day, it is fresh again.",
         "of": "13hl65f"
       },
       "moved": [
@@ -1217,6 +1217,12 @@
           "to": "2027-01-07 12:17",
           "on": "2026-12-27T22:19",
           "why": "The question comes at lunch too, and the road sign breaks the row of photos and clips in this week. The evening stays free for the talk of the day."
+        },
+        {
+          "from": "2027-01-07 12:17",
+          "to": "2027-01-14 12:17",
+          "on": "2026-12-27T22:23",
+          "why": "The sign is still the best way to tell the lunch question, but we made a joke about the same question on 25 December. Three weeks later, at lunch on a working day, it is fresh again."
         }
       ]
     },
@@ -1449,8 +1455,11 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:22:00+03:00"
+      },
       "subjects": [
         "sesli mesaj",
         "telefonda konuş"
@@ -1492,6 +1501,12 @@
         "at": "2026-12-27T22:19Z",
         "why": "The phone receipt also counts a long goodbye, so it can't stand one day before the guests at the door. It gets a working day of its own in February.",
         "of": "gkxi1e"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:22:00+03:00",
+        "note": "Pexels page opened: Eda Yurtkuran, free; photo last used 26 Dec (N03); numbers are an obvious joke; no brand, no person; new day 9 Feb checked, 27 days after the receipt N71."
       }
     },
     {
@@ -2681,8 +2696,11 @@
         "n33-n1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:22:00+03:00"
+      },
       "sources": [
         "https://www.cottgroup.com/tr/blog/calisma-hayati/item/resmi-tatil-gunleri-ve-mesai-hesaplama",
         "https://www.haber32.com.tr/2027-resmi-tatil-takvimi-bayramlar-hangi-gune-denk-geliyor-kopru-gunleriyle-kac-gun-tatil-yapilabilir"
@@ -2725,6 +2743,12 @@
         "why": "Now it is a joke and not a list of dates: everybody wants the same two days and one person asks who will be there. After the file mountain in the morning it is the second look of the day.",
         "over": "The first version with six animals",
         "of": "plp7hd"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:22:00+03:00",
+        "note": "19 May 2027 is a Wednesday and the last feast day (CottGroup, haber32 opened); leave on 20 and 21 May gives 15 to 23 May, nine days; only leave planning, no joke about the feast; invented first names; no photo, no brand."
       }
     },
     {
@@ -3126,10 +3150,13 @@
         "n42-n1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "credit": null,
       "pick": 17,
-      "approval": null,
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:22:00+03:00"
+      },
       "send_to": "the colleague at the next desk",
       "notes": "Pick of the second chooser. The editor in chief said yes on 26 Dec (Bertuğ: the editor decides). Next: rights gate. 27 Dec 2026: same joke, new form, after the editor looked at the whole plan again.",
       "subjects": [
@@ -3160,6 +3187,12 @@
         "why": "As a notice it is finally funny: the ribbon goes back by six, and somebody in sales has a ribbon but no mandarin. Much better than the sad office photo.",
         "over": "The first version as a photo",
         "of": "1i6pdb8"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:22:00+03:00",
+        "note": "AI background, source ai and Görsel: yapay zeka set the label; original and render opened: no brand, letters or visible person; no company named; joke ours; N63 now 15 days later."
       }
     },
     {
@@ -3176,10 +3209,13 @@
         "n43-n1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "credit": null,
       "pick": 18,
-      "approval": null,
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:22:00+03:00"
+      },
       "send_to": "the friend who just got a \"naber\" from an ex",
       "notes": "Pick of the second chooser. The editor in chief said yes on 26 Dec (Bertuğ: the editor decides). Next: rights gate. 27 Dec 2026: same joke, new form, after the editor looked at the whole plan again.",
       "subjects": [
@@ -3222,6 +3258,12 @@
         "why": "The proverb is now an answer from a friend, and the last two words finish it. It needs no donkey and no explanation any more.",
         "over": "The first version with the donkey",
         "of": "c4j739"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:22:00+03:00",
+        "note": "20 Jan 2027 is a Wednesday, clock 21.43 equals the posting minute, last message 21.42; proverb exact; Pexels page opened: iam hogir, free; two blurred adults, not recognisable; no messenger or phone brand; new render if moved."
       }
     },
     {
@@ -3576,11 +3618,12 @@
         "n54-c3",
         "n54-c4"
       ],
-      "needs": [
-        "the editor in chief looks at the new version, then the rights gate"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:22:00+03:00"
+      },
       "credit": null,
       "subjects": [
         "whatsapp sticker",
@@ -3601,16 +3644,16 @@
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-27T10:41:26+03:00",
-        "note": "Second gate after a FAIL on 27 Dec: clean outline, spelling right, no messenger logo or colours, no private name; five points checked one by one. New date 8 Jan checked: nothing in the chats lies in the future, N39 18 days later."
+        "at": "2026-12-28T01:22:00+03:00",
+        "note": "Four new pictures opened at full size: WhatsApp's colours but no name or logo, cat sticker AI and clean, no private name; Görsel: yapay zeka and source ai; Fri 8 Jan 20:52 is after every time under 'Bugün'; third and last konuk post of that week. Replaces the note of 27 Dec."
       },
       "star": "yazi",
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:18Z",
-        "why": "The new last slide saves it: a group I am not in, and nobody knows who I am, but I come every week. The green messages make clear at once who is speaking.",
-        "of": "1me2llj"
+        "at": "2026-12-27T22:23Z",
+        "why": "The new last slide saves it: a group I am not in, and nobody knows who I am, but I come every week. The green messages make clear at once who is speaking. Only the clock on one message changed since then: the question comes before the evening.",
+        "of": "3g9vx3"
       },
       "design": {
         "tried": [
@@ -3941,9 +3984,8 @@
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-27T12:58:03+03:00",
-        "note": "Taping 20 Dec, airing 31 Dec on TV8 and Murat Boz on the jury confirmed by Milli Gazete and Sporx; no face, no TV frame; repeat with N56 removed; a second, independent gate judged the changed line; n62-check on 29 Dec must be clean",
-        "restyled": "28 Dec 2026, haklar-guvenlik: PASS for the new lettering or chat colours, every word unchanged"
+        "at": "2026-12-28T01:22:00+03:00",
+        "note": "New drawing opened at full size: no messenger name or logo, spelling right, last message 14:52 before the post at 15:08; taping 20 Dec, TV8 on Thu 31 Dec and Murat Boz on the jury read again at Milli Gazete on 28 Dec; no face, no TV frame; check on 29 Dec stays."
       },
       "approval": {
         "standing": "2026-12-24",
@@ -4588,7 +4630,8 @@
           "on": "2026-12-27T22:18",
           "why": "The film everybody knows from these weeks, turned into what we all wish for on a full evening. The grown-up face and the caption with eleven guests make it land."
         }
-      ]
+      ],
+      "fixed": "New Year's Eve"
     },
     {
       "id": "N83",
@@ -4642,11 +4685,8 @@
         "n84-1"
       ],
       "credit": null,
-      "needs": [
-        "editor in chief: place in the plan and yes or no",
-        "rights gate"
-      ],
-      "status": "draft",
+      "needs": [],
+      "status": "ready",
       "approval": null,
       "star": "insan",
       "subjects": [
@@ -4667,7 +4707,13 @@
           "on": "2026-12-27T22:18",
           "why": "Everything we put off in December sits behind her as a mountain, and she drinks her tea. A strong picture for the first hour of the first working day."
         }
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:22:00+03:00",
+        "note": "AI people: picture opened at full size and zoomed, nobody real comes to mind, adult, hands and glass intact, no brand or letters; caption ends with Görsel: yapay zeka, source ai; joke is the situation; no same joke in 14 days."
+      }
     },
     {
       "id": "N85",
@@ -4683,11 +4729,8 @@
         "n85-1"
       ],
       "credit": null,
-      "needs": [
-        "editor in chief: place in the plan and yes or no",
-        "rights gate"
-      ],
-      "status": "draft",
+      "needs": [],
+      "status": "ready",
       "approval": null,
       "star": "insan",
       "subjects": [
@@ -4709,7 +4752,13 @@
           "on": "2026-12-27T22:18",
           "why": "A father investigating half a degree with a magnifying glass is a scene from every home, played completely seriously. It gets a week of its own, away from the stove and the other invented people."
         }
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:22:00+03:00",
+        "note": "AI people: picture opened at full size and zoomed, nobody real comes to mind, adult, no brand, badge or letters; Görsel: yapay zeka and source ai; no price or bill in it; five days after the stove (N08), other joke."
+      }
     },
     {
       "id": "N86",
@@ -4725,11 +4774,8 @@
         "n86-1"
       ],
       "credit": null,
-      "needs": [
-        "editor in chief: place in the plan and yes or no",
-        "rights gate"
-      ],
-      "status": "draft",
+      "needs": [],
+      "status": "ready",
       "approval": null,
       "star": "insan",
       "subjects": [
@@ -4756,7 +4802,13 @@
           "on": "2026-12-27T22:19",
           "why": "The guests camping at the door need distance to the guest receipt, or the second one is only a repeat. A Saturday evening is still the right moment."
         }
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:22:00+03:00",
+        "note": "AI people: four invented adults, nobody real comes to mind, no brand or letters, bodies intact; Görsel: yapay zeka and source ai; 17 days after the guest receipt N71."
+      }
     },
     {
       "id": "N90",
@@ -4830,8 +4882,8 @@
     },
     {
       "id": "N81",
-      "date": "2027-01-08",
-      "time": "12:27",
+      "date": "2027-01-05",
+      "time": "14:23",
       "desk": "magazin",
       "channel": "instagram",
       "format": "post",
@@ -4861,10 +4913,10 @@
       ],
       "send_to": "the colleague who left with a goodbye mail and came back",
       "decision": {
-        "verdict": "later",
+        "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:18Z",
-        "why": "Leaving with a goodbye mail and coming back in another position is a strong office joke, but there is no picture yet to judge. It needs a free portrait in which people know him at once, and it works just as well in January.",
+        "at": "2026-12-27T22:23Z",
+        "why": "A face everybody knows at once, and a look like the first day back in the old office: the line about the new position fits it perfectly. It goes out in the first working week, while his film is in the cinemas.",
         "of": "13vhwtf"
       },
       "moved": [
@@ -4873,6 +4925,12 @@
           "to": "2027-01-08 12:27",
           "on": "2026-12-27T22:18",
           "why": "Leaving with a goodbye mail and coming back in another position is a strong office joke, but there is no picture yet to judge. It needs a free portrait in which people know him at once, and it works just as well in January."
+        },
+        {
+          "from": "2027-01-08 12:27",
+          "to": "2027-01-05 14:23",
+          "on": "2026-12-27T22:23",
+          "why": "A face everybody knows at once, and a look like the first day back in the old office: the line about the new position fits it perfectly. It goes out in the first working week, while his film is in the cinemas."
         }
       ]
     },
@@ -4937,11 +4995,12 @@
       "visuals": [
         "n101-1"
       ],
-      "needs": [
-        "the editor in chief decides, then the rights gate"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:22:00+03:00"
+      },
       "credit": null,
       "star": "yazi",
       "send_to": "the one at home who turns the batteries around",
@@ -4971,7 +5030,13 @@
           "on": "2026-12-27T22:19",
           "why": "The remote control batteries belong to a Sunday at home, and the day would be empty after the other moves. A drawn line between two photos is also good for the page."
         }
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:22:00+03:00",
+        "note": "Picture opened at full size: drawn line, all words ours and spelled right, no photo, brand or person; true on any Sunday; no same joke in 14 days."
+      }
     },
     {
       "id": "N102",
@@ -4986,11 +5051,12 @@
       "visuals": [
         "n102-1"
       ],
-      "needs": [
-        "the editor in chief decides, then the rights gate"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:22:00+03:00"
+      },
       "credit": null,
       "star": "yazi",
       "send_to": "the brother or sister who asked for the same thing",
@@ -5020,7 +5086,13 @@
           "on": "2026-12-27T22:18",
           "why": "One sentence that every child of a Turkish father has heard, with a year that makes it a story. It stands far from the other post about putting things off."
         }
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:22:00+03:00",
+        "note": "Picture opened at full size: one sentence, spelling right, no photo or person; joke about a phrase, kind; 24 days after N84 ('bakarız')."
+      }
     },
     {
       "id": "N103",
@@ -5035,11 +5107,12 @@
       "visuals": [
         "n103-1"
       ],
-      "needs": [
-        "the editor in chief decides, then the rights gate"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:22:00+03:00"
+      },
       "credit": null,
       "star": "yazi",
       "send_to": "the cousin with the same aunt",
@@ -5062,6 +5135,12 @@
         "at": "2026-12-27T22:18Z",
         "why": "The roses and the rainbow letters are exactly right, and then the aunt says that she saw you read it. Loud and ugly on purpose, which our page needs. Right for a Sunday morning.",
         "of": "1r9ghpj"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:22:00+03:00",
+        "note": "Picture opened at full size: no brand, no person; roses CC0 by Gkm563 (licence.mjs log OK); kind to the aunt, no private name; no same joke in 14 days."
       }
     },
     {
@@ -5077,11 +5156,12 @@
       "visuals": [
         "n104-1"
       ],
-      "needs": [
-        "the editor in chief decides, then the rights gate"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:22:00+03:00"
+      },
       "credit": null,
       "star": "esya",
       "send_to": "everybody whose mother covers things with lace",
@@ -5106,6 +5186,12 @@
         "why": "Telephone, lace, mixed media: the museum label is the joke, not the memory. The one post about an old object in the second half of January.",
         "over": "N105, the other post about old objects",
         "of": "1khqpz1"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:22:00+03:00",
+        "note": "Picture opened at full size; Pexels page opened: Yeşim Dereci, free; photo last used 26 Dec (N03), 24 days before; museum label is an obvious joke, no brand or person."
       }
     },
     {

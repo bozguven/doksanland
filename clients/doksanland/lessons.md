@@ -74,6 +74,8 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From the rights gate (what failed, so nobody does it twice)
 
+- 28 Dec 2026: when a post moves, count the days again to the post that its old gate note named. N71 had passed because it stood 19 days after N16; the move made it 10. The same joke needs 14 days.
+- 28 Dec 2026: a number from a chart needs the date of the chart: a new one can come out between writing and posting (N80). And in sports photos look for ball boys and girls (N87).
 - 27 Dec 2026: the punchline of a group chat (N62) fell off the bottom of the picture and the renderer said nothing. chat.html now refuses text that runs off. At most four messages under a two-line title, and the last one is the joke.
 - 27 Dec 2026: compare a new post with the stories of the same days too, not only with posts ("geliyorum" stood in a story, a post and the new one). The same clock time in three captions (23.40) is a repeat as well. And open the corner of the photo that the paper leaves free: a flag and foreign letters sat there (N68).
 - 27 Dec 2026: before a post is moved, read the captions of its new neighbours, not only their animals. N14 and N24 both said "mother saw it" and landed 23 hours apart. The caption is a punchline too.
