@@ -4353,7 +4353,7 @@
     {
       "id": "N80",
       "date": "2026-12-29",
-      "time": "10:52",
+      "time": "19:42",
       "desk": "magazin",
       "channel": "instagram",
       "format": "post",
@@ -4442,6 +4442,85 @@
         "Timothée Chalamet"
       ],
       "send_to": "your mother"
+    },
+    {
+      "id": "N84",
+      "date": "2027-01-04",
+      "time": "13:41",
+      "desk": "yapay",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "“Yılbaşından sonra bakarız.” Yılbaşından sonra: (dosya dağı, yapay zeka insan)",
+      "caption_tr": "aralıkta söz verilmişti, ocak geldi.\n\nGörsel: yapay zeka",
+      "visuals": [
+        "n84-1"
+      ],
+      "credit": null,
+      "needs": [
+        "editor in chief: place in the plan and yes or no",
+        "rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
+      "subjects": [
+        "=dosya"
+      ],
+      "send_to": "the colleague who postponed everything in December"
+    },
+    {
+      "id": "N85",
+      "date": "2027-01-07",
+      "time": "19:52",
+      "desk": "yapay",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Kombiye dokunan olmuş. (baba soruşturmada, yapay zeka insan)",
+      "caption_tr": "21 dereceydi, şu an 21,5. ev halkı ifade veriyor.\n\nGörsel: yapay zeka",
+      "visuals": [
+        "n85-1"
+      ],
+      "credit": null,
+      "needs": [
+        "editor in chief: place in the plan and yes or no",
+        "rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
+      "subjects": [
+        "kombi",
+        "doğalgaz"
+      ],
+      "send_to": "the sibling who turned it up"
+    },
+    {
+      "id": "N86",
+      "date": "2027-01-10",
+      "time": "21:18",
+      "desk": "yapay",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "“Hadi biz kaçtık.” Üçüncü gün. (kapıda vedalaşma, yapay zeka insan)",
+      "caption_tr": "asansörü iki kere çağırdılar, ikisinde de konu açıldı.\n\nGörsel: yapay zeka",
+      "visuals": [
+        "n86-1"
+      ],
+      "credit": null,
+      "needs": [
+        "editor in chief: place in the plan and yes or no",
+        "rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
+      "subjects": [
+        "=misafir"
+      ],
+      "send_to": "the mother who says goodbye for an hour"
     },
     {
       "id": "N90",
