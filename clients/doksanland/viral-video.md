@@ -29,7 +29,7 @@ news agency video · a bio that says "no repost" · a cut or covered watermark �
 
 1. **Who filmed it?** The owner's own post, not the page that shared it. Unknown after one round: only our own version.
 2. **The file:** `gh api -X POST repos/bozguven/doksanland/actions/workflows/viral.yml/dispatches -f ref=main -f 'inputs[key]=<name>' -f 'inputs[handle]=<owner>' -f 'inputs[link]=<the owner's post>'`
-   (Meta's official API, professional accounts only). It puts `clip-<name>.mp4` and a contact sheet into the private inbox. No file there: Repost button or our own version. We do not download it another way.
+   (Meta's official API, professional accounts only). It puts `clip-<name>.mp4` and a contact sheet into the private inbox. Tested on 27 Dec 2026: most pages give the file (heterosavar 13 of 14 videos, uberkuloz 48 of 49), some never (nuri.cetin 0 of 50); `key=probe` with handles counts it. No file there: Repost button or our own version. We do not download it another way.
 3. **Register** in `clips.json`: `"source": "viral"`, `"owner": "@…"`, `"page"`, `"file": "clip-<name>.mp4"`, `"why"` (where it is everywhere), `"license": "none (viral rule)"`, `"shows"`, `"people"`, `"checked"`; a famous person: `"person"`, and on the item `hook` and two `sources`.
 4. **Reel** as always (desk Video), 7 to 12 seconds, not the whole video. Sound: Instagram's library, or `own_sound` when the sound is the joke and holds no song. Caption: `Video: @owner`.
 5. **Rights gate, editor, autopilot** as for every post. No extra yes from Bertuğ per video.
