@@ -1,31 +1,31 @@
 {
  "_": "Written by tools/usage.mjs. Shown in the control room, page Usage.",
- "at": "2026-12-27T18:21:00.444Z",
- "pictures_asked": 34,
+ "at": "2026-12-27T18:44:15.299Z",
+ "pictures_asked": 36,
  "mails_sent": 4,
  "services": {
   "vercel": {
-   "left": 3.3,
-   "total_used": 1.7,
-   "at": "2026-12-27T18:21:00.444Z"
+   "left": 3.15,
+   "total_used": 1.85,
+   "at": "2026-12-27T18:44:15.299Z"
   },
   "instagram": {
    "used": 6,
    "of": 100,
-   "at": "2026-12-27T18:21:00.444Z"
+   "at": "2026-12-27T18:44:15.299Z"
   },
   "github": {
-   "runs_24h": 1074,
+   "runs_24h": 1080,
    "publisher_24h": 296,
    "size_mb": 386,
    "public": true,
-   "at": "2026-12-27T18:21:00.444Z"
+   "at": "2026-12-27T18:44:15.299Z"
   }
  },
  "months": {
   "2026-12": {
    "start": 0.536035,
-   "used": 1.1668
+   "used": 1.3116
   }
  }
 }
