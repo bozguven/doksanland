@@ -32,6 +32,7 @@
 .b{background:#fff;border-radius:28px;border-top-left-radius:6px;padding:20px 30px 16px;max-width:900px;box-shadow:0 2px 4px #0002}
 .b em,.kk em{display:block;font:700 32px/1.2 Archivo;font-style:normal;color:#2c5fc4;margin-bottom:6px}
 .b p{font:700 54px/1.2 Archivo}.b time{display:block;text-align:right;font:700 26px/1 Archivo;color:#7d889d;margin-top:8px}
+.sm .b{padding:16px 28px 14px}.sm .b p{font-size:46px}.sm .b em{font-size:29px;margin-bottom:3px}.sm .b time{margin-top:3px}
 .kk{position:relative}.kk em{display:inline-block;background:#fff;border-radius:16px;padding:9px 20px;color:#c4432c}.kk img{display:block;filter:drop-shadow(0 5px 10px #0004)}
 .kk time{position:absolute;right:-70px;bottom:8px;background:#fff;color:#55617a;font:700 26px/1 Archivo;padding:10px 16px;border-radius:14px}
 .scr .in{display:flex;align-items:center;gap:22px;padding:0 48px 40px}.scr .in span{flex:1;background:#fff;border-radius:50px;padding:27px 38px;font:700 34px/1 Archivo;color:#8a94a8}
@@ -39,7 +40,8 @@
 </style></head><body><script>
 const c=window.CARD,e=(s='')=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const S=c.screen,line=x=>x.day?`<div class="d">${e(x.day)}</div>`:x.say?`<div class="b"><em>${e(x.from)}</em><p>${e(x.say)}</p><time>${e(x.at)}</time></div>`:`<div class="kk"><em>${e(x.from)}</em><img src="${e(c.photo_url)}" style="height:${+x.sticker||400}px"><time>${e(x.at)}</time></div>`;
-if(S)document.body.innerHTML=`<div class="card scr">${c.text?`<div class="top"><div class="t">${e(c.text)}</div></div>`:''}<div class="bar"><svg width="30" height="50" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M25 5 5 25 25 45"/></svg><u>${e(S.name[0])}</u><div><b>${e(S.name)}</b><small>${e(S.who)}</small></div></div><div class="ch">${c.chat.map(line).join('')}</div><div class="in"><span>&nbsp;</span><i><svg width="40" height="40" fill="#fff"><path d="M5 4 38 20 5 36 10 20z"/></svg></i></div></div>`;
+if(S)document.body.innerHTML=`<div class="card scr">${c.text?`<div class="top"><div class="t">${e(c.text)}</div></div>`:''}<div class="bar"><svg width="30" height="50" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M25 5 5 25 25 45"/></svg><u>${e(S.name[0])}</u><div><b>${e(S.name)}</b><small>${e(S.who)}</small></div></div><div class="ch${c.chat.filter(x=>x.say).length>3?' sm':''}">${c.chat.map(line).join('')}</div><div class="in"><span>&nbsp;</span><i><svg width="40" height="40" fill="#fff"><path d="M5 4 38 20 5 36 10 20z"/></svg></i></div></div>`;
 else document.body.innerHTML=`<div class="card"><div class="t">${e(c.text)}</div><div class="ch">${c.chat.map(x=>x.group?`<div class="g">${e(x.group)}</div>`:x.day?`<div class="d">${e(x.day)}</div>`:x.say?`<div class="s">${e(x.say)}</div>`:x.me?`<div class="m">${e(x.me)}</div>`:`<img class="k" src="${e(c.photo_url)}" style="height:${+x.sticker||240}px">`).join('')}</div><div class="ft${c.foot==='right'?' r':''}"><i></i>DOKSANLAND</div></div>`;
-Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode())]).then(()=>document.body.dataset.ready='1',()=>document.body.dataset.ready='0');
+Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode())]).then(()=>{const C=document.querySelector('.card'),h=C.querySelector('.ch'),I=C.querySelector('.in'),L=h.lastElementChild,end=I?I.getBoundingClientRect().top:h.getBoundingClientRect().top+1350,low=I?I.getBoundingClientRect().bottom>1351:C.scrollHeight>1351;
+  document.body.dataset.ready=low||L.getBoundingClientRect().bottom>end?'too long':'1'},()=>document.body.dataset.ready='0');
 </script></body></html>

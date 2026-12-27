@@ -1328,8 +1328,35 @@
  {
   "id": "n62-1",
   "format": "post",
-  "photo": "koltuk-battaniye",
-  "text": "Televizyondakiler\nyeni yıla 20 Aralık'ta girdi.\nBabam giremeden uyuyacak.",
-  "at": "top"
+  "text": "Televizyon yeni yıla\nerken girmiş.",
+  "screen": {
+   "name": "Aile",
+   "who": "Annem, Babam, Ablam"
+  },
+  "chat": [
+   {
+    "day": "29 Aralık"
+   },
+   {
+    "say": "O Ses'in yılbaşı 20 Aralık'ta çekilmiş",
+    "from": "Ablam",
+    "at": "14:31"
+   },
+   {
+    "say": "e onlar girdi yani 2027'ye",
+    "from": "Annem",
+    "at": "14:33"
+   },
+   {
+    "say": "sorsana nasılmış",
+    "from": "Annem",
+    "at": "14:33"
+   },
+   {
+    "say": "sonunu söylemeyin",
+    "from": "Babam",
+    "at": "14:52"
+   }
+  ]
  }
 ]
