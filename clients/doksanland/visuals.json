@@ -398,7 +398,8 @@
   "text": "Pazartesi, 12:19.\nHafta çok yoğun geçti.",
   "at": "top",
   "focus": "92% 100%",
-  "zoom": 1.55
+  "zoom": 1.55,
+  "type": "etiket"
  },
  {
   "id": "n22-1-text",
@@ -478,7 +479,8 @@
   "format": "story",
   "photo": "tencere",
   "text": "Salı, 19:08.\nHerkes “geliyorum” dedi.",
-  "at": "bottom"
+  "at": "bottom",
+  "type": "altyazi"
  },
  {
   "id": "n28-1",
@@ -507,14 +509,16 @@
     72,
     32
    ]
-  ]
+  ],
+  "type": "el"
  },
  {
   "id": "n29-1",
   "format": "story",
   "photo": "tombala",
-  "text": "Perşembe, 17:26.\nTombalanın bir taşı\nyine eksik.",
-  "at": "top"
+  "text": "Perşembe, 17:26.\nTombalanın bir taşı\n*yine eksik.*",
+  "at": "top",
+  "type": "manset"
  },
  {
   "id": "n32-1",
@@ -715,8 +719,9 @@
   "id": "n48-1",
   "format": "story",
   "photo": "supurge-hali",
-  "text": "Cuma, 10:34.\nSüpürge açıldı. Uyku bitti.",
-  "at": "top"
+  "text": "Cuma, 10:34.\nSüpürge açıldı.\nUyku bitti.",
+  "at": "top",
+  "type": "dar"
  },
  {
   "id": "n34-1",
@@ -920,23 +925,32 @@
   "id": "n60-1",
   "format": "story",
   "photo": "yatak-lamba",
-  "text": "Pazartesi, 22:43.\nAlarm kuruldu. Beş tane.",
-  "at": "top"
+  "text": "Pazartesi, 22:43.\nAlarm kuruldu.\nBeş tane.",
+  "at": "top",
+  "type": "karisik"
  },
  {
   "id": "n61-1",
   "format": "story",
   "photo": "kedi-agacta",
-  "text": "Pazar, 21:36.\n“Ağacı haftaya\ntoplarız.”",
+  "text": "Pazar, 21:36.\n“Ağacı haftaya toplarız.”",
   "at": "top",
-  "focus": "68% 50%"
+  "focus": "68% 50%",
+  "type": "balon",
+  "bubble": {
+   "x": 8,
+   "y": 16,
+   "w": 66,
+   "tail": "br"
+  }
  },
  {
   "id": "n59-1",
   "format": "story",
   "photo": "vapur-bank-cay",
   "text": "Cumartesi, 15:52.\nVapur yanaşıyor.\nÇaya yeni başladık.",
-  "at": "top"
+  "at": "top",
+  "type": "serif"
  },
  {
   "id": "n63-1",
@@ -1076,35 +1090,38 @@
  {
   "id": "n69-1",
   "format": "post",
-  "look": "bildirim",
-  "photo": "yatak-gunes",
-  "day": "1 Ocak Cuma",
-  "clock": "09.04",
-  "list": [
+  "screen": {
+   "name": "Annem",
+   "who": "çevrimiçi",
+   "solo": true
+  },
+  "chat": [
    {
-    "from": "Annem",
-    "t": "Kalktın mı",
-    "at": "08.10"
+    "day": "1 Ocak Cuma"
    },
    {
-    "from": "Annem",
-    "t": "Uyandırmak istemedim",
-    "at": "08.11"
+    "me": "anne biz geç yatıyoruz, sabah uyuruz",
+    "at": "02:41"
    },
    {
-    "from": "Annem",
-    "t": "Kalkınca yaz",
-    "at": "08.11"
+    "say": "Kalktın mı",
+    "at": "08:10"
    },
    {
-    "from": "Annem",
-    "t": "Cevapsız arama (6)",
-    "at": "08.26"
+    "say": "Uyandırmak istemedim",
+    "at": "08:11"
    },
    {
-    "from": "Annem",
-    "t": "Neyse sen uyu",
-    "at": "09.03"
+    "say": "Kalkınca yaz",
+    "at": "08:11"
+   },
+   {
+    "say": "Altı kere aradım duymadın",
+    "at": "08:26"
+   },
+   {
+    "say": "Neyse sen uyu",
+    "at": "09:03"
    }
   ]
  },
@@ -1540,30 +1557,30 @@
  {
   "id": "n43-n1",
   "format": "post",
-  "look": "bildirim",
-  "photo": "yagmur",
-  "day": "20 Ocak Çarşamba",
-  "clock": "21.43",
-  "list": [
+  "screen": {
+   "name": "Ece",
+   "who": "çevrimiçi",
+   "solo": true
+  },
+  "chat": [
    {
-    "from": "AÇMA",
-    "t": "naber",
-    "at": "21.38"
+    "day": "20 Ocak Çarşamba"
    },
    {
-    "from": "AÇMA",
-    "t": "Rehberi temizliyordum, seni gördüm",
-    "at": "21.39"
+    "me": "“AÇMA” naber yazdı",
+    "at": "21:38"
    },
    {
-    "from": "Ece",
-    "t": "Sakla samanı, gelir zamanı demiştim",
-    "at": "21.41"
+    "say": "sakla samanı, gelir zamanı demiştim",
+    "at": "21:39"
    },
    {
-    "from": "Ece",
-    "t": "geri sakla",
-    "at": "21.42"
+    "me": "rehberi temizliyormuş, beni görmüş",
+    "at": "21:41"
+   },
+   {
+    "say": "geri sakla",
+    "at": "21:42"
    }
   ]
  },

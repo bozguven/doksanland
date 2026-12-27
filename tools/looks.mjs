@@ -10,7 +10,9 @@ export const typeOf = (i) => { const l = lookOf(i); if (l === 'foto') return V[i
 const at = (i) => Date.parse(`${i.date}T${i.time}:00+03:00`), days = (a, b) => Math.abs(at(a) - at(b)) / 864e5;
 export const line = (items, me) => items.filter((x) => (x === me || OUT.includes(x.status)) && x.format !== 'story' && /^\d{4}-/.test(x.date)).sort((a, b) => at(a) - at(b));
 export function check(items, i) {
-  if (i.format === 'story') return []; const no = [], L = line(items, i), k = L.indexOf(i), look = lookOf(i), near = [L[k - 1], L[k + 1]].filter(Boolean);
+  if (i.format === 'story') { const T = (x) => (V[(x.visuals || [])[0]] || {}).type || 'duz', L = items.filter((x) => (x === i || OUT.includes(x.status)) && x.format === 'story' && x.desk === i.desk).sort((a, b) => at(a) - at(b)), k = L.indexOf(i), n = [L[k - 1], L[k + 1]].find((x) => x && T(x) === T(i));
+    return n && V[(i.visuals || [])[0]] ? [`same lettering "${T(i)}" as the story ${n.id} beside it`] : []; }
+  const no = [], L = line(items, i), k = L.indexOf(i), look = lookOf(i), near = [L[k - 1], L[k + 1]].filter(Boolean);
   if (!S.stars[i.star]) no.push(`"star" is missing: who plays in it? ${Object.keys(S.stars).join(', ')}`);
   if (!S.looks[look]) no.push(`unknown look "${look}"`);
   const type = typeOf(i); if (type && !S.letterings[type]) no.push(`unknown lettering "${type}"`);
@@ -21,13 +23,13 @@ export function check(items, i) {
   if (i.star === 'hayvan') { const n = near.find((x) => x.star === 'hayvan' && days(x, i) < 2); if (n) no.push(`animal right beside ${n.id}, also an animal`);
     const w = L.slice(Math.max(0, k - 4), k + 5); if (w.length > 5 && w.filter((x) => x.star === 'hayvan').length > Math.ceil(w.length / 3)) no.push(`too many animals around it (${w.filter((x) => x.star === 'hayvan').length} of ${w.length})`); }
   if (['foto', 'klip'].includes(look)) { for (let a = Math.max(0, k - 2); a <= k; a++) { const w = L.slice(a, a + 3); if (w.length === 3 && w.every((x) => lookOf(x) === look)) { no.push(`three times "${look}" in a row`); break; } } }
-  else { const n = L.find((x) => x !== i && lookOf(x) === look && days(x, i) < 5); if (n) no.push(`the look "${look}" was used by ${n.id} less than 5 days away`); }
+  else { const n = L.find((x) => x !== i && lookOf(x) === look && days(x, i) < (S.looks[look]?.rest || 5)); if (n) no.push(`the look "${look}" was used by ${n.id} less than ${S.looks[look]?.rest || 5} days away`); }
   return no;
 }
 export function report(items, now = Date.now()) {
   const W = line(items).filter((i) => Math.abs(at(i) - now) < 7 * 864e5), next = W.filter((i) => at(i) > now), N = (a, f) => a.reduce((o, i) => (o[f(i) || '?'] = (o[f(i) || '?'] || 0) + 1, o), {}), last = {};
   for (const i of line(items)) last[lookOf(i)] = i; const due = Object.keys(S.looks).filter((l) => !next.some((i) => lookOf(i) === l)).sort((a, b) => (last[a] ? at(last[a]) : 0) - (last[b] ? at(last[b]) : 0));
-  return { posts: W.length, stars: N(W, (i) => i.star), looks: N(W, lookOf), types: N(W.filter(typeOf), typeOf), next: next.length, next_stars: N(next, (i) => i.star), next_looks: N(next, lookOf), next_types: N(next.filter(typeOf), typeOf), due, bad: next.map((i) => ({ id: i.id, why: check(items, i) })).filter((x) => x.why.length) };
+  return { posts: W.length, stars: N(W, (i) => i.star), looks: N(W, lookOf), types: N(W.filter(typeOf), typeOf), next: next.length, next_stars: N(next, (i) => i.star), next_looks: N(next, lookOf), next_types: N(next.filter(typeOf), typeOf), due, bad: [...next, ...items.filter((i) => i.format === 'story' && OUT.includes(i.status) && at(i) > now)].map((i) => ({ id: i.id, why: check(items, i) })).filter((x) => x.why.length) };
 }
 if (process.argv[1]?.endsWith('looks.mjs')) {
   const items = J('campaign.json').items, ids = process.argv.slice(2);

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!-- Doksanland chat template: one open group chat, in the colours everybody knows from WhatsApp (Bertuğ, 27 Dec 2026).
   photo   the sticker (transparent PNG, key in photos.json), if there is one      text  the line above the phone, "\n" breaks; may be left out on later slides
-  screen  {name, who}: name of the group, who is in it
+  screen  {name, who}: name of the group, who is in it; solo: true = a chat with one person (who: "çevrimiçi"), then no names over the messages
   chat    list: {day:"29 Aralık"} · {from:"Annem", say:"...", at:"14:33"} · {me:"...", at:"14:31"} our own green message with two ticks · {from, sticker:400, at} the sticker, height in pixels
           At least one green message where the joke allows it: that is what makes it look like the real thing at first sight.
   Colours: yes. Never: the logo, the name on the picture, their wallpaper, their icons or sounds (Meta's brand rules forbid the logo and anything that looks like a partnership).
@@ -37,7 +37,7 @@
 const c=window.CARD,e=(s='')=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const S=c.screen,P=['#c4532d','#1f7aec','#a5337d','#06806b','#7f4fc9','#b4690e'],who=[...new Set(c.chat.map(x=>x.from).filter(Boolean))],col=n=>P[who.indexOf(n)%P.length];
 const tick='<svg width="40" height="24" fill="none" stroke="#53bdeb" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13l7 7L25 4M17 18l2 2L36 4"/></svg>';
-const line=x=>x.day?`<div class="d">${e(x.day)}</div>`:x.me?`<div class="b me"><p>${e(x.me)}<time>${e(x.at)}${tick}</time></p></div>`:x.say?`<div class="b"><em style="color:${col(x.from)}">${e(x.from)}</em><p>${e(x.say)}<time>${e(x.at)}</time></p></div>`:`<div class="kk"><em style="color:${col(x.from)}">${e(x.from)}</em><img src="${e(c.photo_url)}" style="height:${+x.sticker||400}px"><time>${e(x.at)}</time></div>`;
+const line=x=>x.day?`<div class="d">${e(x.day)}</div>`:x.me?`<div class="b me"><p>${e(x.me)}<time>${e(x.at)}${tick}</time></p></div>`:x.say?`<div class="b">${S.solo?'':`<em style="color:${col(x.from)}">${e(x.from)}</em>`}<p>${e(x.say)}<time>${e(x.at)}</time></p></div>`:`<div class="kk"><em style="color:${col(x.from)}">${e(x.from)}</em><img src="${e(c.photo_url)}" style="height:${+x.sticker||400}px"><time>${e(x.at)}</time></div>`;
 const wall=`<svg class="wp"><defs><pattern id="w" width="270" height="250" patternUnits="userSpaceOnUse"><g fill="none" stroke="#cfc6b6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
 <path d="M40 28c3 14-6 20-4 32s6 14 6 22h22c0-8 4-10 6-22s-7-18-4-32zM30 90h46"/><circle cx="178" cy="60" r="29"/><circle cx="178" cy="60" r="12"/><path d="M160 46l3 3M196 48l-3 3M178 38v4M160 74l3-3M196 74l-3-3"/>
 <path d="M28 196h92l-14 24H44zM46 196v-18h48v18M66 178v-18h14v18"/><path d="M204 232v-46M184 148c0 26 8 38 20 38s20-12 20-38l-11 12-9-16-9 16zM204 216c10-2 16-8 18-18"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#w)"/></svg>`;

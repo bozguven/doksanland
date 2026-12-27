@@ -17,6 +17,7 @@ in every home or office at that minute. Real photo, no person who can be recogni
 
 - One a day, two on a strong day. Not within an hour of a post or another story.
 - The time on the picture and `time` in campaign.json (Europe/Istanbul) are the same, or it does not go out. Check the weekday in the calendar.
+- `type`: one of the eleven letterings in `styles.json`, never the one of the story before or after (`node tools/looks.mjs <id>`). A story whose minute is a message may be spoken by the animal (`balon`).
 - Never the same mood two days in a row. Public holidays: look them up.
 - A small true thing from the news that is not enough for a post also fits here, with its source on the picture.
 

@@ -22,6 +22,8 @@ The editor in chief may send it back with one word: "another look". Then you mak
 - Offer every desk a second look for its idea: could this photo-and-line be a note, a sign, a locked phone?
 - Limits, checked by the tool before a post is approved: animals at most 1 post in 3 and never two in a row, a plain photo or a clip at most two in a row, any other look rests 5 days, at least 5 looks in 7 days.
 - **Chats** (`chat.html`) have WhatsApp's real colours (Bertuğ, 27 Dec 2026): beige, white, our own message green with two ticks. Never the logo, the name or their wallpaper: Meta's brand rules forbid the logo and anything that looks like a partnership, they do not speak about colours.
+- **Messages between people are always a chat**, never a locked phone with cards (Bertuğ, 27 Dec 2026, about the mother of 1 January). One person: `screen.solo`. The locked phone is for alarms, parcels, apps.
+- **After every new rule go through all coming posts and stories** and apply it there too. He should never find an old one himself.
 - Fields of the new looks: top of `templates/looks.html`. Text that runs off the paper fails the render: shorten the text, never the letters. Look at it at phone size (a third of the screen): can you read the smallest line?
 
 ## Every Sunday, afternoon shift (job `style-look`)

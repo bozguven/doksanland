@@ -6,7 +6,9 @@
   "look": "any other look rests 5 days before it comes back",
   "week": "at least 5 different looks in 7 days",
   "lettering": "never the same lettering on two photo posts or clips after each other; duz is one of eleven, not the default",
-  "design": "every post is tried in at least three looks or letterings before one is made; `design` on the item says which and why the winner tells this joke best"
+  "design": "every post is tried in at least three looks or letterings before one is made; `design` on the item says which and why the winner tells this joke best",
+  "messages": "whatever people would write to each other is shown as a WhatsApp chat (chat.html), not as a locked phone (Bertuğ, 27 Dec 2026)",
+  "stories": "stories too: never the same lettering as the story before or after"
  },
  "stars": {
   "hayvan": "an animal",
@@ -31,8 +33,9 @@
   "sohbet": {
    "name": "Open group chat",
    "file": "chat.html",
-   "when": "the joke is who writes what, and the silence between two messages; WhatsApp's real colours, one green message of our own",
-   "state": "in use"
+   "when": "the joke is who writes what, and the silence between two messages; WhatsApp's real colours, one green message of our own; every joke made of messages, also between two people (screen.solo)",
+   "state": "in use",
+   "rest": 2
   },
   "grafik": {
    "name": "Joke chart",
@@ -85,7 +88,7 @@
   "bildirim": {
    "name": "Locked phone",
    "file": "looks.html",
-   "when": "messages that pile up; one sender is funnier than five",
+   "when": "only when the locked screen itself is the joke: alarms, a parcel, an app that wants something. Messages from people go into the chat",
    "state": "new"
   },
   "fis": {

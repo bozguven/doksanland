@@ -3203,8 +3203,8 @@
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "Kilit ekranı: AÇMA “naber” yazdı, Ece: geri sakla",
-      "caption_tr": "üç aydır yazmıyordu. saman kendisinde kalabilir.\n\nFotoğraf: iam hogir / Pexels",
+      "title": "WhatsApp: “AÇMA” naber yazdı. Ece: sakla samanı … geri sakla",
+      "caption_tr": "üç aydır yazmıyordu. saman kendisinde kalabilir.",
       "visuals": [
         "n43-n1"
       ],
@@ -3242,14 +3242,14 @@
         }
       ],
       "star": "yazi",
-      "fixed": "the phone shows Wednesday 20 January, 21.43: new picture when it moves",
+      "fixed": "the chat shows Wednesday 20 January, 21:38 to 21:42: new picture when it moves",
       "design": {
         "tried": [
-          "bildirim",
           "sohbet",
+          "bildirim",
           "foto"
         ],
-        "why": "one screen shows the message and the friend who sees it coming, the photo needed a second line"
+        "why": "one tells it, the other answers: a talk between two friends belongs in their chat"
       },
       "decision": {
         "verdict": "yes",
@@ -4284,15 +4284,15 @@
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "1 Ocak, 09.04: “Kalktın mı.” “Uyandırmak istemedim.” (kilit ekranı)",
-      "caption_tr": "telefon sessizdeydi. annem değildi.\n\nFotoğraf: Phil Desforges / Pexels",
+      "title": "1 Ocak: “Kalktın mı” “Uyandırmak istemedim” “Altı kere aradım duymadın” (annenin WhatsApp mesajları)",
+      "caption_tr": "telefon sessizdeydi. annem değildi.",
       "visuals": [
         "n69-1"
       ],
       "needs": [],
       "status": "approved",
       "credit": null,
-      "star": "insan",
+      "star": "yazi",
       "send_to": "your brother or sister, who got the same six calls",
       "subjects": [
         "1 ocak sabah",
@@ -4315,6 +4315,14 @@
         "at": "2026-12-27T21:59Z",
         "why": "One mother, five messages, six missed calls: true, warm, and at the minute people wake up. Best post for 1 January.",
         "of": "z0c9ef"
+      },
+      "design": {
+        "tried": [
+          "sohbet",
+          "bildirim",
+          "not"
+        ],
+        "why": "mother writes on WhatsApp in real life, and our own message from the night makes the five answers funnier"
       }
     },
     {
