@@ -224,6 +224,16 @@ function alreadyOut(list, i, t, due, words, known) {
   if (t.kind === 'story') return free.find((m) => Math.abs(Date.parse(m.timestamp) - due) < 10 * 6e4)?.id;
   return free.find((m) => Date.parse(m.timestamp) > due - 864e5 && sameWords(m.caption, words))?.id;
 }
+// Copies of our own posts: same words, no item owns them, younger than the recorded one. [{ i, keep, id, at }]
+function copies(list, items) {
+  const known = new Set(items.flatMap((x) => Object.values(x.published || {}).map((p) => p.id))), out = [];
+  for (const i of items) for (const [k, p] of Object.entries(i.published || {})) {
+    const own = /^instagram_(post|carousel|reel)$/.test(k) && !p.deleted && (list || []).find((m) => m.id === p.id);
+    if (own) for (const m of list) if (!known.has(m.id) && sameWords(m.caption, own.caption) && m.timestamp > own.timestamp && Date.parse(m.timestamp) - Date.parse(own.timestamp) < 864e5) out.push({ i, keep: own.id, id: m.id, at: m.timestamp });
+  }
+  return out;
+}
+const lastPosts = async () => (await api('GET', `${(await ids()).ig}/media`, { fields: 'id,caption,timestamp', limit: '25' })).data;
 async function onInstagram(i, t, due) {
   const { ig } = await ids();
   const r = await api('GET', `${ig}/${t.kind === 'story' ? 'stories' : 'media'}`, { fields: t.kind === 'story' ? 'id,timestamp' : 'id,caption,timestamp', limit: '15' });
@@ -337,6 +347,20 @@ if (cmd === 'plan') {
     } catch (e) { i.takedown.tries = (i.takedown.tries || 0) + 1; i.takedown.error = e.message; log(`NOT deleted ${i.id}: ${e.message}`); }
     changed = true; save(c);
   }
+  // A copy that went out by mistake: only after Bertuğ's yes in the chat (item.copy = { state: 'due', yes }), only the younger one, only when there is exactly one, and the recorded post must still be there.
+  for (const i of c.items.filter((x) => x.copy?.state === 'due' && x.copy.yes && (x.copy.tries || 0) < 3)) {
+    if (!TOKEN) { log(`[no token] would delete the copy of ${i.id}`); continue; }
+    try {
+      const two = copies(await lastPosts(), c.items).filter((x) => x.i === i);
+      if (two.length !== 1) throw new Error(`${two.length} copies found, expected 1`);
+      await api('DELETE', two[0].id);
+      const left = await lastPosts();
+      if (left.some((m) => m.id === two[0].id)) log('Instagram still lists the copy, it can take a minute');
+      if (!left.some((m) => m.id === two[0].keep)) log(`WARNING: the first post of ${i.id} is not in the list`);
+      Object.assign(i.copy, { state: 'done', id: two[0].id, kept: two[0].keep, at: new Date().toISOString() }); log(`deleted the copy of ${i.id} (${two[0].id}), kept ${two[0].keep}`);
+    } catch (e) { i.copy.tries = (i.copy.tries || 0) + 1; i.copy.error = e.message; log(`copy of ${i.id} NOT deleted: ${e.message}`); }
+    changed = true; save(c);
+  }
   if (!changed) log('nothing to delete');
 } else if (cmd === 'run') {
   const only = args[0] === '--now' ? args[1] : null;
@@ -395,6 +419,7 @@ if (cmd === 'plan') {
   for (const i of c.items) if (['failed', 'missed'].includes(i.status) && now - parisToDate(i.date, i.time) < 3 * 864e5) out.push({ id: i.id, text: 'did not go out' });
   for (const i of songs()) { const r = i.published.instagram_reel; if (r.sound !== 'MUSIC' && !i.silent_ok && !r.deleted && now - Date.parse(r.at) < 3 * 864e5) out.push({ id: i.id, text: 'is live without its song', fix: 'No other Reel with a song goes out until this is solved. Write to Claude in the main chat.' }); }
   for (const i of c.items) if (i.takedown?.state === 'due') out.push({ id: i.id, text: `must be deleted now: ${i.takedown.reason}`, fix: 'The publisher tries it three times. If it stays here, delete it by hand on Instagram.' });
+  if (TOKEN) try { for (const x of copies(await lastPosts(), c.items)) out.push({ id: x.i.id, text: 'is on the page twice', fix: 'Write to Claude in the main chat: he finds out why, and deletes the copy after your yes.' }); } catch (e) { log(`could not look for copies: ${e.message}`); }
   try { out.push(...(await import('../jobs.mjs')).late()); } catch (e) { out.push({ id: 'Job list', text: 'cannot be read: ' + e.message }); }
   const a = path.join(ROOT, 'out', 'control'); fs.mkdirSync(a, { recursive: true }); fs.writeFileSync(path.join(a, 'problems.json'), JSON.stringify(out));
   log(out.length ? out.map((x) => `PROBLEM ${x.id}: ${x.text}`).join('\n') : `no problems in ${P.length} approved items`);
