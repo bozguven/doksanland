@@ -1,7 +1,7 @@
 {
   "client": "doksanland",
   "timezone": "Europe/Istanbul",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "note": "Restart 24 Dec 2026 with real photos. D-items are retired. N-items are the launch set; nothing publishes unless status is 'approved'.",
   "items": [
     {
@@ -1116,7 +1116,7 @@
     },
     {
       "id": "N74",
-      "date": "2027-01-05",
+      "date": "2027-01-11",
       "time": "09:42",
       "desk": "konuk",
       "format": "post",
@@ -1151,16 +1151,23 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T21:59Z",
-        "why": "The warning everybody knows from the car mirror, turned on the year we keep writing by mistake. Short, clever and right for the first working days.",
-        "over": "N75, the other version of the idea",
+        "at": "2026-12-27T22:19Z",
+        "why": "Of the four posts that compete for this week it is the plainest, and people still write the old year on a Monday in mid-January. The other three are stronger in the week after the holiday.",
         "of": "1uxhl5z"
-      }
+      },
+      "moved": [
+        {
+          "from": "2027-01-05 09:42",
+          "to": "2027-01-11 09:42",
+          "on": "2026-12-27T22:19",
+          "why": "Of the four posts that compete for this week it is the plainest, and people still write the old year on a Monday in mid-January. The other three are stronger in the week after the holiday."
+        }
+      ]
     },
     {
       "id": "N73",
-      "date": "2027-01-09",
-      "time": "19:12",
+      "date": "2027-01-07",
+      "time": "12:17",
       "desk": "konuk",
       "pick": 66,
       "channel": "instagram",
@@ -1193,8 +1200,8 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T21:59Z",
-        "why": "Three directions and none of them helps: this is every dinner decision, and the sign tells it better than any photo could. Moved to a Saturday, when the question is asked.",
+        "at": "2026-12-27T22:19Z",
+        "why": "The question comes at lunch too, and the road sign breaks the row of photos and clips in this week. The evening stays free for the talk of the day.",
         "of": "13hl65f"
       },
       "moved": [
@@ -1203,6 +1210,12 @@
           "to": "2027-01-09 19:12",
           "on": "2026-12-27T21:59",
           "why": "Three directions and none of them helps: this is every dinner decision, and the sign tells it better than any photo could. Moved to a Saturday, when the question is asked."
+        },
+        {
+          "from": "2027-01-09 19:12",
+          "to": "2027-01-07 12:17",
+          "on": "2026-12-27T22:19",
+          "why": "The question comes at lunch too, and the road sign breaks the row of photos and clips in this week. The evening stays free for the talk of the day."
         }
       ]
     },
@@ -1319,7 +1332,7 @@
     },
     {
       "id": "N08",
-      "date": "2027-01-07",
+      "date": "2027-01-09",
       "time": "19:37",
       "desk": "nostalji",
       "channel": "instagram",
@@ -1345,9 +1358,8 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T21:59Z",
-        "why": "The stove as the first smart device, and it needs no update: nostalgia with a joke from today. A cold evening in the first week needs an object, not another animal.",
-        "over": "N09, N05 and N07, the other nostalgia posts",
+        "at": "2026-12-27T22:19Z",
+        "why": "The stove changes places with the road sign, so that not three photos and clips follow each other. A cold Saturday evening suits it.",
         "of": "dzaywz"
       },
       "moved": [
@@ -1356,6 +1368,12 @@
           "to": "2027-01-07 19:37",
           "on": "2026-12-27T21:59",
           "why": "The stove as the first smart device, and it needs no update: nostalgia with a joke from today. A cold evening in the first week needs an object, not another animal."
+        },
+        {
+          "from": "2027-01-07 19:37",
+          "to": "2027-01-09 19:37",
+          "on": "2026-12-27T22:19",
+          "why": "The stove changes places with the road sign, so that not three photos and clips follow each other. A cold Saturday evening suits it."
         }
       ]
     },
@@ -1417,7 +1435,7 @@
     },
     {
       "id": "N11",
-      "date": "2027-01-29",
+      "date": "2027-02-09",
       "time": "14:36",
       "desk": "mizah",
       "channel": "instagram",
@@ -1450,6 +1468,12 @@
           "to": "2027-01-29 14:36",
           "on": "2026-12-27T22:18",
           "why": "The receipt tells what the seagull could not: two minutes promised, seventy-two delivered, and the reason forgotten. It waits until the guest receipt is three weeks old."
+        },
+        {
+          "from": "2027-01-29 14:36",
+          "to": "2027-02-09 14:36",
+          "on": "2026-12-27T22:19",
+          "why": "The phone receipt also counts a long goodbye, so it can't stand one day before the guests at the door. It gets a working day of its own in February."
         }
       ],
       "send_to": "the friend whose two minutes take an hour",
@@ -1464,9 +1488,8 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:18Z",
-        "why": "The receipt tells what the seagull could not: two minutes promised, seventy-two delivered, and the reason forgotten. It waits until the guest receipt is three weeks old.",
-        "over": "The first version with the seagull",
+        "at": "2026-12-27T22:19Z",
+        "why": "The phone receipt also counts a long goodbye, so it can't stand one day before the guests at the door. It gets a working day of its own in February.",
         "of": "gkxi1e"
       }
     },
@@ -1502,7 +1525,7 @@
     },
     {
       "id": "N14",
-      "date": "2027-01-10",
+      "date": "2027-01-06",
       "time": "20:38",
       "desk": "yasam",
       "channel": "instagram",
@@ -1559,6 +1582,12 @@
           "to": "2027-01-10 20:38",
           "on": "2026-12-27T21:59",
           "why": "The glass nobody at home may touch is a shared secret of Turkish families, and the clip proves it. A Sunday evening suits it better, and there it has distance to other animals."
+        },
+        {
+          "from": "2027-01-10 20:38",
+          "to": "2027-01-06 20:38",
+          "on": "2026-12-27T22:19",
+          "why": "The Reel with the guest glass gives the first working week some movement in its middle. It no longer stands beside the post about guests who don't leave."
         }
       ],
       "notes": "New caption on 27 Dec: the old one made the same second joke as N24 (mother saw it).",
@@ -1566,8 +1595,8 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T21:59Z",
-        "why": "The glass nobody at home may touch is a shared secret of Turkish families, and the clip proves it. A Sunday evening suits it better, and there it has distance to other animals.",
+        "at": "2026-12-27T22:19Z",
+        "why": "The Reel with the guest glass gives the first working week some movement in its middle. It no longer stands beside the post about guests who don't leave.",
         "of": "16yyl9u"
       }
     },
@@ -3927,7 +3956,7 @@
     },
     {
       "id": "N63",
-      "date": "2027-01-13",
+      "date": "2027-01-27",
       "time": "19:16",
       "desk": "yasam",
       "channel": "instagram",
@@ -3959,8 +3988,8 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T21:59Z",
-        "why": "Everybody has lived this note, and the numbers going down tell the story without one explaining word. It is just as true in January, so it makes room for the post that cannot wait and brings something without an animal into the stock.",
+        "at": "2026-12-27T22:19Z",
+        "why": "The baklava note and the mandarin notice both end with something missing and an answer in pen. Two weeks apart, each of them is funny by itself.",
         "of": "mxf28o"
       },
       "moved": [
@@ -3969,9 +3998,14 @@
           "to": "2027-01-13 19:16",
           "on": "2026-12-27T21:59",
           "why": "Everybody has lived this note, and the numbers going down tell the story without one explaining word. It is just as true in January, so it makes room for the post that cannot wait and brings something without an animal into the stock."
+        },
+        {
+          "from": "2027-01-13 19:16",
+          "to": "2027-01-27 19:16",
+          "on": "2026-12-27T22:19",
+          "why": "The baklava note and the mandarin notice both end with something missing and an answer in pen. Two weeks apart, each of them is funny by itself."
         }
-      ],
-      "stock": true
+      ]
     },
     {
       "id": "N64",
@@ -4273,7 +4307,7 @@
     },
     {
       "id": "N71",
-      "date": "2027-01-06",
+      "date": "2027-01-13",
       "time": "20:17",
       "desk": "yasam",
       "channel": "instagram",
@@ -4305,9 +4339,8 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T21:59Z",
-        "why": "A receipt that counts tea and false goodbyes instead of money is new for us, and every line is true. It comes forward because that week had only plain photos and clips.",
-        "over": "N14 on that evening",
+        "at": "2026-12-27T22:19Z",
+        "why": "The receipt about the long goodbye is good, but the tea Reel of 27 December told the same joke. More than two weeks later it is fresh again.",
         "of": "1m0g634"
       },
       "moved": [
@@ -4316,6 +4349,12 @@
           "to": "2027-01-06 20:17",
           "on": "2026-12-27T21:59",
           "why": "A receipt that counts tea and false goodbyes instead of money is new for us, and every line is true. It comes forward because that week had only plain photos and clips."
+        },
+        {
+          "from": "2027-01-06 20:17",
+          "to": "2027-01-13 20:17",
+          "on": "2026-12-27T22:19",
+          "why": "The receipt about the long goodbye is good, but the tea Reel of 27 December told the same joke. More than two weeks later it is fresh again."
         }
       ]
     },
@@ -4663,7 +4702,7 @@
     },
     {
       "id": "N86",
-      "date": "2027-01-23",
+      "date": "2027-01-30",
       "time": "21:18",
       "desk": "yapay",
       "channel": "instagram",
@@ -4689,8 +4728,8 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:18Z",
-        "why": "Guests who camp at the door after saying goodbye: very funny, and the tent and the teapot tell it without words. It needs distance to the guest receipt of 6 January, so it waits two weeks.",
+        "at": "2026-12-27T22:19Z",
+        "why": "The guests camping at the door need distance to the guest receipt, or the second one is only a repeat. A Saturday evening is still the right moment.",
         "of": "1w6h0cd"
       },
       "moved": [
@@ -4699,6 +4738,12 @@
           "to": "2027-01-23 21:18",
           "on": "2026-12-27T22:18",
           "why": "Guests who camp at the door after saying goodbye: very funny, and the tent and the teapot tell it without words. It needs distance to the guest receipt of 6 January, so it waits two weeks."
+        },
+        {
+          "from": "2027-01-23 21:18",
+          "to": "2027-01-30 21:18",
+          "on": "2026-12-27T22:19",
+          "why": "The guests camping at the door need distance to the guest receipt, or the second one is only a repeat. A Saturday evening is still the right moment."
         }
       ]
     },
@@ -4870,8 +4915,8 @@
     },
     {
       "id": "N101",
-      "date": "2027-01-11",
-      "time": "19:43",
+      "date": "2027-01-10",
+      "time": "17:43",
       "desk": "yasam",
       "channel": "instagram",
       "format": "post",
@@ -4892,7 +4937,6 @@
       "subjects": [
         "kumanda pili"
       ],
-      "stock": true,
       "design": {
         "tried": [
           "cetvel",
@@ -4905,10 +4949,18 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:18Z",
-        "why": "Everybody has hit the batteries on the palm and stolen from the wall clock. The hand-drawn line gives every step its beat, and it is a look we never had.",
+        "at": "2026-12-27T22:19Z",
+        "why": "The remote control batteries belong to a Sunday at home, and the day would be empty after the other moves. A drawn line between two photos is also good for the page.",
         "of": "159f26r"
-      }
+      },
+      "moved": [
+        {
+          "from": "2027-01-11 19:43",
+          "to": "2027-01-10 17:43",
+          "on": "2026-12-27T22:19",
+          "why": "The remote control batteries belong to a Sunday at home, and the day would be empty after the other moves. A drawn line between two photos is also good for the page."
+        }
+      ]
     },
     {
       "id": "N102",
@@ -5086,6 +5138,76 @@
         "why": "A catalogue is a good look, but these are six old objects with small jokes, and the stove, the television and the mandarins come from our other posts. Fill it with things every home has today: the bag full of bags, the drawer with old cables, the key nobody knows.",
         "of": "1h2xsop"
       }
+    },
+    {
+      "id": "N106",
+      "date": "2027-01-06",
+      "time": "21:47",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N107",
+      "date": "2027-01-07",
+      "time": "20:16",
+      "desk": "trend",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for a trend",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N108",
+      "date": "2027-01-08",
+      "time": "19:14",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N109",
+      "date": "2027-01-09",
+      "time": "20:52",
+      "desk": "trend",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for a trend",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N110",
+      "date": "2027-01-10",
+      "time": "20:23",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
     }
   ]
 }
