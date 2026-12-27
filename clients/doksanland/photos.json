@@ -862,6 +862,45 @@
    "shows": "red roses with water drops, close",
    "people": "none",
    "checked": "2026-12-28"
+  },
+  "yuz-mariah": {
+   "source": "commons",
+   "checked": "2026-12-27",
+   "id": 203915126,
+   "by": "Charlielou10",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mariah_Carey_performing_at_Mariah_Carey%27s_Christmastime_2026_(2).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Mariah_Carey_performing_at_Mariah_Carey%27s_Christmastime_2026_%282%29.jpg",
+   "shows": "Mariah Carey sings on stage in a red dress, lights like stars behind her",
+   "people": "Mariah Carey",
+   "person": "Mariah Carey",
+   "occasion": "on stage in Birmingham, Christmastime 2026, 27 November 2026"
+  },
+  "yuz-culkin": {
+   "source": "commons",
+   "checked": "2026-12-27",
+   "id": 179885176,
+   "by": "Kevin Paul",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Macaulay_Culkin_-_Home_Alone_35th.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Macaulay_Culkin_-_Home_Alone_35th.jpg",
+   "shows": "Macaulay Culkin, adult, glasses and red jacket, speaks into a microphone",
+   "people": "Macaulay Culkin, adult",
+   "person": "Macaulay Culkin",
+   "occasion": "public Q&A for the 35th anniversary of Home Alone, Los Angeles, 13 December 2025"
+  },
+  "yuz-chalamet": {
+   "source": "commons",
+   "checked": "2026-12-27",
+   "id": 157305640,
+   "by": "Raph_PH",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Timothee_Chalamet_and_Saoirse_Ronan_-_2024_(14_of_65)_-_54213944905.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Timothee_Chalamet_and_Saoirse_Ronan_-_2024_%2814_of_65%29_-_54213944905.jpg",
+   "shows": "Timothée Chalamet in a knitted hat with ear flaps signs for fans",
+   "people": "Timothée Chalamet, fans from behind",
+   "person": "Timothée Chalamet",
+   "occasion": "signing for fans at BFI Southbank, London, 18 December 2024"
   }
  }
 }

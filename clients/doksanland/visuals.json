@@ -1445,111 +1445,6 @@
   "type": "etiket"
  },
  {
-  "id": "n81-1",
-  "format": "post",
-  "look": "cetvel",
-  "title": "Kumanda pilinin ömrü",
-  "marks": [
-   {
-    "y": 0,
-    "t": "takıldı"
-   },
-   {
-    "y": 34,
-    "t": "avuca vuruldu"
-   },
-   {
-    "y": 48,
-    "t": "pillerin yeri değişti"
-   },
-   {
-    "y": 60,
-    "t": "çevrildi, bir daha çevrildi"
-   },
-   {
-    "y": 72,
-    "t": "duvar saatinden pil alındı"
-   },
-   {
-    "y": 84,
-    "t": "saat durdu",
-    "pen": "kirmizi"
-   },
-   {
-    "y": 100,
-    "t": "“pil alalım” (3 yıldır)"
-   }
-  ]
- },
- {
-  "id": "n82-1",
-  "format": "post",
-  "look": "cumle",
-  "tone": 1,
-  "text": "Babam *“bir bakarız”* dedi. 2009’dan beri bakıyoruz."
- },
- {
-  "id": "n83-1",
-  "format": "post",
-  "look": "kutlama",
-  "photo": "guller",
-  "top": "Canım yeğenim",
-  "big": "GÜNAYDIN",
-  "foot": "Dün de yazdım. Gördün,\ncevap vermedin.",
-  "sign": "Halan"
- },
- {
-  "id": "n84-1",
-  "format": "post",
-  "look": "muze",
-  "wall": "yesil",
-  "photo": "telefon-ortu",
-  "title": "Ev telefonu",
-  "year": "1980’ler",
-  "tech": "Telefon, dantel. Karışık teknik.",
-  "note": "Lütfen dokunmayınız. Dantel kayıyor, annem anlıyor."
- },
- {
-  "id": "n85-1",
-  "format": "post",
-  "look": "katalog",
-  "title": "Ev envanteri,",
-  "italic": "1996",
-  "note": "Hepsi daha duruyor. Annem yerini biliyor.",
-  "cells": [
-   {
-    "photo": "telefon-dantel",
-    "name": "Telefon",
-    "t": "Dantelsiz çalışmaz."
-   },
-   {
-    "photo": "soba",
-    "name": "Soba",
-    "t": "Evin en kalabalık odası."
-   },
-   {
-    "photo": "caydanliklar",
-    "name": "Çaydanlık",
-    "t": "Kapatma tuşu yok."
-   },
-   {
-    "photo": "supurge-hali",
-    "name": "Süpürge",
-    "t": "Pazar 09.00’da öter."
-   },
-   {
-    "photo": "tencere",
-    "name": "Tencere",
-    "t": "İçi mandalla dolu."
-   },
-   {
-    "photo": "mandalina",
-    "name": "Mandalina",
-    "t": "Kabuğu da görevli."
-   }
-  ]
- },
- {
   "id": "n33-n1",
   "format": "post",
   "look": "not",
@@ -1671,5 +1566,125 @@
     "at": "21.42"
    }
   ]
+ },
+ {
+  "id": "n81-1",
+  "format": "post",
+  "look": "cetvel",
+  "title": "Kumanda pilinin ömrü",
+  "marks": [
+   {
+    "y": 0,
+    "t": "takıldı"
+   },
+   {
+    "y": 34,
+    "t": "avuca vuruldu"
+   },
+   {
+    "y": 48,
+    "t": "pillerin yeri değişti"
+   },
+   {
+    "y": 60,
+    "t": "çevrildi, bir daha çevrildi"
+   },
+   {
+    "y": 72,
+    "t": "duvar saatinden pil alındı"
+   },
+   {
+    "y": 84,
+    "t": "saat durdu",
+    "pen": "kirmizi"
+   },
+   {
+    "y": 100,
+    "t": "“pil alalım” (3 yıldır)"
+   }
+  ]
+ },
+ {
+  "id": "n84-1",
+  "format": "post",
+  "look": "muze",
+  "wall": "yesil",
+  "photo": "telefon-ortu",
+  "title": "Ev telefonu",
+  "year": "1980’ler",
+  "tech": "Telefon, dantel. Karışık teknik.",
+  "note": "Lütfen dokunmayınız. Dantel kayıyor, annem anlıyor."
+ },
+ {
+  "id": "n85-1",
+  "format": "post",
+  "look": "katalog",
+  "title": "Ev envanteri,",
+  "italic": "1996",
+  "note": "Hepsi daha duruyor. Annem yerini biliyor.",
+  "cells": [
+   {
+    "photo": "telefon-dantel",
+    "name": "Telefon",
+    "t": "Dantelsiz çalışmaz."
+   },
+   {
+    "photo": "soba",
+    "name": "Soba",
+    "t": "Evin en kalabalık odası."
+   },
+   {
+    "photo": "caydanliklar",
+    "name": "Çaydanlık",
+    "t": "Kapatma tuşu yok."
+   },
+   {
+    "photo": "supurge-hali",
+    "name": "Süpürge",
+    "t": "Pazar 09.00’da öter."
+   },
+   {
+    "photo": "tencere",
+    "name": "Tencere",
+    "t": "İçi mandalla dolu."
+   },
+   {
+    "photo": "mandalina",
+    "name": "Mandalina",
+    "t": "Kabuğu da görevli."
+   }
+  ]
+ },
+ {
+  "id": "n80-1",
+  "format": "post",
+  "photo": "yuz-mariah",
+  "text": "Mariah Carey sezonu kapandı.\nKasımda yeniden açılır.",
+  "at": "bottom",
+  "focus": "50% 20%"
+ },
+ {
+  "id": "n82-1",
+  "format": "post",
+  "photo": "yuz-culkin",
+  "text": "Evde tek başına kalmak.\n1990: kabus.\n2026: hayal.",
+  "at": "bottom",
+  "focus": "50% 0%"
+ },
+ {
+  "id": "n83-1",
+  "format": "post",
+  "look": "kapak",
+  "photo": "yuz-chalamet",
+  "top": "Yılın kararı",
+  "title": "Hava soğuk.",
+  "italic": "Bereni tak.",
+  "lines": [
+   "Dünya yıldızı da olsan üşürsün",
+   "Anneler yine haklı çıktı",
+   "Atkı da çantada dursun"
+  ],
+  "no": "Ocak 2027",
+  "focus": "41% 50%"
  }
 ]

@@ -1,7 +1,7 @@
 {
   "client": "doksanland",
   "timezone": "Europe/Istanbul",
-  "updated": "2026-12-28",
+  "updated": "2026-12-27",
   "note": "Restart 24 Dec 2026 with real photos. D-items are retired. N-items are the launch set; nothing publishes unless status is 'approved'.",
   "items": [
     {
@@ -2638,6 +2638,7 @@
         "resmi tatil",
         "2027 tatil"
       ],
+      "fixed": "first working Monday of the year",
       "notes": "Dates checked at two sources and by weekday. Only what the calendar does to work; no joke about the days themselves or about the feast. 15 July is left out on purpose. 27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2026-12-28 10:43: more room between two animals. 27 Dec 2026: same joke, new form, after the editor looked at the whole plan again.",
       "credit": null,
       "star": "yazi",
@@ -2648,8 +2649,7 @@
           "on": "2026-12-27T21:59",
           "why": "The holiday dates are useful, but six animal portraits have nothing to do with them. Draw it as a leave request list or a calendar with pen marks for the first working Monday, lose the slide about this Friday and end on the colleague who has already booked every bridge."
         }
-      ],
-      "fixed": "first working Monday of the year"
+      ]
     },
     {
       "id": "N34",
@@ -4349,6 +4349,99 @@
         "why": "The question, the nine lives and the lucky stone are three ideas that do not meet, so the reader has to work it out. Its day already has two better posts.",
         "of": "1hgkjhm"
       }
+    },
+    {
+      "id": "N80",
+      "date": "2026-12-29",
+      "time": "10:52",
+      "desk": "magazin",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Mariah Carey sezonu kapandı. Kasımda yeniden açılır. (gerçek yüz)",
+      "caption_tr": "1994'ten beri aynı şarkı, toplam 25 hafta 1 numara. biz her sene yine şaşırıyoruz.\n\nFotoğraf: Charlielou10 / Wikimedia Commons, CC BY 4.0",
+      "visuals": [
+        "n80-1"
+      ],
+      "credit": null,
+      "needs": [
+        "editor in chief: place in the plan and yes or no",
+        "rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
+      "hook": "All I Want for Christmas Is You is No. 1 of the Billboard Hot 100 dated 26 December 2026, 25th week; Christmas is over",
+      "sources": [
+        "https://creativedisc.com/2026/12/billboard-hot-100-26-december-2026/",
+        "https://www.yahoo.com/entertainment/music/articles/mariah-carey-want-christmas-no-175733444.html"
+      ],
+      "subjects": [
+        "Mariah Carey"
+      ],
+      "send_to": "the friend who has played that song since November"
+    },
+    {
+      "id": "N82",
+      "date": "2026-12-31",
+      "time": "12:41",
+      "desk": "magazin",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Evde tek başına kalmak. 1990: kabus. 2026: hayal. (Macaulay Culkin, gerçek yüz)",
+      "caption_tr": "“Evde Tek Başına”nın Kevin'ı, Macaulay Culkin. yeni filmi konuşuluyor. bu akşam bizde 11 kişiyiz.\n\nFotoğraf: Kevin Paul / Wikimedia Commons, CC BY 4.0",
+      "visuals": [
+        "n82-1"
+      ],
+      "credit": null,
+      "needs": [
+        "editor in chief: place in the plan and yes or no",
+        "rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
+      "hook": "New Year's Eve, when every house is full; a new Home Alone with Culkin is reported to be in early development",
+      "sources": [
+        "https://www.fox4news.com/news/after-36-years-new-home-alone-sequel-macaulay-culkin-is-early-development-report",
+        "https://mansethaber.com/kultur-sanat/evde-tek-basina-36-yil-sonra-geri-donuyor"
+      ],
+      "subjects": [
+        "Macaulay Culkin"
+      ],
+      "send_to": "the sister who hides in the kitchen when the guests come"
+    },
+    {
+      "id": "N83",
+      "date": "2027-01-03",
+      "time": "11:52",
+      "desk": "magazin",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Hava soğuk. Bereni tak. (Timothée Chalamet, dergi kapağı, gerçek yüz)",
+      "caption_tr": "üçüncü Dune vizyonda. çölde bile akşamları serin oluyor.\n\nFotoğraf (2024): Raph_PH / Wikimedia Commons, CC BY 2.0",
+      "visuals": [
+        "n83-1"
+      ],
+      "credit": null,
+      "needs": [
+        "editor in chief: place in the plan and yes or no",
+        "rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
+      "hook": "Dune: Part Three is in cinemas in Türkiye since 18 December 2026, best opening of the series here",
+      "sources": [
+        "https://boxofficeturkiye.com/haber/box-office-turkiye-avengers-doomsday-son-5-yilin-en-iyi-acilisini-yapti--8432",
+        "https://onedio.com/haber/robert-downey-jr-in-doctor-doom-u-turkiye-de-son-5-yilin-en-iyi-gise-acilisini-yapti-1404195"
+      ],
+      "subjects": [
+        "Timothée Chalamet"
+      ],
+      "send_to": "your mother"
     },
     {
       "id": "N90",
