@@ -1,11 +1,11 @@
 {
- "at": "2026-12-27T05:10:53.337Z",
+ "at": "2026-12-27T05:40:57.269Z",
  "followers": 10,
  "posts_count": 9,
  "account": {
   "d7": {
    "views": 1203,
-   "reach": 386,
+   "reach": 387,
    "accounts_engaged": 17,
    "total_interactions": 150,
    "profile_views": 104,
@@ -14,7 +14,7 @@
   },
   "d30": {
    "views": 1203,
-   "reach": 386,
+   "reach": 387,
    "accounts_engaged": 17,
    "total_interactions": 150,
    "profile_views": 104,
@@ -23,12 +23,12 @@
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 660,
-    "FOLLOWER": 543
+    "FOLLOWER": 543,
+    "NON_FOLLOWER": 660
    },
    "reach": {
-    "FOLLOWER": 8,
-    "NON_FOLLOWER": 383
+    "NON_FOLLOWER": 384,
+    "FOLLOWER": 8
    }
   }
  },
@@ -56,7 +56,7 @@
    "followers": 9,
    "posts": 9,
    "views": 436,
-   "reach": 197,
+   "reach": 198,
    "interactions": 28,
    "visits": 20
   },
@@ -101,8 +101,8 @@
    "at": "2026-12-26T08:47:06+0000",
    "likes": 5,
    "comments": 0,
-   "reach": 81,
-   "views": 108,
+   "reach": 82,
+   "views": 111,
    "shares": 0,
    "saves": 1
   },
