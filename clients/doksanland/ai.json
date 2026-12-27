@@ -235,6 +235,16 @@
     "mai"
    ],
    "prompt": "A photo sticker, square picture: a chubby ginger cat's head and shoulders, caught in the middle of a sneeze, eyes squeezed shut, mouth crooked, whiskers everywhere, cut out of a bad real snapshot taken with direct flash, with a thick clean white outline all around the cut-out, centred, whole, with some room around it, on one perfectly flat plain pure green background. Real photographic fur, realistic, funny because it is such an unlucky moment. No text, no emoji, no other objects."
+  },
+  {
+   "id": "aralik-uzun",
+   "models": [
+    "flux",
+    "kling"
+   ],
+   "size": "3072x1280",
+   "aspect": "21:9",
+   "prompt": "Very wide panoramic documentary photograph, taken from low down at floor height, straight from the side: one single impossibly long brown dachshund stands across the whole width of the picture. Its calm head and its two front legs are at the far left edge. From there its smooth, shiny, sausage-like body goes on and on in one unbroken horizontal line, about eight metres long, with no legs at all in the middle, right through to its two hind legs and its thin tail at the far right edge. It is one dog with one head and one tail. The place is the long hallway of an ordinary old Turkish apartment: herringbone parquet floor, a long narrow worn red patterned runner rug under the dog, a white cast iron radiator low on the wall. Exactly in the middle of the picture a small grey tabby cat sits on the floor in front of the long body and looks at it, not surprised at all. The upper half of the picture is only a plain empty cream wall. Soft grey winter daylight, 35mm, slight film grain, completely serious. Plain unmarked surfaces: no writing, no frames, no logos, no people."
   }
  ]
 }
