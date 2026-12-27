@@ -1409,8 +1409,15 @@
  {
   "id": "n75-1",
   "format": "post",
-  "photo": "ai-ayna",
-  "text": "2026\nmucizelerle git.",
+  "photo": "yan-ayna",
+  "text": "Mucizelerle\ngit 2026.",
+  "inside": {
+   "text": "2026",
+   "x": 41.5,
+   "y": 47.5,
+   "size": 104,
+   "turn": 2
+  },
   "at": "top"
  }
 ]
