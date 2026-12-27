@@ -1,0 +1,14 @@
+{
+ "id": "n55",
+ "clip": "sincap-kacan",
+ "start": 0,
+ "sec": 7,
+ "speed": 0.8,
+ "lines": [
+  {
+   "v": "n55-1-text",
+   "from": 0,
+   "to": 8
+  }
+ ]
+}

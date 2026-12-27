@@ -150,6 +150,26 @@
    "shows": "snail crawling across a path",
    "people": "none",
    "checked": "2026-12-26"
+  },
+  "sincap-kacan": {
+   "source": "pexels",
+   "id": 19136320,
+   "by": "Carolin Wenske",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/squirrel-19136320/",
+   "shows": "a red squirrel picks something up from the forest floor, looks around and runs off with it",
+   "people": "none",
+   "checked": "2026-12-27"
+  },
+  "koala-koltuk": {
+   "source": "pexels",
+   "id": 37701061,
+   "by": "Joolsmagools ®️",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/koala-resting-on-tree-branch-in-natural-habitat-37701061/",
+   "shows": "a koala leans back in the fork of a tree like in an armchair and hardly moves",
+   "people": "none",
+   "checked": "2026-12-27"
   }
  }
 }

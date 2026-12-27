@@ -2480,16 +2480,33 @@
       "id": "N36",
       "date": "2026-12-30",
       "time": "13:52",
-      "desk": "trend",
+      "desk": "yasam",
       "channel": "instagram",
-      "format": "open",
+      "format": "reel",
       "mode": "auto",
-      "title": "Kept open for a trend",
-      "caption_tr": "",
-      "visuals": [],
+      "title": "“Yılbaşında neredesin?” “Burada.” (koala)",
+      "caption_tr": "geçen yıl da buradaydı. memnun kalmış.\n\nVideo: Joolsmagools ®️ / Pexels",
+      "visuals": [
+        "video:reel-n36"
+      ],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "send_to": "the friend whose New Year's Eve plan is the sofa",
+      "subjects": [
+        "=koala",
+        "yılbaşı planı"
+      ],
+      "fixed": "before New Year's Eve",
+      "audio": {
+        "id": "4650417888346814",
+        "title": "Blue Danube",
+        "artist": "Mike Block",
+        "alt": "2360424210925601",
+        "source": "Instagram Audio API"
+      },
+      "notes": "Was an open place for a trend; this week everybody asks this question, and Yaşam is below its share. The trend of the week goes out on 28 Dec (N55)."
     },
     {
       "id": "N37",
@@ -3114,6 +3131,91 @@
       ],
       "send_to": "the group that still uses your worst photo",
       "notes": "Version four: a carousel of three open group chats, more realistic, our own colours and no messenger logo or look. She asked for exactly this (picks 44, 45); the first slide goes to her by direct message on 26 Dec 2026. The words in the three groups are livelier; version two already made her laugh, no more rounds. The headline says it like a friend, the same sticker sits in three different groups, the closing bubble that explained the joke is gone. Own chat design (templates/chat.html), no messenger copied, no names."
+    },
+    {
+      "id": "N55",
+      "date": "2026-12-28",
+      "time": "18:24",
+      "desk": "trend",
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "Kardeşini dövme, şarj aletini sakla. (sincap)",
+      "caption_tr": "sonra birlikte arayın.\n\nVideo: Carolin Wenske / Pexels",
+      "visuals": [
+        "video:reel-n55"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "send_to": "the brother or sister who always takes the charger",
+      "subjects": [
+        "=sincap",
+        "şarj alet"
+      ],
+      "sources": [
+        "https://onedio.com/haber/fakiri-dovme-montunu-yirt-x-te-viral-olan-akima-katilan-kullanicilardan-nokta-atisi-tespitler-1405748",
+        "https://eksisozluk.com/fakiri-dovme-montunu-yirt--8163901"
+      ],
+      "dies": "2026-12-28",
+      "audio": {
+        "id": "247227693060059",
+        "title": "Vivaldi Allegro",
+        "artist": "Mike Block",
+        "alt": "511511280752446",
+        "source": "Instagram Audio API"
+      },
+      "notes": "Trend on X since about 23 Dec 2026 (Onedio list of 26 Dec, own topic at eksisozluk with several pages): the sentence \"fakiri dövme, montunu yırt\", adapted to every job and relation. We take only the pattern: our own sentence about siblings, no poverty in it, no user's version. It works without the trend: a squirrel takes something, looks around and runs off with it."
+    },
+    {
+      "id": "N56",
+      "date": "2026-12-27",
+      "time": "19:11",
+      "desk": "konuk",
+      "pick": 35,
+      "channel": "instagram",
+      "format": "carousel",
+      "mode": "auto",
+      "title": "Aralık başladı. Aralık devam ediyor. Sonunu gören olmuş. (uzun köpek, yapay zeka)",
+      "caption_tr": "kedi ayın on beşinde geldi. öbür tarafa geçmeyi bekliyor.\n\nGörsel: yapay zeka",
+      "visuals": [
+        "n56-1",
+        "n56-2",
+        "n56-3"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "send_to": "the friend who says this month never ends",
+      "subjects": [
+        "aralık ayı"
+      ],
+      "fixed": "last days of December",
+      "notes": "Idea of the second chooser (this December is far too long), our own picture and words: one picture in three slides, the dog goes on while you swipe."
+    },
+    {
+      "id": "N58",
+      "date": "2027-01-03",
+      "time": "18:22",
+      "desk": "konuk",
+      "pick": 29,
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Beklenen açıklama geldi: yarın pazartesi. (beagle)",
+      "caption_tr": "itirazlar bu gece 23.59'a kadar alınacak.\n\nFotoğraf: Dina Nasyrova / Pexels",
+      "visuals": [
+        "n58-1"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "send_to": "the colleague who has been off since 31 December",
+      "subjects": [
+        "yarın pazartesi"
+      ],
+      "fixed": "Sunday evening, the last one before work starts again",
+      "notes": "Idea of the second chooser: a fact everybody knows, announced like urgent news. Our own fact and picture."
     }
   ]
 }

@@ -629,6 +629,50 @@
    "shows": "AI: a ginger cat in the middle of a sneeze, cut out like a sticker",
    "people": "none recognisable",
    "checked": "2026-12-26"
+  },
+  "ai-aralik-1": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (Kling Image 4.0 through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/aralik-uzun-1-r.png",
+   "prompt_id": "aralik-uzun",
+   "shows": "AI: the head and the front legs of an endlessly long dachshund in a hallway; one wide picture cut into three slides",
+   "people": "none",
+   "checked": "2026-12-27"
+  },
+  "ai-aralik-2": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (Kling Image 4.0 through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/aralik-uzun-2-r.png",
+   "prompt_id": "aralik-uzun",
+   "shows": "AI: only the body of the same dachshund, a radiator and a grey cat that sits in front of it; one wide picture cut into three slides",
+   "people": "none",
+   "checked": "2026-12-27"
+  },
+  "ai-aralik-3": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (Kling Image 4.0 through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/aralik-uzun-3-r.png",
+   "prompt_id": "aralik-uzun",
+   "shows": "AI: the hind legs and the tail of the same dachshund; one wide picture cut into three slides",
+   "people": "none",
+   "checked": "2026-12-27"
+  },
+  "beagle-masa": {
+   "source": "pexels",
+   "id": 7421920,
+   "by": "Dina Nasyrova",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/sad-purebred-dog-sitting-at-table-7421920/",
+   "url": "https://images.pexels.com/photos/7421920/pexels-photo-7421920.jpeg?auto=compress&cs=tinysrgb&w=2200",
+   "shows": "a beagle rests its chin on a wooden table and looks ahead with heavy eyes",
+   "people": "none",
+   "checked": "2026-12-27"
   }
  }
 }

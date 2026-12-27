@@ -936,5 +936,60 @@
     "at": "19:24"
    }
   ]
+ },
+ {
+  "id": "n55-1-text",
+  "format": "story",
+  "clip": "sincap-kacan",
+  "text": "Kardeşini dövme,\nşarj aletini sakla.",
+  "at": "top",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n56-1",
+  "format": "post",
+  "photo": "ai-aralik-1",
+  "text": "Aralık başladı.",
+  "at": "top"
+ },
+ {
+  "id": "n56-2",
+  "format": "post",
+  "photo": "ai-aralik-2",
+  "text": "Aralık\ndevam ediyor.",
+  "at": "top"
+ },
+ {
+  "id": "n56-3",
+  "format": "post",
+  "photo": "ai-aralik-3",
+  "text": "Sonunu\ngören olmuş.",
+  "at": "top"
+ },
+ {
+  "id": "n36-1-text",
+  "format": "story",
+  "clip": "koala-koltuk",
+  "text": "“Yılbaşında\nneredesin?”",
+  "at": "top",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n36-2-text",
+  "format": "story",
+  "clip": "koala-koltuk",
+  "text": "“Burada.”",
+  "at": "top",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n58-1",
+  "format": "post",
+  "photo": "beagle-masa",
+  "text": "Beklenen açıklama geldi:\nyarın pazartesi.",
+  "at": "top"
  }
 ]

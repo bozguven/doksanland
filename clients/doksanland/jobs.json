@@ -228,7 +228,9 @@
    "desk": "konuk",
    "at": "2026-12-27 12:07",
    "how": "Bertuğ pasted the text on 26 Dec 2026, 20:51, and it is complete; CHAT_WAKE is true. After her next message: was there a release chat-, did the run start, does tools/suggest.mjs show the item decided and an ANSWER sent? If the run could not send, find out why",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-27 08:02",
+   "result": "Works: her message of 26 Dec woke the desk at 21:46, the idea was decided and she had an answer at 21:48 (Paris)"
   }
  ],
  "ran": {
