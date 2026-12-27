@@ -527,9 +527,9 @@
   "id": "n35-1",
   "format": "post",
   "photo": "ai-dondurma",
-  "text": "İçinden *dondurma*\nçıkan ilk\ndondurma kutusu",
+  "text": "İçinden dondurma\nçıkan ilk\ndondurma kutusu",
   "at": "top",
-  "type": "manset"
+  "type": "serif"
  },
  {
   "id": "n39-1",
@@ -789,7 +789,7 @@
    },
    {
     "at": "20:41",
-    "me": "annemin 70 punto klavyesi"
+    "me": "akşam kaçta geliyorsunuz?"
    },
    {
     "from": "Annem",
@@ -842,6 +842,36 @@
     "from": "Yönetici",
     "sticker": 520,
     "at": "19:24"
+   }
+  ]
+ },
+ {
+  "id": "n54-c4",
+  "format": "post",
+  "photo": "ai-sticker",
+  "text": "Bu grupta\nben yokum.",
+  "screen": {
+   "name": "Halı saha perşembe",
+   "who": "Kaleci, Sol bek, Stoper"
+  },
+  "chat": [
+   {
+    "day": "Perşembe"
+   },
+   {
+    "from": "Kaleci",
+    "sticker": 250,
+    "at": "18:20"
+   },
+   {
+    "from": "Sol bek",
+    "say": "bu kim",
+    "at": "18:21"
+   },
+   {
+    "from": "Kaleci",
+    "say": "bilmiyorum, her hafta geliyor",
+    "at": "18:22"
    }
   ]
  },
@@ -1568,7 +1598,7 @@
   ]
  },
  {
-  "id": "n81-1",
+  "id": "n101-1",
   "format": "post",
   "look": "cetvel",
   "title": "Kumanda pilinin ömrü",
@@ -1656,5 +1686,75 @@
   "photo": "ai-insan-veda",
   "text": "“Hadi biz kaçtık.”\nÜçüncü gün.",
   "at": "top"
+ },
+ {
+  "id": "n102-1",
+  "format": "post",
+  "look": "cumle",
+  "tone": 1,
+  "text": "Babam *“bir bakarız”* dedi. 2009’dan beri bakıyoruz."
+ },
+ {
+  "id": "n103-1",
+  "format": "post",
+  "look": "kutlama",
+  "photo": "guller",
+  "top": "Canım yeğenim",
+  "big": "GÜNAYDIN",
+  "foot": "Dün de yazdım. Gördün,\ncevap vermedin.",
+  "sign": "Halan"
+ },
+ {
+  "id": "n104-1",
+  "format": "post",
+  "look": "muze",
+  "wall": "yesil",
+  "photo": "telefon-ortu",
+  "title": "Ev telefonu",
+  "year": "1980’ler",
+  "tech": "Telefon, dantel. Karışık teknik.",
+  "note": "Lütfen dokunmayınız. Dantel kayıyor, annem anlıyor."
+ },
+ {
+  "id": "n105-1",
+  "format": "post",
+  "look": "katalog",
+  "title": "Ev envanteri,",
+  "italic": "1996",
+  "note": "Hepsi daha duruyor. Annem yerini biliyor.",
+  "cells": [
+   {
+    "photo": "tv-hali",
+    "name": "Televizyon",
+    "t": "Üstü raf olarak kullanılır.",
+    "focus": "28% 78%",
+    "zoom": 1.5
+   },
+   {
+    "photo": "soba",
+    "name": "Soba",
+    "t": "Evin en kalabalık odası."
+   },
+   {
+    "photo": "caydanliklar",
+    "name": "Çaydanlık",
+    "t": "Kapatma tuşu yok."
+   },
+   {
+    "photo": "supurge-hali",
+    "name": "Süpürge",
+    "t": "Pazar 09.00’da öter."
+   },
+   {
+    "photo": "tencere",
+    "name": "Tencere",
+    "t": "İçi mandalla dolu."
+   },
+   {
+    "photo": "mandalina",
+    "name": "Mandalina",
+    "t": "Kabuğu da görevli."
+   }
+  ]
  }
 ]

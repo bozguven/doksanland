@@ -3453,15 +3453,16 @@
       "time": "20:52",
       "desk": "konuk",
       "pick": 37,
-      "title": "“Benim her grupta sticker olma işi.” (üç grup, aynı sticker, yapay zeka)",
+      "title": "“Benim her grupta sticker olma işi.” (dört grup, sonuncusunda ben yokum, yapay zeka)",
       "caption_tr": "üye olmadığım gruplarda da varmışım.\n\nGörsel: yapay zeka",
       "visuals": [
         "n54-c1",
         "n54-c2",
-        "n54-c3"
+        "n54-c3",
+        "n54-c4"
       ],
       "needs": [
-        "Editor: Being the sticker in groups you are not even in is funny, but the three slides show nearly the same thing and the first message about the big keyboard distracts. While it is redrawn: a plain first message, and a last slide that surprises, a group you were never in."
+        "the editor in chief looks at the new version, then the rights gate"
       ],
       "status": "draft",
       "approval": null,
@@ -3473,7 +3474,7 @@
         "apartman grubu"
       ],
       "send_to": "the group that still uses your worst photo",
-      "notes": "Version four: a carousel of three open group chats, more realistic, our own colours and no messenger logo or look. She asked for exactly this (picks 44, 45); the first slide goes to her by direct message on 26 Dec 2026. The words in the three groups are livelier; version two already made her laugh, no more rounds. The headline says it like a friend, the same sticker sits in three different groups, the closing bubble that explained the joke is gone. Own chat design (templates/chat.html), no messenger copied, no names. Compared with the original: the shared post was seen on 26 Dec (photo to the group, sticker for ever); the headline and the words in the three groups are not from it, the second chooser wrote them herself for our draft on 26 Dec; chat, cat and layout are ours. Gate of 27 Dec: outline of the sticker rounded off, no word taken from a real messenger any more, N39 moved away, N50 at 14:18.",
+      "notes": "Version four: a carousel of three open group chats, more realistic, our own colours and no messenger logo or look. She asked for exactly this (picks 44, 45); the first slide goes to her by direct message on 26 Dec 2026. The words in the three groups are livelier; version two already made her laugh, no more rounds. The headline says it like a friend, the same sticker sits in three different groups, the closing bubble that explained the joke is gone. Own chat design (templates/chat.html), no messenger copied, no names. Compared with the original: the shared post was seen on 26 Dec (photo to the group, sticker for ever); the headline and the words in the three groups are not from it, the second chooser wrote them herself for our draft on 26 Dec; chat, cat and layout are ours. Gate of 27 Dec: outline of the sticker rounded off, no word taken from a real messenger any more, N39 moved away, N50 at 14:18. 28 Dec 2026: WhatsApp's real colours, a plain first message, and a fourth slide: a group I am not in.",
       "moved": [
         {
           "from": "2027-01-02 17:23",
@@ -3495,6 +3496,14 @@
         "at": "2026-12-27T21:59Z",
         "why": "Being the sticker in groups you are not even in is funny, but the three slides show nearly the same thing and the first message about the big keyboard distracts. While it is redrawn: a plain first message, and a last slide that surprises, a group you were never in.",
         "of": "v5700q"
+      },
+      "design": {
+        "tried": [
+          "sohbet",
+          "foto",
+          "bildirim"
+        ],
+        "why": "a sticker lives in a chat, and only an open chat shows that I am missing from the last one"
       }
     },
     {
@@ -3827,6 +3836,14 @@
         "at": "2026-12-27T21:59Z",
         "why": "A television show recorded early becomes a family argument, and the father who wants no spoilers for the new year is a real punchline. Judged without the colours; the new drawing has to keep that last message visible.",
         "of": "1t7i9lo"
+      },
+      "design": {
+        "tried": [
+          "sohbet",
+          "bildirim",
+          "not"
+        ],
+        "why": "the joke is what the family answers, and father's late last message"
       }
     },
     {
@@ -4591,6 +4608,182 @@
       "needs": [],
       "status": "planned",
       "approval": null
+    },
+    {
+      "id": "N101",
+      "date": "2027-01-11",
+      "time": "19:43",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Kumanda pilinin ömrü: takıldı, avuca vuruldu, … saat durdu",
+      "caption_tr": "saat 4’ü gösteriyor. televizyon açılıyor.",
+      "visuals": [
+        "n101-1"
+      ],
+      "needs": [
+        "the editor in chief decides, then the rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "star": "yazi",
+      "send_to": "the one at home who turns the batteries around",
+      "subjects": [
+        "kumanda pili"
+      ],
+      "stock": true,
+      "design": {
+        "tried": [
+          "cetvel",
+          "foto",
+          "fis"
+        ],
+        "why": "the long gap and then everything at once is the joke, only a line can show time"
+      },
+      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026."
+    },
+    {
+      "id": "N102",
+      "date": "2027-01-14",
+      "time": "12:38",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Babam “bir bakarız” dedi. 2009’dan beri bakıyoruz.",
+      "caption_tr": "ısrar etmedik. “bakıyoruz işte” dedi.",
+      "visuals": [
+        "n102-1"
+      ],
+      "needs": [
+        "the editor in chief decides, then the rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "star": "yazi",
+      "send_to": "the brother or sister who asked for the same thing",
+      "subjects": [
+        "bir bakarız"
+      ],
+      "stock": true,
+      "design": {
+        "tried": [
+          "cumle",
+          "foto",
+          "sohbet"
+        ],
+        "why": "the phrase is so well known that any picture would only stand beside it"
+      },
+      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026."
+    },
+    {
+      "id": "N103",
+      "date": "2027-01-17",
+      "time": "10:14",
+      "desk": "mizah",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Canım yeğenim, GÜNAYDIN. Dün de yazdım. Gördün, cevap vermedin. (halanın mesajı)",
+      "caption_tr": "cevap yazdım. aradı.\n\nFotoğraf: Gkm563, Wikimedia Commons (CC0)",
+      "visuals": [
+        "n103-1"
+      ],
+      "needs": [
+        "the editor in chief decides, then the rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "star": "yazi",
+      "send_to": "the cousin with the same aunt",
+      "subjects": [
+        "günaydın mesajı"
+      ],
+      "stock": true,
+      "design": {
+        "tried": [
+          "kutlama",
+          "sohbet",
+          "bildirim"
+        ],
+        "why": "everybody knows this shiny picture, so the quiet reproach under it comes as a surprise"
+      },
+      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026."
+    },
+    {
+      "id": "N104",
+      "date": "2027-01-19",
+      "time": "18:52",
+      "desk": "nostalji",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Müze etiketi: Ev telefonu. Telefon, dantel, karışık teknik.",
+      "caption_tr": "sergi salonda, vitrinin yanında.\n\nFotoğraf: Yeşim Dereci / Pexels",
+      "visuals": [
+        "n104-1"
+      ],
+      "needs": [
+        "the editor in chief decides, then the rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "star": "esya",
+      "send_to": "everybody whose mother covers things with lace",
+      "subjects": [
+        "ev telefonu",
+        "=dantel"
+      ],
+      "stock": true,
+      "design": {
+        "tried": [
+          "muze",
+          "foto",
+          "katalog"
+        ],
+        "why": "a museum label is as serious as mother was about her lace"
+      },
+      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026."
+    },
+    {
+      "id": "N105",
+      "date": "2027-01-24",
+      "time": "13:27",
+      "desk": "nostalji",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Ev envanteri, 1996: televizyon, soba, çaydanlık, süpürge, tencere, mandalina",
+      "caption_tr": "kumanda listede yok. aranıyor.\n\nFotoğraflar: Ayşe Köroğlu, Lokman Sevim, Yaşar Başkurt, cottonbro studio, Clément Proust, giang pham / Pexels",
+      "visuals": [
+        "n105-1"
+      ],
+      "needs": [
+        "the editor in chief decides, then the rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "star": "esya",
+      "send_to": "the brother or sister who grew up in the same house",
+      "subjects": [
+        "90lar ev"
+      ],
+      "stock": true,
+      "design": {
+        "tried": [
+          "katalog",
+          "foto",
+          "muze"
+        ],
+        "why": "six small jokes on one page, each needs its own object and its own dry product text"
+      },
+      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026."
     }
   ]
 }
