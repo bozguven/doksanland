@@ -1605,23 +1605,6 @@
   ]
  },
  {
-  "id": "n82-1",
-  "format": "post",
-  "look": "cumle",
-  "tone": 1,
-  "text": "Babam *“bir bakarız”* dedi. 2009’dan beri bakıyoruz."
- },
- {
-  "id": "n83-1",
-  "format": "post",
-  "look": "kutlama",
-  "photo": "guller",
-  "top": "Canım yeğenim",
-  "big": "GÜNAYDIN",
-  "foot": "Dün de yazdım. Gördün,\ncevap vermedin.",
-  "sign": "Halan"
- },
- {
   "id": "n84-1",
   "format": "post",
   "look": "muze",
@@ -1671,5 +1654,37 @@
     "t": "Kabuğu da görevli."
    }
   ]
+ },
+ {
+  "id": "n80-1",
+  "format": "post",
+  "photo": "yuz-mariah",
+  "text": "Mariah Carey sezonu kapandı.\nKasımda yeniden açılır.",
+  "at": "bottom",
+  "focus": "50% 20%"
+ },
+ {
+  "id": "n82-1",
+  "format": "post",
+  "photo": "yuz-culkin",
+  "text": "Evde tek başına kalmak.\n1990: kabus.\n2026: hayal.",
+  "at": "bottom",
+  "focus": "50% 0%"
+ },
+ {
+  "id": "n83-1",
+  "format": "post",
+  "look": "kapak",
+  "photo": "yuz-chalamet",
+  "top": "Yılın kararı",
+  "title": "Hava soğuk.",
+  "italic": "Bereni tak.",
+  "lines": [
+   "Dünya yıldızı da olsan üşürsün",
+   "Anneler yine haklı çıktı",
+   "Atkı da çantada dursun"
+  ],
+  "no": "Ocak 2027",
+  "focus": "41% 50%"
  }
 ]
