@@ -23,7 +23,7 @@ then follow us? The model is @halkekmag (852K followers on 24 Dec 2026). We copy
 "gündem" for us. It is mostly **not a news story**: it is the thing people already have in their heads, plus one line. The other half, two of the top three
 included, is timeless and warm (the pomegranate). So:
 
-1. **Today's talk first.** One slot a day stays open for it, best 17:00 to 23:00 Istanbul. A ready timeless post moves aside for it, never the other way round.
+1. **Today's talk first.** One slot a day stays open for it, 18:30 to 23:00 Istanbul, beside at most three made posts (`node tools/decide.mjs days`). A ready timeless post moves aside for it, never the other way round.
 2. **As a Reel when it can be one,** because Reels reach people who don't follow us; a photo with a line when that is faster. Fast beats pretty.
 3. **Timeless posts are the stock,** always 4 days of it, so the page never goes quiet on a day with nothing to say.
 4. **Skip about a sixth of what works for them:** politics and tragedy are in their top 30. Not ours.
@@ -190,6 +190,7 @@ word. Our readers know it by heart, and one wrong word ends the joke.
 Bertuğ in the conversation: "this projject needs less of me and must bbe fully automated so do it". So the page runs without waiting for him:
 
 1. A desk makes the item. Status `draft`.
+   **The editor in chief decides** if it is good enough for its day, as a separate step, without knowing whose idea it is, with a reason Bertuğ can read (`tools/decide.mjs`, 27 Dec 2026).
 2. **Haklar ve Güvenlik**, never the desk that made it, checks it and writes `gate: {pass, by, at, note}`. PASS → `ready`. In doubt → it stays a draft.
 3. `node tools/campaign.mjs autopilot <ids>` approves only what has that pass, no open `needs`, no `[DOĞRULANACAK]`, and for news two opened sources.
 4. It is in the control room before it goes out: made items at least 6 hours, news at least 20 minutes, a post that only works today at least one hour (`today` with sources; Bertuğ, 26 Dec 2026: a trendy idea goes out on the day, for all desks).

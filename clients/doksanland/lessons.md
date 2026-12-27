@@ -9,6 +9,9 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 27 Dec 2026, evening: "there is an editor in chief who must decide but [the second chooser] sends a dm and pushes to publish… then suddenly its there". One run had played the desks and the editor. The decision is a separate step now, blind to whose idea it is, with a reason in the control room.
+- 27 Dec 2026, evening: "nothing open show for this week". Every day until New Year was filled with four finished posts. Now three at most, and one evening place a day stays open.
+- 27 Dec 2026, evening: "we have already did some posts… before… styles… but i still see these posts". A post made before a lesson is measured against the lesson, or it goes. Being finished is no reason to publish.
 - 27 Dec 2026: "it feels like we do only use animals all the time there is nothing new" and "for all posts we just add text and nothing diverse happening". True: 21 of 32 posts were animals, 32 of 32 a photo with a white line, while @halkekmag had 1 animal in 24. Star and look are chosen before the photo search now (`tools/looks.mjs`). Of the dancing peacock (N57) he says "its really good btw dont change it".
 - 27 Dec 2026, about the dog post that was on the page twice: "Yes delete it dont do that mistake anymore." No post goes out twice. Three guards now: newest calendar, Instagram itself, and a red line in the control room ("is on the page twice") every 5 minutes. A copy is deleted only after his yes (`copy: { state: "due", yes }` on the item).
 - 26 Dec 2026: "Am i the chief editor why youre asking me?" Five drafts were put before him as questions. Decide, write down why, tell him the result. Only what the brief keeps for him is a question.

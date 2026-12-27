@@ -35,6 +35,8 @@ const feed = c.filter((i) => i.format !== 'story' && ['published', 'approved'].i
 if (next.length < 4) add('error', `only ${next.length} approved posts for the next 3 days`, 'The morning shift fills them');
 if (stock.length < 4) add('note', `only ${stock.length} posts in the stock`, 'Humor and daily life make new timeless ones');
 if (near.length >= 8 && ai.length / near.length > 0.25) add('error', `${ai.length} of ${near.length} posts are AI pictures, more than one in four`, 'Real photos next');
+const { undecided, days } = await import('./decide.mjs'), un = undecided(c).filter((i) => i.status === 'approved' && i.date <= day(3)); if (un.length) add('note', `${un.length} post(s) of the next 3 days without a decision of the editor in chief: ${un.map((i) => i.id).join(', ')}`, 'The next shift starts the editor (gunluk.md, step 7)');
+const shut = days(c, 4).filter((d) => d.missing || d.full); if (shut.length) add('note', `no place for the talk of the day on ${shut.map((d) => d.date.slice(5)).join(', ')}`, 'Move a timeless post, then campaign.mjs open');
 const twice = {}; for (const [k, p] of Object.entries(P)) if (p.source === 'pexels') (twice[p.id] ||= []).push(k); for (const [id, k] of Object.entries(twice)) if (k.length > 1) add('error', `the same photo ${id} is registered twice: ${k.join(', ')}`, 'Keep one name; never use one photo in two posts of the same month');
 // 5. notebook sizes: too long means nobody reads it
 for (const [f, max] of [['lessons.md', 14000], ['brief.md', 26000]]) { const n = fs.statSync(D + f).size; if (n > max) add('note', `${f} is long (${Math.round(n / 1000)} KB)`, 'Merge old lines, keep the meaning'); }

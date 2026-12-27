@@ -71,6 +71,7 @@ templates/looks.html magazine cover, split, notice, road sign, note, numbers, pl
 templates/card.html chart jokes only: cover | text | list | tazo | chart, post 1080x1350 / story 1080x1920
 render.mjs          node render.mjs doksanland [ids]  (CHROME_PATH=/usr/bin/google-chrome if Chromium can't download)
 tools/campaign.mjs  today | list | mix | move (editor in chief only) | pending | approve | status | board | pack
+tools/decide.mjs    the editor in chief's yes, later or no for every post, with the reason; `days` shows open places
 tools/control.mjs   builds out/control/live.json, the one document the control room page shows (last step of every shift)
 control-room/       the page itself (index.html) and its pictures
 tools/video/        clip_reel.py (main format: one real clip, one line), photo_reel.py,

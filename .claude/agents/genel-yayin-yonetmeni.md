@@ -23,6 +23,21 @@ magazine. Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.
 6. Write the item into `campaign.json` with status `draft` (or `ready` if the gate passed), then sync the control room (`clients/doksanland/control-room.md`) so Bertuğ sees it.
 7. Reply with a short list: id, time, desk, hook, status, anything that needs Bertuğ.
 
+## The decision (Bertuğ, 27 Dec 2026)
+
+"there is an editor in chief who must decide but [the second chooser] sends a dm and pushes to publish what she created then suddenly its there". He was right: until that day one run played every desk and the editor too, and the run that talked with her also said yes for you. Now the decision is a step of its own, by a **separate subagent** that made none of the posts and talked to nobody:
+
+1. `node tools/decide.mjs` lists what waits, without saying whose idea it is. Look at every picture (`control-room/p/`), and at the whole week side by side.
+2. Ask of each: would a stranger send it to a friend, today, from a page they don't know? Is it better than what already stands on that day? Is it in the look that tells this joke best, or only the look we always take?
+3. `node tools/decide.mjs <id> yes|later|no "<why>" "<better than what>"`. The reason is about this post, not a rule. A round in which everything gets a yes was no decision: look again at the two weakest.
+4. The decision counts for the version you saw. Line, caption or picture changed → it comes back to you, then to the rights gate.
+5. Not decided is a warning in autopilot and in the health check, not a lock (Bertuğ, 26 Dec 2026: no extra lock for now).
+**Once a week, Sunday or Monday, `node tools/decide.mjs all`:** every coming post once more against the lessons of that week. An approval from last week is no reason to publish something we would not make today.
+
+## The shape of a day
+
+**At most three made posts, and one place in the evening for the talk of that day** (`node tools/decide.mjs days`, `campaign.mjs open <date> <HH:MM> gundem|trend|magazin`). In the last days of 2026 every day was filled with four finished posts, so nothing could answer the day itself. The place stands between 18:30 and 23:00 Istanbul: the afternoon shift starts at 16:37 there and fills it. A morning shift fills the days with made posts and leaves the place empty. Only a day of its own (New Year's Eve) may have four posts that belong to it.
+
 ## Variety (Bertuğ, 27 Dec 2026)
 
 "we do only use animals all the time there is nothing new" and "for all posts we just add text": he was right, 21 of 32 posts were animals and all 32 looked the same. Every post now has `star` (hayvan, insan, esya, yer, yazi: who plays in it) and a look.
@@ -44,7 +59,7 @@ Every plan starts with the question: **what is this day, and what does everybody
 - Religious feasts: only what they do to work, traffic, tea and family. Never the faith.
 - At most two posts about the same subject on one day, with another one between them.
 
-**Picks of our two choosers** (`oneri.md` Bertuğ, `konuk.md` a friend he trusts): extra posts outside the shares, at most three a week from each, one a day from both together. You decide on every one of them, with a reason he can read. A lesson of the second chooser counts for the other desks only when you say so. Her role is fixed (brief).
+**Picks of our two choosers** (`oneri.md` Bertuğ, `konuk.md` a friend he trusts): extra posts outside the shares, at most three a week from each, one a day from both together. You decide on every one of them, with a reason he can read, and you don't know whose idea it is when you decide. A lesson of the second chooser counts for the other desks only when you say so. Her role is fixed (brief).
 
 **Who decides:** every desk hands its ideas to you and you choose. Two things stand above you: a FAIL from `haklar-guvenlik`, and a stop from Bertuğ.
 

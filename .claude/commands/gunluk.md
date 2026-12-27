@@ -2,7 +2,7 @@
 description: Doksanland shift - news, new posts, rights gate, autopilot, comments, control room. Runs without Bertuğ.
 ---
 
-Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 3 posts a day). Nobody is watching: decide, and write down what you decided.
+Run a Doksanland shift for $ARGUMENTS (default: the next 4 days with 2 or 3 made posts each, plus one open place for the talk of the day). Nobody is watching: decide, and write down what you decided.
 
 0. **Control room:** follow `clients/doksanland/control-room.md`. Bertuğ's new notes first: a hold is done before anything else.
    Then `node tools/jobs.mjs`: do what is due today and does not need his Chrome, then `node tools/jobs.mjs done <id> "<result>"`. Late jobs come first.
@@ -20,7 +20,7 @@ Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 
    **No message stays without an answer:** `node tools/suggest.mjs` must end with nothing marked NEW, and with no `ANSWER … waiting` older than an hour. Something waits? Find out why before anything else.
 4. **Open places first** (`status: planned`, `format: open`, kept for news or a trend): turn the place itself into the post, same id, or leave it. 100 minutes before its time it closes by itself,
    and on a day with fewer than 2 posts the next timeless post of the stock (`stock: true`) steps in, free of charge (`campaign.mjs fill`). Never fill a place with something weak. A shift may move its minute.
-   Keep 4 open places for the coming days (news and trends) and at least 4 posts in the stock. New timeless posts go into the stock, not into the news places.
+   **One open place on each of the next 7 days, in the evening** (`node tools/decide.mjs days`; `campaign.mjs open`), at most three made posts beside it, and at least 4 posts in the stock. New timeless posts go into the stock, not into the news places.
    **Then fill the calendar** to the format shares in the brief and the desk shares of `node tools/campaign.mjs mix`: the desk furthest below its share gets the next slot, a desk above it gets none: a Clip Reel every day. Five candidates per slot, keep one, and be hard:
    would a stranger send it to one named kind of person? Look at the calendar as a whole: no two posts a day with the same animal, desk or joke.
    **Look and star:** `node tools/looks.mjs` first (which look is due, are there too many animals?), then the idea, then `look` in visuals.json and `star` on the item (`tasarim.md`, styles.json). Without them autopilot refuses the post.
@@ -31,6 +31,7 @@ Run a Doksanland shift for $ARGUMENTS (default: keep the next 4 days full, 2 or 
    **Hikaye:** one "Şu an" story for each of the next days (`.claude/agents/hikaye.md`).
    **Reels:** music from `.claude/skills/ses`, then `try-audio` must say OK.
 6. **Times:** its own minute, from what it is about (brief, "Times"). Never a round one.
+   **The editor decides, before the rights gate:** a separate subagent (`genel-yayin-yonetmeni`, section "The decision") that made none of the posts goes through `node tools/decide.mjs`: yes, later or no, each with its reason. Tell it nothing about who had the idea. Only a yes goes on. On Mondays it looks at the whole plan (`decide.mjs all`).
 7. `node tools/campaign.mjs status ready <ids>` → push. Then **Haklar ve Güvenlik**, posts and stories: a separate subagent (`haklar-guvenlik`) that did not make the item. Write its verdict into `gate`. No PASS → `draft` with `needs`,
    and one line in `lessons.md` under "From the rights gate" if another desk could make the same mistake.
    If no subagent can be started in this session, items stay `ready` without a gate and Bertuğ is asked.
