@@ -1,2 +1,23 @@
-{ "_": "Public pages the trend reader looks at with Meta's official API (tools/trends.mjs, every half hour). Numbers and mechanisms only: never copy a post, a drawing or a sentence. Bertuğ's picks first.",
-  "pages": ["heterosavar", "tatsizfotolar", "halkekmag", "onediocom", "unfilteredcorporate", "aylakanimasyon", "listelistcom", "catsofistanbul", "uberkuloz", "efruzaydin", "kaangungoor", "umutcannss", "daveyboyyyyyy", "nuri.cetin", "emrahablak", "edasayiinn", "elisgunesustun"] }
+{
+ "_": "Public pages the trend reader looks at with Meta's official API (tools/trends.mjs, every half hour). Numbers and mechanisms only: never copy a post, a drawing or a sentence. Bertuğ's picks first.",
+ "pages": [
+  "heterosavar",
+  "tatsizfotolar",
+  "halkekmag",
+  "theturkishstory",
+  "onediocom",
+  "unfilteredcorporate",
+  "aylakanimasyon",
+  "listelistcom",
+  "catsofistanbul",
+  "uberkuloz",
+  "efruzaydin",
+  "kaangungoor",
+  "umutcannss",
+  "daveyboyyyyyy",
+  "nuri.cetin",
+  "emrahablak",
+  "edasayiinn",
+  "elisgunesustun"
+ ]
+}

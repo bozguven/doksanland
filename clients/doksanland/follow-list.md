@@ -4,6 +4,8 @@
 @edasayiinn @aylakanimasyon @uberkuloz @efruzaydin @kaangungoor @catsofistanbul @everydayturkey @unfilteredcorporate
 @daveyboyyyyyy @elisgunesustun
 
+**Followed on 27 Dec 2026, on Bertuğ's wish (1):** @theturkishstory (217K, everyday Turkish phrases as plain word cards; an inspiration, not a small account)
+
 **Followed on 25 Dec 2026, on Bertuğ's wish (2):** @heterosavar (51.7K, verified, absurd pop culture) · @tatsizfotolar (525K, verified, flat lines on odd pictures). Both count for the round of that day: at most 13 more
 
 **Followed on 25 Dec 2026, round of 11:24 (8, page now follows 25):** @212photographyistanbul (44.7K, photo festival) · @yeldegirmenimahallesi (40.5K, neighbourhood and cats) · @personofkuzguncuk (71.3K, neighbourhood photos) ·

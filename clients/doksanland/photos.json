@@ -783,6 +783,28 @@
    "shows": "dark corridor of a flat, open doors",
    "people": "none",
    "checked": "2026-12-27"
+  },
+  "yan-ayna": {
+   "source": "pexels",
+   "id": 28521629,
+   "by": "Arlind D",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/car-side-mirror-reflection-at-dawn-on-highway-28521629/",
+   "url": "https://images.pexels.com/photos/28521629/pexels-photo-28521629.jpeg?auto=compress&cs=tinysrgb&w=2600",
+   "shows": "side mirror of a driving car, evening sky, green verge",
+   "people": "none",
+   "checked": "2026-12-27"
+  },
+  "yol-ayrimi": {
+   "source": "pexels",
+   "id": 35368202,
+   "by": "Sergej",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/rural-dirt-road-intersection-in-countryside-35368202/",
+   "url": "https://images.pexels.com/photos/35368202/pexels-photo-35368202.jpeg?auto=compress&cs=tinysrgb&w=2600",
+   "shows": "dirt road that splits in the fields, clear sky",
+   "people": "none",
+   "checked": "2026-12-27"
   }
  }
 }

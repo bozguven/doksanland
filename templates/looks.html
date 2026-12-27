@@ -4,7 +4,7 @@
   kapak      magazine cover: top (small line), title, italic (second line of the title), lines: [three cover lines], no (issue line)
   bolu       two photos on top of each other: photo + text, photo2 + text2, focus2, zoom2
   duyuru     a sheet of paper taped to a wall: head, body: [paragraphs], sign, pen (somebody's answer in pen)
-  tabela     a road sign: rows: [{to, km, arrow: "up|left|right"}], ground: "mavi" (state road) | "yesil" (motorway)
+  tabela     a road sign: rows: [{to, km, arrow: "up|left|right"}], ground: "mavi" (state road) | "yesil" (motorway); km may be left out; say: a question above the sign
   not        a note with several hands: head, notes: [{t, pen: "mavi|kirmizi|siyah|kursun", size, tilt, x}]
   ozet       one big number or word on a colour: small, big, sub, tone: 1..6
   sema       seating plan: title, seats: [{n, who, note, x, y}] (x, y in % of the room), extra: {who, note}
@@ -59,6 +59,7 @@
 .duyuru .pen{font:700 62px/1.02 El;color:#1f3fae;transform:rotate(-3deg);margin-top:26px}
 .tape{position:absolute;width:190px;height:56px;background:#e9dcae99;box-shadow:0 1px 3px #0003}
 /* tabela */
+.tabela .say{position:absolute;left:84px;right:84px;top:110px;font:900 112px/1 Archivo;letter-spacing:-.03em;text-shadow:0 3px 26px #000a}
 .tabela .post{position:absolute;top:300px;width:34px;bottom:0;background:linear-gradient(90deg,#6d7277,#b9bec3 45%,#7c8186)}
 .tabela .sg{position:absolute;left:84px;right:84px;top:150px;border-radius:26px;padding:16px;background:#fff;box-shadow:0 22px 46px #0006}
 .tabela .in{border-radius:16px;padding:14px 46px}.mavi .in{background:#0a4ea2}.yesil .in{background:#0d6b3c}
@@ -106,7 +107,7 @@ const L={
  kapak:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="sh"></div><div class="mast">Doksanland</div><div class="no"><span>${e(c.no)}</span><span>${e(c.no2)}</span></div><div class="bt"><div class="top">${e(c.top)}</div><h1>${e(c.title)}<em>${e(c.italic)}</em></h1><div class="ls">${c.lines.map(x=>`<p>${e(x)}</p>`).join('')}</div></div>`,
  bolu:()=>`<div class="h">${img(c.photo_url,c.focus,c.zoom)}<div class="g"></div><div class="l">${e(c.text)}</div></div><div class="h b">${img(c.photo2_url,c.focus2,c.zoom2)}<div class="g"></div><div class="l">${e(c.text2)}</div></div>${wm('right:52px;bottom:48px')}`,
  duyuru:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="dim"></div><div class="pg"><div class="tape" style="left:-60px;top:-14px;transform:rotate(-38deg)"></div><div class="tape" style="right:-60px;top:-14px;transform:rotate(38deg)"></div><h1>${e(c.head)}</h1>${c.body.map(x=>`<p>${e(x)}</p>`).join('')}<div class="sg">${e(c.sign)}</div>${c.pen?`<div class="pen">${e(c.pen)}</div>`:''}</div>${wm('left:60px;bottom:54px;'+(c.wm_dark?'color:#1d2433':'text-shadow:0 1px 8px #000a'))}`,
- tabela:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="post" style="left:250px"></div><div class="post" style="right:250px"></div><div class="sg"><div class="in">${c.rows.map(r=>`<div class="r"><svg width="76" height="76" fill="none" stroke="#fff" stroke-width="13"><path d="${ar[r.arrow||'up']}"/></svg><b>${e(r.to)}</b><u>${e(r.km)}</u></div>`).join('')}</div></div>${wm('left:60px;bottom:54px')}`,
+ tabela:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="post" style="left:250px"></div><div class="post" style="right:250px"></div>${c.say?`<div class="say">${e(c.say)}</div>`:''}<div class="sg"${c.say?' style="top:290px"':''}><div class="in">${c.rows.map(r=>`<div class="r"><svg width="76" height="76" fill="none" stroke="#fff" stroke-width="13"><path d="${ar[r.arrow||'up']}"/></svg><b>${e(r.to)}</b>${r.km!=null?`<u>${e(r.km)}</u>`:''}</div>`).join('')}</div></div>${wm(c.say?'left:330px;bottom:54px':'left:60px;bottom:54px')}`,
  not:()=>`<div class="pp">${c.notes.map(n=>`<p class="${e(n.pen||'siyah')}" style="font-size:${+n.size||84}px;transform:rotate(${+n.tilt||0}deg);margin-left:${+n.x||0}px">${e(n.t)}</p>`).join('')}</div><div class="mg"></div>${wm('left:60px;bottom:54px;color:#2a2f36')}`,
  ozet:()=>`<div class="d1" style="width:1000px;height:1000px;right:-380px;top:-330px;background:var(--a)"></div><div class="d2" style="width:760px;height:760px;left:-300px;bottom:-280px;background:var(--b)"></div><div class="sm" style="position:relative">${e(c.small)}</div><div class="big">${e(c.big)}</div><div class="su">${e(c.sub)}</div>${wm('left:78px;bottom:72px')}<div class="cn">${e(c.count)}</div>`,
  sema:()=>`<h1>${e(c.title)}</h1><div class="rm"><div class="tb">${e(c.table)}</div>${c.seats.map((s,k)=>`<div class="s" style="left:${s.x}%;top:${s.y}%"><i>${k+1}</i><div><b>${e(s.who)}</b><span>${e(s.note)}</span></div></div>`).join('')}<div class="kid"><i>${c.seats.length+1}</i><div><b>${e(c.extra.who)}</b><span>${e(c.extra.note)}</span></div></div><div class="dr"></div><div class="dt">mutfak</div></div>${wm('left:64px;bottom:58px')}`,

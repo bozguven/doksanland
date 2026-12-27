@@ -1375,5 +1375,34 @@
     "value": 0
    }
   ]
+ },
+ {
+  "id": "n49-1",
+  "format": "post",
+  "photo": "yan-ayna",
+  "text": "Aynadaki 2026\ngöründüğünden\ndaha yakındır.",
+  "at": "top"
+ },
+ {
+  "id": "n73-1",
+  "format": "post",
+  "look": "tabela",
+  "ground": "mavi",
+  "photo": "yol-ayrimi",
+  "say": "“Ne yiyelim?”",
+  "rows": [
+   {
+    "to": "Fark etmez",
+    "arrow": "up"
+   },
+   {
+    "to": "Sen bilirsin",
+    "arrow": "left"
+   },
+   {
+    "to": "Sen seç",
+    "arrow": "right"
+   }
+  ]
  }
 ]

@@ -1115,6 +1115,28 @@
       }
     },
     {
+      "id": "N73",
+      "date": "2027-01-07",
+      "time": "12:17",
+      "desk": "konuk",
+      "pick": 66,
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "“Ne yiyelim?” Fark etmez, sen bilirsin, sen seç (yol tabelası)",
+      "caption_tr": "yarım saattir bu kavşaktayız.\n\nFotoğraf: Sergej / Pexels",
+      "visuals": [
+        "n73-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "credit": null,
+      "star": "yer",
+      "approval": null,
+      "send_to": "the one who always says \"fark etmez\" at lunch",
+      "notes": "Her idea: somebody tells an undecided person \"fark etmez\". Thursday, just before lunch. Own sign on a real road that splits; second road sign after N70 (2 January)."
+    },
+    {
       "id": "N05",
       "date": "2027-01-20",
       "time": "11:38",
@@ -3072,17 +3094,23 @@
       "id": "N49",
       "date": "2027-01-01",
       "time": "14:23",
-      "desk": "trend",
-      "format": "open",
-      "title": "Kept open for a trend",
-      "caption_tr": "",
-      "visuals": [],
-      "status": "planned",
+      "desk": "konuk",
+      "format": "post",
+      "title": "Aynadaki 2026 göründüğünden daha yakındır.",
+      "caption_tr": "tarih yazarken marta kadar peşimizde.\n\nFotoğraf: Arlind D / Pexels",
+      "visuals": [
+        "n49-1"
+      ],
+      "status": "draft",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "approval": null
+      "approval": null,
+      "pick": 53,
+      "star": "esya",
+      "send_to": "the friend who already said goodbye to 2026 three times",
+      "notes": "Own line on the warning printed on car mirrors (\"nesneler göründüğünden daha yakındır\", Onedio and a Kia manual, read 27 Dec 2026). Nothing of the shared post: no dog, no fire, no rear mirror with a year in it."
     },
     {
       "id": "N50",

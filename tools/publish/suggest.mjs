@@ -34,8 +34,8 @@ for (const [who, mark] of Object.entries(WHO)) try {
     let file = ''; for (const u of media) { try { const r = await fetch(u, { signal: AbortSignal.timeout(40000) }), t = r.headers.get('content-type') || '', e = /jpe?g|webp|png/.test(t) ? 'jpg' : /mp4|video/.test(t) ? 'mp4' : ''; if (!r.ok || !e) continue; const b = Buffer.from(await r.arrayBuffer()); if (b.length > 40e6) continue; file = `pick-${n}.${e}`; await put(file, b, t); break; } catch {} }
     // People write to a friend in pieces ("abi şu dizide" / "o kadar küçük yapmışlar ki" / "sanki"): what comes within 3 minutes of the last piece is one thought
     { const w = Date.parse(d.created_time), L = box.list.filter((x) => (x.who || 'oneri') === who).at(-1), more = !!(file || web.size || !text.trim());
-      if (L && !decided.includes(L.n) && w - Date.parse(L.till || L.at) <= 18e4 && !marked(text) && !(more && L.share)) {
-        if (text) L.text = [L.text, text].filter(Boolean).join(' / '); if (more) Object.assign(L, { share: true, file, links: [...web], hidden: !file && !web.size });
+      if (L && !decided.includes(L.n) && w - Date.parse(L.till || L.at) <= 18e4 && !marked(text) && !(more && L.share && (L.file || !file))) {
+        if (text) L.text = [L.text, text].filter(Boolean).join(' / '); if (more) Object.assign(L, { share: true, file: file || L.file || '', links: [...new Set([...(L.links || []), ...web])], hidden: !file && !L.file && !web.size && !(L.links || []).length });
         L.till = d.created_time; box.seen.push(m.id); box.next--; console.log(`${who}: one more piece of the same thought`); continue; } }
     // a comment comes as a message of its own: it belongs to the last share before it (up to 10 minutes), or to a share that follows within 90 seconds
     const share = !!(file || web.size || !text.trim()), when = Date.parse(d.created_time), mine = box.list.filter((x) => (x.who || 'oneri') === who), last = mine.at(-1), gap = last ? when - Date.parse(last.at) : Infinity;
@@ -56,9 +56,9 @@ const talk = box.list.filter(chat); for (const x of talk) if (x.file) await drop
 const done = JSON.parse(fs.readFileSync('clients/doksanland/suggestions.json', 'utf8')).picks.filter((p) => ['no', 'made', 'note'].includes(p.state)).map((p) => p.n);
 for (const x of box.list) if (x.file && (done.includes(x.n) || Date.now() - Date.parse(x.at) > DAYS * 864e5)) { await drop(x.file); x.file = ''; }
 // Short answers to the choosers, written by their desk (tools/suggest.mjs say). Only to these two people, only after they wrote to us (Instagram: within 24 hours), never at night,
-// never two in a row: the next one goes out only after they wrote again. At most eight a day. With `pic` a draft from control-room/p goes first. CHOOSER_REPLIES in community.yml names the desks that may answer; PUBLISH_ENABLED=false stops this too. The text never goes into a log.
+// never two in a row: the next one goes out only after they wrote again. At most 24 in 24 hours (8 until 27 Dec 2026: one long evening of talk silenced the next day). With `pic` a draft from control-room/p goes first. CHOOSER_REPLIES in community.yml names the desks that may answer; PUBLISH_ENABLED=false stops this too. The text never goes into a log.
 box.out ||= []; let say = null; try { say = JSON.parse(JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8')).inputs?.say || 'null'); } catch {}
-if (say?.id && WHO[say.who] && !box.out.some((x) => x.id === say.id)) box.out.push({ id: say.id, who: say.who, text: plain(say.text), pic: /^[a-z0-9-]{2,30}$/.test(say.pic || '') && fs.existsSync(`control-room/p/${say.pic}.jpg`) ? say.pic : undefined, at: new Date().toISOString() });
+if (say?.id && WHO[say.who] && !box.out.some((x) => x.id === say.id)) box.out.filter((x) => x.who === say.who && !x.sent && !x.skip).forEach((x) => { x.skip = 'replaced by a newer one'; }) || box.out.push({ id: say.id, who: say.who, text: plain(say.text), pic: /^[a-z0-9-]{2,30}$/.test(say.pic || '') && fs.existsSync(`control-room/p/${say.pic}.jpg`) ? say.pic : undefined, at: new Date().toISOString() });
 const may = (process.env.CHOOSER_REPLIES || '').split(',').map((x) => x.trim()), clock = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hour: '2-digit', hourCycle: 'h23' }).format(new Date());
 for (const o of box.out.filter((x) => !x.sent && !x.skip)) try {
   const last = box.out.filter((x) => x.who === o.who && x.sent).map((x) => Date.parse(x.sent)), hrs = (t) => (Date.now() - t) / 36e5;
@@ -66,7 +66,7 @@ for (const o of box.out.filter((x) => !x.sent && !x.skip)) try {
   else if (!may.includes(o.who) || process.env.PUBLISH_ENABLED !== 'true') { o.skip = 'answers to this chooser are switched off'; }
   else if (hrs(Date.parse(o.at)) > 23) { o.skip = 'waited too long'; }
   else if (o.who !== 'oneri' && (clock < 9 || clock >= 22)) { console.log(`${o.who}: an answer waits for the morning`); continue; }
-  else if (o.who !== 'oneri' && last.filter((t) => hrs(t) < 24).length >= 8) { console.log(`${o.who}: an answer waits, eight were sent today`); continue; }
+  else if (o.who !== 'oneri' && last.filter((t) => hrs(t) < 24).length >= 24) { console.log(`${o.who}: an answer waits, 24 were sent today`); continue; }
   else {
     const m = ((await meta(box.threads[o.who], { fields: 'messages.limit(20){id,created_time,from}' })).messages?.data || []).filter((x) => x.from?.username && print(x.from.username) === WHO[o.who])[0];
     if (m && last.length && Date.parse(m.created_time) < Math.max(...last)) { console.log(`${o.who}: an answer waits until the chooser writes again`); continue; }
@@ -81,13 +81,24 @@ for (const o of box.out.filter((x) => !x.sent && !x.skip)) try {
 box.out = box.out.slice(-40);
 box.list = box.list.slice(-60); box.seen = box.seen.slice(-200);
 if (box.fresh) { delete box.fresh; }
-// She wrote: wake her desk within minutes (Bertuğ, 26 Dec 2026: "conversation on instant base"). After 3 quiet minutes, 09:00 to 22:00 in Paris, at most six times a day. CHAT_WAKE=false in community.yml switches it off
-box.rang = (box.rang || []).filter((t) => Date.now() - t < 864e5);
-const waiting = box.list.filter((x) => x.who === 'konuk' && !x.rang && !decided.includes(x.n) && Date.now() - Date.parse(x.till || x.at) < 13 * 36e5), quiet = waiting.every((x) => Date.now() - Date.parse(x.till || x.at) >= 18e4);
-const ring = process.env.CHAT_WAKE === 'true' && process.env.PUBLISH_ENABLED === 'true' && waiting.length > 0 && quiet && clock >= 9 && clock < 22 && box.rang.length < 6;
+// A chooser wrote: wake the desk within minutes (Bertuğ, 26 Dec 2026: "conversation on instant base"; 27 Dec 2026: his own picks too, after a day without an answer). After 3 quiet minutes, 09:00 to 22:00 in Paris, at most 12 times a day.
+// A new pick waits until 15 minutes after the last call; a message that answers ours goes at once. CHAT_WAKE=false in community.yml switches it off
+const day = (t) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date(t)), WAKES = 12; box.rang = (box.rang || []).filter((t) => day(t) === day(Date.now()));
+const open = (x) => !decided.includes(x.n) && Date.now() - Date.parse(x.till || x.at) < 13 * 36e5, waiting = box.list.filter((x) => !x.rang && open(x)), quiet = waiting.every((x) => Date.now() - Date.parse(x.till || x.at) >= 18e4);
+const talking = waiting.some((x) => box.out.some((o) => o.who === (x.who || 'oneri') && o.sent && Date.parse(x.at) - Date.parse(o.sent) > 0 && Date.parse(x.at) - Date.parse(o.sent) < 30 * 6e4));
+const ring = process.env.CHAT_WAKE === 'true' && process.env.PUBLISH_ENABLED === 'true' && waiting.length > 0 && quiet && clock >= 9 && clock < 22 && box.rang.length < WAKES && (talking || Date.now() - Math.max(0, ...box.rang) > 15 * 6e4);
 if (ring) { box.rang.push(Date.now()); for (const x of waiting) x.rang = true; }
+// "It arrived": free, no AI, so that nobody writes into silence. Bertuğ gets one for every batch of picks. The second chooser only when no answer of ours came within an hour. Never twice for the same pick
+if (process.env.CHAT_WAKE === 'true' && process.env.PUBLISH_ENABLED === 'true' && clock >= 9 && clock < 22) for (const who of Object.keys(WHO)) try {
+  const old = who === 'oneri' ? 18e4 : 36e5, L = box.list.filter((x) => (x.who || 'oneri') === who && !x.got && open(x)), sent = Math.max(0, ...box.out.filter((o) => o.who === who && o.sent).map((o) => Date.parse(o.sent)));
+  const N = L.filter((x) => Date.parse(x.at) > sent); if (!N.length || !box.threads[who] || !may.includes(who) || !N.some((x) => Date.now() - Date.parse(x.till || x.at) >= old) || N.some((x) => Date.now() - Date.parse(x.till || x.at) < 18e4)) continue;
+  const blind = N.filter((x) => x.hidden).length, text = (N.length === 1 ? 'Geldi, masada 👀' : `${N.length} paylaşım geldi, hepsi masada 👀`) + (blind ? (N.length === 1 ? ' Yalnız Instagram bunu bize göstermiyor, ekran görüntüsünü atar mısın?' : blind === 1 ? ' Birini Instagram bize göstermiyor, ekran görüntüsünü atar mısın?' : ` ${blind} tanesini Instagram bize göstermiyor, ekran görüntüsü atar mısın?`) : '');
+  const m = ((await meta(box.threads[who], { fields: 'messages.limit(20){id,created_time,from}' })).messages?.data || []).filter((x) => x.from?.username && print(x.from.username) === WHO[who])[0]; if (!m || Date.now() - Date.parse(m.created_time) > 23 * 36e5) continue;
+  const r = await (await fetch(`${G}/me/messages`, { method: 'POST', headers: { Authorization: `OAuth ${T}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ recipient: { id: m.from.id }, messaging_type: 'RESPONSE', message: { text } }) })).json();
+  if (!r.error) for (const x of N) x.got = new Date().toISOString(); console.log(`${who}: receipt ${r.error ? `not sent, ${r.error.code}` : 'sent'}`);
+} catch (e) { console.log(`${who}: receipt not sent, ${e.message}`); }
 if (JSON.stringify(box) !== before) await put('suggestions.json', JSON.stringify(box), 'application/json');
 if (ring) {
   for (const r of (await gh('GET', 'releases?per_page=30')).filter((x) => x.tag_name.startsWith('chat-'))) { await gh('DELETE', `releases/${r.id}`); await gh('DELETE', `git/refs/tags/${r.tag_name}`).catch(() => 0); }
-  await gh('POST', 'releases', JSON.stringify({ tag_name: `chat-${Math.floor(Date.now() / 1e3)}`, target_commitish: 'main', name: 'A chooser wrote', prerelease: true, body: 'A message is waiting for the desk konuk. node tools/suggest.mjs shows it.' })); console.log(`waking the desk konuk (${box.rang.length} of 6 today)`);
+  await gh('POST', 'releases', JSON.stringify({ tag_name: `chat-${Math.floor(Date.now() / 1e3)}`, target_commitish: 'main', name: 'A chooser wrote', prerelease: true, body: 'A message of one of our two choosers is waiting (desks konuk and oneri). node tools/suggest.mjs shows it.' })); console.log(`waking the choosers' desks (${box.rang.length} of ${WAKES} today)`);
 }

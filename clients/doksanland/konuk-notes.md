@@ -25,6 +25,9 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 - **Taking a message literally:** an odd everyday phone notification, answered with a dead serious explanation from history. One name is the whole joke. (27 Dec 2026)
 - **Playful internet grammar:** the ending of the noun left out on purpose ("... ayının uzunluk", like "şunun tatlılık"). The small wrongness is the joke. Never correct such a word, and never use it more than now and then. (27 Dec 2026)
 
+- **Small animals that live our life:** a dog in a gym mirror, wrapped in a duvet, driving away from the year. She sends these most. We take the feeling (morning thoughts, a new year, no decision), never the animal of the other page, and only now and then an animal of our own. (27 Dec 2026)
+- **"Fark etmez":** she offered the line herself. Ours: a road sign on which every direction says the same. (27 Dec 2026)
+
 ## What takes the laugh away
 
 - **A picture that means something else without the line.** She covers the text and asks what it is. (26 Dec 2026)
