@@ -3832,6 +3832,39 @@
         "standing": "2026-12-24",
         "gate": "2026-12-27T12:36:55+03:00"
       }
+    },
+    {
+      "id": "N72",
+      "date": "2026-12-27",
+      "time": "19:13",
+      "desk": "magazin",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Dünyanın en iyi iki voleybolcusu: %100 Türkiye (grafik)",
+      "caption_tr": "araştırmaya iki kişi katıldı: birinci Melissa Vargas, ikinci Zehra Güneş. hata payı yok.\n\nKaynak: Volleyball World ekibinin 2026 listesi (IHA, TGRT Haber)",
+      "visuals": [
+        "n72-1"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "star": "yazi",
+      "today": "the list was completed today, 27 December 2026",
+      "sources": [
+        "https://x.com/volleyballworld/status/2137096156308246858",
+        "https://noataque.com.br/volei/noticia/2026/12/27/melhor-jogadora-de-volei-em-2026-e-anunciada-veja-o-top-10/",
+        "https://www.tgrthaber.com/spor/2026-yilinin-en-iyi-kadin-voleybolculari-belli-oldu-zirvede-melissa-vargas-ve-zehra-g-3379588",
+        "https://webvolei.com.br/vargas-e-eleita-a-melhor-atleta-de-2026-pela-volleyball-world/"
+      ],
+      "subjects": [
+        "Melissa Vargas",
+        "Zehra Güneş",
+        "=voleybol"
+      ],
+      "send_to": "the friend who shouts at the television during every match of the national team",
+      "notes": "Found by the news radar at 11:56. The original is a post of Volleyball World on X (\"Selected by the Volleyball World Content Team\"); X does not let us open it, its words were read in the report of No Ataque, which shows it. An editors' list, not a vote and not a medal: the caption says whose list it is. No face, no photo, no logo: a joke chart, the look that was longest away."
     }
   ]
 }

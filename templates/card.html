@@ -18,6 +18,7 @@ Fields
   items     list: ["...", "..."]
   number    tazo: collectible number, e.g. 3
   points    chart: [{"label": "08:00", "value": 20}, ...] (value 0-100)
+  pie       chart as a pie instead of points: [{"label": "Türkiye", "value": 100}, {"label": "Diğer", "value": 0}] (adds up to 100, first one in the accent colour)
 -->
 <html lang="tr">
 <head>
@@ -74,6 +75,10 @@ body{background:#111}
 .k-tazo .kicker{margin-bottom:60px}
 .k-chart h2{font:900 80px/1.08 Unbounded;letter-spacing:-.03em;text-transform:uppercase;text-wrap:balance;margin:60px 0 40px;max-width:780px}
 .k-chart svg{flex:1;width:100%}
+.k-chart.pie h2{font-size:64px;line-height:1.2;text-transform:none;text-wrap:pretty;margin:0 0 48px;max-width:912px}
+.pie svg{flex:1;min-height:0;width:100%}
+.pie .lg{display:flex;flex-direction:column;gap:22px;margin-top:44px}
+.pie .lg div{display:flex;align-items:center;gap:26px;font:700 52px/1 Fira}.pie .lg i{width:44px;height:44px;border-radius:8px;flex:none}.pie .lg b{margin-left:auto;font:900 48px/1 Unbounded;letter-spacing:-.02em}
 .k-quote .wrap{justify-content:center}
 .k-quote .q{position:relative;font:500 56px/1.3 Fira;padding-top:110px;text-wrap:pretty}
 .k-quote .q::before{content:"\201C";position:absolute;top:-40px;left:-8px;font:900 260px/1 Unbounded;color:var(--acc)}
@@ -102,6 +107,13 @@ if (kind === 'cover') {
   body = `${c.kicker ? `<p class="kicker">${esc(c.kicker)}</p>` : ''}<div class="tazo"><span class="no">#${String(c.number || 1).padStart(2, '0')}</span><span class="nm">${esc(c.title)}</span>${c.sub ? `<span class="tx">${esc(c.sub)}</span>` : ''}</div>`;
 } else if (kind === 'quote') {
   body = `${c.kicker ? `<p class="kicker">${esc(c.kicker)}</p>` : ''}<p class="q">${esc(c.quote)}</p><p class="who">— ${esc(c.handle)}</p>`;
+} else if (kind === 'chart' && c.pie) {
+  card.classList.add('pie'); const R = 300, col = ['var(--acc)', 'currentColor', 'var(--teal)', 'var(--yellow)']; let a = 0;
+  const pt = (v) => { const t = (v / 100) * 2 * Math.PI; return `${R + R * Math.sin(t)} ${R - R * Math.cos(t)}`; };
+  const cut = c.pie.map((q, k) => { const from = a; a += q.value; return !q.value ? '' : q.value >= 100 ? `<circle cx="${R}" cy="${R}" r="${R}" fill="${col[k]}"/><line x1="${R}" y1="${R}" x2="${R}" y2="0" stroke="var(--bgc)" stroke-width="7"/>`
+    : `<path d="M${R} ${R}L${pt(from)}A${R} ${R} 0 ${q.value > 50 ? 1 : 0} 1 ${pt(a)}Z" fill="${col[k]}" stroke="var(--bgc)" stroke-width="7"/>`; }).join('');
+  if (Math.round(a) !== 100) throw new Error('pie does not add up to 100');
+  body = `<h2>${esc(c.title)}</h2><svg viewBox="0 0 600 600">${cut}</svg><div class="lg">${c.pie.map((q, k) => `<div><i style="background:${col[k]}"></i>${esc(q.label)}<b>%${q.value}</b></div>`).join('')}</div>`;
 } else if (kind === 'chart') {
   const p = c.points || [], W = 912, H = c.format === 'story' ? 900 : 640, pad = 70;
   const x = (k) => pad + (k * (W - 2 * pad)) / Math.max(1, p.length - 1), y = (v) => H - 110 - (v / 100) * (H - 200);

@@ -1358,5 +1358,22 @@
     "at": "14:52"
    }
   ]
+ },
+ {
+  "id": "n72-1",
+  "format": "post",
+  "kind": "chart",
+  "bg": "cream",
+  "title": "Dünyanın en iyi iki kadın voleybolcusu hangi milli takımda?",
+  "pie": [
+   {
+    "label": "Türkiye",
+    "value": 100
+   },
+   {
+    "label": "Diğer takımlar",
+    "value": 0
+   }
+  ]
  }
 ]
