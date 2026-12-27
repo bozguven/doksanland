@@ -61,6 +61,8 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 - 27 Dec 2026, Bertuğ about a shared dance video: do not stop at "we can't upload it", go and look for a version we may use. Now a fixed step of the desk Magazin ("Clip hunt").
 
+- 27 Dec 2026, Bertuğ about reposting the official rehearsal Reel of a film instead of the dance clip he liked: "No, let's wait." No repost as a stopgap; we wait for the owners. Show him a video before asking for a yes.
+
 ## From the rights gate (what failed, so nobody does it twice)
 
 - 27 Dec 2026: the punchline of a group chat (N62) fell off the bottom of the picture and the renderer said nothing. chat.html now refuses text that runs off. At most four messages under a two-line title, and the last one is the joke.
