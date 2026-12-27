@@ -245,6 +245,21 @@
    "size": "3072x1280",
    "aspect": "21:9",
    "prompt": "Very wide panoramic documentary photograph, taken from low down at floor height, straight from the side: one single impossibly long brown dachshund stands across the whole width of the picture. Its calm head and its two front legs are at the far left edge. From there its smooth, shiny, sausage-like body goes on and on in one unbroken horizontal line, about eight metres long, with no legs at all in the middle, right through to its two hind legs and its thin tail at the far right edge. It is one dog with one head and one tail. The place is the long hallway of an ordinary old Turkish apartment: herringbone parquet floor, a long narrow worn red patterned runner rug under the dog, a white cast iron radiator low on the wall. Exactly in the middle of the picture a small grey tabby cat sits on the floor in front of the long body and looks at it, not surprised at all. The upper half of the picture is only a plain empty cream wall. Soft grey winter daylight, 35mm, slight film grain, completely serious. Plain unmarked surfaces: no writing, no frames, no logos, no people."
+  },
+  {
+   "id": "yil-a",
+   "models": [
+    "mai",
+    "flux"
+   ],
+   "prompt": "Documentary photograph, upright 4:5, taken from the driver seat of an ordinary car driving on an empty Anatolian motorway. In the middle of the picture a large wide rear-view mirror hangs from the windscreen, sharp and clear. In the mirror we see the road behind the car, and on that road, far behind, stand four gigantic grey concrete digits as tall as houses, reading exactly \"2026\", under a dark rain cloud. In the lower part of the picture, sharp and brightly lit, a round analogue speedometer with a red needle that points exactly to the number 120. Ahead through the windscreen the road is empty and the sky is bright and clear. The upper third of the picture is only plain pale sky seen through the windscreen. The driver is not visible: only the dashboard, the windscreen and the mirror. Late afternoon winter light, 35mm, slight film grain, completely serious. Plain unmarked surfaces everywhere else: no logos, no badges, no other writing."
+  },
+  {
+   "id": "yil-b",
+   "models": [
+    "mai"
+   ],
+   "prompt": "Documentary photograph, upright 4:5, close view over the steering wheel of an ordinary car on an empty motorway through dry Anatolian hills. Lower half: the dashboard with one big round analogue speedometer, numbers from 0 to 200, its red needle pointing exactly at 120. Above it, large in the frame, the rear-view mirror; its glass is filled with the road behind us and with the giant weathered stone number \"2026\" standing in the middle of that road like a monument, under heavy dark clouds. Through the windscreen: empty road, soft motion blur at the sides, bright clean sky. The top quarter of the picture is only plain pale sky. The driver is not visible: only the dashboard, the windscreen and the mirror. Late afternoon winter light, 35mm, slight film grain, completely serious. Plain unmarked surfaces everywhere else: no logos, no badges, no other writing."
   }
  ]
 }
