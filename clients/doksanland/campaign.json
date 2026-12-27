@@ -2346,7 +2346,7 @@
         "video:reel-n31"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-26T10:44:39+03:00"
@@ -2376,7 +2376,17 @@
         "at": "2026-12-26T10:44:39+03:00",
         "note": "Five words and vote end (Tue 29 Dec, 17.30) match NTV and Euronews; Pexels page: Attila Oláh, free licence; new render seen every second, face free; both songs OK; no clash in 14 days"
       },
-      "star": "hayvan"
+      "star": "hayvan",
+      "attempts": {
+        "instagram_reel": 1
+      },
+      "published": {
+        "instagram_reel": {
+          "id": "18038759075857082",
+          "at": "2026-12-27T14:41:48.610Z",
+          "sound": "MUSIC"
+        }
+      }
     },
     {
       "id": "N32",
