@@ -1,10 +1,10 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-27T13:41:02.658Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-27T14:10:57.945Z. Do not edit by hand: judgement goes into lessons.md.
 
-Posts old enough to count: 7. Followers: 10. "Sends" = shares per 1,000 people reached, the number that decides.
+Posts old enough to count: 8. Followers: 10. "Sends" = shares per 1,000 people reached, the number that decides.
 
-Middle post: 83.3 sends, 0.0 saves, 250.0 likes per 1,000 reached.
+Middle post: 74.4 sends, 0.0 saves, 352.3 likes per 1,000 reached.
 
 ## Desk
 
@@ -13,27 +13,28 @@ Middle post: 83.3 sends, 0.0 saves, 250.0 likes per 1,000 reached.
 | mizah | 2 | 237.3 | 0.0 | 65 | hint only |
 | gundem | 3 | 222.2 | 0.0 | 36 | hint only |
 | yapay | 2 | 51.3 | 0.0 | 110 | hint only |
+| trend | 1 | 0.0 | 0.0 | 11 | hint only |
 
 ## Format
 
 | Format | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | carousel | 1 | 222.2 | 0.0 | 36 | hint only |
-| post | 3 | 83.3 | 0.0 | 22 | hint only |
 | reel | 3 | 65.4 | 0.0 | 100 | hint only |
+| post | 4 | 51.3 | 0.0 | 17 | hint only |
 
 ## Look
 
 | Look | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| foto | 4 | 152.8 | 0.0 | 29 | hint only |
+| foto | 5 | 83.3 | 0.0 | 22 | fair |
 | klip | 3 | 65.4 | 0.0 | 100 | hint only |
 
 ## Who plays in it
 
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| hayvan | 3 | 409.1 | 0.0 | 22 | hint only |
+| hayvan | 4 | 237.3 | 0.0 | 17 | hint only |
 | insan | 2 | 152.8 | 0.0 | 24 | hint only |
 | esya | 1 | 19.3 | 0.0 | 207 | hint only |
 | yer | 1 | 0.0 | 10.0 | 100 | hint only |
@@ -52,7 +53,7 @@ Middle post: 83.3 sends, 0.0 saves, 250.0 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | 07-11 | 1 | 409.1 | 0.0 | 22 | hint only |
 | 17-21 | 4 | 152.8 | 0.0 | 24 | hint only |
-| 11-17 | 2 | 32.7 | 5.0 | 104 | hint only |
+| 11-17 | 3 | 0.0 | 0.0 | 100 | hint only |
 
 ## Best
 
@@ -65,5 +66,6 @@ Middle post: 83.3 sends, 0.0 saves, 250.0 likes per 1,000 reached.
 ## Weakest
 
 - N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 19.3 sends, reach 207
+- N30 "“Gruba yazmıştık.” (kırmızı atkı akımı, martılar, yapay zekâ)" (trend, post): 0.0 sends, reach 11
 - N23 "İstanbul'da kar yağan tek yer: WhatsApp" (gundem, reel, Vivaldi's Winter, second movement): 0.0 sends, reach 100
 
