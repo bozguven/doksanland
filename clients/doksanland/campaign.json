@@ -3314,15 +3314,23 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "ready",
+      "status": "approved",
       "send_to": "the friend who says this month never ends",
       "subjects": [
         "aralık ayı"
       ],
       "fixed": "last days of December",
       "notes": "Idea of the second chooser (this December is far too long), our own picture and words: one picture in three slides, the dog goes on while you swipe. On 28 Dec and not on the 27th: more time to stop it, and the 27th already had its own carousel with a dog on the cover (N53). 27 Dec: new line, one sentence over the three slides, an opinion of the second chooser that the editor took; new rights gate because the words changed. Later the same day: the last word is 'uzunluk' without its ending ON PURPOSE (playful internet phrasing, as in 'şunun tatlılık'), not a spelling mistake; gate again.",
-      "gate": null,
-      "approval": null,
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T14:42:22+03:00",
+        "note": "Only slide 3 changed since the 14:17 pass ('uzunluğu.' to 'uzunluk.'). All three current renders opened at full size: letters right, no brand, readable writing in the scene, person or child, dog intact. The missing ending is a deliberate voice choice, quotes nothing and claims no fact; some readers may take it for a typo, a taste risk and not a rights or safety one. Caption ends with Görsel: yapay zeka, source ai, 129 min after N64, no same joke nearby."
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T14:42:22+03:00"
+      },
       "star": "hayvan"
     },
     {
