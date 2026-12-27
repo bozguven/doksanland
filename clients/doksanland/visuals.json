@@ -1581,7 +1581,8 @@
   "photo": "yuz-culkin",
   "text": "Evde tek başına kalmak.\n1990: kabus.\n2026: hayalimiz.",
   "at": "bottom",
-  "focus": "50% 0%"
+  "focus": "50% 0%",
+  "type": "karisik"
  },
  {
   "id": "n83-1",
@@ -1612,21 +1613,25 @@
   "format": "post",
   "photo": "ai-insan-dosya",
   "text": "“Yılbaşından sonra bakarız.”\nYılbaşından sonra:",
-  "at": "top"
+  "at": "top",
+  "type": "etiket"
  },
  {
   "id": "n85-1",
   "format": "post",
   "photo": "ai-insan-kombi",
-  "text": "Kombiye dokunan olmuş.",
-  "at": "top"
+  "text": "Kombiye *dokunan* olmuş.",
+  "at": "top",
+  "type": "manset"
  },
  {
   "id": "n86-1",
   "format": "post",
   "photo": "ai-insan-veda",
-  "text": "“Hadi biz kaçtık.”\nÜçüncü gün.",
-  "at": "top"
+  "text": "Hadi biz kaçtık",
+  "at": "top",
+  "type": "film",
+  "sub": "Üçüncü gün."
  },
  {
   "id": "n87-1",
@@ -1794,6 +1799,7 @@
   "photo": "yuz-downey",
   "text": "Aynı şirkete\nbaşka pozisyonda döndü.",
   "at": "bottom",
-  "focus": "50% 30%"
+  "focus": "50% 30%",
+  "type": "etiket"
  }
 ]

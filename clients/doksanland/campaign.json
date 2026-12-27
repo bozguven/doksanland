@@ -4553,7 +4553,6 @@
       ],
       "credit": null,
       "needs": [
-        "editor in chief: place in the plan and yes or no",
         "rights gate"
       ],
       "status": "draft",
@@ -4583,7 +4582,15 @@
           "on": "2026-12-27T22:18",
           "why": "A singer with opening hours like an ice cream shop: understood at once, a face everybody knows, and it only works while the song still rings in our ears. It takes a made place, so the evening stays open."
         }
-      ]
+      ],
+      "design": {
+        "tried": [
+          "duz",
+          "manset",
+          "film"
+        ],
+        "why": "it reads like a shop notice with opening hours; the headline letters turn Mariah into MARİAH, the film title loses the opening hours"
+      }
     },
     {
       "id": "N82",
@@ -4600,7 +4607,6 @@
       ],
       "credit": null,
       "needs": [
-        "editor in chief: place in the plan and yes or no",
         "rights gate"
       ],
       "status": "draft",
@@ -4631,7 +4637,15 @@
           "why": "The film everybody knows from these weeks, turned into what we all wish for on a full evening. The grown-up face and the caption with eleven guests make it land."
         }
       ],
-      "fixed": "New Year's Eve"
+      "fixed": "New Year's Eve",
+      "design": {
+        "tried": [
+          "duz",
+          "etiket",
+          "karisik"
+        ],
+        "why": "the wish of 2026 is the punchline and stands alone in the big last line; labels made both years equal"
+      }
     },
     {
       "id": "N83",
@@ -4648,7 +4662,6 @@
       ],
       "credit": null,
       "needs": [
-        "editor in chief: place in the plan and yes or no",
         "rights gate"
       ],
       "status": "draft",
@@ -4669,6 +4682,14 @@
         "at": "2026-12-27T22:18Z",
         "why": "A world star on the cover, and all that counts is that he wears his hat. That is every mother, and the look carries the joke.",
         "of": "1yru4vb"
+      },
+      "design": {
+        "tried": [
+          "kapak",
+          "duz",
+          "altyazi"
+        ],
+        "why": "a mother's sentence treated as the cover story of the month; as a plain line it was only advice"
       }
     },
     {
@@ -4713,6 +4734,14 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-28T01:22:00+03:00",
         "note": "AI people: picture opened at full size and zoomed, nobody real comes to mind, adult, hands and glass intact, no brand or letters; caption ends with Görsel: yapay zeka, source ai; joke is the situation; no same joke in 14 days."
+      },
+      "design": {
+        "tried": [
+          "duz",
+          "etiket",
+          "film"
+        ],
+        "why": "two short labels leave the mountain of files bright and whole; the big letters covered its top"
       }
     },
     {
@@ -4758,6 +4787,14 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-28T01:22:00+03:00",
         "note": "AI people: picture opened at full size and zoomed, nobody real comes to mind, adult, no brand, badge or letters; Görsel: yapay zeka and source ai; no price or bill in it; five days after the stove (N08), other joke."
+      },
+      "design": {
+        "tried": [
+          "duz",
+          "manset",
+          "film"
+        ],
+        "why": "a headline turns half a degree into the news of the house, the marker points at the crime"
       }
     },
     {
@@ -4808,6 +4845,14 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-28T01:22:00+03:00",
         "note": "AI people: four invented adults, nobody real comes to mind, no brand or letters, bodies intact; Görsel: yapay zeka and source ai; 17 days after the guest receipt N71."
+      },
+      "design": {
+        "tried": [
+          "duz",
+          "altyazi",
+          "film"
+        ],
+        "why": "an opening title and a day number turn a goodbye at the door into a series"
       }
     },
     {
@@ -4895,17 +4940,16 @@
       ],
       "credit": null,
       "needs": [
-        "editor in chief: place in the plan and yes or no",
-        "rights gate",
-        "Editor: Leaving with a goodbye mail and coming back in another position is a strong office joke, but there is no picture yet to judge. It needs a free portrait in which people know him at once, and it works just as well in January."
+        "rights gate"
       ],
       "status": "draft",
       "approval": null,
       "star": "insan",
       "hook": "Avengers: Doomsday had the best opening weekend in Türkiye in five years, 18 to 20 December 2026",
       "sources": [
-        "https://boxofficeturkiye.com/haber/box-office-turkiye-avengers-doomsday-son-5-yilin-en-iyi-acilisini-yapti--8432",
-        "https://au.variety.com/2024/film/news/robert-downey-jr-victor-von-doom-avengers-doomsday-16469/"
+        "https://au.variety.com/2024/film/news/robert-downey-jr-victor-von-doom-avengers-doomsday-16469/",
+        "https://gulfnews.com/entertainment/robert-downey-jr-reveals-why-he-came-back-to-the-mcu-as-doctor-doom-after-tony-starks-emotional-farewell-1.500753305",
+        "https://boxofficeturkiye.com/haber/box-office-turkiye-avengers-doomsday-son-5-yilin-en-iyi-acilisini-yapti--8432"
       ],
       "subjects": [
         "Robert Downey Jr",
@@ -4932,7 +4976,15 @@
           "on": "2026-12-27T22:23",
           "why": "A face everybody knows at once, and a look like the first day back in the old office: the line about the new position fits it perfectly. It goes out in the first working week, while his film is in the cinemas."
         }
-      ]
+      ],
+      "design": {
+        "tried": [
+          "duz",
+          "etiket",
+          "manset"
+        ],
+        "why": "a small label leaves his whole face free, and the look on it is half of the joke; the big letters covered his chin"
+      }
     },
     {
       "id": "N87",
@@ -4949,7 +5001,6 @@
       ],
       "credit": null,
       "needs": [
-        "editor in chief: place in the plan and yes or no",
         "rights gate"
       ],
       "status": "draft",
@@ -4980,7 +5031,15 @@
           "on": "2026-12-27T22:18",
           "why": "The jump and the milk fit so perfectly that you laugh before you read the caption. A famous face, a warm joke and a sentence people will use themselves. Best post of this round."
         }
-      ]
+      ],
+      "design": {
+        "tried": [
+          "duz",
+          "etiket",
+          "film"
+        ],
+        "why": "one sentence in one breath, like the jump; the label cut it into two and the film title lost the word ben"
+      }
     },
     {
       "id": "N101",
