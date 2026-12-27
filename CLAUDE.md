@@ -8,6 +8,8 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
 
 ## Before any task
 
+0. `git fetch origin main && git switch main && git merge --ff-only origin/main`, also in a thread that ran yesterday: a thread keeps its old copy and may start on a branch of its own.
+   Work left on a branch does not exist for the publisher; the health check reports it.
 1. Read `clients/doksanland/brief.md`: the source of truth (audience, sourcing and rights, off-limits,
    facts rule, approval rules).
 2. Read `clients/doksanland/campaign.json` (or `node tools/campaign.mjs list`): every slot, its desk, status.

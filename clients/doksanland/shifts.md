@@ -1,14 +1,15 @@
 # Copy of the shift prompts
 
 The shifts are scheduled tasks in Claude, not files in GitHub. The desk Teknik keeps their prompts here every evening, so they can be made again if one is lost. A copy only: changing this file changes nothing.
-Last compared: 26 December 2026. Times are Europe/Paris. All of them: a fresh session for each run, push notification on, no e-mail.
+Last compared: 27 December 2026. Times are Europe/Paris. Push notification on, no e-mail.
+Since 27 December 2026 the four timed tasks live in the Claude project Doksanland: each has one thread of its own, and every run continues there. The alarm still starts a fresh session each time, outside the project.
 
 | Task | When | Model |
 | --- | --- | --- |
-| Doksanland sabah toplantısı | every day 07:52 | claude-opus-5-6 |
-| Doksanland: daily follows until 124 | every day 09:26, needs his Mac (on hold by itself while the Mac is not reachable) | claude-opus-5-6 |
-| Doksanland öğleden sonra gündem | every day 14:37 | claude-opus-5-6 |
-| Doksanland akşam nöbeti | every day 20:53 | claude-opus-5-6 |
+| Doksanland sabah toplantısı | every day 07:52 | not set |
+| Doksanland: daily follows until 124 | every day 09:26, needs his Mac (on hold by itself while the Mac is not reachable) | not set |
+| Doksanland öğleden sonra gündem | every day 14:37 | not set |
+| Doksanland akşam nöbeti | every day 20:53 | not set |
 | Doksanland gündem alarmı | when GitHub publishes a release `news-…`, `comments-…` or `chat-…` | not set |
 
 One-time reminders that are over are not copied.

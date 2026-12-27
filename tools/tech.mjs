@@ -57,6 +57,9 @@ if (T) try {
     const l = last.workflow_runs?.[0]; jobs[w.name] = { runs: all.total_count ?? 0, failed: bad.total_count ?? 0, last: l?.conclusion || null };
     if (l?.conclusion === 'failure') add('error', `the job ${w.name} failed the last time (${l.created_at.slice(0, 16)})`, l.html_url); else if ((bad.total_count || 0) > 2) add('note', `the job ${w.name} failed ${bad.total_count} times in 24 hours, but works again`);
   }
+  // work that a shift left on a branch of its own never reaches the publisher (since 27 Dec 2026 the shifts run in project threads, which start on a branch claude/...)
+  const br = await g('git/matching-refs/heads/claude'); if (!Array.isArray(br)) add('note', 'the branches could not be read: ' + (br.message || 'no answer'));
+  for (const b of Array.isArray(br) ? br : []) { const n = b.ref.slice(11), d = await g(`compare/main...${n}?per_page=1`); if (d.ahead_by) add('error', `${d.ahead_by} commit(s) on the branch ${n} are not on main`, 'Read them, then merge into main what is still right'); }
   for (const n of ['publish', 'radar', 'community', 'stats', 'trends']) if (jobs[n] && !jobs[n].runs) add('error', `the job ${n} did not run for 24 hours`, 'cron-job.org or its key: see jobs.json, github-key');
 } catch (e) { add('note', 'GitHub could not be asked: ' + e.message); }
 const out = { _: 'Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.', at: new Date().toISOString(), errors: F.filter((f) => f.level === 'error').length, findings: F, numbers: { posts_ready_3_days: next.length, stock: stock.length, ai_share: near.length ? Math.round(100 * ai.length / near.length) : 0 }, jobs };
