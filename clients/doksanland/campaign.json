@@ -3203,19 +3203,18 @@
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "WhatsApp: “AÇMA” naber yazdı. Ece: sakla samanı … geri sakla",
-      "caption_tr": "üç aydır yazmıyordu. saman kendisinde kalabilir.",
+      "title": "WhatsApp: “AÇMA” diye kaydettiğim naber yazdı. Ece: sakla samanı … geri sakla",
+      "caption_tr": "üç ay sonra gelen mesaj: naber.",
       "visuals": [
         "n43-n1"
       ],
-      "needs": [],
-      "status": "approved",
+      "needs": [
+        "Editor: The end works, but the start stumbles: AÇMA alone reads as the pastry before it reads as a contact name, and 'demiştim' leans on a talk we never saw. The caption's straw that may stay with him is muddled. Three weeks are left to fix three small things."
+      ],
+      "status": "draft",
       "credit": null,
       "pick": 18,
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-28T01:22:00+03:00"
-      },
+      "approval": null,
       "send_to": "the friend who just got a \"naber\" from an ex",
       "notes": "Pick of the second chooser. The editor in chief said yes on 26 Dec (Bertuğ: the editor decides). Next: rights gate. 27 Dec 2026: same joke, new form, after the editor looked at the whole plan again.",
       "subjects": [
@@ -3252,12 +3251,11 @@
         "why": "one tells it, the other answers: a talk between two friends belongs in their chat"
       },
       "decision": {
-        "verdict": "yes",
+        "verdict": "later",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:18Z",
-        "why": "The proverb is now an answer from a friend, and the last two words finish it. It needs no donkey and no explanation any more.",
-        "over": "The first version with the donkey",
-        "of": "c4j739"
+        "at": "2026-12-27T22:35Z",
+        "why": "The end works, but the start stumbles: AÇMA alone reads as the pastry before it reads as a contact name, and 'demiştim' leans on a talk we never saw. The caption's straw that may stay with him is muddled. Three weeks are left to fix three small things.",
+        "of": "qcs1y6"
       },
       "gate": {
         "pass": true,
@@ -4312,9 +4310,10 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T21:59Z",
-        "why": "One mother, five messages, six missed calls: true, warm, and at the minute people wake up. Best post for 1 January.",
-        "of": "z0c9ef"
+        "at": "2026-12-27T22:35Z",
+        "why": "The mother answers our own message from the night by doing the exact opposite, and 'Neyse sen uyu' at 09:03 is a real last laugh. Every line is what a mother types. The chat tells it better than the locked phone did.",
+        "over": "The locked phone version, which had no message from us to answer",
+        "of": "1h6geh6"
       },
       "design": {
         "tried": [
