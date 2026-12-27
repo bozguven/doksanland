@@ -1446,7 +1446,15 @@
           "why": "Everybody knows the call that takes two minutes, but the seagull has nothing to do with it. Make it a receipt of the call: two minutes promised, the real time, and how often somebody said goodbye."
         }
       ],
-      "send_to": "the friend whose two minutes take an hour"
+      "send_to": "the friend whose two minutes take an hour",
+      "design": {
+        "tried": [
+          "fis",
+          "bildirim",
+          "cetvel"
+        ],
+        "why": "the call is counted like goods, and the total does the punchline"
+      }
     },
     {
       "id": "N12",
@@ -2649,7 +2657,15 @@
           "on": "2026-12-27T21:59",
           "why": "The holiday dates are useful, but six animal portraits have nothing to do with them. Draw it as a leave request list or a calendar with pen marks for the first working Monday, lose the slide about this Friday and end on the colleague who has already booked every bridge."
         }
-      ]
+      ],
+      "design": {
+        "tried": [
+          "not",
+          "katalog",
+          "duyuru"
+        ],
+        "why": "three people write the same two days under each other, only a shared note can show that"
+      }
     },
     {
       "id": "N34",
@@ -3061,7 +3077,15 @@
           "on": "2026-12-27T21:59",
           "why": "A mandarin with a ribbon that has to be returned is funny, but the dark empty office makes it sad and N38 shows nearly the same room a day later. Make it a notice from the management with one answer in pen, without the year-end reference."
         }
-      ]
+      ],
+      "design": {
+        "tried": [
+          "duyuru",
+          "foto",
+          "not"
+        ],
+        "why": "the joke is the language of the management, and the pen answer needs a paper to stand on"
+      }
     },
     {
       "id": "N43",
@@ -3107,7 +3131,15 @@
         }
       ],
       "star": "yazi",
-      "fixed": "the phone shows Wednesday 20 January, 21.43: new picture when it moves"
+      "fixed": "the phone shows Wednesday 20 January, 21.43: new picture when it moves",
+      "design": {
+        "tried": [
+          "bildirim",
+          "sohbet",
+          "foto"
+        ],
+        "why": "one screen shows the message and the friend who sees it coming, the photo needed a second line"
+      }
     },
     {
       "id": "N44",
