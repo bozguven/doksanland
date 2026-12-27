@@ -171,7 +171,7 @@ Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode())]).t
   // nothing may run out of its paper or off the picture
   const card=document.querySelector('.card').getBoundingClientRect(),over=[...document.querySelectorAll('.pg,.rc,.sg,.ls,.not .pp p,.sema .s,.kid,.mk,.muze .lb,.kutlama .r')].some(x=>{const r=x.getBoundingClientRect();return r.bottom>card.bottom-(x.matches('.rc,.pg')?90:0)||r.right>card.right+2});
   // catalogue: names stay in their box, title and grid do not touch; ruler: two marks do not touch
-  const R=x=>x.getBoundingClientRect(),K=[...document.querySelectorAll('.mk')].map(R),T=document.querySelector('.tt');
+  const R=x=>x.getBoundingClientRect(),K=[...document.querySelectorAll('.mk')].map(R),T=document.querySelector('.katalog .tt');
   const clash=[...document.querySelectorAll('.katalog .c b,.katalog .c span')].some(x=>x.scrollWidth>x.clientWidth+1)||(T&&R(T).top<R(document.querySelector('.gr')).bottom+10)||K.some((r,k)=>k&&r.top<K[k-1].bottom-14);
   document.body.dataset.ready=over||clash?'too long':'1'}).catch(()=>{document.body.dataset.ready='photo-failed'});
 </script></body></html>
