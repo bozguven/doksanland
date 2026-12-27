@@ -260,6 +260,14 @@
     "mai"
    ],
    "prompt": "Documentary photograph, upright 4:5, close view over the steering wheel of an ordinary car on an empty motorway through dry Anatolian hills. Lower half: the dashboard with one big round analogue speedometer, numbers from 0 to 200, its red needle pointing exactly at 120. Above it, large in the frame, the rear-view mirror; its glass is filled with the road behind us and with the giant weathered stone number \"2026\" standing in the middle of that road like a monument, under heavy dark clouds. Through the windscreen: empty road, soft motion blur at the sides, bright clean sky. The top quarter of the picture is only plain pale sky. The driver is not visible: only the dashboard, the windscreen and the mirror. Late afternoon winter light, 35mm, slight film grain, completely serious. Plain unmarked surfaces everywhere else: no logos, no badges, no other writing."
+  },
+  {
+   "id": "yil-kopek",
+   "models": [
+    "mai",
+    "flux"
+   ],
+   "prompt": "Documentary photograph, upright 4:5, taken inside an ordinary car driving on a motorway, from the middle of the car looking out through the open driver window on the left. A scruffy sandy-brown street dog sits in the driver seat like a relaxed driver, seen from the side and slightly from behind, on the right side of the picture: calm face in profile, looking straight ahead at the road, ears moved a little by the wind. Its one front leg rests on the sill of the open window, the paw lying loosely on top of the door, exactly the way a relaxed driver rests an elbow. Outside the window, in the left half of the picture just above the paw, the large black side mirror of the car, sharp and clear, big in the frame. In the glass of the mirror: the empty road behind the car under a very dark blue storm sky with one bright bolt of lightning. Outside, around the mirror: green roadside trees and a guard rail in soft motion blur, and a calm, bright, clear evening sky. The upper third of the picture on the left is only plain sky. Muted green and teal colours, available light, 35mm, slight film grain, completely serious. Plain unmarked surfaces everywhere: no writing, no logos, no badges."
   }
  ]
 }
