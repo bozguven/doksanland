@@ -14,6 +14,7 @@ render.mjs injects one entry of visuals.json as window.CARD and screenshots .car
   credit  "@handle" for reposted material: always printed on the image
   blur    [[x,y,w,h], ...] in % of the card: softens a phone number, a plate, a private name in the photo. Fades out softly, so nobody sees an oval
   inside  {text, x, y, size, turn}: words that belong to the scene (a year in a car mirror). x and y: the middle, in % of the card; size in px
+          with photo2 (a second key in photos.json): shape [[x,y], ...] in % of the card cuts it out (a storm in a car mirror); focus2 and zoom2 choose the part of it
   by_dark true when the photo is bright at the bottom left: the tiny line turns dark
   by      stories only, one tiny line at the bottom: when the licence asks for a name (CC BY), or "Fotoğraf temsili" when a news photo could be taken for the real event. Never a Pexels name
   down    pixels: moves the line and the wordmark lower (Reels: up to 140), when they would lie on a face
@@ -36,6 +37,7 @@ render.mjs injects one entry of visuals.json as window.CARD and screenshots .car
 .sh{position:absolute;inset:0}
 .bl{position:absolute;backdrop-filter:blur(16px);-webkit-mask:radial-gradient(ellipse closest-side,#000 71%,#0000);mask:radial-gradient(ellipse closest-side,#000 71%,#0000)}
 .in{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-family:Archivo;font-weight:700;color:#fff;opacity:.94;line-height:1;text-shadow:0 1px 10px #0006}
+.p2{position:absolute;inset:0;filter:blur(1.2px)}.p2 div{position:absolute;inset:0}.p2 img{position:absolute;object-fit:cover;filter:hue-rotate(-22deg) brightness(.82) contrast(1.15)}
 .at-bottom .sh{background:linear-gradient(180deg,#0000 42%,#0009 78%,#000c)}
 .at-top .sh{background:linear-gradient(0deg,#0000 45%,#0008 80%,#000b),linear-gradient(180deg,#0000 82%,#0008)}
 .at-center .sh{background:#0005}
@@ -59,19 +61,20 @@ render.mjs injects one entry of visuals.json as window.CARD and screenshots .car
 .story .by.dk{color:#161311;opacity:.85;text-shadow:none}
 .clip.at-bottom .tx{bottom:745px}.clip.at-bottom .ft{bottom:672px}.clip.at-bottom .sh{background:linear-gradient(180deg,#0000 34%,#0008 62%,#0009)}
 .clip.at-top .tx{top:334px}.clip.at-top .ft{top:282px}
-.L-text{background:none}.L-text .ph,.L-text .bl,.L-text .in,.L-photo .sh,.L-photo .tx,.L-photo .ft,.L-photo .st{display:none}
+.L-text{background:none}.L-text .ph,.L-text .bl,.L-text .in,.L-text .p2,.L-photo .sh,.L-photo .tx,.L-photo .ft,.L-photo .st{display:none}
 </style></head><body><script>
 const c=window.CARD||{text:'Deneme',stamp:"24 12 '26"};
 const e=(s='')=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const second=()=>{if(!c.photo2_url||!c.inside?.shape)return '';const q=c.inside.shape,X=q.map(v=>+v[0]),Y=q.map(v=>+v[1]),l=Math.min(...X),t=Math.min(...Y);
+  return `<div class="p2"><div style="clip-path:polygon(${q.map(v=>`${+v[0]}% ${+v[1]}%`).join(',')})"><img src="${e(c.photo2_url)}" style="left:${l}%;top:${t}%;width:${Math.max(...X)-l}%;height:${Math.max(...Y)-t}%;object-position:${e(c.inside.focus2||'50% 50%')};transform:scale(${+c.inside.zoom2||1});transform-origin:${e(c.inside.focus2||'50% 50%')}"></div></div>`};
 document.documentElement.style.background=document.body.style.background='transparent';
 document.body.innerHTML=`<div class="card ${c.format||'post'} at-${c.at||'bottom'} ${c.type||'duz'} L-${c.layer||'all'}${c.clip?' clip':''}">
 <img class="ph" src="${e(c.photo_url)}" style="object-position:${e(c.focus||'50% 50%')};transform:scale(${+c.zoom||1});transform-origin:${e(c.focus||'50% 50%')}">
-${(c.blur||[]).map(([x,y,w,h])=>`<div class="bl" style="left:${+x-w*.2}%;top:${+y-h*.2}%;width:${w*1.4}%;height:${h*1.4}%"></div>`).join('')}<div class="sh"></div>${c.inside?`<div class="in" style="left:${+c.inside.x}%;top:${+c.inside.y}%;font-size:${+c.inside.size||100}px;transform:translate(-50%,-50%) rotate(${+c.inside.turn||0}deg)">${e(c.inside.text)}</div>`:''}${c.text?`<div class="tx"${c.down?` style="transform:translateY(${+c.down}px)"`:''}><div class="t">${e(c.text)}</div>${c.sub?`<div class="sub">${e(c.sub)}</div>`:''}</div>`:''}
+${(c.blur||[]).map(([x,y,w,h])=>`<div class="bl" style="left:${+x-w*.2}%;top:${+y-h*.2}%;width:${w*1.4}%;height:${h*1.4}%"></div>`).join('')}<div class="sh"></div>${second()}${c.inside?`<div class="in" style="left:${+c.inside.x}%;top:${+c.inside.y}%;font-size:${+c.inside.size||100}px;transform:translate(-50%,-50%) rotate(${+c.inside.turn||0}deg)">${e(c.inside.text)}</div>`:''}${c.text?`<div class="tx"${c.down?` style="transform:translateY(${+c.down}px)"`:''}><div class="t">${e(c.text)}</div>${c.sub?`<div class="sub">${e(c.sub)}</div>`:''}</div>`:''}
 <div class="ft"${c.down?` style="transform:translateY(${+c.down}px)"`:''}><i></i>DOKSANLAND${c.credit?`<span class="r">Kaynak: ${e(c.credit)}</span>`:c.count&&!c.stamp?`<span class="r">${e(c.count)}</span>`:''}</div>
 ${c.by?`<div class="by${c.by_dark?' dk':''}">${e(c.by)}</div>`:''}
 ${c.stamp&&!c.credit?`<div class="st">${e(c.stamp)}</div>`:''}</div>`;
-const im=document.querySelector('.ph');
-Promise.all([document.fonts.ready,c.layer==='text'?0:im.decode()]).then(()=>{
+Promise.all([document.fonts.ready,c.layer==='text'?0:Promise.all([...document.querySelectorAll('.ph,.p2 img')].map(i=>i.decode()))]).then(()=>{
   const t=document.querySelector('.t'),x=document.querySelector('.tx');
   if(t){let s=parseFloat(getComputedStyle(t).fontSize);const H=document.querySelector('.card').clientHeight*.5;
     while(s>40&&(t.scrollWidth>x.clientWidth+1||t.offsetHeight>H)){s-=3;t.style.fontSize=s+'px'}}
