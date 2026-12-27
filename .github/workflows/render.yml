@@ -10,7 +10,7 @@ permissions:
   contents: write
 concurrency:
   group: render
-  cancel-in-progress: true
+  cancel-in-progress: false   # a new push waits; with "true" four busy desks kept stopping each other and nothing was ever finished (27 Dec 2026)
 jobs:
   render:
     runs-on: ubuntu-latest

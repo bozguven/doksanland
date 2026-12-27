@@ -4610,6 +4610,71 @@
       "approval": null
     },
     {
+      "id": "N81",
+      "date": "2026-12-30",
+      "time": "15:23",
+      "desk": "magazin",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Aynı şirkete başka pozisyonda döndü. (Robert Downey Jr., gerçek yüz)",
+      "caption_tr": "Robert Downey Jr. Marvel'dan Iron Man olarak ayrılmıştı, Doctor Doom olarak döndü. eski mail adresini geri verdiler mi, bilmiyoruz.\n\nFotoğraf (2012): Paul Bird / Wikimedia Commons, CC BY 2.0",
+      "visuals": [
+        "n81-1"
+      ],
+      "credit": null,
+      "needs": [
+        "editor in chief: place in the plan and yes or no",
+        "rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
+      "hook": "Avengers: Doomsday had the best opening weekend in Türkiye in five years, 18 to 20 December 2026",
+      "sources": [
+        "https://boxofficeturkiye.com/haber/box-office-turkiye-avengers-doomsday-son-5-yilin-en-iyi-acilisini-yapti--8432",
+        "https://au.variety.com/2024/film/news/robert-downey-jr-victor-von-doom-avengers-doomsday-16469/"
+      ],
+      "subjects": [
+        "Robert Downey Jr",
+        "Avengers"
+      ],
+      "send_to": "the colleague who left with a goodbye mail and came back"
+    },
+    {
+      "id": "N87",
+      "date": "2027-01-02",
+      "time": "12:36",
+      "desk": "magazin",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Taşmak üzere olan sütü görünce ben. (Melissa Vargas, gerçek yüz)",
+      "caption_tr": "Melissa Vargas, Volleyball World'ün listesinde 2026'nın en iyisi. süt konusunda da iddialıyım.\n\nFotoğraf: Zafer / Wikimedia Commons, CC BY 4.0",
+      "visuals": [
+        "n87-1"
+      ],
+      "credit": null,
+      "needs": [
+        "editor in chief: place in the plan and yes or no",
+        "rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
+      "hook": "Volleyball World's list of the best players of 2026, first place, completed on 27 December 2026",
+      "sources": [
+        "https://noataque.com.br/volei/noticia/2026/12/27/melhor-jogadora-de-volei-em-2026-e-anunciada-veja-o-top-10/",
+        "https://www.tgrthaber.com/spor/2026-yilinin-en-iyi-kadin-voleybolculari-belli-oldu-zirvede-melissa-vargas-ve-zehra-g-3379588"
+      ],
+      "subjects": [
+        "Melissa Vargas",
+        "=voleybol"
+      ],
+      "send_to": "whoever in the house watches the milk",
+      "notes": "N72 told the news as a chart without a face on 27 Dec; this one is about us and the milk, the news is only in the caption."
+    },
+    {
       "id": "N101",
       "date": "2027-01-11",
       "time": "19:43",
