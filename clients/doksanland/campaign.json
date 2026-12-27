@@ -4706,8 +4706,10 @@
         "n84-1"
       ],
       "credit": null,
-      "needs": [],
-      "status": "ready",
+      "needs": [
+        "rights gate: new lettering, look again"
+      ],
+      "status": "draft",
       "approval": null,
       "star": "insan",
       "subjects": [
@@ -4729,12 +4731,6 @@
           "why": "Everything we put off in December sits behind her as a mountain, and she drinks her tea. A strong picture for the first hour of the first working day."
         }
       ],
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-28T01:22:00+03:00",
-        "note": "AI people: picture opened at full size and zoomed, nobody real comes to mind, adult, hands and glass intact, no brand or letters; caption ends with Görsel: yapay zeka, source ai; joke is the situation; no same joke in 14 days."
-      },
       "design": {
         "tried": [
           "duz",
@@ -4758,8 +4754,10 @@
         "n85-1"
       ],
       "credit": null,
-      "needs": [],
-      "status": "ready",
+      "needs": [
+        "rights gate: new lettering, look again"
+      ],
+      "status": "draft",
       "approval": null,
       "star": "insan",
       "subjects": [
@@ -4782,12 +4780,6 @@
           "why": "A father investigating half a degree with a magnifying glass is a scene from every home, played completely seriously. It gets a week of its own, away from the stove and the other invented people."
         }
       ],
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-28T01:22:00+03:00",
-        "note": "AI people: picture opened at full size and zoomed, nobody real comes to mind, adult, no brand, badge or letters; Görsel: yapay zeka and source ai; no price or bill in it; five days after the stove (N08), other joke."
-      },
       "design": {
         "tried": [
           "duz",
@@ -4811,8 +4803,10 @@
         "n86-1"
       ],
       "credit": null,
-      "needs": [],
-      "status": "ready",
+      "needs": [
+        "rights gate: new lettering, look again"
+      ],
+      "status": "draft",
       "approval": null,
       "star": "insan",
       "subjects": [
@@ -4840,12 +4834,6 @@
           "why": "The guests camping at the door need distance to the guest receipt, or the second one is only a repeat. A Saturday evening is still the right moment."
         }
       ],
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-28T01:22:00+03:00",
-        "note": "AI people: four invented adults, nobody real comes to mind, no brand or letters, bodies intact; Görsel: yapay zeka and source ai; 17 days after the guest receipt N71."
-      },
       "design": {
         "tried": [
           "duz",
