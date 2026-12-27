@@ -1,7 +1,7 @@
 {
   "client": "doksanland",
   "timezone": "Europe/Istanbul",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "note": "Restart 24 Dec 2026 with real photos. D-items are retired. N-items are the launch set; nothing publishes unless status is 'approved'.",
   "items": [
     {
@@ -1147,12 +1147,20 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-27T19:43:23+03:00",
         "note": "second round: new caption natural, 5 Jan is a Tuesday, no repeat in 14 days, third konuk post of the week; photo, licence and mirror wording ok; final render compared, no readable plate"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The warning everybody knows from the car mirror, turned on the year we keep writing by mistake. Short, clever and right for the first working days.",
+        "over": "N75, the other version of the idea",
+        "of": "1uxhl5z"
       }
     },
     {
       "id": "N73",
-      "date": "2027-01-14",
-      "time": "12:17",
+      "date": "2027-01-09",
+      "time": "19:12",
       "desk": "konuk",
       "pick": 66,
       "channel": "instagram",
@@ -1181,7 +1189,22 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-27T19:43:23+03:00",
         "note": "second round: 20 days after N13, 12 after N70, two konuk posts that week; final render compared, no lettering on the box at the left edge"
-      }
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "Three directions and none of them helps: this is every dinner decision, and the sign tells it better than any photo could. Moved to a Saturday, when the question is asked.",
+        "of": "13hl65f"
+      },
+      "moved": [
+        {
+          "from": "2027-01-14 12:17",
+          "to": "2027-01-09 19:12",
+          "on": "2026-12-27T21:59",
+          "why": "Three directions and none of them helps: this is every dinner decision, and the sign tells it better than any photo could. Moved to a Saturday, when the question is asked."
+        }
+      ]
     },
     {
       "id": "N05",
@@ -1198,10 +1221,8 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "bertug": "2026-12-24"
-      },
+      "status": "retired",
+      "approval": null,
       "story": {
         "by": "Fotoğraf: “Noname blank compact cassette, loose tape”\nTim Reckmann, CC BY 2.0, kırpıldı, yazı eklendi\ncreativecommons.org/licenses/by/2.0"
       },
@@ -1211,7 +1232,14 @@
         "walkman",
         "kasetçalar"
       ],
-      "star": "esya"
+      "star": "esya",
+      "decision": {
+        "verdict": "no",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The tape and the pencil are the most used nostalgia joke there is. A stranger has seen it many times and has no reason to send ours.",
+        "of": "c62up9"
+      }
     },
     {
       "id": "N06",
@@ -1249,10 +1277,8 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "bertug": "2026-12-24"
-      },
+      "status": "retired",
+      "approval": null,
       "story": {
         "blur": [
           [
@@ -1282,12 +1308,19 @@
         }
       ],
       "star": "esya",
-      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2027-01-03 20:08: stands between two animals."
+      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2027-01-03 20:08: stands between two animals.",
+      "decision": {
+        "verdict": "no",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "It remembers something, but it is not funny: an old television and a sentence everybody has read before. The picture does not show the run either.",
+        "of": "1b7441m"
+      }
     },
     {
       "id": "N08",
-      "date": "2027-01-11",
-      "time": "09:34",
+      "date": "2027-01-07",
+      "time": "19:37",
       "desk": "nostalji",
       "channel": "instagram",
       "format": "post",
@@ -1303,13 +1336,28 @@
       "approval": {
         "bertug": "2026-12-24"
       },
-      "stock": true,
       "subjects": [
         "=soba",
         "sobalı",
         "=sobadan"
       ],
-      "star": "esya"
+      "star": "esya",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The stove as the first smart device, and it needs no update: nostalgia with a joke from today. A cold evening in the first week needs an object, not another animal.",
+        "over": "N09, N05 and N07, the other nostalgia posts",
+        "of": "dzaywz"
+      },
+      "moved": [
+        {
+          "from": "2027-01-11 09:34",
+          "to": "2027-01-07 19:37",
+          "on": "2026-12-27T21:59",
+          "why": "The stove as the first smart device, and it needs no update: nostalgia with a joke from today. A cold evening in the first week needs an object, not another animal."
+        }
+      ]
     },
     {
       "id": "N09",
@@ -1326,15 +1374,20 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "bertug": "2026-12-24"
-      },
+      "status": "retired",
+      "approval": null,
       "stock": true,
       "subjects": [
         "mandalina"
       ],
-      "star": "esya"
+      "star": "esya",
+      "decision": {
+        "verdict": "no",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "A pleasant memory, but the line is only a tip and not a joke, and it needs the nineties to matter. With less nostalgia in the plan, the stove is the one to keep.",
+        "of": "emciby"
+      }
     },
     {
       "id": "N10",
@@ -1364,30 +1417,36 @@
     },
     {
       "id": "N11",
-      "date": "2027-01-23",
+      "date": "2027-01-15",
       "time": "14:36",
       "desk": "mizah",
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "“Müsaitsen iki dakika arayayım mı?” (martı)",
-      "caption_tr": "iki dakika sürmedi.\n\nFotoğraf: Sami Aksu / Pexels",
+      "title": "Telefon görüşmesi fişi: söz verilen 2 dk, toplam 72 dk",
+      "caption_tr": "iki dakika sürmedi.\n\nFotoğraf: Eda Yurtkuran / Pexels",
       "visuals": [
-        "n11-1"
+        "n11-n1"
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "bertug": "2026-12-24"
-      },
-      "stock": true,
+      "status": "draft",
+      "approval": null,
       "subjects": [
         "sesli mesaj",
         "telefonda konuş"
       ],
-      "star": "hayvan",
-      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2027-01-04 10:21: a timeless joke can wait."
+      "star": "yazi",
+      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2027-01-04 10:21: a timeless joke can wait. 27 Dec 2026: same joke, new form, after the editor looked at the whole plan again.",
+      "moved": [
+        {
+          "from": "2027-01-23 14:36",
+          "to": "2027-01-15 14:36",
+          "on": "2026-12-27T21:59",
+          "why": "Everybody knows the call that takes two minutes, but the seagull has nothing to do with it. Make it a receipt of the call: two minutes promised, the real time, and how often somebody said goodbye."
+        }
+      ],
+      "send_to": "the friend whose two minutes take an hour"
     },
     {
       "id": "N12",
@@ -1421,7 +1480,7 @@
     },
     {
       "id": "N14",
-      "date": "2027-01-06",
+      "date": "2027-01-10",
       "time": "20:38",
       "desk": "yasam",
       "channel": "instagram",
@@ -1472,10 +1531,23 @@
           "to": "2027-01-06 20:38",
           "on": "2026-12-27T07:41",
           "why": "the evening before is a cat Reel too (N24); a quiet Wednesday has nothing yet"
+        },
+        {
+          "from": "2027-01-06 20:38",
+          "to": "2027-01-10 20:38",
+          "on": "2026-12-27T21:59",
+          "why": "The glass nobody at home may touch is a shared secret of Turkish families, and the clip proves it. A Sunday evening suits it better, and there it has distance to other animals."
         }
       ],
       "notes": "New caption on 27 Dec: the old one made the same second joke as N24 (mother saw it).",
-      "star": "hayvan"
+      "star": "hayvan",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The glass nobody at home may touch is a shared secret of Turkish families, and the clip proves it. A Sunday evening suits it better, and there it has distance to other animals.",
+        "of": "16yyl9u"
+      }
     },
     {
       "id": "N13",
@@ -1639,11 +1711,8 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-24T18:20:00+03:00"
-      },
+      "status": "retired",
+      "approval": null,
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
@@ -1666,7 +1735,14 @@
       "subjects": [
         "ördek"
       ],
-      "star": "hayvan"
+      "star": "hayvan",
+      "decision": {
+        "verdict": "no",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The late friends are a worn joke that we have already touched in a story and a post, and the duck adds only another animal with a white line. A holiday evening deserves better.",
+        "of": "nbhg23"
+      }
     },
     {
       "id": "N01S",
@@ -2177,7 +2253,7 @@
     },
     {
       "id": "N24",
-      "date": "2027-01-13",
+      "date": "2027-01-22",
       "time": "20:41",
       "desk": "mizah",
       "channel": "instagram",
@@ -2215,11 +2291,25 @@
           "to": "2027-01-01 21:12",
           "on": "2026-12-27T07:34",
           "why": "a sibling joke goes out tomorrow with the trend of the week (N55); on New Year's Day everybody is at home with the family"
+        },
+        {
+          "from": "2027-01-13 20:41",
+          "to": "2027-01-22 20:41",
+          "on": "2026-12-27T21:59",
+          "why": "Two siblings at the border of a room, and the clip plays the scene exactly. It moves away from the other sibling post and the other cat."
         }
       ],
       "gate_move": "27 Dec: new date checked by haklar-guvenlik, words unchanged",
       "star": "hayvan",
-      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2027-01-01 21:12: a timeless joke can wait."
+      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2027-01-01 21:12: a timeless joke can wait.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "Two siblings at the border of a room, and the clip plays the scene exactly. It moves away from the other sibling post and the other cat.",
+        "of": "c9im7v"
+      },
+      "stock": true
     },
     {
       "id": "N25",
@@ -2259,7 +2349,15 @@
         "kapı zili"
       ],
       "star": "hayvan",
-      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2026-12-29 17:37: a timeless joke can wait."
+      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2026-12-29 17:37: a timeless joke can wait.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The whole family freezing when the doorbell rings is acted perfectly by the clip, and the caption makes it better. Really good, so the old format is no problem.",
+        "of": "5ajfoz"
+      },
+      "stock": true
     },
     {
       "id": "N26",
@@ -2517,28 +2615,20 @@
     },
     {
       "id": "N33",
-      "date": "2026-12-30",
-      "time": "13:52",
+      "date": "2027-01-04",
+      "time": "10:26",
       "desk": "gundem",
       "channel": "instagram",
-      "format": "carousel",
+      "format": "post",
       "mode": "auto",
-      "title": "2027 tatillerine baktık (hayvan yüzleriyle takvim)",
-      "caption_tr": "19 Mayıs, Kurban Bayramı'nın dördüncü gününe denk geliyor.\nköprüleri hesaplayan arkadaş bunu haziranda biliyordu.\n\nKaynak: CottGroup, 2027 resmi tatil günleri\nFotoğraflar: Magda Ehlers, sandrine cornille, David Selbert, Camilo Ospina, Ant Armada, Steshka Croes / Pexels",
+      "title": "2027 izin listesi: herkes 20 ve 21 Mayıs yazmış (not kağıdı)",
+      "caption_tr": "bayram 19 Mayıs çarşamba bitiyor. iki gün izin, dokuz gün tatil.\nSelin bunu haziranda biliyordu.\n\nKaynak: CottGroup, 2027 resmi tatil günleri",
       "visuals": [
-        "n33-1",
-        "n33-2",
-        "n33-3",
-        "n33-4",
-        "n33-5",
-        "n33-6"
+        "n33-n1"
       ],
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-26T10:44:39+03:00"
-      },
+      "status": "draft",
+      "approval": null,
       "sources": [
         "https://www.cottgroup.com/tr/blog/calisma-hayati/item/resmi-tatil-gunleri-ve-mesai-hesaplama",
         "https://www.haber32.com.tr/2027-resmi-tatil-takvimi-bayramlar-hangi-gune-denk-geliyor-kopru-gunleriyle-kac-gun-tatil-yapilabilir"
@@ -2548,16 +2638,18 @@
         "resmi tatil",
         "2027 tatil"
       ],
-      "fixed": "the Monday before 1 January (a Friday)",
-      "notes": "Dates checked at two sources and by weekday. Only what the calendar does to work; no joke about the days themselves or about the feast. 15 July is left out on purpose. 27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2026-12-28 10:43: more room between two animals.",
+      "notes": "Dates checked at two sources and by weekday. Only what the calendar does to work; no joke about the days themselves or about the feast. 15 July is left out on purpose. 27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2026-12-28 10:43: more room between two animals. 27 Dec 2026: same joke, new form, after the editor looked at the whole plan again.",
       "credit": null,
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-26T10:44:39+03:00",
-        "note": "Dates match CottGroup and calendar; 6 new slides seen, no names or people; 4 of 6 Pexels authors read by the gate, Ospina and Croes by the desk only; calendar facts, no joke on the feast"
-      },
-      "star": "hayvan"
+      "star": "yazi",
+      "moved": [
+        {
+          "from": "2026-12-30 13:52",
+          "to": "2027-01-04 10:26",
+          "on": "2026-12-27T21:59",
+          "why": "The holiday dates are useful, but six animal portraits have nothing to do with them. Draw it as a leave request list or a calendar with pen marks for the first working Monday, lose the slide about this Friday and end on the colleague who has already booked every bridge."
+        }
+      ],
+      "fixed": "first working Monday of the year"
     },
     {
       "id": "N34",
@@ -2596,12 +2688,19 @@
         "at": "2026-12-26T10:44:39+03:00",
         "note": "New photo, no person; Pexels page: Helena Jankovičová Kováčová, free licence; ritual under the table confirmed at mansethaber (21 Dec); text off the face; no same joke in 14 days"
       },
-      "star": "hayvan"
+      "star": "hayvan",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The grapes under the table are what people talk about this week, and the cat with a reservation adds something of its own. The only plain animal photo of the day.",
+        "of": "625p12"
+      }
     },
     {
       "id": "N35",
-      "date": "2026-12-29",
-      "time": "20:56",
+      "date": "2027-01-01",
+      "time": "18:58",
       "desk": "yapay",
       "channel": "instagram",
       "format": "post",
@@ -2628,7 +2727,23 @@
       "subjects": [
         "dondurma kutu"
       ],
-      "star": "esya"
+      "star": "esya",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The box that holds ice cream for once is a strong absurd picture, but it is not a 29 December post. On 1 January everybody is putting leftovers into exactly these boxes.",
+        "over": "N17 on 1 January",
+        "of": "1ley510"
+      },
+      "moved": [
+        {
+          "from": "2026-12-29 20:56",
+          "to": "2027-01-01 18:58",
+          "on": "2026-12-27T21:59",
+          "why": "The box that holds ice cream for once is a strong absurd picture, but it is not a 29 December post. On 1 January everybody is putting leftovers into exactly these boxes."
+        }
+      ]
     },
     {
       "id": "N36",
@@ -2720,7 +2835,15 @@
         "at": "2026-12-26T10:44:39+03:00",
         "note": "Forecast words found at CNN Türk (2024) and BirGün (2021); Pexels author and free licence read; new render seen, no plates or names; both songs OK. Check storm news on 30 Dec before it goes out"
       },
-      "star": "yer"
+      "star": "yer",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "A weather warning for the joke that every father and colleague will make tomorrow. Exactly the right evening, and the calm voice does the work.",
+        "over": "N76 on the same evening",
+        "of": "1f92uma"
+      }
     },
     {
       "id": "N38",
@@ -2758,7 +2881,15 @@
         "yarım gün"
       ],
       "fixed": "31 December",
-      "star": "yer"
+      "star": "yer",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "It answers what offices ask on this day, and the empty room at 12.04 is the punchline. Plain, but here the photo is needed.",
+        "over": "N42, which shows almost the same empty office",
+        "of": "eu2qzc"
+      }
     },
     {
       "id": "N39",
@@ -2799,7 +2930,15 @@
           "why": "a cat as building manager twelve days after the cat sticker in the building group (N54): too close, says the rights gate"
         }
       ],
-      "star": "hayvan"
+      "star": "hayvan",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The only one who came is now the building manager: a complete small story, with a cat who does not react. One of our best AI pictures.",
+        "of": "1a87kcc"
+      },
+      "stock": true
     },
     {
       "id": "N40",
@@ -2892,62 +3031,58 @@
     },
     {
       "id": "N42",
-      "date": "2026-12-30",
-      "time": "17:38",
+      "date": "2027-01-12",
+      "time": "11:08",
       "desk": "konuk",
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "Yönetimden: “En değerli varlığımız sizsiniz.” (her masada bir mandalina, yapay zeka)",
-      "caption_tr": "yıl sonu hediyeniz masanızda. kurdelesi iade edilecek.\n\nGörsel: yapay zeka",
+      "title": "Duyuru: en değerli varlığımız sizsiniz, birer adet mandalina (yapay zeka arka plan)",
+      "caption_tr": "mandalinalar zimmetlidir. çekirdekler de sayılacak.\n\nGörsel: yapay zeka",
       "visuals": [
-        "n42-1"
+        "n42-n1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "draft",
       "credit": null,
       "pick": 17,
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-26T23:43:21+03:00"
-      },
+      "approval": null,
       "send_to": "the colleague at the next desk",
-      "notes": "Pick of the second chooser. The editor in chief said yes on 26 Dec (Bertuğ: the editor decides). Next: rights gate.",
+      "notes": "Pick of the second chooser. The editor in chief said yes on 26 Dec (Bertuğ: the editor decides). Next: rights gate. 27 Dec 2026: same joke, new form, after the editor looked at the whole plan again.",
       "subjects": [
-        "yılbaşı hediye"
+        "mandalina",
+        "insan kaynakları"
       ],
-      "fixed": "last days of the year",
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-26T23:43:21+03:00",
-        "note": "Retouched original and new render seen at full size: badges, stickers and letters gone, no visible spots. No recognisable face, AI source and caption line set, Wednesday right, no duplicate."
-      },
-      "star": "esya"
+      "star": "yazi",
+      "moved": [
+        {
+          "from": "2026-12-30 17:38",
+          "to": "2027-01-12 11:08",
+          "on": "2026-12-27T21:59",
+          "why": "A mandarin with a ribbon that has to be returned is funny, but the dark empty office makes it sad and N38 shows nearly the same room a day later. Make it a notice from the management with one answer in pen, without the year-end reference."
+        }
+      ]
     },
     {
       "id": "N43",
-      "date": "2027-01-16",
+      "date": "2027-01-20",
       "time": "21:43",
       "desk": "konuk",
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "“Sakla samanı, gelir zamanı.” Üç ay sonra “naber” yazan biri",
-      "caption_tr": "görüldü. saman kendisinde kalabilir.\n\nFotoğraf: cottonbro studio / Pexels",
+      "title": "Kilit ekranı: AÇMA “naber” yazdı, Ece: geri sakla",
+      "caption_tr": "üç aydır yazmıyordu. saman kendisinde kalabilir.\n\nFotoğraf: iam hogir / Pexels",
       "visuals": [
-        "n43-1"
+        "n43-n1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "draft",
       "credit": null,
       "pick": 18,
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-26T23:43:21+03:00"
-      },
+      "approval": null,
       "send_to": "the friend who just got a \"naber\" from an ex",
-      "notes": "Pick of the second chooser. The editor in chief said yes on 26 Dec (Bertuğ: the editor decides). Next: rights gate.",
+      "notes": "Pick of the second chooser. The editor in chief said yes on 26 Dec (Bertuğ: the editor decides). Next: rights gate. 27 Dec 2026: same joke, new form, after the editor looked at the whole plan again.",
       "subjects": [
         "eski sevgili"
       ],
@@ -2963,15 +3098,16 @@
           "to": "2027-01-16 21:43",
           "on": "2026-12-26T20:39",
           "why": "away from the donkey on the cover of N33 and from the other pick (N54) on 2 January; a Saturday night again"
+        },
+        {
+          "from": "2027-01-16 21:43",
+          "to": "2027-01-20 21:43",
+          "on": "2026-12-27T21:59",
+          "why": "The proverb for an ex who returns is good, but the donkey needs a small second line to explain it, and then the joke is over. Tell it on a locked phone: months of silence, one short message, the proverb as the answer."
         }
       ],
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-26T23:43:21+03:00",
-        "note": "Sat 16 Jan 2027 checked: no other donkey, proverb or ex joke within 14 days, no other chooser pick that day. Pexels licence and author read on the page, proverb wording found in several sources."
-      },
-      "star": "hayvan"
+      "star": "yazi",
+      "fixed": "the phone shows Wednesday 20 January, 21.43: new picture when it moves"
     },
     {
       "id": "N44",
@@ -3087,7 +3223,14 @@
         "at": "2026-12-26T23:43:21+03:00",
         "note": "Own castle, no film design or logo, only the name used. New caption makes no claim about the series. AI source and label line set, Monday right. News check on 4 Jan stays open in needs."
       },
-      "star": "yer"
+      "star": "yer",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The strongest picture in January: a castle behind a building fence, and a sentence we all hear from a neighbour. It still goes out only if the news check on 4 January is clean.",
+        "of": "tpa4c5"
+      }
     },
     {
       "id": "N47",
@@ -3159,7 +3302,7 @@
     {
       "id": "N49",
       "date": "2027-01-01",
-      "time": "14:23",
+      "time": "20:57",
       "desk": "trend",
       "format": "open",
       "title": "Kept open for a trend",
@@ -3175,7 +3318,7 @@
     {
       "id": "N50",
       "date": "2027-01-02",
-      "time": "14:18",
+      "time": "19:26",
       "desk": "gundem",
       "format": "open",
       "title": "Kept open for today's talk",
@@ -3191,7 +3334,7 @@
     {
       "id": "N51",
       "date": "2027-01-03",
-      "time": "16:47",
+      "time": "20:08",
       "desk": "gundem",
       "format": "open",
       "title": "Kept open for today's talk",
@@ -3317,12 +3460,11 @@
         "n54-c2",
         "n54-c3"
       ],
-      "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-27T10:41:26+03:00"
-      },
+      "needs": [
+        "Editor: Being the sticker in groups you are not even in is funny, but the three slides show nearly the same thing and the first message about the big keyboard distracts. While it is redrawn: a plain first message, and a last slide that surprises, a group you were never in."
+      ],
+      "status": "draft",
+      "approval": null,
       "credit": null,
       "subjects": [
         "whatsapp sticker",
@@ -3346,12 +3488,19 @@
         "at": "2026-12-27T10:41:26+03:00",
         "note": "Second gate after a FAIL on 27 Dec: clean outline, spelling right, no messenger logo or colours, no private name; five points checked one by one. New date 8 Jan checked: nothing in the chats lies in the future, N39 18 days later."
       },
-      "star": "yazi"
+      "star": "yazi",
+      "decision": {
+        "verdict": "later",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "Being the sticker in groups you are not even in is funny, but the three slides show nearly the same thing and the first message about the big keyboard distracts. While it is redrawn: a plain first message, and a last slide that surprises, a group you were never in.",
+        "of": "v5700q"
+      }
     },
     {
       "id": "N55",
       "date": "2026-12-28",
-      "time": "14:47",
+      "time": "18:24",
       "desk": "trend",
       "channel": "instagram",
       "format": "reel",
@@ -3392,12 +3541,28 @@
         "standing": "2026-12-24",
         "gate": "2026-12-27T10:41:26+03:00"
       },
-      "star": "hayvan"
+      "star": "hayvan",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "Our own turn of a sentence pattern that is going round right now, so it goes out on Monday or not at all. The clip really shows the hiding, and it gives the start of the week a Reel.",
+        "over": "N63 for the place on 28 December",
+        "of": "sazds5"
+      },
+      "moved": [
+        {
+          "from": "2026-12-28 14:47",
+          "to": "2026-12-28 18:24",
+          "on": "2026-12-27T21:59",
+          "why": "Our own turn of a sentence pattern that is going round right now, so it goes out on Monday or not at all. The clip really shows the hiding, and it gives the start of the week a Reel."
+        }
+      ]
     },
     {
       "id": "N56",
       "date": "2026-12-28",
-      "time": "20:33",
+      "time": "10:43",
       "desk": "konuk",
       "pick": 35,
       "channel": "instagram",
@@ -3429,7 +3594,22 @@
         "standing": "2026-12-24",
         "gate": "2026-12-27T14:42:22+03:00"
       },
-      "star": "hayvan"
+      "star": "hayvan",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "An animal, but the swipe itself is the joke and it only works in these days. It opens the day, with the two plates between it and the other animal.",
+        "of": "bjmm64"
+      },
+      "moved": [
+        {
+          "from": "2026-12-28 20:33",
+          "to": "2026-12-28 10:43",
+          "on": "2026-12-27T21:59",
+          "why": "An animal, but the swipe itself is the joke and it only works in these days. It opens the day, with the two plates between it and the other animal."
+        }
+      ]
     },
     {
       "id": "N58",
@@ -3468,7 +3648,15 @@
         "standing": "2026-12-24",
         "gate": "2026-12-27T10:41:26+03:00"
       },
-      "star": "hayvan"
+      "star": "hayvan",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The official announcement of a Monday is a good line for the evening before work starts again. The sad dog is the expected picture, so it stays only because the day is right and no other animal stands near it.",
+        "over": "N07 on the same day",
+        "of": "dn1628"
+      }
     },
     {
       "id": "N57",
@@ -3510,7 +3698,15 @@
         "standing": "2026-12-24",
         "gate": "2026-12-27T10:41:26+03:00"
       },
-      "star": "hayvan"
+      "star": "hayvan",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The movement makes the joke, and New Year's Eve is the best night of the year for the uncle who never dances. Stays exactly as it is.",
+        "of": "1iphmrv"
+      },
+      "fixed": "New Year's Eve"
     },
     {
       "id": "N60",
@@ -3624,12 +3820,19 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T12:58:03+03:00"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "A television show recorded early becomes a family argument, and the father who wants no spoilers for the new year is a real punchline. Judged without the colours; the new drawing has to keep that last message visible.",
+        "of": "1t7i9lo"
       }
     },
     {
       "id": "N63",
-      "date": "2026-12-28",
-      "time": "10:43",
+      "date": "2027-01-13",
+      "time": "19:16",
       "desk": "yasam",
       "channel": "instagram",
       "format": "post",
@@ -3656,12 +3859,28 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T12:36:55+03:00"
-      }
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "Everybody has lived this note, and the numbers going down tell the story without one explaining word. It is just as true in January, so it makes room for the post that cannot wait and brings something without an animal into the stock.",
+        "of": "mxf28o"
+      },
+      "moved": [
+        {
+          "from": "2026-12-28 10:43",
+          "to": "2027-01-13 19:16",
+          "on": "2026-12-27T21:59",
+          "why": "Everybody has lived this note, and the numbers going down tell the story without one explaining word. It is just as true in January, so it makes room for the post that cannot wait and brings something without an animal into the stock."
+        }
+      ],
+      "stock": true
     },
     {
       "id": "N64",
       "date": "2026-12-28",
-      "time": "18:24",
+      "time": "14:47",
       "desk": "yasam",
       "channel": "instagram",
       "format": "post",
@@ -3688,7 +3907,22 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T12:36:55+03:00"
-      }
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "Two plates and two half sentences: every mother and aunt in one look, understood in a second. The most sendable post of the day.",
+        "of": "j1k6up"
+      },
+      "moved": [
+        {
+          "from": "2026-12-28 18:24",
+          "to": "2026-12-28 14:47",
+          "on": "2026-12-27T21:59",
+          "why": "Two plates and two half sentences: every mother and aunt in one look, understood in a second. The most sendable post of the day."
+        }
+      ]
     },
     {
       "id": "N65",
@@ -3722,6 +3956,13 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T12:36:55+03:00"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The kettle as person of the year is silly, warm and on its day, and the three cover lines are jokes of their own.",
+        "of": "16pajna"
       }
     },
     {
@@ -3761,6 +4002,13 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T12:36:55+03:00"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "Everybody shares a year in numbers, and this one tells the truth about us. It has a look of its own and the last slide lands.",
+        "of": "1pchq94"
       }
     },
     {
@@ -3795,6 +4043,13 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T12:36:55+03:00"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "Every family finds itself on this plan, and the 34-year-old at the children's table is the one people will send. A drawing among photos, on the one day it belongs to.",
+        "of": "1s5ycj9"
       }
     },
     {
@@ -3829,6 +4084,13 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T12:36:55+03:00"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "A building that entered the year four seconds apart is an absurd problem in perfect management language, and the pen answer tops it. Right for the last hours.",
+        "of": "smenf0"
       }
     },
     {
@@ -3863,6 +4125,13 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T12:36:55+03:00"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "One mother, five messages, six missed calls: true, warm, and at the minute people wake up. Best post for 1 January.",
+        "of": "z0c9ef"
       }
     },
     {
@@ -3897,11 +4166,18 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T12:36:55+03:00"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The fridge at zero kilometres is understood at a glance, and the sign is the joke itself, not a caption on a photo. Made for the first days of January.",
+        "of": "1jfdqcp"
       }
     },
     {
       "id": "N71",
-      "date": "2027-01-15",
+      "date": "2027-01-06",
       "time": "20:17",
       "desk": "yasam",
       "channel": "instagram",
@@ -3929,7 +4205,23 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T12:36:55+03:00"
-      }
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "A receipt that counts tea and false goodbyes instead of money is new for us, and every line is true. It comes forward because that week had only plain photos and clips.",
+        "over": "N14 on that evening",
+        "of": "1m0g634"
+      },
+      "moved": [
+        {
+          "from": "2027-01-15 20:17",
+          "to": "2027-01-06 20:17",
+          "on": "2026-12-27T21:59",
+          "why": "A receipt that counts tea and false goodbyes instead of money is new for us, and every line is true. It comes forward because that week had only plain photos and clips."
+        }
+      ]
     },
     {
       "id": "N72",
@@ -4001,7 +4293,7 @@
         "Rights gate for n75-2 (storm in the mirror, real photos). The editor confirms the day. When this passes, retire N74 (same idea, first version)",
         "Read the name of the photographer of simsek-gece (Pexels 9837044) on the photo's own page: so far only from a search result, the page was not reachable"
       ],
-      "status": "draft",
+      "status": "retired",
       "approval": null,
       "star": "esya",
       "send_to": "the friend who has had enough of 2026",
@@ -4011,7 +4303,14 @@
         "fırtına",
         "yıldırım"
       ],
-      "notes": "Third and last version of N74, after the second chooser's opinion (picks 69, 71, 72): the photo of N74 again, a plain 2026 written into the side mirror by our template (field inside), her line, the well-known New Year wish turned around. No speedometer: it is not in this photo and she does not need it. Her sparkles stay off the picture (voice-tr: no emoji on the line). The AI picture ai-ayna is not used. N74 stays on 5 January until this one has passed. Never both: same photo, same idea. Pick 75 (fire in the mirror) looked at and left out: 1 January is the first anniversary of the Crans-Montana bar fire (40 dead). Fourth version (pick 76): a real thunderstorm photo in the sky of the mirror, so one sees why somebody drives away; no fire, no firecracker. Fallback without the storm: n75-1. A deadly storm or lightning strike in the news: use n75-1. Fifth version (pick 77), offered as a draft only: n75-3, a cat at the wheel with its paw on the door, AI picture ai-kedi-sofor; the caption then ends with \"Görsel: yapay zeka\" instead of the photographers. A dog was tried and dropped: the post she once shared shows a dog driving away from the year. Decided after pick 78: n75-2 it is. The cat of n75-3 looks out of the side window, so nobody believes that it drives. One more round (yil-kedi-yol, two models) missed it too: the cat still looks to the side, and in one picture the steering wheel faces backwards. Third AI round, so no more."
+      "notes": "Third and last version of N74, after the second chooser's opinion (picks 69, 71, 72): the photo of N74 again, a plain 2026 written into the side mirror by our template (field inside), her line, the well-known New Year wish turned around. No speedometer: it is not in this photo and she does not need it. Her sparkles stay off the picture (voice-tr: no emoji on the line). The AI picture ai-ayna is not used. N74 stays on 5 January until this one has passed. Never both: same photo, same idea. Pick 75 (fire in the mirror) looked at and left out: 1 January is the first anniversary of the Crans-Montana bar fire (40 dead). Fourth version (pick 76): a real thunderstorm photo in the sky of the mirror, so one sees why somebody drives away; no fire, no firecracker. Fallback without the storm: n75-1. A deadly storm or lightning strike in the news: use n75-1. Fifth version (pick 77), offered as a draft only: n75-3, a cat at the wheel with its paw on the door, AI picture ai-kedi-sofor; the caption then ends with \"Görsel: yapay zeka\" instead of the photographers. A dog was tried and dropped: the post she once shared shows a dog driving away from the year. Decided after pick 78: n75-2 it is. The cat of n75-3 looks out of the side window, so nobody believes that it drives. One more round (yil-kedi-yol, two models) missed it too: the cat still looks to the side, and in one picture the steering wheel faces backwards. Third AI round, so no more.",
+      "decision": {
+        "verdict": "no",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "Same idea and same picture as N74, but the line is a wish turned round and the lightning explains it too much. The mirror sentence is the better joke.",
+        "of": "162x8ko"
+      }
     },
     {
       "id": "N76",
@@ -4033,7 +4332,7 @@
         "The editor finds the place, next shift: the line counts the hours to 2027, so it works only until 31 December. 30 December 21:23 is a proposal, the day is full (four posts, N42 is a pick too) and the week already has three picks of this desk (N56, N42, N58). Way out: N58 to Sunday 10 January, 18:22; then N76 or N75 takes its place, and N42 gives up its day (its own `fixed`: last days of the year). Not next to N34 (29 December, also a cat). No place before New Year: back to n76-1 with the old line on 10 January, 20:12",
         "Compare with the shared post: Instagram does not show it to us, only her description is known (somebody touches a crystal for a good 2027). A screenshot would settle it"
       ],
-      "status": "draft",
+      "status": "retired",
       "approval": null,
       "star": "hayvan",
       "send_to": "the friend who bought a stone for luck",
@@ -4042,7 +4341,84 @@
         "kedi"
       ],
       "notes": "Second chooser's idea: serious trust in a crystal, a cat instead of the original's figure, another stone, and the lives of a cat as the counter. Three searches on Pexels (cat with crystal ball, cat with amethyst, black cat with healing stones) showed no cat touching a stone, so AI. Two models, mai chosen for the face; kedi-tas-flux is the fallback. The gate should look at the right front paw, it reaches far out behind the stone. Second version (pick 81): the picture stays, she finds it sweet and different; her new first line asks how many hours are left until 2027, because the cat cannot wait. That ties it to the last days of the year. n76-1 (old line) is the fallback for January; remove `fixed` then. Pick 82: she likes it as it is, no third version. For her the question is irony, the cat may ask it days before New Year, so 28 and 29 December are possible too, not only the 30th. An opinion, not an approval.",
-      "fixed": "before midnight on 31 December"
+      "fixed": "before midnight on 31 December",
+      "decision": {
+        "verdict": "no",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T21:59Z",
+        "why": "The question, the nine lives and the lucky stone are three ideas that do not meet, so the reader has to work it out. Its day already has two better posts.",
+        "of": "1hgkjhm"
+      }
+    },
+    {
+      "id": "N90",
+      "date": "2026-12-28",
+      "time": "20:38",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N91",
+      "date": "2026-12-29",
+      "time": "19:42",
+      "desk": "trend",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for a trend",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N92",
+      "date": "2026-12-30",
+      "time": "21:08",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N93",
+      "date": "2027-01-04",
+      "time": "21:04",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N94",
+      "date": "2027-01-05",
+      "time": "19:36",
+      "desk": "trend",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for a trend",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
     }
   ]
 }

@@ -1445,129 +1445,6 @@
   "type": "etiket"
  },
  {
-  "id": "n33-n1",
-  "format": "post",
-  "look": "not",
-  "notes": [
-   {
-    "t": "2027 izin listesi.\nHerkes tek tek yazsın.",
-    "pen": "mavi",
-    "size": 80,
-    "tilt": -2
-   },
-   {
-    "t": "Selin: 20 ve 21 Mayıs",
-    "pen": "kirmizi",
-    "size": 74,
-    "tilt": 1,
-    "x": 20
-   },
-   {
-    "t": "Emre: 20 ve 21 Mayıs",
-    "pen": "siyah",
-    "size": 72,
-    "tilt": -1,
-    "x": 40
-   },
-   {
-    "t": "muhasebe: 20 ve 21 Mayıs",
-    "pen": "kursun",
-    "size": 68,
-    "tilt": 1,
-    "x": 10
-   },
-   {
-    "t": "o hafta kim var?",
-    "pen": "mavi",
-    "size": 92,
-    "tilt": -3,
-    "x": 180
-   }
-  ]
- },
- {
-  "id": "n42-n1",
-  "format": "post",
-  "look": "duyuru",
-  "photo": "ai-mandalina",
-  "focus": "60% 100%",
-  "zoom": 1.5,
-  "head": "DUYURU",
-  "body": [
-   "Değerli çalışanlarımız,",
-   "En değerli varlığımız sizsiniz.",
-   "Bu kapsamda masalarınıza birer adet mandalina bırakılmıştır. Kurdeleler saat 18.00'e kadar teslim edilecektir."
-  ],
-  "sign": "İnsan Kaynakları",
-  "pen": "bende kurdele var,\nmandalina yok. satış"
- },
- {
-  "id": "n11-n1",
-  "format": "post",
-  "look": "fis",
-  "photo": "telefon-dantel",
-  "focus": "50% 50%",
-  "head": "TELEFON GÖRÜŞMESİ",
-  "sub": "“iki dakika arayayım mı?”",
-  "rows": [
-   [
-    "Söz verilen",
-    "2 dk"
-   ],
-   [
-    "“Neyse uzatmayayım”",
-    "x6"
-   ],
-   [
-    "“Bir şey diyecektim”",
-    "x4"
-   ],
-   [
-    "“Dur kapatma”",
-    "x3"
-   ],
-   [
-    "Vedalaşma",
-    "19 dk"
-   ]
-  ],
-  "total": [
-   "TOPLAM",
-   "72 dk"
-  ],
-  "foot": "Asıl konu unutuldu.\nTekrar aranacaksınız."
- },
- {
-  "id": "n43-n1",
-  "format": "post",
-  "look": "bildirim",
-  "photo": "yagmur",
-  "day": "20 Ocak Çarşamba",
-  "clock": "21.43",
-  "list": [
-   {
-    "from": "AÇMA",
-    "t": "naber",
-    "at": "21.38"
-   },
-   {
-    "from": "AÇMA",
-    "t": "Rehberi temizliyordum, seni gördüm",
-    "at": "21.39"
-   },
-   {
-    "from": "Ece",
-    "t": "Sakla samanı, gelir zamanı demiştim",
-    "at": "21.41"
-   },
-   {
-    "from": "Ece",
-    "t": "geri sakla",
-    "at": "21.42"
-   }
-  ]
- },
- {
   "id": "n81-1",
   "format": "post",
   "look": "cetvel",
@@ -1669,6 +1546,129 @@
     "photo": "mandalina",
     "name": "Mandalina",
     "t": "Kabuğu da görevli."
+   }
+  ]
+ },
+ {
+  "id": "n33-n1",
+  "format": "post",
+  "look": "not",
+  "notes": [
+   {
+    "t": "2027 izin listesi.\nHerkes tek tek yazsın.",
+    "pen": "mavi",
+    "size": 80,
+    "tilt": -2
+   },
+   {
+    "t": "Selin: 20 ve 21 Mayıs",
+    "pen": "kirmizi",
+    "size": 74,
+    "tilt": 1,
+    "x": 20
+   },
+   {
+    "t": "Emre: 20 ve 21 Mayıs",
+    "pen": "siyah",
+    "size": 72,
+    "tilt": -1,
+    "x": 40
+   },
+   {
+    "t": "muhasebe: 20 ve 21 Mayıs",
+    "pen": "kursun",
+    "size": 68,
+    "tilt": 1,
+    "x": 10
+   },
+   {
+    "t": "o hafta kim var?",
+    "pen": "mavi",
+    "size": 80,
+    "tilt": -3,
+    "x": 120
+   }
+  ]
+ },
+ {
+  "id": "n42-n1",
+  "format": "post",
+  "look": "duyuru",
+  "photo": "ai-mandalina",
+  "focus": "60% 100%",
+  "zoom": 1.5,
+  "head": "DUYURU",
+  "body": [
+   "Değerli çalışanlarımız,",
+   "En değerli varlığımız sizsiniz.",
+   "Bu kapsamda masalarınıza birer adet mandalina bırakılmıştır. Kurdeleler saat 18.00'e kadar teslim edilecektir."
+  ],
+  "sign": "İnsan Kaynakları",
+  "pen": "bende kurdele var,\nmandalina yok. satış"
+ },
+ {
+  "id": "n11-n1",
+  "format": "post",
+  "look": "fis",
+  "photo": "telefon-dantel",
+  "focus": "50% 50%",
+  "head": "TELEFON GÖRÜŞMESİ",
+  "sub": "“iki dakika arayayım mı?”",
+  "rows": [
+   [
+    "Söz verilen",
+    "2 dk"
+   ],
+   [
+    "“Neyse uzatmayayım”",
+    "x6"
+   ],
+   [
+    "“Bir şey diyecektim”",
+    "x4"
+   ],
+   [
+    "“Dur kapatma”",
+    "x3"
+   ],
+   [
+    "Vedalaşma",
+    "19 dk"
+   ]
+  ],
+  "total": [
+   "TOPLAM",
+   "72 dk"
+  ],
+  "foot": "Asıl konu unutuldu.\nTekrar aranacaksınız."
+ },
+ {
+  "id": "n43-n1",
+  "format": "post",
+  "look": "bildirim",
+  "photo": "yagmur",
+  "day": "20 Ocak Çarşamba",
+  "clock": "21.43",
+  "list": [
+   {
+    "from": "AÇMA",
+    "t": "naber",
+    "at": "21.38"
+   },
+   {
+    "from": "AÇMA",
+    "t": "Rehberi temizliyordum, seni gördüm",
+    "at": "21.39"
+   },
+   {
+    "from": "Ece",
+    "t": "Sakla samanı, gelir zamanı demiştim",
+    "at": "21.41"
+   },
+   {
+    "from": "Ece",
+    "t": "geri sakla",
+    "at": "21.42"
    }
   ]
  }

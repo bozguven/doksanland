@@ -298,7 +298,7 @@
    "name": "The balcony concert as news, on a Sunday",
    "desk": "magazin",
    "at": "2027-01-02 07:52",
-   "how": "For Sunday 3 January, open place N51 (16:47). A yes: her clip, told like news, place and day named. No answer: our own version without her clip and face, a real photo of a balcony, facts from her own page and one more source or only what she says herself. Then the rights gate",
+   "how": "For Sunday 3 January, open place N51 (20:08). A yes: her clip, told like news, place and day named. No answer: our own version without her clip and face, a real photo of a balcony, facts from her own page and one more source or only what she says herself. Then the rights gate",
    "state": "planned"
   },
   {
@@ -315,6 +315,14 @@
    "desk": "yonetmen",
    "at": "2026-12-28 07:52",
    "how": "The line counts the hours to 2027 and is dead after 31 December. The way out of the full days and the three-picks-a-week limit stands in `needs` of N76",
+   "state": "done",
+   "result": "The editor said no to N76 and N75, N74 stays (27 Dec 2026, evening)"
+  },
+  {
+   "desk": "konuk",
+   "id": "konuk-answer",
+   "name": "Tell the second chooser what the editor decided: the first mirror stays, the storm mirror and the cat with the stone do not run, and why",
+   "at": "2026-12-28 07:52",
    "state": "planned"
   }
  ],
