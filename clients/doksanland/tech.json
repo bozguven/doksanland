@@ -1,27 +1,31 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-27T22:02:14.744Z",
+ "at": "2026-12-27T22:26:13.474Z",
  "errors": 0,
  "findings": [
   {
    "level": "note",
-   "what": "12 post(s) of the next 3 days without a decision of the editor in chief: N63, N55, N64, N56, N65, N62, N34, N35, N66, N33, N42, N37",
-   "fix": "The next shift starts the editor (gunluk.md, step 7)"
+   "what": "only 3 posts in the stock",
+   "fix": "Humor and daily life make new timeless ones"
   },
   {
    "level": "note",
-   "what": "no place for the talk of the day on 12-28, 12-29, 12-31",
+   "what": "no place for the talk of the day on 12-31",
    "fix": "Move a timeless post, then campaign.mjs open"
   },
   {
    "level": "note",
    "what": "lessons.md is long (16 KB)",
    "fix": "Merge old lines, keep the meaning"
+  },
+  {
+   "level": "note",
+   "what": "the job viral failed 6 times in 24 hours, but works again"
   }
  ],
  "numbers": {
-  "posts_ready_3_days": 12,
-  "stock": 5,
+  "posts_ready_3_days": 8,
+  "stock": 3,
   "ai_share": 18
  },
  "jobs": {
@@ -41,7 +45,7 @@
    "last": "success"
   },
   "clip-look": {
-   "runs": 17,
+   "runs": 18,
    "failed": 0,
    "last": "success"
   },
@@ -76,8 +80,8 @@
    "last": "success"
   },
   "render": {
-   "runs": 30,
-   "failed": 0,
+   "runs": 38,
+   "failed": 2,
    "last": "cancelled"
   },
   "stats": {
@@ -86,7 +90,7 @@
    "last": "success"
   },
   "tech": {
-   "runs": 9,
+   "runs": 10,
    "failed": 0,
    "last": "success"
   },
@@ -103,6 +107,11 @@
   "try-audio": {
    "runs": 2,
    "failed": 1,
+   "last": "success"
+  },
+  "viral": {
+   "runs": 8,
+   "failed": 6,
    "last": "success"
   }
  }
