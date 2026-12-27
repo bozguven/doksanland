@@ -1115,8 +1115,34 @@
       }
     },
     {
+      "id": "N74",
+      "date": "2027-01-05",
+      "time": "09:42",
+      "desk": "konuk",
+      "format": "post",
+      "title": "Aynadaki 2026 göründüğünden daha yakındır.",
+      "caption_tr": "bugün bir evraka yine 2026 yazdık.\n\nFotoğraf: Arlind D / Pexels",
+      "visuals": [
+        "n74-1"
+      ],
+      "status": "draft",
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "approval": null,
+      "pick": 53,
+      "star": "esya",
+      "send_to": "the colleague who still writes 2026 on every form",
+      "notes": "Own line on the warning on car mirrors (Onedio: \"Nesneler göründüğünden daha yakındır\"; Kia manual: \"Aynada görülen nesneler göründüklerinden daha yakındır\"; read 27 Dec 2026). Nothing of the shared post.",
+      "subjects": [
+        "yeni yıl"
+      ],
+      "fixed": "first working days of January"
+    },
+    {
       "id": "N73",
-      "date": "2027-01-07",
+      "date": "2027-01-14",
       "time": "12:17",
       "desk": "konuk",
       "pick": 66,
@@ -1134,7 +1160,10 @@
       "star": "yer",
       "approval": null,
       "send_to": "the one who always says \"fark etmez\" at lunch",
-      "notes": "Her idea: somebody tells an undecided person \"fark etmez\". Thursday, just before lunch. Own sign on a real road that splits; second road sign after N70 (2 January)."
+      "notes": "Her idea: somebody tells an undecided person \"fark etmez\". Thursday, just before lunch. Own sign on a real road that splits; second road sign after N70 (2 January).",
+      "subjects": [
+        "öğle yemeği"
+      ]
     },
     {
       "id": "N05",
@@ -3094,23 +3123,17 @@
       "id": "N49",
       "date": "2027-01-01",
       "time": "14:23",
-      "desk": "konuk",
-      "format": "post",
-      "title": "Aynadaki 2026 göründüğünden daha yakındır.",
-      "caption_tr": "tarih yazarken marta kadar peşimizde.\n\nFotoğraf: Arlind D / Pexels",
-      "visuals": [
-        "n49-1"
-      ],
-      "status": "draft",
+      "desk": "trend",
+      "format": "open",
+      "title": "Kept open for a trend",
+      "caption_tr": "",
+      "visuals": [],
+      "status": "planned",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "approval": null,
-      "pick": 53,
-      "star": "esya",
-      "send_to": "the friend who already said goodbye to 2026 three times",
-      "notes": "Own line on the warning printed on car mirrors (\"nesneler göründüğünden daha yakındır\", Onedio and a Kia manual, read 27 Dec 2026). Nothing of the shared post: no dog, no fire, no rear mirror with a year in it."
+      "approval": null
     },
     {
       "id": "N50",

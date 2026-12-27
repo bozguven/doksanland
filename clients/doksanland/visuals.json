@@ -1377,7 +1377,7 @@
   ]
  },
  {
-  "id": "n49-1",
+  "id": "n74-1",
   "format": "post",
   "photo": "yan-ayna",
   "text": "Aynadaki 2026\ngöründüğünden\ndaha yakındır.",
@@ -1403,6 +1403,7 @@
     "to": "Sen seç",
     "arrow": "right"
    }
-  ]
+  ],
+  "focus": "12% 50%"
  }
 ]
