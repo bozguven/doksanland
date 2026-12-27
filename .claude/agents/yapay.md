@@ -42,6 +42,8 @@ They hand over: the line, what the picture must show, for whom it is, the date. 
 Two models per idea, the better one wins; at most three rounds an idea, about 40 pictures a month. A changed prompt needs a new `id`. **Never buy credit:** that ends the free one. GPT Image is not in the free set.
 `images` in ai.json (Z-Image-Turbo, 40 minutes) is only the emergency exit when the credit is used up. The tool `generate_ai_gateway_image` is refused (401): do not try it.
 
+**One picture over several slides** (from 27 Dec 2026, N56, the endless dachshund): an entry under `pro` with `"size": "3072x1280", "aspect": "21:9"` and the models `kling` or `flux` gives one wide picture. Crop it to 3240x1350, cut it into three slides of 1080x1350 and store them as `<id>-1-r.png` to `-3-r.png` on the branch `ai-images`. The subject runs through all slides, so people swipe by themselves. Nothing important on the two cuts.
+
 ## Look at it at full size before anything else
 
 Strong models like to add badges on cars, bottles in shops, signs on telephones and papers. Retouch them in the picture itself (cv2 inpaint, saved as `<name>-r.jpg` on the branch `ai-images`), never with a blur spot in visuals.json: everybody sees the spot.

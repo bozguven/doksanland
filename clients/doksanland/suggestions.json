@@ -27,18 +27,18 @@
    "n": 17,
    "day": "2026-12-25",
    "who": "konuk",
-   "state": "idea",
-   "idea": "A tiny thing handed out as a great reward. Ours: one single mandarin on an office desk, line: Yönetimden: “En değerli varlığımız sizsiniz.” Compared with the original: other picture, other line. Right for the last days of the year. The earlier line with 'hak ettiniz' is out, it was nearly a translation",
-   "decided": "2026-12-25",
+   "state": "made",
+   "idea": "One single mandarin on every office desk as the great year-end reward. Out on 30 December",
+   "decided": "2026-12-27",
    "post": "N42"
   },
   {
    "n": 18,
    "day": "2026-12-25",
    "who": "konuk",
-   "state": "idea",
-   "idea": "Old proverbs meet modern dating. Ours: “Sakla samanı, gelir zamanı.” and under it: üç ay sonra “naber” yazan biri. Compared with the original: another proverb, another joke, free to use",
-   "decided": "2026-12-25",
+   "state": "made",
+   "idea": "Old proverb meets modern dating. Out on 16 January",
+   "decided": "2026-12-27",
    "post": "N43"
   },
   {
@@ -102,9 +102,10 @@
    "n": 26,
    "day": "2026-12-26",
    "who": "konuk",
-   "state": "idea",
-   "idea": "They made the wizard castle so small in the new series, as if it lost square metres in urban renewal. Ours keeps the spoken sentence; the picture shows a castle its resident does not fit into any more",
-   "decided": "2026-12-26"
+   "state": "made",
+   "idea": "The wizard castle that lost square metres. Planned for 4 January, if no sad news about buildings stands against it",
+   "decided": "2026-12-27",
+   "post": "N46"
   },
   {
    "n": 27,
@@ -126,9 +127,10 @@
    "n": 29,
    "day": "2026-12-26",
    "who": "konuk",
-   "state": "idea",
-   "idea": "Funny because a fact that everybody has known for ever is announced like urgent news. Ours: another fact and another picture, for the last evening before work starts again (3 January, a Sunday). A very serious animal at a table, line: “Beklenen açıklama geldi: yarın pazartesi.” No red lights, no advice to save the post. The morning meeting decides",
-   "decided": "2026-12-26"
+   "state": "made",
+   "idea": "A fact everybody knows, announced like urgent news: tomorrow is Monday. A beagle with its chin on the table, out on Sunday 3 January, the last evening before work",
+   "decided": "2026-12-27",
+   "post": "N58"
   },
   {
    "n": 30,
@@ -182,17 +184,18 @@
    "n": 34,
    "day": "2026-12-26",
    "who": "konuk",
-   "state": "idea",
-   "idea": "A world famous monument with a Turkish market street around it, completely serious. The same laugh as her castle on the building site. Ours needs another place and our own picture. Not two of this kind in one month",
-   "decided": "2026-12-26"
+   "state": "later",
+   "idea": "A monument with a Turkish market street around it. Not now: the castle on the building site (4 January) is the same laugh; look again in February",
+   "decided": "2026-12-27"
   },
   {
    "n": 35,
    "day": "2026-12-26",
    "who": "konuk",
-   "state": "idea",
-   "idea": "The months as people in a group photo, and December is far too tall: this month does not end. Ours: another picture, only good until 30 December. The morning meeting decides",
-   "decided": "2026-12-26"
+   "state": "made",
+   "idea": "This December is far too long. Ours: one dachshund that goes on for three slides, while a cat waits in the middle of the month. Out on 28 December",
+   "decided": "2026-12-27",
+   "post": "N56"
   },
   {
    "n": 37,
@@ -266,6 +269,22 @@
    "state": "note",
    "idea": "Opinion on N54: the open chat on the first slide is right, she likes it and asks to see the other two groups. They go to her in one picture. Not a new post",
    "decided": "2026-12-26"
+  },
+  {
+   "n": 47,
+   "day": "2026-12-27",
+   "state": "made",
+   "idea": "Bertuğ likes somebody's dance video. The video belongs to its maker and is not used; kept is the joy: the one who says he never dances, two songs later. A peacock turning round and round, out on New Year's Eve",
+   "decided": "2026-12-27",
+   "post": "N57"
+  },
+  {
+   "n": 48,
+   "day": "2026-12-27",
+   "who": "konuk",
+   "state": "later",
+   "idea": "A share that Instagram does not hand over, only a laugh came with it. She is asked for a screenshot",
+   "decided": "2026-12-27"
   }
  ]
 }

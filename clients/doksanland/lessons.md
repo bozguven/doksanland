@@ -57,17 +57,17 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From the rights gate (what failed, so nobody does it twice)
 
+- 27 Dec 2026: before a post is moved, read the captions of its new neighbours, not only their animals. N14 and N24 both said "mother saw it" and landed 23 hours apart. The caption is a punchline too.
+- 27 Dec 2026: a chat or a screen in a picture has its own clock. The post goes out after the last time shown in it (N54), and no word is copied from a real messenger without a source.
+- 27 Dec 2026: a cut-out sticker is looked at on a dark background before it is used: three thorns on the outline of N54 came from our own cutting, not from the picture.
 - 26 Dec 2026: a clip without a face can still show a child: a small hand on the dog's head, feet that do not reach the floor (first N34). Look at hands and feet, avoid clips from family shoots, take the animal alone.
-- 26 Dec 2026: look at the bottom of an animal clip too, and at the space between words at phone size ("var mıydı" looked like one word; the template now leaves more room).
 - 26 Dec 2026: before a joke about buildings, contractors or renovation, search for collapse and earthquake news of the last week. In general: `subjects` also holds the everyday subject of the joke, not only the film in it, or the radar cannot see a clash.
-
 - 25 Dec 2026: a story is as old as its first announcement, not as the Turkish article. WhatsApp's quantum protection was in Turkish feeds on the 25th, Meta said it on the 21st; the "today" dog in the Antalya bus was from October. Open the source and read the date before writing a line.
 - 25 Dec 2026: an office cat with a sleeping punchline seven days after another one (N39, N12). Before an animal joke, look 14 days both ways for the same animal, the same place and the same punchline, across all desks. And `ready` comes after the PASS, not before.
-- 25 Dec 2026: store the full Pexels link with the title in it (`/video/<title>-<id>/`), not `/video/<id>/`: the short one is refused, and then nobody can read the author's name.
 - 25 Dec 2026: line 2 of N25 landed on a face, because the animals had moved by then. Look at the first second after every line change; `down` in visuals.json moves a line lower.
 - 25 Dec 2026: a book title and a publisher's logo were readable under our line (N28). Blur or crop covers, never write over other letters.
 - 25 and 26 Dec 2026: a joke in the language of an office (courier N22, weather forecast N37) needs a source for every phrase, before the gate and not after.
 - 25 Dec 2026: moving a post with the orange camera date means a new render, a new upload and a new control room picture (N03).
 - 24 Dec 2026: look at the finished image: nothing lies on the joke (a box covered the cat's face), and every clock, date and screen in it fits the line.
-- 24 Dec 2026: a photographer's surname came from a search result and not from the photo's page. Copy the name from the page itself.
 - 24 Dec 2026: a line that only names what the clip shows (N15) is weak: the post would be the same without us.
+- 24 to 26 Dec 2026: copy the author's name from the photo's own page and store the full Pexels link with the title in it (`/video/<title>-<id>/`), the short one cannot be opened. In an animal clip look at the bottom too, and at the space between words at phone size.

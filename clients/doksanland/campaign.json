@@ -1338,14 +1338,14 @@
     },
     {
       "id": "N14",
-      "date": "2027-01-02",
-      "time": "20:36",
+      "date": "2027-01-06",
+      "time": "20:38",
       "desk": "yasam",
       "channel": "instagram",
       "format": "reel",
       "mode": "auto",
       "title": "Misafir bardağından su içebilen tek kişi",
-      "caption_tr": "annem gördü. ona bir şey demedi.\n\nVideo: cottonbro studio / Pexels",
+      "caption_tr": "yıllardır bu evde yaşıyorum. o bardağı ilk kez dolu gördüm.\n\nVideo: cottonbro studio / Pexels",
       "visuals": [
         "video:reel-n14"
       ],
@@ -1354,13 +1354,13 @@
       "status": "approved",
       "approval": {
         "standing": "2026-12-24",
-        "gate": "2026-12-24T18:20:00+03:00"
+        "gate": "2026-12-27T10:42:02+03:00"
       },
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-24T18:20:00+03:00",
-        "note": "second round, after fixes"
+        "at": "2026-12-27T10:42:02+03:00",
+        "note": "New caption and new date checked: spelling and voice right, no clash with N24 (five days, other joke), only post on 6 January. Ten frames of the unchanged Reel seen: cat, glass and table, no person. Author not opened again, checked on 24 December."
       },
       "audio": {
         "id": "1430515457327745",
@@ -1383,8 +1383,15 @@
           "to": "2027-01-02 20:36",
           "on": "2026-12-27T07:34",
           "why": "Monday belongs to December and to the trend; Saturday evening is guest time"
+        },
+        {
+          "from": "2027-01-02 20:36",
+          "to": "2027-01-06 20:38",
+          "on": "2026-12-27T07:41",
+          "why": "the evening before is a cat Reel too (N24); a quiet Wednesday has nothing yet"
         }
-      ]
+      ],
+      "notes": "New caption on 27 Dec: the old one made the same second joke as N24 (mother saw it)."
     },
     {
       "id": "N13",
@@ -2101,7 +2108,8 @@
           "on": "2026-12-27T07:34",
           "why": "a sibling joke goes out tomorrow with the trend of the week (N55); on New Year's Day everybody is at home with the family"
         }
-      ]
+      ],
+      "gate_move": "27 Dec: new date checked by haklar-guvenlik, words unchanged"
     },
     {
       "id": "N25",
@@ -2506,8 +2514,11 @@
         "video:reel-n36"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T10:41:26+03:00"
+      },
       "credit": null,
       "send_to": "the friend whose New Year's Eve plan is the sofa",
       "subjects": [
@@ -2522,7 +2533,13 @@
         "alt": "2124222354497919",
         "source": "Instagram Audio API"
       },
-      "notes": "Was an open place for a trend; this week everybody asks this question, and Yaşam is below its share. The trend of the week goes out on 28 Dec (N55)."
+      "notes": "Was an open place for a trend; this week everybody asks this question, and Yaşam is below its share. The trend of the week goes out on 28 Dec (N55).",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T10:41:26+03:00",
+        "note": "17 frames plus both sides of the line change at 3.4 s: line never on the face, no person, no sign. Pexels page: Joolsmagools, Free. No other koala or same punchline within 14 days."
+      }
     },
     {
       "id": "N37",
@@ -3142,11 +3159,12 @@
         "n54-c2",
         "n54-c3"
       ],
-      "needs": [
-        "haklar-guvenlik; the editor in chief picks the day"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T10:41:26+03:00"
+      },
       "credit": null,
       "subjects": [
         "whatsapp sticker",
@@ -3163,7 +3181,13 @@
           "on": "2026-12-27T07:34",
           "why": "the two timely ideas of the same chooser go first (three a week); at 20:52 every time in the chats is already over"
         }
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T10:41:26+03:00",
+        "note": "Second gate after a FAIL on 27 Dec: clean outline, spelling right, no messenger logo or colours, no private name; five points checked one by one. New date 8 Jan checked: nothing in the chats lies in the future, N39 18 days later."
+      }
     },
     {
       "id": "N55",
@@ -3180,7 +3204,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "send_to": "the brother or sister who always takes the charger",
       "subjects": [
         "=sincap",
@@ -3198,7 +3222,17 @@
         "alt": "511511280752446",
         "source": "Instagram Audio API"
       },
-      "notes": "Trend on X since about 23 Dec 2026 (Onedio list of 26 Dec, own topic at eksisozluk with several pages): the sentence \"fakiri dövme, montunu yırt\", adapted to every job and relation. We take only the pattern: our own sentence about siblings, no poverty in it, no user's version. It works without the trend: a squirrel takes something, looks around and runs off with it."
+      "notes": "Trend on X since about 23 Dec 2026 (Onedio list of 26 Dec, own topic at eksisozluk with several pages): the sentence \"fakiri dövme, montunu yırt\", adapted to every job and relation. We take only the pattern: our own sentence about siblings, no poverty in it, no user's version. It works without the trend: a squirrel takes something, looks around and runs off with it.",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T10:41:26+03:00",
+        "note": "14 frames plus the first second and 2.8 / 4.2 s at full size: squirrel only, no person, no text. Pexels page: Carolin Wenske, Free. Trend page Onedio opened, user versions not all visible. No other squirrel or charger joke within 14 days. Only valid for 28 Dec."
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T10:41:26+03:00"
+      }
     },
     {
       "id": "N56",
@@ -3218,13 +3252,23 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "send_to": "the friend who says this month never ends",
       "subjects": [
         "aralık ayı"
       ],
       "fixed": "last days of December",
-      "notes": "Idea of the second chooser (this December is far too long), our own picture and words: one picture in three slides, the dog goes on while you swipe. Not on 27 Dec: that day already has a dog in a carousel (N53)."
+      "notes": "Idea of the second chooser (this December is far too long), our own picture and words: one picture in three slides, the dog goes on while you swipe. On 28 Dec and not on the 27th: more time to stop it, and the 27th already had its own carousel with a dog on the cover (N53).",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T10:41:26+03:00",
+        "note": "Three slides opened at full size and joined: seams fit, one head, one tail, four legs, clean cat, no letters, brand, child or person. AI label set through photos.json, caption ends with Görsel: yapay zeka. New date 28 Dec checked: 129 min after N55, one chooser post that day, AI share 16%; N33 the same day also shows dogs, with another joke."
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T10:41:26+03:00"
+      }
     },
     {
       "id": "N58",
@@ -3242,7 +3286,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "send_to": "the colleague who has been off since 31 December",
       "subjects": [
         "yarın pazartesi"
@@ -3252,7 +3296,17 @@
       "sources": [
         "https://www.iscihaber.net/gundem/beklenen-aciklama-geldi-eski-uzman-cavuslar-icin-memuriyet-adimi/194870",
         "https://www.turkiyegazetesi.com.tr/haberler/lgs-sonucuna-nasil-itiraz-edilir-2025-lgs-sonuclarina-itiraz-etme-islemi-tarihleri-1130037"
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T10:41:26+03:00",
+        "note": "Opened at full size and brightened: beagle and table only, no person, text or plate. Pexels page: Dina Nasyrova, Free. Headline wording checked against a real one. Only true on a Sunday."
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T10:41:26+03:00"
+      }
     },
     {
       "id": "N57",
@@ -3270,7 +3324,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "send_to": "the uncle or friend who says he does not dance and is the last one on the floor",
       "subjects": [
         "=tavus kuşu",
@@ -3283,7 +3337,17 @@
         "alt": "511511280752446",
         "source": "Instagram Audio API"
       },
-      "notes": "Bertuğ's pick: he likes somebody's dance video and leaves the use to the editor. The video itself belongs to its maker and is not used. What is kept is only the joy of dancing: our own clip, our own line. New Year's Eve, before the long night starts."
+      "notes": "Bertuğ's pick: he likes somebody's dance video and leaves the use to the editor. The video itself belongs to its maker and is not used. What is kept is only the joy of dancing: our own clip, our own line. New Year's Eve, before the long night starts.",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T10:41:26+03:00",
+        "note": "16 frames plus 0 / 4.5 / 6.5 / 7.9 s at full size: peacock and grass only, no person, line readable throughout. Pexels page: Amol Lokhande, Free. Nothing of the shared dance video is used. No other peacock or dancing joke within 14 days."
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T10:41:26+03:00"
+      }
     },
     {
       "id": "N60",
@@ -3298,7 +3362,17 @@
         "n60-1"
       ],
       "needs": [],
-      "status": "draft"
+      "status": "approved",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T10:41:26+03:00",
+        "note": "Opened and brightened: bed, two lamps, socket, no person, no brand. Pexels page: Диана Дунаева, Free. Monday 22:43 matches the calendar."
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T10:41:26+03:00"
+      }
     },
     {
       "id": "N61",
@@ -3313,7 +3387,17 @@
         "n61-1"
       ],
       "needs": [],
-      "status": "draft"
+      "status": "approved",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T10:41:26+03:00",
+        "note": "Opened and brightened: cat in a tree with lights, no person, no brand, line clear of the face. Pexels page: Jessica Lewis, Free. Sunday 21:36 matches the calendar."
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T10:41:26+03:00"
+      }
     },
     {
       "id": "N59",
@@ -3328,7 +3412,17 @@
         "n59-1"
       ],
       "needs": [],
-      "status": "draft"
+      "status": "approved",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T10:41:26+03:00",
+        "note": "Opened and zoomed: tea glass, bench, rail, sea, no person, no readable brand. Pexels page: Gül Işık, Free. Saturday 15:52 matches the calendar."
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T10:41:26+03:00"
+      }
     },
     {
       "id": "N62",
