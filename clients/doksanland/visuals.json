@@ -933,14 +933,14 @@
   "id": "n61-1",
   "format": "story",
   "photo": "kedi-agacta",
-  "text": "Pazar, 21:36.\n“Ağacı haftaya toplarız.”",
+  "text": "Pazar, 21:36.\n“Ağacı haftaya\ntoplarız.”",
   "at": "top",
   "focus": "68% 50%",
   "type": "balon",
   "bubble": {
    "x": 8,
-   "y": 16,
-   "w": 66,
+   "y": 15,
+   "w": 62,
    "tail": "br"
   }
  },
