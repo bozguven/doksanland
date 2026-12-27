@@ -47,6 +47,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## Spelling
 
+- 27 Dec 2026, rights gate: capital i keeps its dot in short names too: İHA, not IHA. One letter in the source line sent N72 back.
 - 26 Dec 2026, Bertuğ: no hats on letters any more. "yapay zeka", never with a circumflex. Nobody writes them today, it looks old and stiff.
 
 ## From the second chooser (good for every desk)
