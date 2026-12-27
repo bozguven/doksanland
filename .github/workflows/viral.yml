@@ -3,9 +3,9 @@ name: viral
 on:
   workflow_dispatch:
     inputs:
-      key: { description: 'our short name for the clip: small letters and dashes', required: true }
+      key: { description: 'our short name for the clip: small letters and dashes. probe = only count for how many videos of these handles (commas) we would get the file', required: true }
       handle: { description: 'the account of the person who filmed it', required: true }
-      link: { description: "the link to the owner's own post", required: true }
+      link: { description: "the link to the owner's own post", required: false }
 permissions:
   contents: write
 jobs:
@@ -23,13 +23,16 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node tools/publish/viral.mjs "$KEY" "$HANDLE" "$LINK"
-      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - if: env.KEY != 'probe'
+        run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
       - name: Contact sheet
+        if: env.KEY != 'probe'
         run: |
           ffprobe -v error -show_entries stream=codec_type,width,height,duration -of csv=p=0 "clip-$KEY.mp4"
           D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "clip-$KEY.mp4")
           ffmpeg -y -v error -i "clip-$KEY.mp4" -vf "fps=12/$D,scale=270:-2,tile=6x2" -frames:v 1 "clip-$KEY.jpg"
       - name: Keep it in the draft release
+        if: env.KEY != 'probe'
         run: |
           ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" --jq '[.[]|select(.draft and .name=="inbox")][0].id // empty')
           [ -n "$ID" ] || { echo "no private inbox"; exit 1; }
