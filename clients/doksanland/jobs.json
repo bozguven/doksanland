@@ -36,11 +36,13 @@
    "id": "follow-daily",
    "name": "Follow 10 to 15 small creators, until we follow 124",
    "desk": "topluluk",
-   "at": "2026-12-26 09:26",
+   "at": "2026-12-28 09:26",
    "needs": "Mac on, Chrome open",
    "how": "scheduled task 'Doksanland: daily follows until 124', Claude in Chrome. Ends itself at 124",
    "repeat": "1 day",
-   "state": "planned"
+   "state": "planned",
+   "last": "2026-12-27 09:47",
+   "result": "39 of 124"
   },
   {
    "id": "story-link",
