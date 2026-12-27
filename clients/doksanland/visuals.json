@@ -1605,57 +1605,6 @@
   ]
  },
  {
-  "id": "n84-1",
-  "format": "post",
-  "look": "muze",
-  "wall": "yesil",
-  "photo": "telefon-ortu",
-  "title": "Ev telefonu",
-  "year": "1980’ler",
-  "tech": "Telefon, dantel. Karışık teknik.",
-  "note": "Lütfen dokunmayınız. Dantel kayıyor, annem anlıyor."
- },
- {
-  "id": "n85-1",
-  "format": "post",
-  "look": "katalog",
-  "title": "Ev envanteri,",
-  "italic": "1996",
-  "note": "Hepsi daha duruyor. Annem yerini biliyor.",
-  "cells": [
-   {
-    "photo": "telefon-dantel",
-    "name": "Telefon",
-    "t": "Dantelsiz çalışmaz."
-   },
-   {
-    "photo": "soba",
-    "name": "Soba",
-    "t": "Evin en kalabalık odası."
-   },
-   {
-    "photo": "caydanliklar",
-    "name": "Çaydanlık",
-    "t": "Kapatma tuşu yok."
-   },
-   {
-    "photo": "supurge-hali",
-    "name": "Süpürge",
-    "t": "Pazar 09.00’da öter."
-   },
-   {
-    "photo": "tencere",
-    "name": "Tencere",
-    "t": "İçi mandalla dolu."
-   },
-   {
-    "photo": "mandalina",
-    "name": "Mandalina",
-    "t": "Kabuğu da görevli."
-   }
-  ]
- },
- {
   "id": "n80-1",
   "format": "post",
   "photo": "yuz-mariah",
@@ -1686,5 +1635,26 @@
   ],
   "no": "Ocak 2027",
   "focus": "41% 50%"
+ },
+ {
+  "id": "n84-1",
+  "format": "post",
+  "photo": "ai-insan-dosya",
+  "text": "“Yılbaşından sonra bakarız.”\nYılbaşından sonra:",
+  "at": "top"
+ },
+ {
+  "id": "n85-1",
+  "format": "post",
+  "photo": "ai-insan-kombi",
+  "text": "Kombiye dokunan olmuş.",
+  "at": "top"
+ },
+ {
+  "id": "n86-1",
+  "format": "post",
+  "photo": "ai-insan-veda",
+  "text": "“Hadi biz kaçtık.”\nÜçüncü gün.",
+  "at": "top"
  }
 ]

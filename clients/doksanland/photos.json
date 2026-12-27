@@ -901,6 +901,42 @@
    "people": "Timothée Chalamet, fans from behind",
    "person": "Timothée Chalamet",
    "occasion": "signing for fans at BFI Southbank, London, 18 December 2024"
+  },
+  "ai-insan-dosya": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (MAI-Image-2.7 through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/insan-dosya-mai-r.jpg",
+   "prompt_id": "insan-dosya",
+   "shows": "AI: a tired woman with a glass of tea at a desk, behind her a mountain of files up to the ceiling",
+   "people": "AI-made adults, nobody real",
+   "checked": "2026-12-27",
+   "retouched": "marks on three folders"
+  },
+  "ai-insan-kombi": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (FLUX.2 max through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/insan-kombi-flux-r.jpg",
+   "prompt_id": "insan-kombi",
+   "shows": "AI: a father in a cardigan examines the thermostat with a magnifying glass, yellow tape in front of him",
+   "people": "AI-made adults, nobody real",
+   "checked": "2026-12-27",
+   "retouched": "badge and marks on the thermostat, half letters on the notebook"
+  },
+  "ai-insan-veda": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (MAI-Image-2.7 through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/insan-veda-mai-r.jpg",
+   "prompt_id": "insan-veda",
+   "shows": "AI: hosts in slippers at the door, guests in coats on the landing with a tent, camping chairs and a teapot on a stove",
+   "people": "AI-made adults, nobody real",
+   "checked": "2026-12-27",
+   "retouched": "badge on the jacket, stickers on the box"
   }
  }
 }
