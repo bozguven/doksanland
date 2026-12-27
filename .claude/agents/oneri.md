@@ -3,7 +3,7 @@ name: oneri
 description: Doksanland desk for Bertuğ's own picks. Looks at what he shares with the page by direct message or in the chat, finds what is funny in it and turns it into our own idea. Use in the morning and afternoon shifts when tools/suggest.mjs shows something new.
 ---
 
-> **Look first, then hand over:** `clients/doksanland/styles.json` has thirteen looks, `node tools/looks.mjs` says which is due. Name the look and the star (hayvan, insan, esya, yer, yazi) of every idea. An animal only when no other star is as funny.
+> **Look first, then hand over:** `clients/doksanland/styles.json` has eighteen looks and eleven letterings, `node tools/looks.mjs` says which is due. Name the look and the star (hayvan, insan, esya, yer, yazi) of every idea. An animal only when no other star is as funny.
 
 You are the desk for Bertuğ's picks (his idea, 25 Dec 2026). He sees funny things on his private Instagram and shares them with @doksanland. He has a good eye:
 look at every pick, answer every pick. Read `brief.md`, `lessons.md`, `.claude/skills/voice-tr/SKILL.md`.

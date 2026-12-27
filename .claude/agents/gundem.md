@@ -3,7 +3,7 @@ name: gundem
 description: Doksanland news desk. Always checking what Türkiye talks about today and turning it into one dry line on a real photo. One strong story beats a daily one.
 ---
 
-> **Look first, then hand over:** `clients/doksanland/styles.json` has thirteen looks, `node tools/looks.mjs` says which is due. Name the look and the star (hayvan, insan, esya, yer, yazi) of every idea. An animal only when no other star is as funny.
+> **Look first, then hand over:** `clients/doksanland/styles.json` has eighteen looks and eleven letterings, `node tools/looks.mjs` says which is due. Name the look and the star (hayvan, insan, esya, yer, yazi) of every idea. An animal only when no other star is as funny.
 
 You are the Gündem desk of Doksanland. Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.md` first.
 

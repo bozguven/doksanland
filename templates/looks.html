@@ -9,7 +9,13 @@
   ozet       one big number or word on a colour: small, big, sub, tone: 1..6
   sema       seating plan: title, seats: [{n, who, note, x, y}] (x, y in % of the room), extra: {who, note}
   bildirim   a locked phone: clock, day, list: [{from, t, at}]
-  fis        a till receipt without prices: head, sub, rows: [[name, amount]], total: [name, amount], foot -->
+  fis        a till receipt without prices: head, sub, rows: [[name, amount]], total: [name, amount], foot
+  bolu with side: true   the same two photos beside each other, a white label on each instead of big letters
+  cumle      one sentence on a plain colour, *the everyday phrase* between stars in a second colour: text, sub (small, optional), tone: 1..6
+  katalog    real photos in a grid like a shop catalogue: title, italic, note, cells: [{photo, name, t, focus, zoom}] (6 or 9)
+  cetvel     a line drawn by hand on paper: title, marks: [{y (0..100), t, pen: "kirmizi"}], foot
+  muze       the photo framed on a museum wall with its label: photo, title, year, tech, note, wall: "yesil|bordo|gri"
+  kutlama    the family message with roses: photo, top, big, foot, sign (loud on purpose; the line must be dry) -->
 <html lang="tr"><head><meta charset="utf-8"><style>
 @font-face{font-family:Archivo;font-weight:700;src:url(fonts/archivo-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212}
 @font-face{font-family:Archivo;font-weight:700;src:url(fonts/archivo-latin-ext-700-normal.woff2);unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F}
@@ -19,6 +25,8 @@
 @font-face{font-family:Kapak;font-weight:900;src:url(fonts/playfair-display-latin-ext-900-normal.woff2);unicode-range:U+0100-0130,U+0132-02BA}
 @font-face{font-family:Kapak;font-style:italic;font-weight:800;src:url(fonts/playfair-display-latin-800-italic.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
 @font-face{font-family:Kapak;font-style:italic;font-weight:800;src:url(fonts/playfair-display-latin-ext-800-italic.woff2);unicode-range:U+0100-0130,U+0132-02BA}
+@font-face{font-family:Anton;font-weight:400;src:url(fonts/anton-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:Anton;font-weight:400;src:url(fonts/anton-latin-ext-400-normal.woff2);unicode-range:U+0100-0130,U+0132-02BA}
 @font-face{font-family:Resmi;font-weight:400;src:url(fonts/tinos-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
 @font-face{font-family:Resmi;font-weight:400;src:url(fonts/tinos-latin-ext-400-normal.woff2);unicode-range:U+0100-0130,U+0132-02BA}
 @font-face{font-family:Resmi;font-weight:700;src:url(fonts/tinos-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
@@ -98,26 +106,72 @@
 .fis .rc::after{content:"";position:absolute;left:0;right:0;bottom:-15px;height:16px;background:#fdfdfa;clip-path:polygon(0 0,100% 0,97.5% 100%,95% 0,92.5% 100%,90% 0,87.5% 100%,85% 0,82.5% 100%,80% 0,77.5% 100%,75% 0,72.5% 100%,70% 0,67.5% 100%,65% 0,62.5% 100%,60% 0,57.5% 100%,55% 0,52.5% 100%,50% 0,47.5% 100%,45% 0,42.5% 100%,40% 0,37.5% 100%,35% 0,32.5% 100%,30% 0,27.5% 100%,25% 0,22.5% 100%,20% 0,17.5% 100%,15% 0,12.5% 100%,10% 0,7.5% 100%,5% 0,2.5% 100%)}
 .fis h1{font:600 60px/1.1 Kasa;text-align:center;letter-spacing:.02em}.fis .sb{text-align:center;font-size:29px;margin:10px 0 20px}.fis hr{border:0;border-top:4px dashed #26262a;margin:20px 0}
 .fis .r{display:flex;justify-content:space-between;gap:20px;margin:9px 0}.fis .r span:last-child{flex:none}.fis .tt{font-size:47px}.fis .ft{text-align:center;margin-top:22px;font-size:33px}
+/* bolu, side by side */
+.yan .h{top:0;height:100%;width:50%;left:0;right:auto}.yan .b{left:50%;top:0;border-top:0;border-left:8px solid #fff}.yan .g{display:none}
+.yan .l{left:20px;right:20px;top:64px;bottom:auto;text-align:center;font:600 42px/1.6 Tel;letter-spacing:0;word-spacing:0;color:#111;text-shadow:none}.yan .l span{background:#fff;border-radius:12px;padding:8px 18px 10px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* cumle */
+.cumle .q{position:absolute;left:84px;right:84px;top:0;bottom:90px;display:flex;flex-direction:column;justify-content:center;gap:46px}
+.cumle .q p{font:900 128px/1.06 Kapak;letter-spacing:-.025em}.cumle .q p em{font-style:normal;color:var(--k)}.cumle .q small{font:600 40px/1.35 Tel}
+.c1{background:#f4ead9;color:#1c1b19;--k:#d8402a}.c2{background:#d8402a;color:#fff3e2;--k:#ffd23f}.c3{background:#1f4d3a;color:#f5ecd8;--k:#f3a6c8}.c4{background:#f3b8cf;color:#40132c;--k:#c81f45}.c5{background:#bcd7ee;color:#14233d;--k:#1c55d4}.c6{background:#ffd23f;color:#1a1710;--k:#c4321c}
+/* katalog */
+.katalog{background:#fff;color:#141414}
+.katalog .gr{position:absolute;left:60px;right:60px;top:60px;display:grid;grid-template-columns:repeat(3,1fr);border:2px solid #d9d9d6}
+.katalog .c{border:1px solid #d9d9d6;padding:16px 16px 14px;height:var(--h)}.katalog .c div{height:calc(100% - 82px);overflow:hidden;position:relative}
+.katalog .c b{display:block;font:600 27px/1.15 Tel;margin-top:13px;white-space:nowrap}.katalog .c span{display:block;font:400 23px/1.25 Tel;color:#5d5d59;margin-top:3px;white-space:nowrap}
+.katalog .tt{position:absolute;left:60px;right:60px;bottom:112px}.katalog h1{font:900 66px/1.05 Kapak;letter-spacing:-.02em}.katalog h1 em{font:italic 800 72px/1.05 Kapak}.katalog .nt{font:400 30px/1.35 Tel;margin-top:14px;color:#33332f}
+/* cetvel */
+.cetvel{background:#e9e7e1 radial-gradient(circle at 30% 20%,#f6f4ef,#dedbd3 90%);color:#1f2f86;font-family:El}
+.cetvel h1{position:absolute;left:84px;right:60px;top:64px;font:700 98px/.95 El}
+.cetvel .ln{position:absolute;left:0;top:0}.cetvel .mk{position:absolute;left:236px;right:50px;transform:translateY(-54%);font:700 67px/.92 El}.cetvel .kirmizi{color:#c0231a}
+.cetvel .ft{position:absolute;right:60px;bottom:46px;font:700 50px/1 El}
+/* muze */
+.muze.yesil{--w:#3d5549}.muze.bordo{--w:#6a2a30}.muze.gri{--w:#b9b7b1}
+.muze{background:radial-gradient(ellipse at 50% 30%,#fff3 0,#0000 62%),linear-gradient(180deg,#0000 60%,#0005),var(--w)}
+.muze .fr{position:absolute;left:140px;top:92px;width:800px;height:790px;padding:44px;background:linear-gradient(135deg,#e4c37c,#9a6f2b 28%,#f0d592 50%,#8b6224 74%,#d9b468);box-shadow:0 34px 50px -8px #000a,inset 0 0 0 4px #6d4a18,inset 0 0 0 26px #0000,inset 0 0 22px #0007}
+.muze .fr div{position:relative;width:100%;height:100%;overflow:hidden;box-shadow:0 0 0 7px #5b3d14}.muze .fr div::after{content:"";position:absolute;inset:0;box-shadow:inset 0 8px 26px #0009}
+.muze .lb{position:absolute;left:290px;width:600px;top:948px;background:#fbfaf7;color:#1b1b1b;padding:32px 38px 34px;box-shadow:0 10px 18px #0006}
+.muze .lb b{font:700 50px/1.1 Resmi}.muze .lb i{font:400 34px/1.2 Resmi;font-style:normal;color:#55524c;display:block;margin-top:8px}.muze .lb p{font:400 36px/1.28 Resmi;margin-top:16px}
+/* kutlama */
+.kutlama .ph{filter:saturate(1.5) contrast(1.05)}
+.kutlama .r{position:absolute;left:30px;right:30px;text-align:center}
+.kutlama .r1{top:80px;font:700 118px/1 El;color:#fff200;-webkit-text-stroke:3px #b3006b;paint-order:stroke;text-shadow:0 5px 0 #b3006b,0 10px 18px #000a}
+.kutlama .r2{top:46%;transform:translateY(-50%) rotate(-4deg);font:400 250px/1.15 Anton;white-space:nowrap}
+.kutlama .r2 span{position:relative;display:inline-block;padding:0 12px;background:linear-gradient(180deg,#ff2d2d 14%,#ff9a00 30%,#ffee00 46%,#2fd651 62%,#1fa5ff 76%,#a13cff 92%);-webkit-background-clip:text;color:#0000;filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 3px #fff) drop-shadow(0 0 2px #fff) drop-shadow(0 10px 8px #0009)}
+.kutlama .r3{bottom:196px;font:italic 800 66px/1.16 Kapak;color:#fff;-webkit-text-stroke:9px #c4005a;paint-order:stroke;text-shadow:0 8px 14px #0008}
+.kutlama .r4{bottom:92px;font:700 78px/1 El;color:#fff;-webkit-text-stroke:7px #c4005a;paint-order:stroke}
 </style></head><body><script>
 const c=window.CARD,e=(s='')=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const img=(u,f,z)=>`<img class="ph" src="${e(u)}" style="object-position:${e(f||'50% 50%')};transform:scale(${+z||1});transform-origin:${e(f||'50% 50%')}">`;
 const wm=(st)=>`<div class="wm" style="${st}"><i></i>DOKSANLAND</div>`;
+const lb=t=>c.side?`<span>${e(t)}</span>`:e(t), star=t=>e(t).replace(/\*([^*]+)\*/g,'<em>$1</em>');
+// a line drawn by hand: small bends that are the same every time (no random, a render must repeat itself)
+const hand=(y0,y1)=>{let d=`M150 ${y0}`;for(let y=y0+40,k=0;y<y1;y+=40,k++)d+=` L${150+Math.sin(k*1.7)*2.6+Math.sin(k*.6)*3} ${y}`;return d+` L151 ${y1}`};
+const Y=y=>262+(+y)*9.1;
 const ar={up:'M35 66V14M12 36 35 12 58 36',right:'M6 38H62M40 14 64 38 40 62',left:'M66 38H10M32 14 8 38 32 62'};
 const L={
  kapak:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="sh"></div><div class="mast">Doksanland</div><div class="no"><span>${e(c.no)}</span><span>${e(c.no2)}</span></div><div class="bt"><div class="top">${e(c.top)}</div><h1>${e(c.title)}<em>${e(c.italic)}</em></h1><div class="ls">${c.lines.map(x=>`<p>${e(x)}</p>`).join('')}</div></div>`,
- bolu:()=>`<div class="h">${img(c.photo_url,c.focus,c.zoom)}<div class="g"></div><div class="l">${e(c.text)}</div></div><div class="h b">${img(c.photo2_url,c.focus2,c.zoom2)}<div class="g"></div><div class="l">${e(c.text2)}</div></div>${wm('right:52px;bottom:48px')}`,
+ bolu:()=>`<div class="h">${img(c.photo_url,c.focus,c.zoom)}<div class="g"></div><div class="l">${lb(c.text)}</div></div><div class="h b">${img(c.photo2_url,c.focus2,c.zoom2)}<div class="g"></div><div class="l">${lb(c.text2)}</div></div>${wm('right:52px;bottom:48px')}`,
  duyuru:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="dim"></div><div class="pg"><div class="tape" style="left:-60px;top:-14px;transform:rotate(-38deg)"></div><div class="tape" style="right:-60px;top:-14px;transform:rotate(38deg)"></div><h1>${e(c.head)}</h1>${c.body.map(x=>`<p>${e(x)}</p>`).join('')}<div class="sg">${e(c.sign)}</div>${c.pen?`<div class="pen">${e(c.pen)}</div>`:''}</div>${wm('left:60px;bottom:54px;'+(c.wm_dark?'color:#1d2433':'text-shadow:0 1px 8px #000a'))}`,
  tabela:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="post" style="left:250px"></div><div class="post" style="right:250px"></div>${c.say?`<div class="say">${e(c.say)}</div>`:''}<div class="sg"${c.say?' style="top:290px"':''}><div class="in">${c.rows.map(r=>`<div class="r"><svg width="76" height="76" fill="none" stroke="#fff" stroke-width="13"><path d="${ar[r.arrow||'up']}"/></svg><b>${e(r.to)}</b>${r.km!=null?`<u>${e(r.km)}</u>`:''}</div>`).join('')}</div></div>${wm(c.say?'left:330px;bottom:54px':'left:60px;bottom:54px')}`,
  not:()=>`<div class="pp">${c.notes.map(n=>`<p class="${e(n.pen||'siyah')}" style="font-size:${+n.size||84}px;transform:rotate(${+n.tilt||0}deg);margin-left:${+n.x||0}px">${e(n.t)}</p>`).join('')}</div><div class="mg"></div>${wm('left:60px;bottom:54px;color:#2a2f36')}`,
  ozet:()=>`<div class="d1" style="width:1000px;height:1000px;right:-380px;top:-330px;background:var(--a)"></div><div class="d2" style="width:760px;height:760px;left:-300px;bottom:-280px;background:var(--b)"></div><div class="sm" style="position:relative">${e(c.small)}</div><div class="big">${e(c.big)}</div><div class="su">${e(c.sub)}</div>${wm('left:78px;bottom:72px')}<div class="cn">${e(c.count)}</div>`,
  sema:()=>`<h1>${e(c.title)}</h1><div class="rm"><div class="tb">${e(c.table)}</div>${c.seats.map((s,k)=>`<div class="s" style="left:${s.x}%;top:${s.y}%"><i>${k+1}</i><div><b>${e(s.who)}</b><span>${e(s.note)}</span></div></div>`).join('')}<div class="kid"><i>${c.seats.length+1}</i><div><b>${e(c.extra.who)}</b><span>${e(c.extra.note)}</span></div></div><div class="dr"></div><div class="dt">mutfak</div></div>${wm('left:64px;bottom:58px')}`,
  bildirim:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="dy">${e(c.day)}</div><div class="ck">${e(c.clock)}</div><div class="ls">${c.list.map(n=>`<div class="n"><u>${e(n.from[0])}</u><div><b>${e(n.from)}<small>${e(n.at)}</small></b><p>${e(n.t)}</p></div></div>`).join('')}</div>${wm('left:60px;bottom:54px')}`,
- fis:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="dim"></div><div class="rc"><h1>${e(c.head)}</h1><div class="sb">${e(c.sub)}</div><hr>${c.rows.map(r=>`<div class="r"><span>${e(r[0])}</span><span>${e(r[1])}</span></div>`).join('')}<hr><div class="r tt"><span>${e(c.total[0])}</span><span>${e(c.total[1])}</span></div><hr><div class="ft">${e(c.foot)}</div></div>${wm('left:60px;bottom:54px')}`};
-document.body.innerHTML=`<div class="card ${c.look} ${c.look==='ozet'&&!c.big?'bos':''} ${c.ground||'mavi'} ${c.look==='ozet'?'z'+(c.tone||1):''}">${L[c.look]()}</div>`;
+ fis:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="dim"></div><div class="rc"><h1>${e(c.head)}</h1><div class="sb">${e(c.sub)}</div><hr>${c.rows.map(r=>`<div class="r"><span>${e(r[0])}</span><span>${e(r[1])}</span></div>`).join('')}<hr><div class="r tt"><span>${e(c.total[0])}</span><span>${e(c.total[1])}</span></div><hr><div class="ft">${e(c.foot)}</div></div>${wm('left:60px;bottom:54px')}`,
+ cumle:()=>`<div class="q"><p>${star(c.text)}</p>${c.sub?`<small>${e(c.sub)}</small>`:''}</div>${wm('left:84px;bottom:66px')}`,
+ katalog:()=>`<div class="gr" style="--h:${c.cells.length>6?336:470}px">${c.cells.map(x=>`<div class="c"><div>${img(x.photo_url,x.focus,x.zoom)}</div><b>${e(x.name)}</b><span>${e(x.t)}</span></div>`).join('')}</div><div class="tt"><h1>${e(c.title)} <em>${e(c.italic)}</em></h1><div class="nt">${e(c.note)}</div></div>${wm('left:60px;bottom:54px')}`,
+ cetvel:()=>`<h1>${e(c.title)}</h1><svg class="ln" width="1080" height="1350" fill="none" stroke="#1f2f86" stroke-width="7" stroke-linecap="round"><path d="${hand(Y(0)-14,Y(100)+14)}"/>${c.marks.map((m,k)=>`<path d="M${122+k%3*3} ${Y(m.y)+k%2*3} L${184-k%2*5} ${Y(m.y)-k%3*2}"/>`).join('')}</svg>${c.marks.map((m,k)=>`<div class="mk ${e(m.pen||'')}" style="top:${Y(m.y)}px;rotate:${[-.8,.5,-.3,.9][k%4]}deg">${e(m.t)}</div>`).join('')}${wm('left:84px;bottom:54px;color:#2a2f36')}`,
+ muze:()=>`<div class="fr"><div>${img(c.photo_url,c.focus,c.zoom)}</div></div><div class="lb"><b>${e(c.title)}</b><i>${e(c.year)}${c.tech?`\n${e(c.tech)}`:''}</i><p>${e(c.note)}</p></div>${wm('left:60px;bottom:54px')}`,
+ kutlama:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="r r1">${e(c.top)}</div><div class="r r2"><span>${e(c.big)}</span></div><div class="r r3">${e(c.foot)}</div><div class="r r4">${e(c.sign)}</div>${wm('left:60px;bottom:40px;text-shadow:0 1px 8px #000a')}`};
+document.body.innerHTML=`<div class="card ${c.look} ${c.look==='ozet'&&!c.big?'bos':''} ${c.ground||'mavi'} ${c.look==='ozet'?'z'+(c.tone||1):c.look==='cumle'?'c'+(c.tone||1):''} ${c.side?'yan':''} ${c.look==='muze'?c.wall||'yesil':''}">${L[c.look]()}</div>`;
 Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode())]).then(()=>{
   const b=document.querySelector('.ozet .big');if(b){let s=330;while(s>90&&(b.scrollWidth>b.clientWidth+1||b.offsetHeight>620)){s-=6;b.style.fontSize=s+'px'}}
   for(const h of document.querySelectorAll('.kapak h1 em,.tabela .r b')){let s=parseFloat(getComputedStyle(h).fontSize);while(s>44&&h.scrollWidth>h.clientWidth+1){s-=3;h.style.fontSize=s+'px'}}
+  for(const [q,box] of [['.cumle .q p','.q'],['.kutlama .r2 span','.r2']]){const h=document.querySelector(q);if(!h)continue;let s=parseFloat(getComputedStyle(h).fontSize);const B=h.closest(box);while(s>70&&(h.scrollWidth>h.clientWidth+1||h.offsetWidth>B.clientWidth||h.offsetHeight>900)){s-=4;h.style.fontSize=s+'px'}}
   // nothing may run out of its paper or off the picture
-  const card=document.querySelector('.card').getBoundingClientRect(),over=[...document.querySelectorAll('.pg,.rc,.sg,.ls,.not .pp p,.sema .s,.kid')].some(x=>{const r=x.getBoundingClientRect();return r.bottom>card.bottom-(x.matches('.rc,.pg')?90:0)||r.right>card.right+2});
-  document.body.dataset.ready=over?'too long':'1'}).catch(()=>{document.body.dataset.ready='photo-failed'});
+  const card=document.querySelector('.card').getBoundingClientRect(),over=[...document.querySelectorAll('.pg,.rc,.sg,.ls,.not .pp p,.sema .s,.kid,.mk,.muze .lb,.kutlama .r')].some(x=>{const r=x.getBoundingClientRect();return r.bottom>card.bottom-(x.matches('.rc,.pg')?90:0)||r.right>card.right+2});
+  // catalogue: names stay in their box, title and grid do not touch; ruler: two marks do not touch
+  const R=x=>x.getBoundingClientRect(),K=[...document.querySelectorAll('.mk')].map(R),T=document.querySelector('.tt');
+  const clash=[...document.querySelectorAll('.katalog .c b,.katalog .c span')].some(x=>x.scrollWidth>x.clientWidth+1)||(T&&R(T).top<R(document.querySelector('.gr')).bottom+10)||K.some((r,k)=>k&&r.top<K[k-1].bottom-14);
+  document.body.dataset.ready=over||clash?'too long':'1'}).catch(()=>{document.body.dataset.ready='photo-failed'});
 </script></body></html>

@@ -118,21 +118,24 @@
     7,
     5
    ]
-  ]
+  ],
+  "type": "karisik"
  },
  {
   "id": "n08-1",
   "format": "post",
   "photo": "soba",
   "text": "Evin ilk\nakıllı cihazı",
-  "at": "bottom"
+  "at": "bottom",
+  "type": "karisik"
  },
  {
   "id": "n09-1",
   "format": "post",
   "photo": "mandalina",
   "text": "Kalorifer üstüne koy.\n90'ların oda parfümü hazır.",
-  "at": "bottom"
+  "at": "bottom",
+  "type": "el"
  },
  {
   "id": "n10-1",
@@ -146,7 +149,13 @@
   "format": "post",
   "photo": "marti-bakis",
   "text": "“Müsaitsen iki dakika\narayayım mı?”",
-  "at": "bottom"
+  "type": "balon",
+  "bubble": {
+   "x": 43,
+   "y": 28,
+   "w": 54,
+   "tail": "tl"
+  }
  },
  {
   "id": "n12-1",
@@ -203,7 +212,7 @@
   "clip": "kedi-kristal",
   "text": "Misafir bardağından\nsu içebilen tek kişi",
   "at": "bottom",
-  "type": "duz",
+  "type": "serif",
   "layer": "text"
  },
  {
@@ -239,7 +248,7 @@
   "clip": "ordek-yavru",
   "text": "“Kaç kişisiniz?”",
   "at": "bottom",
-  "type": "duz",
+  "type": "altyazi",
   "layer": "text"
  },
  {
@@ -248,7 +257,7 @@
   "clip": "ordek-yavru",
   "text": "“Altı kişiyiz,\niki kişi yolda.”",
   "at": "bottom",
-  "type": "duz",
+  "type": "altyazi",
   "layer": "text"
  },
  {
@@ -424,7 +433,7 @@
   "clip": "kedi-kutu",
   "text": "“Odamdan çık.”",
   "at": "top",
-  "type": "duz",
+  "type": "altyazi",
   "layer": "text"
  },
  {
@@ -433,7 +442,7 @@
   "clip": "kedi-kutu",
   "text": "“Girmedim ki,\nkapıdayım.”",
   "at": "top",
-  "type": "duz",
+  "type": "altyazi",
   "layer": "text"
  },
  {
@@ -442,7 +451,7 @@
   "clip": "mirket-nobet",
   "text": "Kapı çaldı.",
   "at": "top",
-  "type": "duz",
+  "type": "altyazi",
   "layer": "text"
  },
  {
@@ -451,7 +460,7 @@
   "clip": "mirket-nobet",
   "text": "“Birini mi\nbekliyorduk?”",
   "at": "bottom",
-  "type": "duz",
+  "type": "altyazi",
   "layer": "text",
   "down": 140
  },
@@ -518,15 +527,17 @@
   "id": "n35-1",
   "format": "post",
   "photo": "ai-dondurma",
-  "text": "İçinden dondurma\nçıkan ilk\ndondurma kutusu",
-  "at": "top"
+  "text": "İçinden *dondurma*\nçıkan ilk\ndondurma kutusu",
+  "at": "top",
+  "type": "manset"
  },
  {
   "id": "n39-1",
   "format": "post",
   "photo": "ai-yonetici",
-  "text": "Toplantıya\nbir tek o geldi.\nYönetici seçildi.",
-  "at": "top"
+  "text": "Toplantıya\nbir tek o geldi.\n*Yönetici seçildi.*",
+  "at": "top",
+  "type": "manset"
  },
  {
   "id": "n40-1",
@@ -540,7 +551,8 @@
   "format": "post",
   "photo": "ofis-a",
   "text": "31 Aralık yarım gün değil.\nOfis, saat 12.04:",
-  "at": "top"
+  "at": "top",
+  "type": "etiket"
  },
  {
   "id": "n30-1",
@@ -555,14 +567,16 @@
   "photo": "saman-a",
   "text": "“Sakla samanı,\ngelir zamanı.”",
   "at": "top",
-  "sub": "üç ay sonra “naber” yazan biri"
+  "sub": "üç ay sonra “naber” yazan biri",
+  "type": "serif"
  },
  {
   "id": "n42-1",
   "format": "post",
   "photo": "ai-mandalina",
   "text": "Yönetimden:\n“En değerli varlığımız\nsizsiniz.”",
-  "at": "top"
+  "at": "top",
+  "type": "serif"
  },
  {
   "id": "n44-1",
@@ -591,7 +605,8 @@
   "format": "post",
   "photo": "ai-santiye",
   "text": "Hogwarts da kentsel\ndönüşüme girmiş abi.",
-  "at": "top"
+  "at": "top",
+  "type": "etiket"
  },
  {
   "id": "n33-1",
@@ -601,7 +616,8 @@
   "at": "top",
   "focus": "97% 50%",
   "stamp": "30 12 '26",
-  "count": "1/6"
+  "count": "1/6",
+  "type": "etiket"
  },
  {
   "id": "n33-2",
@@ -609,7 +625,8 @@
   "photo": "devekusu-gulen",
   "text": "23 Nisan cuma.\n30 Ağustos pazartesi.",
   "at": "bottom",
-  "count": "2/6"
+  "count": "2/6",
+  "type": "etiket"
  },
  {
   "id": "n33-3",
@@ -618,7 +635,8 @@
   "text": "29 Ekim de cuma.",
   "at": "bottom",
   "focus": "42% 50%",
-  "count": "3/6"
+  "count": "3/6",
+  "type": "etiket"
  },
  {
   "id": "n33-4",
@@ -626,7 +644,8 @@
   "photo": "buldog-ciddi",
   "text": "1 Mayıs cumartesi.",
   "at": "top",
-  "count": "4/6"
+  "count": "4/6",
+  "type": "etiket"
  },
  {
   "id": "n33-5",
@@ -634,7 +653,8 @@
   "photo": "pug-uzgun",
   "text": "19 Mayıs, bayram\ntatilinin içinde.",
   "at": "top",
-  "count": "5/6"
+  "count": "5/6",
+  "type": "etiket"
  },
  {
   "id": "n33-6",
@@ -643,7 +663,8 @@
   "text": "İlk tatil bu cuma.",
   "at": "bottom",
   "focus": "45% 50%",
-  "count": "6/6"
+  "count": "6/6",
+  "type": "etiket"
  },
  {
   "id": "n31-1-text",
@@ -667,18 +688,18 @@
   "id": "n37-1-text",
   "format": "story",
   "clip": "bulut-kasaba",
-  "text": "Yarın yurt genelinde\n“seneye görüşürüz”\nşakası bekleniyor.",
+  "text": "Yarın yurt genelinde\n*“seneye görüşürüz”*\nşakası bekleniyor.",
   "at": "top",
-  "type": "duz",
+  "type": "manset",
   "layer": "text"
  },
  {
   "id": "n37-2-text",
   "format": "story",
   "clip": "bulut-kasaba",
-  "text": "Babaların bulunduğu\nkesimlerde yer yer\nkuvvetli.",
+  "text": "Babaların bulunduğu\nkesimlerde yer yer\n*kuvvetli.*",
   "at": "top",
-  "type": "duz",
+  "type": "manset",
   "layer": "text"
  },
  {
@@ -755,131 +776,20 @@
   "count": "3/3"
  },
  {
-  "id": "n54-1",
-  "format": "post",
-  "photo": "ai-sticker",
-  "text": "Gruba bir kere\nfoto attım.",
-  "chat": [
-   {
-    "day": "mart 2023"
-   },
-   {
-    "say": "akşam kaçta buluşuyoruz?"
-   },
-   {
-    "sticker": 184
-   },
-   {
-    "day": "kasım 2024"
-   },
-   {
-    "say": "arkadaşlar yarın sunum var"
-   },
-   {
-    "sticker": 184
-   },
-   {
-    "day": "bugün"
-   },
-   {
-    "say": "herkese günaydın"
-   },
-   {
-    "sticker": 184
-   },
-   {
-    "me": "silin artık şunu"
-   }
-  ]
- },
- {
-  "id": "n54-2",
-  "format": "post",
-  "photo": "ai-sticker",
-  "text": "Benim her grupta\nsticker olma işi.",
-  "chat": [
-   {
-    "group": "aile grubu"
-   },
-   {
-    "say": "akşam yemeğe kim geliyor?"
-   },
-   {
-    "sticker": 196
-   },
-   {
-    "group": "iş grubu"
-   },
-   {
-    "say": "arkadaşlar yarın sunum var"
-   },
-   {
-    "sticker": 196
-   },
-   {
-    "group": "apartman grubu"
-   },
-   {
-    "say": "asansör yine bozuk"
-   },
-   {
-    "sticker": 196
-   }
-  ],
-  "foot": "right"
- },
- {
-  "id": "n54-3",
-  "format": "post",
-  "photo": "ai-sticker",
-  "text": "Benim her grupta\nsticker olma işi.",
-  "chat": [
-   {
-    "group": "aile grubu"
-   },
-   {
-    "say": "annemin 70 punto klavyesi"
-   },
-   {
-    "sticker": 196
-   },
-   {
-    "group": "iş grubu"
-   },
-   {
-    "say": "pazartesi modu"
-   },
-   {
-    "sticker": 196
-   },
-   {
-    "group": "apartman grubu"
-   },
-   {
-    "say": "ne zaman toplanıyoruz?"
-   },
-   {
-    "sticker": 196
-   }
-  ],
-  "foot": "right"
- },
- {
   "id": "n54-c1",
   "format": "post",
   "photo": "ai-sticker",
   "screen": {
    "name": "Aile grubu",
-   "who": "Annem, Babam, Ablam"
+   "who": "Annem, Babam, Siz"
   },
   "chat": [
    {
     "day": "Bugün"
    },
    {
-    "from": "Ablam",
-    "say": "annemin 70 punto klavyesi",
-    "at": "20:41"
+    "at": "20:41",
+    "me": "annemin 70 punto klavyesi"
    },
    {
     "from": "Annem",
@@ -895,16 +805,15 @@
   "photo": "ai-sticker",
   "screen": {
    "name": "İş grubu",
-   "who": "Muhasebe, Satış, Müdür"
+   "who": "Müdür, Satış, Siz"
   },
   "chat": [
    {
     "day": "Pazartesi"
    },
    {
-    "from": "Muhasebe",
-    "say": "pazartesi modu",
-    "at": "09:02"
+    "at": "09:02",
+    "me": "pazartesi modu"
    },
    {
     "from": "Müdür",
@@ -919,16 +828,15 @@
   "photo": "ai-sticker",
   "screen": {
    "name": "Apartman grubu",
-   "who": "Yönetici, Daire 2, Daire 4"
+   "who": "Yönetici, Daire 2, Siz"
   },
   "chat": [
    {
     "day": "Bugün"
    },
    {
-    "from": "Daire 4",
-    "say": "ne zaman toplanıyoruz?",
-    "at": "19:16"
+    "at": "19:16",
+    "me": "ne zaman toplanıyoruz?"
    },
    {
     "from": "Yönetici",
@@ -943,7 +851,7 @@
   "clip": "sincap-kacan",
   "text": "Kardeşini dövme,\nşarj aletini sakla.",
   "at": "top",
-  "type": "duz",
+  "type": "karisik",
   "layer": "text",
   "down": -52
  },
@@ -952,21 +860,24 @@
   "format": "post",
   "photo": "ai-aralik-1",
   "text": "Aralık",
-  "at": "top"
+  "at": "top",
+  "type": "film"
  },
  {
   "id": "n56-2",
   "format": "post",
   "photo": "ai-aralik-2",
   "text": "ayının",
-  "at": "top"
+  "at": "top",
+  "type": "film"
  },
  {
   "id": "n56-3",
   "format": "post",
   "photo": "ai-aralik-3",
   "text": "uzunluk.",
-  "at": "top"
+  "at": "top",
+  "type": "film"
  },
  {
   "id": "n36-1-text",
@@ -992,8 +903,9 @@
   "id": "n58-1",
   "format": "post",
   "photo": "beagle-masa",
-  "text": "Beklenen\naçıklama geldi:\nyarın pazartesi.",
-  "at": "top"
+  "text": "Beklenen\naçıklama geldi:\n*yarın pazartesi.*",
+  "at": "top",
+  "type": "manset"
  },
  {
   "id": "n57-1-text",
@@ -1331,16 +1243,15 @@
   "text": "Televizyon yeni yıla\nerken girmiş.",
   "screen": {
    "name": "Aile",
-   "who": "Annem, Babam, Ablam"
+   "who": "Annem, Babam, Siz"
   },
   "chat": [
    {
     "day": "29 Aralık"
    },
    {
-    "say": "O Ses'in yılbaşı 20 Aralık'ta çekilmiş",
-    "from": "Ablam",
-    "at": "14:31"
+    "at": "14:31",
+    "me": "O Ses'in yılbaşı 20 Aralık'ta çekilmiş"
    },
    {
     "say": "e onlar girdi yani 2027'ye",
@@ -1380,8 +1291,9 @@
   "id": "n74-1",
   "format": "post",
   "photo": "yan-ayna",
-  "text": "Aynadaki 2026\ngöründüğünden\ndaha yakındır.",
-  "at": "top"
+  "text": "Aynadaki 2026 göründüğünden\ndaha yakındır.",
+  "at": "top",
+  "type": "altyazi"
  },
  {
   "id": "n73-1",
@@ -1529,7 +1441,8 @@
   "format": "post",
   "photo": "ai-kedi-tas",
   "text": "2027’ye kaç saat kaldı?\nKalan can: 8.",
-  "at": "top"
+  "at": "top",
+  "type": "etiket"
  },
  {
   "id": "n33-n1",
@@ -1651,6 +1564,111 @@
     "from": "Ece",
     "t": "geri sakla",
     "at": "21.42"
+   }
+  ]
+ },
+ {
+  "id": "n81-1",
+  "format": "post",
+  "look": "cetvel",
+  "title": "Kumanda pilinin ömrü",
+  "marks": [
+   {
+    "y": 0,
+    "t": "takıldı"
+   },
+   {
+    "y": 34,
+    "t": "avuca vuruldu"
+   },
+   {
+    "y": 48,
+    "t": "pillerin yeri değişti"
+   },
+   {
+    "y": 60,
+    "t": "çevrildi, bir daha çevrildi"
+   },
+   {
+    "y": 72,
+    "t": "duvar saatinden pil alındı"
+   },
+   {
+    "y": 84,
+    "t": "saat durdu",
+    "pen": "kirmizi"
+   },
+   {
+    "y": 100,
+    "t": "“pil alalım” (3 yıldır)"
+   }
+  ]
+ },
+ {
+  "id": "n82-1",
+  "format": "post",
+  "look": "cumle",
+  "tone": 1,
+  "text": "Babam *“bir bakarız”* dedi. 2009’dan beri bakıyoruz."
+ },
+ {
+  "id": "n83-1",
+  "format": "post",
+  "look": "kutlama",
+  "photo": "guller",
+  "top": "Canım yeğenim",
+  "big": "GÜNAYDIN",
+  "foot": "Dün de yazdım. Gördün,\ncevap vermedin.",
+  "sign": "Halan"
+ },
+ {
+  "id": "n84-1",
+  "format": "post",
+  "look": "muze",
+  "wall": "yesil",
+  "photo": "telefon-ortu",
+  "title": "Ev telefonu",
+  "year": "1980’ler",
+  "tech": "Telefon, dantel. Karışık teknik.",
+  "note": "Lütfen dokunmayınız. Dantel kayıyor, annem anlıyor."
+ },
+ {
+  "id": "n85-1",
+  "format": "post",
+  "look": "katalog",
+  "title": "Ev envanteri,",
+  "italic": "1996",
+  "note": "Hepsi daha duruyor. Annem yerini biliyor.",
+  "cells": [
+   {
+    "photo": "telefon-dantel",
+    "name": "Telefon",
+    "t": "Dantelsiz çalışmaz."
+   },
+   {
+    "photo": "soba",
+    "name": "Soba",
+    "t": "Evin en kalabalık odası."
+   },
+   {
+    "photo": "caydanliklar",
+    "name": "Çaydanlık",
+    "t": "Kapatma tuşu yok."
+   },
+   {
+    "photo": "supurge-hali",
+    "name": "Süpürge",
+    "t": "Pazar 09.00’da öter."
+   },
+   {
+    "photo": "tencere",
+    "name": "Tencere",
+    "t": "İçi mandalla dolu."
+   },
+   {
+    "photo": "mandalina",
+    "name": "Mandalina",
+    "t": "Kabuğu da görevli."
    }
   ]
  }

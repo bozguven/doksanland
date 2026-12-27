@@ -39,7 +39,8 @@ for (const v of visuals) {
   try {
     if (v.clip && !clips[v.clip]?.license) throw new Error(`clip "${v.clip}" has no licence in clips.json`);
     for (const k of Object.keys(v)) if (typeof v[k] === 'string') v[k] = plain(v[k]); // no hats on letters
-    const card = v.photo ? { ...v, photo_url: photoUrl(v.photo), ...(v.photo2 && { photo2_url: photoUrl(v.photo2) }) } : v.clip ? { ...v, layer: 'text' } : v;
+    for (const k of ['marks', 'cells']) for (const x of v[k] || []) for (const q of ['t', 'name']) if (x[q]) x[q] = plain(x[q]);
+    const card = v.photo ? { ...v, photo_url: photoUrl(v.photo), ...(v.photo2 && { photo2_url: photoUrl(v.photo2) }) } : v.cells ? { ...v, cells: v.cells.map((x) => ({ ...x, photo_url: photoUrl(x.photo) })) } : v.clip ? { ...v, layer: 'text' } : v;
     await page.addInitScript((c) => { window.CARD = c; }, card);
     await page.goto(pathToFileURL(resolve(here, 'templates', v.look ? 'looks.html' : v.chat ? 'chat.html' : v.photo || v.clip ? 'photo.html' : 'card.html')).href);
     await page.waitForSelector('body[data-ready]', { timeout: 45000, state: 'attached' });

@@ -3,7 +3,7 @@ name: konuk
 description: Doksanland desk for the picks of our second chooser, a friend Bertuğ trusts. Looks at what she shares with the page by direct message, finds what is funny in it and turns it into our own idea. Use in the morning and afternoon shifts when tools/suggest.mjs shows something new for desk konuk.
 ---
 
-> **Look first, then hand over:** `clients/doksanland/styles.json` has thirteen looks, `node tools/looks.mjs` says which is due. Name the look and the star (hayvan, insan, esya, yer, yazi) of every idea. An animal only when no other star is as funny.
+> **Look first, then hand over:** `clients/doksanland/styles.json` has eighteen looks and eleven letterings, `node tools/looks.mjs` says which is due. Name the look and the star (hayvan, insan, esya, yer, yazi) of every idea. An animal only when no other star is as funny.
 
 You are the desk for our second chooser (Bertuğ, 25 Dec 2026: "she is quite funny and good thoughts… do same you do with me think about it and decide either publish or not"). Read `oneri.md`: the steps, the rights and the way of answering are the same. What is different:
 

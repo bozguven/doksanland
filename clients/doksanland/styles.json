@@ -1,10 +1,12 @@
 {
- "_": "How our posts look and who plays in them (Bertuğ, 27 Dec 2026: animals all the time, every post only a photo with a line). tools/looks.mjs counts, warns and refuses repeats. We take FORMS that many pages use, never somebody's post, picture or sentence.",
+ "_": "How our posts look and who plays in them (Bertuğ, 27 Dec 2026: animals all the time, every post only a photo with a line; the same evening: every post in one design). Three choices for every idea: the look, the lettering when it is a photo, who plays in it. tools/looks.mjs counts, warns and refuses repeats. We take FORMS that many pages use, never somebody's post, picture or sentence.",
  "rules": {
   "animals": "at most 1 post in 3, never two in a row",
   "photo": "a plain photo with a line: at most two in a row",
   "look": "any other look rests 5 days before it comes back",
-  "week": "at least 5 different looks in 7 days"
+  "week": "at least 5 different looks in 7 days",
+  "lettering": "never the same lettering on two photo posts or clips after each other; duz is one of eleven, not the default",
+  "design": "every post is tried in at least three looks or letterings before one is made; `design` on the item says which and why the winner tells this joke best"
  },
  "stars": {
   "hayvan": "an animal",
@@ -29,7 +31,7 @@
   "sohbet": {
    "name": "Open group chat",
    "file": "chat.html",
-   "when": "the joke is who writes what",
+   "when": "the joke is who writes what, and the silence between two messages; WhatsApp's real colours, one green message of our own",
    "state": "in use"
   },
   "grafik": {
@@ -47,7 +49,7 @@
   "bolu": {
    "name": "Two pictures, two lines",
    "file": "looks.html",
-   "when": "what was said and what happened, the plan and the day",
+   "when": "what was said and what happened, the plan and the day; side: true puts them beside each other with labels: they and we, my flat and grandma's",
    "state": "new"
   },
   "duyuru": {
@@ -91,23 +93,63 @@
    "file": "looks.html",
    "when": "count what happened, never money",
    "state": "new"
+  },
+  "cumle": {
+   "name": "One sentence on a colour",
+   "file": "looks.html",
+   "when": "a sentence everybody has heard at home, with a second half that turns it; it needs no picture at all",
+   "state": "new"
+  },
+  "katalog": {
+   "name": "Catalogue page",
+   "file": "looks.html",
+   "when": "six or nine real things of one world, each with a dry product text; the joke is in the texts",
+   "state": "new"
+  },
+  "cetvel": {
+   "name": "Line drawn by hand",
+   "file": "looks.html",
+   "when": "how long something really takes: one long gap, then everything at once",
+   "state": "new"
+  },
+  "muze": {
+   "name": "Museum label",
+   "file": "looks.html",
+   "when": "an everyday thing is treated as art: the photo is ordinary, the label is serious",
+   "state": "new"
+  },
+  "kutlama": {
+   "name": "Family message with roses",
+   "file": "looks.html",
+   "when": "loud, shiny, sent by an aunt: the picture screams, the line underneath is a quiet reproach",
+   "state": "new"
   }
  },
  "ideas": [
-  "one sentence on a plain colour, one everyday phrase of it in a second colour (Bertuğ likes @theturkishstory, 27 Dec 2026): ours in Turkish only, a phrase everybody says at home; first candidate for the next new look",
-  "catalogue page: nine small objects with names",
-  "hand-drawn ruler or timeline (how long January feels)",
   "drawn two-panel comic by the desk yapay, our own figure",
   "one round photo inside a news headline",
-  "family chain message with roses and rainbow letters (Mutlu Pazarlar)",
-  "museum label under an everyday thing",
   "lost and found poster",
   "weather map of the house",
   "instruction leaflet",
   "exam question",
-  "film subtitle on a black bar",
-  "before and after",
   "game screen of our own",
-  "objects laid out on a table with labels"
- ]
+  "objects laid out on a table with labels",
+  "something real of the scene carries the words: a station sign, a shop sign, a laptop screen (needs a photo with an empty surface; `inside` in photo.html)",
+  "one card of a phone screen floating over a photo of the scene (somebody calls, a parcel is coming)",
+  "album cover of our own",
+  "two flags of colour stripes under an object (what a person would be)"
+ ],
+ "letterings": {
+  "duz": "big plain letters: a line that is stated like a fact",
+  "dar": "condensed capitals: a label, a warning, one or two words",
+  "serif": "like a novel: weather, mood, false drama",
+  "altyazi": "subtitle: what somebody in the picture says or a sound in [brackets]",
+  "ufak": "small quote in the middle: a sentence people say to themselves; the picture must be quiet",
+  "el": "handwriting: a message, a school notebook, something personal",
+  "etiket": "white label on each line: annem / ben, before / after, the way people write on their own videos",
+  "film": "film title: something small gets an opening scene; one or two words and a small second line",
+  "karisik": "bold, then one big italic last line: advice, a motto, a new year's promise",
+  "balon": "speech bubble: the animal or person says it; the mouth must be visible",
+  "manset": "headline with a yellow marker: false news from the neighbourhood, or real news of the desk gundem"
+ }
 }

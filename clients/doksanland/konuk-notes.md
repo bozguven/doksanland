@@ -19,7 +19,7 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 
 - **Every small text is a joke of its own.** We had filled the three groups with ordinary messages; she puts something everybody knows into each one. No filler lines in a chat picture. (26 Dec 2026)
 
-- **A chat must look like an open phone,** one group a slide, recognised at first sight. A drawing of a chat is not enough. We give her the layout, never the brand of the messenger. (26 Dec 2026)
+- **A chat must look like an open phone,** one group a slide, recognised at first sight. A drawing of a chat is not enough. We give her the layout and, since 27 Dec 2026, WhatsApp's real colours, never its logo or name. (26 Dec 2026)
 
 - **One sentence stretched over the swipe.** On N56 we had three small sentences, she wanted one, cut in three: the sentence is as long as the dog. In a carousel try one sentence across the slides before writing one per slide. (27 Dec 2026)
 - **Taking a message literally:** an odd everyday phone notification, answered with a dead serious explanation from history. One name is the whole joke. (27 Dec 2026)
