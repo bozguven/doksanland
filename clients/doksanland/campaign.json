@@ -3841,15 +3841,18 @@
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "Dünyanın en iyi iki voleybolcusu: %100 Türkiye (grafik)",
-      "caption_tr": "araştırmaya iki kişi katıldı: birinci Melissa Vargas, ikinci Zehra Güneş. hata payı yok.\n\nKaynak: Volleyball World ekibinin 2026 listesi (IHA, TGRT Haber)",
+      "title": "Dünyanın en iyi iki kadın voleybolcusu: %100 Türkiye",
+      "caption_tr": "araştırmaya iki kişi katıldı: birinci Melissa Vargas, ikinci Zehra Güneş. hata payı yok.\n\nKaynak: Volleyball World içerik ekibinin 2026 listesi (İHA, TGRT Haber)",
       "visuals": [
         "n72-1"
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T16:44:10+03:00"
+      },
       "star": "yazi",
       "today": "the list was completed today, 27 December 2026",
       "sources": [
@@ -3864,7 +3867,13 @@
         "=voleybol"
       ],
       "send_to": "the friend who shouts at the television during every match of the national team",
-      "notes": "Found by the news radar at 11:56. The original is a post of Volleyball World on X (\"Selected by the Volleyball World Content Team\"); X does not let us open it, its words were read in the report of No Ataque, which shows it. An editors' list, not a vote and not a medal: the caption says whose list it is. No face, no photo, no logo: a joke chart, the look that was longest away."
+      "notes": "Found by the news radar at 11:56. The original is a post of Volleyball World on X (\"Selected by the Volleyball World Content Team\"); X does not let us open it, its words were read in the report of No Ataque, which shows it. An editors' list, not a vote and not a medal: the caption says whose list it is. No face, no photo, no logo: a joke chart, the look that was longest away.",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T16:44:10+03:00",
+        "note": "Vargas 1st and Güneş 2nd in Volleyball World's own 2026 list, read in No Ataque and TGRT Haber (İHA) on 27 Dec; X post not opened; no sad or legal news found; no overlap in 14 days; İHA spelling corrected"
+      }
     }
   ]
 }
