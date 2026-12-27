@@ -1,0 +1,15 @@
+{
+ "id": "n57",
+ "clip": "tavus-donen",
+ "start": 8,
+ "sec": 8,
+ "speed": 2.4,
+ "focus": 0.45,
+ "lines": [
+  {
+   "v": "n57-1-text",
+   "from": 0,
+   "to": 9
+  }
+ ]
+}

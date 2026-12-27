@@ -3216,6 +3216,37 @@
       ],
       "fixed": "Sunday evening, the last one before work starts again",
       "notes": "Idea of the second chooser: a fact everybody knows, announced like urgent news. Our own fact and picture."
+    },
+    {
+      "id": "N57",
+      "date": "2026-12-31",
+      "time": "19:34",
+      "desk": "oneri",
+      "pick": 47,
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "“Ben hiç oynamam.” İki şarkı sonra: (tavus kuşu)",
+      "caption_tr": "ceketi sandalyede duruyor. kendisi yok.\n\nVideo: Amol Lokhande / Pexels",
+      "visuals": [
+        "video:reel-n57"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "send_to": "the uncle or friend who says he does not dance and is the last one on the floor",
+      "subjects": [
+        "=tavus kuşu",
+        "göbek at"
+      ],
+      "audio": {
+        "id": "2360424210925601",
+        "title": "La Habanera",
+        "artist": "Ecklectic Music",
+        "alt": "511511280752446",
+        "source": "Instagram Audio API"
+      },
+      "notes": "Bertuğ's pick: he likes somebody's dance video and leaves the use to the editor. The video itself belongs to its maker and is not used. What is kept is only the joy of dancing: our own clip, our own line. New Year's Eve, before the long night starts."
     }
   ]
 }

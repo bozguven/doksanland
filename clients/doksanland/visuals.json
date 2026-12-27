@@ -991,5 +991,14 @@
   "photo": "beagle-masa",
   "text": "Beklenen açıklama geldi:\nyarın pazartesi.",
   "at": "top"
+ },
+ {
+  "id": "n57-1-text",
+  "format": "story",
+  "clip": "tavus-donen",
+  "text": "“Ben hiç oynamam.”\nİki şarkı sonra:",
+  "at": "top",
+  "type": "duz",
+  "layer": "text"
  }
 ]
