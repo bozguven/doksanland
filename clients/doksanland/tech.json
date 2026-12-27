@@ -1,8 +1,24 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-27T19:58:30.995Z",
+ "at": "2026-12-27T22:02:14.744Z",
  "errors": 0,
- "findings": [],
+ "findings": [
+  {
+   "level": "note",
+   "what": "12 post(s) of the next 3 days without a decision of the editor in chief: N63, N55, N64, N56, N65, N62, N34, N35, N66, N33, N42, N37",
+   "fix": "The next shift starts the editor (gunluk.md, step 7)"
+  },
+  {
+   "level": "note",
+   "what": "no place for the talk of the day on 12-28, 12-29, 12-31",
+   "fix": "Move a timeless post, then campaign.mjs open"
+  },
+  {
+   "level": "note",
+   "what": "lessons.md is long (16 KB)",
+   "fix": "Merge old lines, keep the meaning"
+  }
+ ],
  "numbers": {
   "posts_ready_3_days": 12,
   "stock": 5,
@@ -10,12 +26,12 @@
  },
  "jobs": {
   "ai-image-pro": {
-   "runs": 6,
+   "runs": 7,
    "failed": 0,
    "last": "success"
   },
   "ai-image": {
-   "runs": 6,
+   "runs": 7,
    "failed": 0,
    "last": "success"
   },
@@ -30,7 +46,12 @@
    "last": "success"
   },
   "community": {
-   "runs": 315,
+   "runs": 312,
+   "failed": 0,
+   "last": "success"
+  },
+  "face-search": {
+   "runs": 2,
    "failed": 0,
    "last": "success"
   },
@@ -40,28 +61,28 @@
    "last": "success"
   },
   "photo-search": {
-   "runs": 14,
+   "runs": 18,
    "failed": 0,
    "last": "success"
   },
   "publish": {
-   "runs": 295,
+   "runs": 296,
    "failed": 1,
    "last": "success"
   },
   "radar": {
-   "runs": 294,
+   "runs": 295,
    "failed": 0,
    "last": "success"
   },
   "render": {
-   "runs": 26,
+   "runs": 30,
    "failed": 0,
-   "last": "success"
+   "last": "cancelled"
   },
   "stats": {
-   "runs": 51,
-   "failed": 0,
+   "runs": 53,
+   "failed": 1,
    "last": "success"
   },
   "tech": {
