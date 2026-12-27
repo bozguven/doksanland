@@ -24,7 +24,7 @@ if (process.argv[1]?.endsWith('decide.mjs')) {
   if (id === 'days') for (const d of days(c.items, +verdict || 7)) console.log(`${d.date}  ${d.made} made  ${d.open.length ? 'open: ' + d.open.join(', ') : 'no open place'}${d.missing ? '  MISSING: keep one place after ' + EVENING : ''}${d.full ? '  TOO FULL: move a timeless post' : ''}`);
   else if (!id || id === 'all') {
     const V = Object.fromEntries(J('visuals.json').map((v) => [v.id, v])), L = id ? coming(c.items) : undecided(c.items);
-    for (const i of L) console.log(`${i.id} ${i.date} ${i.time} ${i.format}${i.fixed ? ` · only on its day: ${i.fixed}` : ''}\n  picture: ${(i.format === 'reel' ? [i.id.toLowerCase() + '-1'] : i.visuals).map((v) => `control-room/p/${v}.jpg`).join(' ')}\n  line: ${(i.visuals || []).map((v) => V[v]?.text).filter(Boolean).join(' / ').replace(/\n/g, ' ') || i.title}\n  caption: ${(i.caption_tr || '').split('\n\n')[0].replace(/\n/g, ' / ')}\n  for: ${i.send_to || 'NOBODY NAMED'}`);
+    for (const i of L) console.log(`${i.id} ${i.date} ${i.time} ${i.format}${i.fixed ? ` · only on its day: ${i.fixed}` : ''}${i.today ? ` · today: ${i.today}` : ''}${['trend', 'gundem'].includes(i.desk) ? ' · news or trend of these days, old after a few days' : ''}\n  picture: ${(i.format === 'reel' ? [i.id.toLowerCase() + '-1'] : i.visuals).map((v) => `control-room/p/${v}.jpg`).join(' ')}\n  line: ${(i.visuals || []).map((v) => V[v]?.text).filter(Boolean).join(' / ').replace(/\n/g, ' ') || i.title}\n  caption: ${(i.caption_tr || '').split('\n\n')[0].replace(/\n/g, ' / ')}\n  for: ${i.send_to || 'NOBODY NAMED'}`);
     console.log(`${L.length} post(s)${id ? '' : ' wait for the editor'}`);
   } else {
     const i = c.items.find((x) => x.id === id.toUpperCase());
