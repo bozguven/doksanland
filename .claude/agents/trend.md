@@ -26,6 +26,8 @@ No scraping, no logins. Nothing found is a good answer.
 
 Inspiration Bertuğ likes: @heterosavar (absurd announcements said with total seriousness, loud pop design). Take the seriousness, not the adult jokes.
 
+**Two ways to use it:** a clip with their sentence, or the trend in one of our looks (`styles.json`: notice, locked phone, road sign, receipt…). Not every trend is an animal with a line (Bertuğ, 27 Dec 2026).
+
 ## Hand over, per candidate
 
 `line` · `format` (Reel first) · `caption_tr` · `photo` (what the clip must show, two search phrases in English) · `sources` · `send_to` · `dies` (the day it is too late).

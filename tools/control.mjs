@@ -2,7 +2,7 @@
 //   node tools/control.mjs        then db_get meta/live for its version, and db_write_files {op: "set", path: "meta/live", file_path, ifVersion}
 // It also names the pictures that the artifact still needs. Everything on the page comes from here except desk status, log and notes.
 import fs from 'node:fs';
-import { execFileSync } from 'node:child_process';
+import { execFileSync } from 'node:child_process'; import { S, report } from './looks.mjs';
 const D = 'clients/doksanland/', J = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const c = J(D + 'campaign.json').items, vis = Object.fromEntries(J(D + 'visuals.json').map((v) => [v.id, v])), full = J(D + 'stats.json', {}), light = J('out/control/stats.json', {}), stats = (light.at || '') > (full.at || '') ? light : full, room = J(D + 'room.json', {});
 let radar = {}; try { execFileSync('git', ['fetch', '-q', 'origin', 'radar']); radar = JSON.parse(execFileSync('git', ['show', 'FETCH_HEAD:radar.json'], { encoding: 'utf8', maxBuffer: 1e8 })); } catch {}
@@ -19,7 +19,7 @@ const posts = c.filter((i) => i.status !== 'retired' && /^\d{4}-/.test(i.date)).
 const md = fs.readFileSync(D + 'lessons.md', 'utf8').split(/^## /m).slice(1).map((s) => { const [h, ...r] = s.split('\n'); return { from: h.replace(/\s*\(.*/, ''), items: r.filter((l) => l.startsWith('- ')).map((l) => l.slice(2)) }; });
 const live = { at: new Date().toISOString(), counted: stats.at, followers: stats.followers, account: stats.account, history: stats.history, people: stats.people, peers: stats.peers, posts,
   radar: { at: radar.at, feeds: Object.keys(radar.health || {}).length, failed: Object.values(radar.health || {}).filter((h) => /failed|HTTP/.test(h)).length, wakes: radar.wakes || [], wake_log: radar.wake_log || [], leads: (radar.leads || []).slice(0, 8).map(({ title, about, link, sources, searches, hot, at }) => ({ title, about, link, sources, searches, hot, at })) },
-  lessons: md, problems: J('out/control/problems.json', []), jobs: J(D + 'jobs.json', {}).jobs || [], usage: { ...J(D + 'usage.json', {}), ...J(D + 'services.json', {}) }, ...room };
+  looks: { ...report(c), names: Object.fromEntries(Object.entries(S.looks).map(([k, v]) => [k, v.name])), stars_names: { hayvan: 'Animals', insan: 'People', esya: 'Objects and food', yer: 'Places', yazi: 'Words only' } }, lessons: md, problems: J('out/control/problems.json', []), jobs: J(D + 'jobs.json', {}).jobs || [], usage: { ...J(D + 'usage.json', {}), ...J(D + 'services.json', {}) }, ...room };
 delete live.usage._;
 delete live._; fs.mkdirSync('out/control', { recursive: true }); fs.writeFileSync('out/control/live.json', JSON.stringify(live));
 console.log(`live.json: ${posts.length} posts, ${(JSON.stringify(live).length / 1024).toFixed(0)} KB. Counted ${stats.at}, radar ${radar.at}.`);

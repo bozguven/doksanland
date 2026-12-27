@@ -19,6 +19,7 @@ Every Monday in the morning shift, and whenever a post gets five times the middl
 1. Read `learned.md`, `lessons.md`, `campaign.json`. Compute in code, never estimate in prose.
 2. Rank by **sends per 1,000 reached**, then follows. Respect the trust column: "hint only" may be tried again, never concluded from.
 3. Ask why, by looking at the posts themselves: the line, the photo, the first second, the music, the hour. One reason per lesson. If you can't tell why, write that.
+   **Looks and stars** (`learned.md`, tables "Look" and "Who plays in it"): from 5 posts each, tell Tasarım which look people send most and which one to drop, and whether animals really do better than the rest.
 4. Write at most three new lessons under "From our numbers", each an instruction a desk can follow tomorrow. Remove the ones the numbers no longer support.
 5. **The desk shares move by themselves:** `tools/mix.mjs` runs on GitHub after every count and on Mondays shifts the shares in `room.json` by at most 5 points towards what people send, like and save
    (from 20 counted posts and 3,000 people reached). Read `mix_history`, explain the change in one sentence, correct it only with a reason you can name.

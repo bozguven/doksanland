@@ -23,6 +23,13 @@ magazine. Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.
 6. Write the item into `campaign.json` with status `draft` (or `ready` if the gate passed), then sync the control room (`clients/doksanland/control-room.md`) so Bertuğ sees it.
 7. Reply with a short list: id, time, desk, hook, status, anything that needs Bertuğ.
 
+## Variety (Bertuğ, 27 Dec 2026)
+
+"we do only use animals all the time there is nothing new" and "for all posts we just add text": he was right, 21 of 32 posts were animals and all 32 looked the same. Every post now has `star` (hayvan, insan, esya, yer, yazi: who plays in it) and a look.
+- Before you plan a day: `node tools/looks.mjs`. It names the looks that are due and what is too much; `autopilot` refuses what breaks the limits. The posts of the two choosers stay as they are, ours around them give way.
+- Ask every desk for its three candidates in **at least two different looks**, and for at most one animal.
+- Lay the next 12 pictures side by side (`montage` of `control-room/p`) once a day. If a stranger would say "that page with the animals" or "that page with the white line", change something.
+
 ## Today first (Bertuğ, 25 Dec 2026)
 
 Every plan starts with the question: **what is this day, and what does everybody talk about on it?** A release, a holiday, a first snow, a big search ("31 Aralık yarım gün mü?").

@@ -118,6 +118,13 @@ and `analitik` reads who our followers are (from 100 followers). News never fall
 
 Plus **Fotoğraf** (photos and clips for everyone), **Tasarım**, **Video**, **Haklar ve Güvenlik**, **Yayıncı**, **Topluluk**, **Analitik**, **Teknik** (checks and improves the machine every evening).
 
+## Looks and variety (Bertuğ, 27 December 2026)
+
+"different style photos… we should define these styles, have them and use them in a repetition like we do for gundem, trend etc. We must improve each other, agents and departments, all the time."
+Thirteen looks in `styles.json`, owned by **Tasarım**; `tools/looks.mjs` counts and refuses repeats; `learned.md` counts what each look and each star brings; every Sunday Tasarım looks at the big pages (Meta's official API, private sheets) and adds one look or repairs the weakest.
+Limits: animals at most 1 post in 3, never two in a row · a plain photo or a clip at most two in a row · any other look rests 5 days · at least 5 looks in 7 days.
+In the looks without a photo (note, numbers, plan) the paper is the picture: that is the third exception to "real photos", beside chart jokes and AI pictures.
+
 ## Photos: real, and allowed
 
 Every post starts with a real photo or real footage. Two exceptions: chart jokes, and AI pictures from the desk **Yapay**, which always say so: its own two ideas a week, and help for the other desks when three photo searches found nothing good. Never for news. Together at most one post in four (Bertuğ, 25 Dec 2026).

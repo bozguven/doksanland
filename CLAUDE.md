@@ -49,6 +49,7 @@ clients/doksanland/
   photos.json       every photo we may use: source, licence, photographer
   clips.json        every video clip we may use: source, licence, author
   visuals.json      every image: the photo, the line on it, the layout
+  styles.json       our thirteen looks and the limits for variety (tools/looks.mjs; desk Tasarım, new look every Sunday)
   learned.md        our numbers by desk, format, music, hour (tools/learn.mjs, after every count)
   permissions.json  every request to use somebody's work, and its answer (tools/permissions.mjs, rules in permission-mail.md)
   suggestions.json  what became of our two choosers' picks, in our own words (tools/suggest.mjs); the picks themselves are private, in the draft release `inbox`
@@ -63,6 +64,7 @@ clients/doksanland/
 .claude/commands/   gunluk (daily newsroom run)
 .claude/skills/     voice-tr · ses (sound) · hyperframes · hyperframes-cli · social
 templates/photo.html the house look: real photo + one line
+templates/looks.html magazine cover, split, notice, road sign, note, numbers, plan, locked phone, receipt (fields at the top of the file)
 templates/card.html chart jokes only: cover | text | list | tazo | chart, post 1080x1350 / story 1080x1920
 render.mjs          node render.mjs doksanland [ids]  (CHROME_PATH=/usr/bin/google-chrome if Chromium can't download)
 tools/campaign.mjs  today | list | mix | move (editor in chief only) | pending | approve | status | board | pack

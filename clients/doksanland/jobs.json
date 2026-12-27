@@ -233,6 +233,15 @@
    "state": "done",
    "last": "2026-12-27 08:02",
    "result": "Works: her message of 26 Dec woke the desk at 21:46, the idea was decided and she had an answer at 21:48 (Paris)"
+  },
+  {
+   "id": "style-look",
+   "name": "Weekly look at the big pages: one new style, or the weakest one repaired",
+   "desk": "tasarim",
+   "at": "2027-01-03 14:37",
+   "how": ".claude/agents/tasarim.md, \"Every Sunday\". Tested on 27 Dec 2026: the five sheets arrive in the private inbox one minute after the start",
+   "repeat": "7 days",
+   "state": "planned"
   }
  ],
  "ran": {
