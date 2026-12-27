@@ -26,10 +26,12 @@ jobs:
       - name: Images
         run: node render.mjs doksanland
       - name: Reels
+        if: success() || failure()   # one broken picture must not hide all the others; the run still ends red
         run: |
           python3 -c 'import numpy' 2>/dev/null || pip install -q numpy
           for f in videos/recipes/*.json; do if grep -q '"clip"' "$f"; then python3 tools/video/clip_reel.py "$f"; else python3 tools/video/photo_reel.py "$f"; fi; done
       - name: Put them on the branch previews
+        if: success() || failure()   # one broken picture must not hide all the others; the run still ends red
         run: |
           rm -f out/doksanland/*-photo.png out/doksanland/*-text.png
           cd out/doksanland && rm -f *.png
