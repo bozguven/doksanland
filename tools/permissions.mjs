@@ -7,6 +7,7 @@
 //   node tools/permissions.mjs object <post id> "<owner>"         an owner objects to any post of ours: same as no, for that post and its story
 import fs from 'node:fs';
 import { paris } from './jobs.mjs';
+import { clipsOf } from './viral.mjs';
 const D = 'clients/doksanland/', rd = (f) => JSON.parse(fs.readFileSync(D + f, 'utf8')), wr = (f, x, n = 1) => fs.writeFileSync(D + f, JSON.stringify(x, null, n) + '\n');
 const j = rd('permissions.json'), today = paris().slice(0, 10), [a1, a2, a3, a4] = process.argv.slice(2), age = (d) => Math.floor((Date.parse(today) - Date.parse(d)) / 864e5);
 function pull(test, why) {
@@ -31,6 +32,8 @@ if (a1 === 'add') {
 } else if (a1 === 'object') {
   const c = rd('campaign.json'); if (!c.items.some((x) => x.id === a2)) throw new Error('unknown post: ' + a2);
   if (!a3) throw new Error('who objects? the company or page, no private names');
+  { const V = Object.fromEntries(rd('visuals.json').map((v) => [v.id, v])), K = rd('clips.json'), ks = clipsOf(c.items.find((x) => x.id === a2), V, K.clips);
+    if (ks.length) { for (const k of ks) K.clips[k].removed = today; wr('clips.json', K); console.log(`${ks.join(', ')}: never rendered or used again, and nothing else of this owner`); } }
   const h = pull((i) => i.id === a2, `${a3} does not want this`); if (h.length) job(`refill-${a2}`, `Fill the place of ${a2}: its owner objected`, 'yonetmen', 'Next post of the stock or a new one. Never the same picture again.');
 } else if (a1) {
   const a = j.asks.find((x) => x.id === a1); if (!a) throw new Error('unknown request: ' + a1);

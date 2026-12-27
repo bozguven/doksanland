@@ -19,6 +19,12 @@ r = json.load(open(sys.argv[1])); out = R / 'out/doksanland'; (out / 'video').mk
 c = json.load(open(R / 'clients/doksanland/clips.json'))['clips'][r['clip']]
 assert c.get('license'), f"clip {r['clip']} has no licence"
 tmp = pathlib.Path(tempfile.gettempdir()) / f"clip-{r['clip']}.mp4"
+if c.get('removed'): print('skipped, the owner does not want it:', r['id']); sys.exit(0)
+if not tmp.exists() and c.get('file'):   # somebody else's viral video (viral-video.md): waits in the private draft release "inbox"
+    api = 'repos/bozguven/doksanland/releases'
+    a = subprocess.run(['gh', 'api', api, '--jq', f'.[]|select(.draft and .name=="inbox").assets[]|select(.name=="{c["file"]}").id'], capture_output=True, text=True, check=True).stdout.strip()
+    assert a, f"{c['file']} is not in the inbox: run the workflow viral first"
+    tmp.write_bytes(subprocess.run(['gh', 'api', '-H', 'Accept: application/octet-stream', f'{api}/assets/{a}'], capture_output=True, check=True).stdout)
 if not tmp.exists():
     subprocess.run(['curl', '-sfL', '--retry', '3', '-A', 'Mozilla/5.0', '-o', str(tmp), c.get('url') or f"https://www.pexels.com/download/video/{c['id']}/"], check=True)
 sec = r['sec']; has_audio = 'audio' in subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type', '-of', 'csv=p=0', str(tmp)], capture_output=True, text=True).stdout

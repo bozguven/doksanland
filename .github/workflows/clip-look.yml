@@ -20,7 +20,7 @@ jobs:
           IDS: ${{ github.event.inputs.clips }}
         run: |
           mkdir -p look raw
-          node -e 'const ids=(process.env.IDS||"").split(/\s+/).filter(x=>/^p?\d+$/.test(x));if(ids.length){for(const i of ids)if(i[0]!=="p")console.log("c"+i,`https://www.pexels.com/download/video/${i}/`);process.exit()}const c=require("./clients/doksanland/clips.json").clips;for(const k in c)console.log(k,c[k].url||`https://www.pexels.com/download/video/${c[k].id}/`)' | while read K U; do
+          node -e 'const ids=(process.env.IDS||"").split(/\s+/).filter(x=>/^p?\d+$/.test(x));if(ids.length){for(const i of ids)if(i[0]!=="p")console.log("c"+i,`https://www.pexels.com/download/video/${i}/`);process.exit()}const c=require("./clients/doksanland/clips.json").clips;for(const k in c)if(!c[k].file)console.log(k,c[k].url||`https://www.pexels.com/download/video/${c[k].id}/`)' | while read K U; do
             C=$(curl -sL -A "Mozilla/5.0" -o raw/$K.mp4 -w '%{http_code} %{content_type} %{size_download} %{url_effective}' "$U"); echo "$K $C"
             ffprobe -v error -show_entries stream=codec_type,width,height,duration -of csv=p=0 raw/$K.mp4 < /dev/null | tr '\n' ' '; echo
             D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 raw/$K.mp4 < /dev/null); [ -n "$D" ] && ffmpeg -y -v error -i raw/$K.mp4 -vf "fps=8/$D,scale=270:-2,tile=8x1" -frames:v 1 look/$K.jpg < /dev/null || true

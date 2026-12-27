@@ -21,7 +21,7 @@ No scraping, no logins. Nothing found is a good answer.
 - **Where does it come from?** Who said it first, in which situation, exact wording from two sources. Write it in `sources`.
 - **How old is it?** Rising: today or tomorrow. At its top: only with a twist nobody had. Everybody's aunt uses it: over, drop it.
 - **Off-limits as always,** plus: never laugh at a person, an accent, a region or a job. The viral person is never shown or named. We borrow the sentence, not the man.
-- **The mechanism is free, the material is not:** never their video, their sound recording, their drawing or their caption. A sound only when Instagram's Audio API offers it (`try-audio`).
+- **The mechanism is free, the material is not** (one exception: the viral video itself, through `repost` and `viral-video.md`): never their video, their sound recording, their drawing or their caption. A sound only when Instagram's Audio API offers it (`try-audio`).
 - **Our twist:** our own licensed clip and the trend's sentence where nobody expects it. Somebody who does not know the trend must still smile. If the post only says "we know the trend too", drop it.
 
 Inspiration Bertuğ likes: @theturkishstory (added 27 Dec 2026: one everyday Turkish phrase, explained in one flat sentence, words only) and @heterosavar (absurd announcements said with total seriousness, loud pop design). Take the seriousness, not the adult jokes.

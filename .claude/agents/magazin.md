@@ -43,6 +43,7 @@ Somebody shares a video of a famous person, or you see one that rises: find the 
 1. **Where does it come from?** Show, film, year, producer, channel. The page that posted it is almost never the owner; "no copyright intended" on YouTube means a copy without rights.
 2. **Is there an official door?** The owner's press room, a free licence (CC0, CC BY) by the real owner, a clip sale. A price: note it, Bertuğ decides. Stock agencies sell news use, check that a humor page is allowed.
 3. **Is there a sister scene that is easier to get?** The same person doing the same thing in a film with a Turkish distributor: they answer in Turkish and like the attention.
+   **Filmed by a person or a page and everywhere now?** Then `viral-video.md`: posted first, deleted if the owner objects. Not for TV, film, music videos or match footage; those go on with step 4.
 4. **Ask:** the owner in Türkiye with the standing mail, through `haklar-guvenlik`. An owner abroad needs an English text or a form: prepare it, Bertuğ says yes first.
 5. **Official post on Instagram?** Then the Repost button is the way that needs no file (his yes per post).
    **After a no** (or no answer in 21 days) the file is closed for us, also a fan's copy and also by Repost of a fan page. What stays: the owner's or the star's own official post by Repost, a sister scene from another owner, our own joke about it without the picture.

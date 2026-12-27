@@ -48,7 +48,7 @@ No date is promised. If a step stalls for 4 weeks, the plan is wrong, not the au
   (creators.instagram.com, "Rewarding original creators on Instagram"). A border, a logo, subtitles or a credit do not make it ours. Text that adds
   a context or a point of view the picture doesn't have does. Instagram counts most of the last 30 days. Our photos and clips are licensed stock,
   so the line, the edit and the design must carry the post. **If the post is still the same without our line, it is not ours: drop it.**
-  A clip that many pages already used is a bad clip. Every week at least 3 posts that nobody else could have: designed carousels, charts, Reels cut
+  A stock clip that many pages already used is a bad clip (a viral video: viral-video.md, at most one post in four). Every week at least 3 posts that nobody else could have: designed carousels, charts, Reels cut
   from several shots, photos our followers sent.
 - **Answering comments under our own posts** goes with about 21% more engagement (Buffer, 700,000 posts). That is Topluluk's job.
 - **Liking or commenting on other pages' posts** is not a way to more reach in anything Instagram has published, and likes or comments made by a
@@ -144,9 +144,13 @@ permission: a photo found on Instagram, X or in the press is not used until the 
 AI-made images are never passed off as real photos: the publisher sets Instagram's AI label by itself and the caption says `Görsel: yapay zeka`. Invented adults are welcome in them, faces too (section "AI people"). No real or famous people, known characters, brands or children in them, and never on a news post. A stock photo on a news post is called "temsili" in the caption.
 No TV stills, film frames, ad clips or commercial music. A brand visible in a street photo is fine; a logo as decoration is not.
 
+## Viral videos (Bertuğ, 27 December 2026)
+
+His choice between four ways: post first, delete if the owner objects. Rule, limits and steps: `viral-video.md`. Only videos; a photo or a face on a photo still needs its licence or its yes.
+
 ## Parody (Bertuğ, 25 December 2026)
 
-He asked a lawyer: parody is fine in Türkiye. So a parody needs no request and runs on autopilot like any other post. **Everything that is not a parody is asked for first.** What counts as a parody here:
+He asked a lawyer: parody is fine in Türkiye. So a parody needs no request and runs on autopilot like any other post. **Everything that is not a parody is asked for first**, except viral videos (viral-video.md, 27 Dec 2026). What counts as a parody here:
 
 1. **Our own joke, in our own words, about** a film, a series, an ad, a brand's habit or something famous. It says something of its own; it does not only show the thing.
 2. **On our own picture:** a real licensed photo, or an AI scene from Yapay. The film or series may be named in the line or the caption.
@@ -208,7 +212,7 @@ Bertuğ in the conversation: "this projject needs less of me and must bbe fully 
 3. `node tools/campaign.mjs autopilot <ids>` approves only what has that pass, no open `needs`, no `[DOĞRULANACAK]`, and for news two opened sources.
 4. It is in the control room before it goes out: made items at least 6 hours, news at least 20 minutes, a post that only works today at least one hour (`today` with sources; Bertuğ, 26 Dec 2026: a trendy idea goes out on the day, for all desks).
 
-**Still only with his own yes in the chat:** someone else's work without a licence or a written yes from its owner · a mail to anybody that is not our permission mail · any deal or paid post · ads · a named private person ·
+**Still only with his own yes in the chat:** someone else's work without a licence or a written yes from its owner (viral videos: standing yes of 27 Dec 2026, viral-video.md) · a mail to anybody that is not our permission mail · any deal or paid post · ads · a named private person ·
 anything near an off-limits topic · deleting a post (except when its owner says no: then it goes at once, permission-mail.md) · changing these rules.
 
 **The editor in chief decides whether a post is worth publishing** (Bertuğ, 26 Dec 2026: "lets keep the editor as a decider for now"). No extra lock in the code. He is asked again at 10K followers (`jobs.json`, editor-lock).

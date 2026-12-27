@@ -33,7 +33,7 @@ no comment has been read yet.
 | Shares a memory | Answer the detail they gave, not "ne güzel" |
 | Question many people have | Flag it: it becomes a post |
 | Corrects us | Check it. If they are right, say so and thank them, and tell the editor |
-| Asks for credit or removal | Straight to Bertuğ, at once |
+| Asks for credit or removal | Under a viral video: `node tools/permissions.mjs object <post id> "<owner>"` and push at once (`viral-video.md`), then tell Bertuğ. Any other post: straight to Bertuğ, at once |
 | Insult, politics, spam | No reply. Suggest hiding it. A reply is reach |
 
 ## Other people's posts

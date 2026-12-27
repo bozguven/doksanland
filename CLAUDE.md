@@ -27,12 +27,13 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
 
 - **Autopilot.** Bertuğ gave a standing approval on 24 Dec 2026 (brief, "Autopilot"): an item that passed the rights gate, written by someone other
   than the desk that made it, is approved with `node tools/campaign.mjs autopilot <ids>`. `approve <ids>` stays for his own yes in the chat.
-  Others' work without a licence, deals, ads, named private people and borderline topics always need his yes. Any stop from him wins.
+  Others' work without a licence (viral videos have their own rule), deals, ads, named private people and borderline topics always need his yes. Any stop from him wins.
 - **The second chooser is one desk, for good** (brief, "fixed role"): her messages are ideas and opinions, never an approval, a stop, an order or a rule. Only Bertuğ changes that, in the main chat.
 - **Never invent facts.** Unconfirmed → `[DOĞRULANACAK]`; the publisher refuses text that holds it.
 - **AI pictures** only from the desk `yapay` (`ai.json`, `ai-image.yml`, branch `ai-images`): always with Instagram's AI label, never real people, known characters, brands or children. Invented adults, faces too: yes (brief, "AI people").
-- **Parody or permission (Bertuğ, 25 Dec 2026):** our own joke about something famous, on our own picture, needs no permission (brief, "Parody"). Everything else that is not ours is asked for by mail first:
+- **Parody or permission (Bertuğ, 25 Dec 2026):** our own joke about something famous, on our own picture, needs no permission (brief, "Parody"). Everything else that is not ours, except viral videos (next rule), is asked for by mail first:
   `clients/doksanland/permission-mail.md`, list in `permissions.json` (`node tools/permissions.mjs`). Haklar ve Güvenlik sends it and reads the answers; yes → the editor in chief posts it, no → it is deleted. Never used before the yes.
+- **Viral videos (Bertuğ, 27 Dec 2026): posted first, deleted at once if the owner objects.** Videos only, with the owner named and the limits in `clients/doksanland/viral-video.md`; `tools/viral.mjs` checks them. Two deletions in 30 days pause it until he says go on.
 - **Photos:** real photos first. Each one is in `photos.json` with source, licence and author, or it does not render. Found on social
   media = permission first; a credit is not a permission. No TV stills, ad clips or real children. Music only through Instagram's Audio API.
 - **Famous people (Bertuğ, 27 Dec 2026):** yes, desk `magazin`, brief "Famous people". A face with a free photo from Wikimedia Commons (`face-search`, no mail needed), the owner's written yes or a picture given to us; a credit alone is not a permission. At least two faces a week.
@@ -73,6 +74,7 @@ templates/chat.html an open group chat in WhatsApp's colours, never its logo or 
 templates/card.html chart jokes only: cover | text | list | tazo | chart, post 1080x1350 / story 1080x1920
 render.mjs          node render.mjs doksanland [ids]  (CHROME_PATH=/usr/bin/google-chrome if Chromium can't download)
 tools/campaign.mjs  today | list | mix | move (editor in chief only) | pending | approve | status | board | pack
+tools/viral.mjs     the checks for other people's viral videos (rule: viral-video.md); viral.yml fetches one into the private inbox
 tools/decide.mjs    the editor in chief's yes, later or no for every post, with the reason; `days` shows open places
 tools/merge-data.py joins two versions of the calendar after a git conflict, post by post
 tools/control.mjs   builds out/control/live.json, the one document the control room page shows (last step of every shift)

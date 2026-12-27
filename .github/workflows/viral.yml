@@ -1,0 +1,39 @@
+# Fetches one public video for a Reel under the viral rule (clients/doksanland/viral-video.md) with Meta's official API, and keeps it with a contact sheet in the private draft release "inbox". Never posts.
+name: viral
+on:
+  workflow_dispatch:
+    inputs:
+      key: { description: 'our short name for the clip: small letters and dashes', required: true }
+      handle: { description: 'the account of the person who filmed it', required: true }
+      link: { description: "the link to the owner's own post", required: true }
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW }}
+      GH_TOKEN: ${{ github.token }}
+      KEY: ${{ github.event.inputs.key }}
+      HANDLE: ${{ github.event.inputs.handle }}
+      LINK: ${{ github.event.inputs.link }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - run: node tools/publish/viral.mjs "$KEY" "$HANDLE" "$LINK"
+      - name: Contact sheet
+        run: |
+          ffprobe -v error -show_entries stream=codec_type,width,height,duration -of csv=p=0 "clip-$KEY.mp4"
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "clip-$KEY.mp4")
+          ffmpeg -y -v error -i "clip-$KEY.mp4" -vf "fps=12/$D,scale=270:-2,tile=6x2" -frames:v 1 "clip-$KEY.jpg"
+      - name: Keep it in the draft release
+        run: |
+          ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" --jq '[.[]|select(.draft and .name=="inbox")][0].id // empty')
+          [ -n "$ID" ] || { echo "no private inbox"; exit 1; }
+          for F in "clip-$KEY.mp4" "clip-$KEY.jpg"; do
+            for A in $(gh api "repos/$GITHUB_REPOSITORY/releases/$ID/assets?per_page=100" --jq ".[]|select(.name==\"$F\").id"); do gh api -X DELETE "repos/$GITHUB_REPOSITORY/releases/assets/$A"; done
+            curl -sf -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @"$F" "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/$ID/assets?name=$F" >/dev/null && echo "saved $F"
+          done
