@@ -3518,7 +3518,7 @@
         "n63-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "credit": null,
       "star": "yazi",
       "send_to": "the brother or sister who eats one and says nothing",
@@ -3540,7 +3540,7 @@
         "n64-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "credit": null,
       "star": "esya",
       "send_to": "your mother or your aunt",
@@ -3562,7 +3562,7 @@
         "n65-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "credit": null,
       "star": "esya",
       "send_to": "the one who puts the kettle on again at 23.40",
@@ -3580,7 +3580,7 @@
       "channel": "instagram",
       "format": "carousel",
       "mode": "auto",
-      "title": "2026 özetin hazır. “Geliyorum” dedin: 214 kere.",
+      "title": "2026 özetin hazır. “Tamam” yazdın: 214 kere. Mesajı okumuştun: 9.",
       "caption_tr": "rakamlar uydurma. utanç gerçek.",
       "visuals": [
         "n66-1",
@@ -3591,10 +3591,10 @@
         "n66-6"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "credit": null,
       "star": "yazi",
-      "send_to": "the friend who writes \"geliyorum\" from the sofa",
+      "send_to": "the friend who answers \"tamam\" without reading",
       "subjects": [
         "yıl özeti",
         "2026 özet"
@@ -3610,12 +3610,12 @@
       "format": "post",
       "mode": "auto",
       "title": "Yılbaşı sofrası oturma planı",
-      "caption_tr": "itirazlar tatlıdan sonra alınacaktır. kumanda hariç.",
+      "caption_tr": "yer değiştirmek isteyen sandalyesini de getirsin.",
       "visuals": [
         "n67-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "credit": null,
       "star": "insan",
       "send_to": "the family group, or the cousin at the children's table",
@@ -3634,12 +3634,12 @@
       "format": "post",
       "mode": "auto",
       "title": "Apartman duyurusu: geri sayımda 3 numaranın televizyonu esas alınacaktır",
-      "caption_tr": "merdiven boşluğunda prova 23.40'ta.\n\nFotoğraf: Алексей Виноградов / Pexels",
+      "caption_tr": "merdiven boşluğunda prova 23.50'de.\n\nFotoğraf: Алексей Виноградов / Pexels",
       "visuals": [
         "n68-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "credit": null,
       "star": "yazi",
       "send_to": "a neighbour, or the building's group",
@@ -3652,7 +3652,7 @@
     {
       "id": "N69",
       "date": "2027-01-01",
-      "time": "11:13",
+      "time": "12:53",
       "desk": "yasam",
       "channel": "instagram",
       "format": "post",
@@ -3663,7 +3663,7 @@
         "n69-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "credit": null,
       "star": "insan",
       "send_to": "your brother or sister, who got the same six calls",
@@ -3687,7 +3687,7 @@
         "n70-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "credit": null,
       "star": "yer",
       "send_to": "the friend who starts sport on 1 January",
@@ -3699,7 +3699,7 @@
     },
     {
       "id": "N71",
-      "date": "2027-01-10",
+      "date": "2027-01-15",
       "time": "20:17",
       "desk": "yasam",
       "channel": "instagram",
@@ -3711,7 +3711,7 @@
         "n71-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "credit": null,
       "star": "yazi",
       "send_to": "the friends who say goodbye for forty minutes",

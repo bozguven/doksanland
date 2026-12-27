@@ -59,6 +59,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From the rights gate (what failed, so nobody does it twice)
 
+- 27 Dec 2026: compare a new post with the stories of the same days too, not only with posts ("geliyorum" stood in a story, a post and the new one). The same clock time in three captions (23.40) is a repeat as well. And open the corner of the photo that the paper leaves free: a flag and foreign letters sat there (N68).
 - 27 Dec 2026: before a post is moved, read the captions of its new neighbours, not only their animals. N14 and N24 both said "mother saw it" and landed 23 hours apart. The caption is a punchline too.
 - 27 Dec 2026: a chat or a screen in a picture has its own clock. The post goes out after the last time shown in it (N54), and no word is copied from a real messenger without a source.
 - 27 Dec 2026: a cut-out sticker is looked at on a dark background before it is used: three thorns on the outline of N54 came from our own cutting, not from the picture.

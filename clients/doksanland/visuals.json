@@ -1034,34 +1034,34 @@
    {
     "t": "Dolapta baklava var.\n24 tane. Saydım.\nAnnen",
     "pen": "mavi",
-    "size": 92,
+    "size": 80,
     "tilt": -2
    },
    {
     "t": "22. eline sağlık",
     "pen": "kirmizi",
-    "size": 80,
+    "size": 76,
     "tilt": 1.5,
     "x": 150
    },
    {
     "t": "21. o bir tane babamdı",
     "pen": "siyah",
-    "size": 70,
+    "size": 68,
     "tilt": -1,
     "x": 10
    },
    {
     "t": "17. hesap makinesi bozuk",
     "pen": "kursun",
-    "size": 76,
+    "size": 66,
     "tilt": 1,
     "x": 70
    },
    {
     "t": "tepsi kimde?",
     "pen": "mavi",
-    "size": 104,
+    "size": 100,
     "tilt": -4,
     "x": 190
    }
@@ -1093,7 +1093,7 @@
   "lines": [
    "Demlik konuştu: “Üstteyim ama mutlu değilim.”",
    "Tartışma: Dibinde kalanı kim içecek?",
-   "“Tamam, içmeyeceğim” diyenler, saat 23.40"
+   "“Son bardak” diyenler dördüncüde"
   ]
  },
  {
@@ -1101,42 +1101,42 @@
   "format": "post",
   "look": "sema",
   "title": "Yılbaşı sofrası\noturma planı",
-  "table": "iki masa\nbirleştirildi,\nörtü yetmedi",
+  "table": "iki masa,\nbir örtü.\nörtü\nyetmedi",
   "seats": [
    {
     "who": "Kumanda",
     "note": "Enişte. Geri sayıma kadar kimseye vermez.",
-    "x": 2.5,
+    "x": 1.6,
     "y": 3
    },
    {
     "who": "“Ben doydum”",
     "note": "Teyze. Üç tabak sonra yine doyacak.",
-    "x": 2.5,
+    "x": 1.6,
     "y": 27
    },
    {
     "who": "Işık düğmesi",
     "note": "Kuzen. Yaslanınca salon kararıyor.",
-    "x": 2.5,
+    "x": 1.6,
     "y": 51
    },
    {
     "who": "“Bir şey anlatayım”",
     "note": "Amca. Tatlıya kadar bitmez.",
-    "x": 68.5,
+    "x": 63.2,
     "y": 3
    },
    {
     "who": "Tombala",
     "note": "Hala. Kendi kartını kendi seçti.",
-    "x": 68.5,
+    "x": 63.2,
     "y": 27
    },
    {
     "who": "Mutfağa yakın",
     "note": "Sen. Çay bitince herkes sana bakacak.",
-    "x": 68.5,
+    "x": 63.2,
     "y": 51
    }
   ],
@@ -1150,8 +1150,8 @@
   "format": "post",
   "look": "duyuru",
   "photo": "apartman-duvar",
-  "focus": "0% 62%",
-  "zoom": 1.5,
+  "focus": "0% 60%",
+  "zoom": 2.15,
   "head": "DUYURU",
   "body": [
    "Sayın apartman sakinleri,",
@@ -1159,7 +1159,7 @@
    "Bu gece geri sayımda 3 numaranın televizyonu esas alınacaktır. Erken sevinen daire ilk toplantıda açıklama yapacaktır."
   ],
   "sign": "Yönetim",
-  "pen": "bizimki uydudan,\n6 saniye geç. daire 7"
+  "pen": "bizimki internetten,\n20 saniye geç. daire 7"
  },
  {
   "id": "n69-1",
@@ -1187,7 +1187,7 @@
    {
     "from": "Annem",
     "t": "Cevapsız arama (6)",
-    "at": "08.12"
+    "at": "08.26"
    },
    {
     "from": "Annem",
@@ -1263,7 +1263,7 @@
    "TOPLAM",
    "5 saat"
   ],
-  "foot": "Bize de bekleriz.\nGelirken boş gelmeyin demedik."
+  "foot": "Yine bekleriz.\nGelirken boş gelmeyin demedik."
  },
  {
   "id": "n66-1",
@@ -1279,9 +1279,9 @@
   "id": "n66-2",
   "format": "post",
   "look": "ozet",
-  "small": "“Geliyorum” dedin:",
+  "small": "“Tamam” yazdın:",
   "big": "214 kere",
-  "sub": "Evden çıkmıştın: 9.",
+  "sub": "Mesajı okumuştun: 9.",
   "tone": 2,
   "count": "2/6"
  },
