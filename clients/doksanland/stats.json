@@ -1,33 +1,33 @@
 {
- "at": "2026-12-27T09:11:01.765Z",
+ "at": "2026-12-27T09:24:21.516Z",
  "followers": 10,
  "posts_count": 10,
  "account": {
   "d7": {
-   "views": 1237,
-   "reach": 404,
+   "views": 1250,
+   "reach": 406,
    "accounts_engaged": 17,
-   "total_interactions": 150,
-   "profile_views": 108,
-   "shares": 48,
+   "total_interactions": 159,
+   "profile_views": 109,
+   "shares": 54,
    "saves": 1
   },
   "d30": {
-   "views": 1237,
-   "reach": 404,
+   "views": 1250,
+   "reach": 406,
    "accounts_engaged": 17,
-   "total_interactions": 150,
-   "profile_views": 108,
-   "shares": 48,
+   "total_interactions": 159,
+   "profile_views": 109,
+   "shares": 54,
    "saves": 1
   },
   "who": {
    "views": {
-    "FOLLOWER": 543,
-    "NON_FOLLOWER": 694
+    "FOLLOWER": 553,
+    "NON_FOLLOWER": 697
    },
    "reach": {
-    "NON_FOLLOWER": 401,
+    "NON_FOLLOWER": 402,
     "FOLLOWER": 8
    }
   }
@@ -64,10 +64,10 @@
    "day": "2026-12-27",
    "followers": 10,
    "posts": 10,
-   "views": 14,
-   "reach": 5,
-   "interactions": 0,
-   "visits": 4
+   "views": 27,
+   "reach": 8,
+   "interactions": 9,
+   "visits": 5
   }
  ],
  "people": {
@@ -79,10 +79,10 @@
    "permalink": "https://www.instagram.com/p/DhchEC0DNa6/",
    "type": "CAROUSEL_ALBUM",
    "at": "2026-12-27T08:38:25+0000",
-   "likes": 2,
+   "likes": 3,
    "comments": 0,
-   "reach": 2,
-   "views": 8,
+   "reach": 3,
+   "views": 11,
    "shares": 0,
    "saves": 0
   },
@@ -117,7 +117,7 @@
    "at": "2026-12-26T08:47:06+0000",
    "likes": 5,
    "comments": 0,
-   "reach": 99,
+   "reach": 100,
    "views": 131,
    "shares": 0,
    "saves": 1

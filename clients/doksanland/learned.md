@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-27T09:11:01.765Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-27T09:24:21.516Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 7. Followers: 10. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -20,14 +20,14 @@ Middle post: 83.3 sends, 0.0 saves, 250.0 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | carousel | 1 | 222.2 | 0.0 | 36 | hint only |
 | post | 3 | 83.3 | 0.0 | 22 | hint only |
-| reel | 3 | 65.4 | 0.0 | 99 | hint only |
+| reel | 3 | 65.4 | 0.0 | 100 | hint only |
 
 ## Look
 
 | Look | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | foto | 4 | 152.8 | 0.0 | 29 | hint only |
-| klip | 3 | 65.4 | 0.0 | 99 | hint only |
+| klip | 3 | 65.4 | 0.0 | 100 | hint only |
 
 ## Who plays in it
 
@@ -36,7 +36,7 @@ Middle post: 83.3 sends, 0.0 saves, 250.0 likes per 1,000 reached.
 | hayvan | 3 | 409.1 | 0.0 | 22 | hint only |
 | insan | 2 | 152.8 | 0.0 | 24 | hint only |
 | esya | 1 | 19.3 | 0.0 | 207 | hint only |
-| yer | 1 | 0.0 | 10.1 | 99 | hint only |
+| yer | 1 | 0.0 | 10.0 | 100 | hint only |
 
 ## Music
 
@@ -44,7 +44,7 @@ Middle post: 83.3 sends, 0.0 saves, 250.0 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | Sugar Plum Fairy 15s | 1 | 545.5 | 0.0 | 11 | hint only |
 | March of the Toy Soldiers | 1 | 65.4 | 0.0 | 107 | hint only |
-| Vivaldi's Winter, second movement | 1 | 0.0 | 10.1 | 99 | hint only |
+| Vivaldi's Winter, second movement | 1 | 0.0 | 10.0 | 100 | hint only |
 
 ## Hour in Istanbul
 
@@ -52,7 +52,7 @@ Middle post: 83.3 sends, 0.0 saves, 250.0 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | 07-11 | 1 | 409.1 | 0.0 | 22 | hint only |
 | 17-21 | 4 | 152.8 | 0.0 | 24 | hint only |
-| 11-17 | 2 | 32.7 | 5.1 | 103 | hint only |
+| 11-17 | 2 | 32.7 | 5.0 | 104 | hint only |
 
 ## Best
 
@@ -65,5 +65,5 @@ Middle post: 83.3 sends, 0.0 saves, 250.0 likes per 1,000 reached.
 ## Weakest
 
 - N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 19.3 sends, reach 207
-- N23 "İstanbul'da kar yağan tek yer: WhatsApp" (gundem, reel, Vivaldi's Winter, second movement): 0.0 sends, reach 99
+- N23 "İstanbul'da kar yağan tek yer: WhatsApp" (gundem, reel, Vivaldi's Winter, second movement): 0.0 sends, reach 100
 
