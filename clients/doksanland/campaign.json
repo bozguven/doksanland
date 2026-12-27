@@ -1986,7 +1986,7 @@
         "n20-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-24T19:16:00+03:00"
@@ -1996,6 +1996,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-24T20:10:00Z",
         "note": "No credit on the picture (Pexels does not ask for one); author and licence in photos.json; checked again"
+      },
+      "attempts": {
+        "instagram_story": 1
+      },
+      "published": {
+        "instagram_story": {
+          "id": "18109215392010391",
+          "at": "2026-12-27T16:43:15.335Z"
+        }
       }
     },
     {
