@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-27T20:40:36.655Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-27T21:11:04.350Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 9. Followers: 10. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -67,7 +67,7 @@ Middle post: 83.3 sends, 0.0 saves, 454.5 likes per 1,000 reached.
 ## Weakest
 
 - N13 "Öğle yemeğine çıkan ekip" (mizah, reel, March of the Toy Soldiers): 65.4 sends, reach 107
-- N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 19.3 sends, reach 207
+- N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 19.2 sends, reach 208
 - N30 "“Gruba yazmıştık.” (kırmızı atkı akımı, martılar, yapay zekâ)" (trend, post): 0.0 sends, reach 11
 - N23 "İstanbul'da kar yağan tek yer: WhatsApp" (gundem, reel, Vivaldi's Winter, second movement): 0.0 sends, reach 100
 
