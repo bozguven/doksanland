@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!-- Doksanland's other looks (clients/doksanland/styles.json says when to use which). render.mjs takes this file when a visual has "look". Always 1080x1350.
   photo      key in photos.json, where the look has a photo; focus, zoom as in photo.html
-  kapak      magazine cover: top (small line), title, italic (second line of the title), lines: [three cover lines], no (issue line)
+  kapak      magazine cover: top (small line), title, italic (second line of the title), lines: [three cover lines], no (issue line), blur (as in photo.html)
   bolu       two photos on top of each other: photo + text, photo2 + text2, focus2, zoom2
   duyuru     a sheet of paper taped to a wall: head, body: [paragraphs], sign, pen (somebody's answer in pen)
   tabela     a road sign: rows: [{to, km, arrow: "up|left|right"}], ground: "mavi" (state road) | "yesil" (motorway); km may be left out; say: a question above the sign
@@ -141,6 +141,8 @@
 .kutlama .r4{bottom:92px;font:700 78px/1 El;color:#fff;-webkit-text-stroke:7px #c4005a;paint-order:stroke}
 </style></head><body><script>
 const c=window.CARD,e=(s='')=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+// kapak: blur [[x,y,w,h], ...] in % of the card, as in photo.html: softens a stranger's face or words in the photo
+const soft=()=>(c.blur||[]).map(([x,y,w,h])=>`<div style="position:absolute;left:${+x-w*.2}%;top:${+y-h*.2}%;width:${w*1.4}%;height:${h*1.4}%;backdrop-filter:blur(16px);-webkit-mask:radial-gradient(ellipse closest-side,#000 71%,#0000)"></div>`).join('');
 const img=(u,f,z)=>`<img class="ph" src="${e(u)}" style="object-position:${e(f||'50% 50%')};transform:scale(${+z||1});transform-origin:${e(f||'50% 50%')}">`;
 const wm=(st)=>`<div class="wm" style="${st}"><i></i>DOKSANLAND</div>`;
 const lb=t=>c.side?`<span>${e(t)}</span>`:e(t), star=t=>e(t).replace(/\*([^*]+)\*/g,'<em>$1</em>');
@@ -149,7 +151,7 @@ const hand=(y0,y1)=>{let d=`M150 ${y0}`;for(let y=y0+40,k=0;y<y1;y+=40,k++)d+=` 
 const Y=y=>262+(+y)*9.1;
 const ar={up:'M35 66V14M12 36 35 12 58 36',right:'M6 38H62M40 14 64 38 40 62',left:'M66 38H10M32 14 8 38 32 62'};
 const L={
- kapak:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="sh"></div><div class="mast">Doksanland</div><div class="no"><span>${e(c.no)}</span><span>${e(c.no2)}</span></div><div class="bt"><div class="top">${e(c.top)}</div><h1>${e(c.title)}<em>${e(c.italic)}</em></h1><div class="ls">${c.lines.map(x=>`<p>${e(x)}</p>`).join('')}</div></div>`,
+ kapak:()=>`${img(c.photo_url,c.focus,c.zoom)}${soft()}<div class="sh"></div><div class="mast">Doksanland</div><div class="no"><span>${e(c.no)}</span><span>${e(c.no2)}</span></div><div class="bt"><div class="top">${e(c.top)}</div><h1>${e(c.title)}<em>${e(c.italic)}</em></h1><div class="ls">${c.lines.map(x=>`<p>${e(x)}</p>`).join('')}</div></div>`,
  bolu:()=>`<div class="h">${img(c.photo_url,c.focus,c.zoom)}<div class="g"></div><div class="l">${lb(c.text)}</div></div><div class="h b">${img(c.photo2_url,c.focus2,c.zoom2)}<div class="g"></div><div class="l">${lb(c.text2)}</div></div>${wm('right:52px;bottom:48px')}`,
  duyuru:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="dim"></div><div class="pg"><div class="tape" style="left:-60px;top:-14px;transform:rotate(-38deg)"></div><div class="tape" style="right:-60px;top:-14px;transform:rotate(38deg)"></div><h1>${e(c.head)}</h1>${c.body.map(x=>`<p>${e(x)}</p>`).join('')}<div class="sg">${e(c.sign)}</div>${c.pen?`<div class="pen">${e(c.pen)}</div>`:''}</div>${wm('left:60px;bottom:54px;'+(c.wm_dark?'color:#1d2433':'text-shadow:0 1px 8px #000a'))}`,
  tabela:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="post" style="left:250px"></div><div class="post" style="right:250px"></div>${c.say?`<div class="say">${e(c.say)}</div>`:''}<div class="sg"${c.say?' style="top:290px"':''}><div class="in">${c.rows.map(r=>`<div class="r"><svg width="76" height="76" fill="none" stroke="#fff" stroke-width="13"><path d="${ar[r.arrow||'up']}"/></svg><b>${e(r.to)}</b>${r.km!=null?`<u>${e(r.km)}</u>`:''}</div>`).join('')}</div></div>${wm(c.say?'left:330px;bottom:54px':'left:60px;bottom:54px')}`,

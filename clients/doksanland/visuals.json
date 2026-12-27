@@ -1579,7 +1579,7 @@
   "id": "n82-1",
   "format": "post",
   "photo": "yuz-culkin",
-  "text": "Evde tek başına kalmak.\n1990: kabus.\n2026: hayal.",
+  "text": "Evde tek başına kalmak.\n1990: kabus.\n2026: hayalimiz.",
   "at": "bottom",
   "focus": "50% 0%"
  },
@@ -1597,7 +1597,15 @@
    "Atkı da çantada dursun"
   ],
   "no": "Ocak 2027",
-  "focus": "41% 50%"
+  "focus": "41% 50%",
+  "blur": [
+   [
+    80,
+    58.5,
+    13,
+    10
+   ]
+  ]
  },
  {
   "id": "n84-1",
@@ -1627,7 +1635,21 @@
   "text": "Taşmak üzere olan\nsütü görünce ben.",
   "at": "bottom",
   "focus": "50% 40%",
-  "zoom": 1.4
+  "zoom": 1.4,
+  "blur": [
+   [
+    27.8,
+    68.2,
+    4.2,
+    5.5
+   ],
+   [
+    58.2,
+    67.6,
+    2.6,
+    4.6
+   ]
+  ]
  },
  {
   "id": "n54-c4",
