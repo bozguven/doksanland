@@ -74,6 +74,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From the rights gate (what failed, so nobody does it twice)
 
+- 27 Dec 2026, first famous faces (N80, N82, N83, N87): a CC BY credit needs the licence address and what we changed; a line beside somebody with a microphone reads as their quote, so say "we"; look for ball kids, fans and book covers at the edge of a match or premiere photo; a chart position needs its date and source.
 - 27 Dec 2026: the punchline of a group chat (N62) fell off the bottom of the picture and the renderer said nothing. chat.html now refuses text that runs off. At most four messages under a two-line title, and the last one is the joke.
 - 27 Dec 2026: compare a new post with the stories of the same days too, not only with posts ("geliyorum" stood in a story, a post and the new one). The same clock time in three captions (23.40) is a repeat as well. And open the corner of the photo that the paper leaves free: a flag and foreign letters sat there (N68).
 - 27 Dec 2026: before a post is moved, read the captions of its new neighbours, not only their animals. N14 and N24 both said "mother saw it" and landed 23 hours apart. The caption is a punchline too.

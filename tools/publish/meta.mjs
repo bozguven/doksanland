@@ -127,6 +127,7 @@ function blockers(i) {
     if (!(m.permission && ASK[m.permission]?.status === 'yes') && !(typeof m.supplied === 'string' && m.supplied.length > 14) && !freeFace(m)) b.push(`${x.id}: ${m.person} is in the picture, without a written yes or a free photo with occasion, hook and two sources`);
     if (freeFace(m) && i.format !== 'story' && !(i.caption_tr || '').includes(m.by)) b.push(`${x.id}: the photographer ${m.by} is not named in the caption`);
     if (freeFace(m) && i.format !== 'story' && /^CC BY/i.test(m.license) && !(i.caption_tr || '').includes(m.license)) b.push(`${x.id}: the licence ${m.license} is not named in the caption`);
+    if (freeFace(m) && i.format !== 'story' && /^CC BY/i.test(m.license) && !/creativecommons\.org\/licenses\/by\/.*kırpıldı/s.test(i.caption_tr || '')) b.push(`${x.id}: the caption needs the address of the licence and what we changed (brief, "Famous people")`);
   }
   // Somebody else's viral video, posted first and deleted if the owner objects (viral-video.md)
   b.push(...viralProblems(i, { V: VIS, C: CLI, blocked: rj('do-not-repost.json', {}).blocked, items: c.items, go: rj('clips.json', {}).viral_go }));
