@@ -1125,12 +1125,15 @@
       "visuals": [
         "n74-1"
       ],
-      "status": "draft",
+      "status": "approved",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "approval": null,
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T19:43:23+03:00"
+      },
       "pick": 53,
       "star": "esya",
       "send_to": "the colleague who still writes 2026 on every form",
@@ -1138,7 +1141,13 @@
       "subjects": [
         "yeni yıl"
       ],
-      "fixed": "first working days of January"
+      "fixed": "first working days of January",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T19:43:23+03:00",
+        "note": "second round: new caption natural, 5 Jan is a Tuesday, no repeat in 14 days, third konuk post of the week; photo, licence and mirror wording ok; final render compared, no readable plate"
+      }
     },
     {
       "id": "N73",
@@ -1155,15 +1164,24 @@
         "n73-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "credit": null,
       "star": "yer",
-      "approval": null,
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T19:43:23+03:00"
+      },
       "send_to": "the one who always says \"fark etmez\" at lunch",
       "notes": "Her idea: somebody tells an undecided person \"fark etmez\". Thursday, just before lunch. Own sign on a real road that splits; second road sign after N70 (2 January).",
       "subjects": [
         "öğle yemeği"
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T19:43:23+03:00",
+        "note": "second round: 20 days after N13, 12 after N70, two konuk posts that week; final render compared, no lettering on the box at the left edge"
+      }
     },
     {
       "id": "N05",
