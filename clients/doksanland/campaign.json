@@ -3208,9 +3208,7 @@
       "visuals": [
         "n43-n1"
       ],
-      "needs": [
-        "Editor: The end works, but the start stumbles: AÇMA alone reads as the pastry before it reads as a contact name, and 'demiştim' leans on a talk we never saw. The caption's straw that may stay with him is muddled. Three weeks are left to fix three small things."
-      ],
+      "needs": [],
       "status": "draft",
       "credit": null,
       "pick": 18,
@@ -3251,11 +3249,12 @@
         "why": "one tells it, the other answers: a talk between two friends belongs in their chat"
       },
       "decision": {
-        "verdict": "later",
+        "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:35Z",
-        "why": "The end works, but the start stumbles: AÇMA alone reads as the pastry before it reads as a contact name, and 'demiştim' leans on a talk we never saw. The caption's straw that may stay with him is muddled. Three weeks are left to fix three small things.",
-        "of": "qcs1y6"
+        "at": "2026-12-27T22:37Z",
+        "why": "Now the contact name is clear from the first line, the proverb stands exactly as people know it, and cleaning the contacts turns hope into an insult just before 'geri sakla'. A friend with such a contact gets this the same evening.",
+        "over": "The version of an hour ago, which leaned on an earlier talk and on a muddled caption",
+        "of": "sn7k1s"
       },
       "gate": {
         "pass": true,
