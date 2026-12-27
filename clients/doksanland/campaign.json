@@ -1417,7 +1417,7 @@
     },
     {
       "id": "N11",
-      "date": "2027-01-15",
+      "date": "2027-01-29",
       "time": "14:36",
       "desk": "mizah",
       "channel": "instagram",
@@ -1444,6 +1444,12 @@
           "to": "2027-01-15 14:36",
           "on": "2026-12-27T21:59",
           "why": "Everybody knows the call that takes two minutes, but the seagull has nothing to do with it. Make it a receipt of the call: two minutes promised, the real time, and how often somebody said goodbye."
+        },
+        {
+          "from": "2027-01-15 14:36",
+          "to": "2027-01-29 14:36",
+          "on": "2026-12-27T22:18",
+          "why": "The receipt tells what the seagull could not: two minutes promised, seventy-two delivered, and the reason forgotten. It waits until the guest receipt is three weeks old."
         }
       ],
       "send_to": "the friend whose two minutes take an hour",
@@ -1454,6 +1460,14 @@
           "cetvel"
         ],
         "why": "the call is counted like goods, and the total does the punchline"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "The receipt tells what the seagull could not: two minutes promised, seventy-two delivered, and the reason forgotten. It waits until the guest receipt is three weeks old.",
+        "over": "The first version with the seagull",
+        "of": "gkxi1e"
       }
     },
     {
@@ -2624,7 +2638,7 @@
     {
       "id": "N33",
       "date": "2027-01-04",
-      "time": "10:26",
+      "time": "13:41",
       "desk": "gundem",
       "channel": "instagram",
       "format": "post",
@@ -2656,6 +2670,12 @@
           "to": "2027-01-04 10:26",
           "on": "2026-12-27T21:59",
           "why": "The holiday dates are useful, but six animal portraits have nothing to do with them. Draw it as a leave request list or a calendar with pen marks for the first working Monday, lose the slide about this Friday and end on the colleague who has already booked every bridge."
+        },
+        {
+          "from": "2027-01-04 10:26",
+          "to": "2027-01-04 13:41",
+          "on": "2026-12-27T22:18",
+          "why": "Now it is a joke and not a list of dates: everybody wants the same two days and one person asks who will be there. After the file mountain in the morning it is the second look of the day."
         }
       ],
       "design": {
@@ -2665,12 +2685,20 @@
           "duyuru"
         ],
         "why": "three people write the same two days under each other, only a shared note can show that"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "Now it is a joke and not a list of dates: everybody wants the same two days and one person asks who will be there. After the file mountain in the morning it is the second look of the day.",
+        "over": "The first version with six animals",
+        "of": "plp7hd"
       }
     },
     {
       "id": "N34",
-      "date": "2026-12-29",
-      "time": "17:37",
+      "date": "2026-12-30",
+      "time": "14:36",
       "desk": "trend",
       "channel": "instagram",
       "format": "post",
@@ -2708,10 +2736,18 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T21:59Z",
-        "why": "The grapes under the table are what people talk about this week, and the cat with a reservation adds something of its own. The only plain animal photo of the day.",
+        "at": "2026-12-27T22:18Z",
+        "why": "Still a good joke about the grapes, and one day closer to midnight it is even more useful. It gives its place to the famous face.",
         "of": "625p12"
-      }
+      },
+      "moved": [
+        {
+          "from": "2026-12-29 17:37",
+          "to": "2026-12-30 14:36",
+          "on": "2026-12-27T22:18",
+          "why": "Still a good joke about the grapes, and one day closer to midnight it is even more useful. It gives its place to the famous face."
+        }
+      ]
     },
     {
       "id": "N35",
@@ -2747,10 +2783,9 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T21:59Z",
-        "why": "The box that holds ice cream for once is a strong absurd picture, but it is not a 29 December post. On 1 January everybody is putting leftovers into exactly these boxes.",
-        "over": "N17 on 1 January",
-        "of": "1ley510"
+        "at": "2026-12-27T22:18Z",
+        "why": "A box of ice cream in a museum because it really holds ice cream: absurd and true, and on the day of leftovers it is at its best.",
+        "of": "woi3jz"
       },
       "moved": [
         {
@@ -2875,11 +2910,8 @@
         "n38-1"
       ],
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-25T16:02:00+03:00"
-      },
+      "status": "retired",
+      "approval": null,
       "credit": null,
       "send_to": "the colleague who already left",
       "notes": "Everybody searches \"31 Aralık yarım gün mü\". It is not: normal working day (haberturk 3936642, milligazete 25 Dec, politikam). Take it out if an administrative leave is announced for 31 Dec.",
@@ -2899,11 +2931,10 @@
       "fixed": "31 December",
       "star": "yer",
       "decision": {
-        "verdict": "yes",
+        "verdict": "no",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T21:59Z",
-        "why": "It answers what offices ask on this day, and the empty room at 12.04 is the punchline. Plain, but here the photo is needed.",
-        "over": "N42, which shows almost the same empty office",
+        "at": "2026-12-27T22:18Z",
+        "why": "It answers a real question of the day, but as a picture it is one more dark empty office with a white line. The day holds four posts and this is the weakest of the five; the answer fits a story at noon.",
         "of": "eu2qzc"
       }
     },
@@ -3085,6 +3116,14 @@
           "not"
         ],
         "why": "the joke is the language of the management, and the pen answer needs a paper to stand on"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "As a notice it is finally funny: the ribbon goes back by six, and somebody in sales has a ribbon but no mandarin. Much better than the sad office photo.",
+        "over": "The first version as a photo",
+        "of": "1i6pdb8"
       }
     },
     {
@@ -3139,6 +3178,14 @@
           "foto"
         ],
         "why": "one screen shows the message and the friend who sees it coming, the photo needed a second line"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "The proverb is now an answer from a friend, and the last two words finish it. It needs no donkey and no explanation any more.",
+        "over": "The first version with the donkey",
+        "of": "c4j739"
       }
     },
     {
@@ -3523,11 +3570,11 @@
       },
       "star": "yazi",
       "decision": {
-        "verdict": "later",
+        "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T21:59Z",
-        "why": "Being the sticker in groups you are not even in is funny, but the three slides show nearly the same thing and the first message about the big keyboard distracts. While it is redrawn: a plain first message, and a last slide that surprises, a group you were never in.",
-        "of": "v5700q"
+        "at": "2026-12-27T22:18Z",
+        "why": "The new last slide saves it: a group I am not in, and nobody knows who I am, but I come every week. The green messages make clear at once who is speaking.",
+        "of": "1me2llj"
       },
       "design": {
         "tried": [
@@ -3865,8 +3912,8 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T21:59Z",
-        "why": "A television show recorded early becomes a family argument, and the father who wants no spoilers for the new year is a real punchline. Judged without the colours; the new drawing has to keep that last message visible.",
+        "at": "2026-12-27T22:18Z",
+        "why": "The new picture looks like a real family group at last, and the father who wants no spoilers for the new year is still the last thing you read.",
         "of": "1t7i9lo"
       },
       "design": {
@@ -4402,7 +4449,7 @@
     {
       "id": "N80",
       "date": "2026-12-29",
-      "time": "19:42",
+      "time": "17:37",
       "desk": "magazin",
       "channel": "instagram",
       "format": "post",
@@ -4428,12 +4475,28 @@
       "subjects": [
         "Mariah Carey"
       ],
-      "send_to": "the friend who has played that song since November"
+      "send_to": "the friend who has played that song since November",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "A singer with opening hours like an ice cream shop: understood at once, a face everybody knows, and it only works while the song still rings in our ears. It takes a made place, so the evening stays open.",
+        "over": "N34 for the place on 29 December",
+        "of": "1bqqle2"
+      },
+      "moved": [
+        {
+          "from": "2026-12-29 19:42",
+          "to": "2026-12-29 17:37",
+          "on": "2026-12-27T22:18",
+          "why": "A singer with opening hours like an ice cream shop: understood at once, a face everybody knows, and it only works while the song still rings in our ears. It takes a made place, so the evening stays open."
+        }
+      ]
     },
     {
       "id": "N82",
       "date": "2026-12-31",
-      "time": "12:41",
+      "time": "14:26",
       "desk": "magazin",
       "channel": "instagram",
       "format": "post",
@@ -4459,7 +4522,23 @@
       "subjects": [
         "Macaulay Culkin"
       ],
-      "send_to": "the sister who hides in the kitchen when the guests come"
+      "send_to": "the sister who hides in the kitchen when the guests come",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "The film everybody knows from these weeks, turned into what we all wish for on a full evening. The grown-up face and the caption with eleven guests make it land.",
+        "over": "N38 on 31 December",
+        "of": "12guya6"
+      },
+      "moved": [
+        {
+          "from": "2026-12-31 12:41",
+          "to": "2026-12-31 14:26",
+          "on": "2026-12-27T22:18",
+          "why": "The film everybody knows from these weeks, turned into what we all wish for on a full evening. The grown-up face and the caption with eleven guests make it land."
+        }
+      ]
     },
     {
       "id": "N83",
@@ -4490,12 +4569,19 @@
       "subjects": [
         "Timothée Chalamet"
       ],
-      "send_to": "your mother"
+      "send_to": "your mother",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "A world star on the cover, and all that counts is that he wears his hat. That is every mother, and the look carries the joke.",
+        "of": "1yru4vb"
+      }
     },
     {
       "id": "N84",
       "date": "2027-01-04",
-      "time": "13:41",
+      "time": "10:26",
       "desk": "yapay",
       "channel": "instagram",
       "format": "post",
@@ -4516,11 +4602,26 @@
       "subjects": [
         "=dosya"
       ],
-      "send_to": "the colleague who postponed everything in December"
+      "send_to": "the colleague who postponed everything in December",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "Everything we put off in December sits behind her as a mountain, and she drinks her tea. A strong picture for the first hour of the first working day.",
+        "of": "1t8fjqj"
+      },
+      "moved": [
+        {
+          "from": "2027-01-04 13:41",
+          "to": "2027-01-04 10:26",
+          "on": "2026-12-27T22:18",
+          "why": "Everything we put off in December sits behind her as a mountain, and she drinks her tea. A strong picture for the first hour of the first working day."
+        }
+      ]
     },
     {
       "id": "N85",
-      "date": "2027-01-07",
+      "date": "2027-01-14",
       "time": "19:52",
       "desk": "yapay",
       "channel": "instagram",
@@ -4543,11 +4644,26 @@
         "kombi",
         "doğalgaz"
       ],
-      "send_to": "the sibling who turned it up"
+      "send_to": "the sibling who turned it up",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "A father investigating half a degree with a magnifying glass is a scene from every home, played completely seriously. It gets a week of its own, away from the stove and the other invented people.",
+        "of": "hrxv3j"
+      },
+      "moved": [
+        {
+          "from": "2027-01-07 19:52",
+          "to": "2027-01-14 19:52",
+          "on": "2026-12-27T22:18",
+          "why": "A father investigating half a degree with a magnifying glass is a scene from every home, played completely seriously. It gets a week of its own, away from the stove and the other invented people."
+        }
+      ]
     },
     {
       "id": "N86",
-      "date": "2027-01-10",
+      "date": "2027-01-23",
       "time": "21:18",
       "desk": "yapay",
       "channel": "instagram",
@@ -4569,7 +4685,22 @@
       "subjects": [
         "=misafir"
       ],
-      "send_to": "the mother who says goodbye for an hour"
+      "send_to": "the mother who says goodbye for an hour",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "Guests who camp at the door after saying goodbye: very funny, and the tent and the teapot tell it without words. It needs distance to the guest receipt of 6 January, so it waits two weeks.",
+        "of": "1w6h0cd"
+      },
+      "moved": [
+        {
+          "from": "2027-01-10 21:18",
+          "to": "2027-01-23 21:18",
+          "on": "2026-12-27T22:18",
+          "why": "Guests who camp at the door after saying goodbye: very funny, and the tent and the teapot tell it without words. It needs distance to the guest receipt of 6 January, so it waits two weeks."
+        }
+      ]
     },
     {
       "id": "N90",
@@ -4643,8 +4774,8 @@
     },
     {
       "id": "N81",
-      "date": "2026-12-30",
-      "time": "15:23",
+      "date": "2027-01-08",
+      "time": "12:27",
       "desk": "magazin",
       "channel": "instagram",
       "format": "post",
@@ -4657,7 +4788,8 @@
       "credit": null,
       "needs": [
         "editor in chief: place in the plan and yes or no",
-        "rights gate"
+        "rights gate",
+        "Editor: Leaving with a goodbye mail and coming back in another position is a strong office joke, but there is no picture yet to judge. It needs a free portrait in which people know him at once, and it works just as well in January."
       ],
       "status": "draft",
       "approval": null,
@@ -4671,12 +4803,27 @@
         "Robert Downey Jr",
         "Avengers"
       ],
-      "send_to": "the colleague who left with a goodbye mail and came back"
+      "send_to": "the colleague who left with a goodbye mail and came back",
+      "decision": {
+        "verdict": "later",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "Leaving with a goodbye mail and coming back in another position is a strong office joke, but there is no picture yet to judge. It needs a free portrait in which people know him at once, and it works just as well in January.",
+        "of": "13vhwtf"
+      },
+      "moved": [
+        {
+          "from": "2026-12-30 15:23",
+          "to": "2027-01-08 12:27",
+          "on": "2026-12-27T22:18",
+          "why": "Leaving with a goodbye mail and coming back in another position is a strong office joke, but there is no picture yet to judge. It needs a free portrait in which people know him at once, and it works just as well in January."
+        }
+      ]
     },
     {
       "id": "N87",
       "date": "2027-01-02",
-      "time": "12:36",
+      "time": "13:08",
       "desk": "magazin",
       "channel": "instagram",
       "format": "post",
@@ -4704,7 +4851,22 @@
         "=voleybol"
       ],
       "send_to": "whoever in the house watches the milk",
-      "notes": "N72 told the news as a chart without a face on 27 Dec; this one is about us and the milk, the news is only in the caption."
+      "notes": "N72 told the news as a chart without a face on 27 Dec; this one is about us and the milk, the news is only in the caption.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "The jump and the milk fit so perfectly that you laugh before you read the caption. A famous face, a warm joke and a sentence people will use themselves. Best post of this round.",
+        "of": "3i8kfh"
+      },
+      "moved": [
+        {
+          "from": "2027-01-02 12:36",
+          "to": "2027-01-02 13:08",
+          "on": "2026-12-27T22:18",
+          "why": "The jump and the milk fit so perfectly that you laugh before you read the caption. A famous face, a warm joke and a sentence people will use themselves. Best post of this round."
+        }
+      ]
     },
     {
       "id": "N101",
@@ -4739,12 +4901,19 @@
         ],
         "why": "the long gap and then everything at once is the joke, only a line can show time"
       },
-      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026."
+      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "Everybody has hit the batteries on the palm and stolen from the wall clock. The hand-drawn line gives every step its beat, and it is a look we never had.",
+        "of": "159f26r"
+      }
     },
     {
       "id": "N102",
-      "date": "2027-01-14",
-      "time": "12:38",
+      "date": "2027-01-28",
+      "time": "20:38",
       "desk": "yasam",
       "channel": "instagram",
       "format": "post",
@@ -4765,7 +4934,6 @@
       "subjects": [
         "bir bakarız"
       ],
-      "stock": true,
       "design": {
         "tried": [
           "cumle",
@@ -4774,7 +4942,22 @@
         ],
         "why": "the phrase is so well known that any picture would only stand beside it"
       },
-      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026."
+      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "One sentence that every child of a Turkish father has heard, with a year that makes it a story. It stands far from the other post about putting things off.",
+        "of": "96pvk1"
+      },
+      "moved": [
+        {
+          "from": "2027-01-14 12:38",
+          "to": "2027-01-28 20:38",
+          "on": "2026-12-27T22:18",
+          "why": "One sentence that every child of a Turkish father has heard, with a year that makes it a story. It stands far from the other post about putting things off."
+        }
+      ]
     },
     {
       "id": "N103",
@@ -4809,7 +4992,14 @@
         ],
         "why": "everybody knows this shiny picture, so the quiet reproach under it comes as a surprise"
       },
-      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026."
+      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "The roses and the rainbow letters are exactly right, and then the aunt says that she saw you read it. Loud and ugly on purpose, which our page needs. Right for a Sunday morning.",
+        "of": "1r9ghpj"
+      }
     },
     {
       "id": "N104",
@@ -4845,7 +5035,15 @@
         ],
         "why": "a museum label is as serious as mother was about her lace"
       },
-      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026."
+      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "Telephone, lace, mixed media: the museum label is the joke, not the memory. The one post about an old object in the second half of January.",
+        "over": "N105, the other post about old objects",
+        "of": "1khqpz1"
+      }
     },
     {
       "id": "N105",
@@ -4861,7 +5059,8 @@
         "n105-1"
       ],
       "needs": [
-        "the editor in chief decides, then the rights gate"
+        "the editor in chief decides, then the rights gate",
+        "Editor: A catalogue is a good look, but these are six old objects with small jokes, and the stove, the television and the mandarins come from our other posts. Fill it with things every home has today: the bag full of bags, the drawer with old cables, the key nobody knows."
       ],
       "status": "draft",
       "approval": null,
@@ -4871,7 +5070,6 @@
       "subjects": [
         "90lar ev"
       ],
-      "stock": true,
       "design": {
         "tried": [
           "katalog",
@@ -4880,7 +5078,14 @@
         ],
         "why": "six small jokes on one page, each needs its own object and its own dry product text"
       },
-      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026."
+      "notes": "First example of a new look, desk Tasarım, 28 Dec 2026.",
+      "decision": {
+        "verdict": "later",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-27T22:18Z",
+        "why": "A catalogue is a good look, but these are six old objects with small jokes, and the stove, the television and the mandarins come from our other posts. Fill it with things every home has today: the bag full of bags, the drawer with old cables, the key nobody knows.",
+        "of": "1h2xsop"
+      }
     }
   ]
 }
