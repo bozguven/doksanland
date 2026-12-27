@@ -2201,7 +2201,8 @@
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-24T20:10:00Z",
-        "note": "No credit on the picture (Pexels does not ask for one); author and licence in photos.json; checked again"
+        "note": "No credit on the picture (Pexels does not ask for one); author and licence in photos.json; checked again",
+        "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
       }
     },
     {
@@ -2488,7 +2489,8 @@
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-25T10:34:34+03:00",
-        "note": "Tuesday 19:08 correct; author read on the Pexels page"
+        "note": "Tuesday 19:08 correct; author read on the Pexels page",
+        "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
       }
     },
     {
@@ -2513,7 +2515,8 @@
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-25T10:34:34+03:00",
-        "note": "Round 2: book blurred; Wednesday 15:43 correct"
+        "note": "Round 2: book blurred; Wednesday 15:43 correct",
+        "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
       }
     },
     {
@@ -2538,7 +2541,8 @@
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-25T10:34:34+03:00",
-        "note": "Thursday 17:26 correct; \"taş\" confirmed"
+        "note": "Thursday 17:26 correct; \"taş\" confirmed",
+        "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
       }
     },
     {
@@ -3209,10 +3213,13 @@
         "n43-n1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "credit": null,
       "pick": 18,
-      "approval": null,
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:47:26+03:00"
+      },
       "send_to": "the friend who just got a \"naber\" from an ex",
       "notes": "Pick of the second chooser. The editor in chief said yes on 26 Dec (Bertuğ: the editor decides). Next: rights gate. 27 Dec 2026: same joke, new form, after the editor looked at the whole plan again.",
       "subjects": [
@@ -3259,8 +3266,8 @@
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-28T01:22:00+03:00",
-        "note": "20 Jan 2027 is a Wednesday, clock 21.43 equals the posting minute, last message 21.42; proverb exact; Pexels page opened: iam hogir, free; two blurred adults, not recognisable; no messenger or phone brand; new render if moved."
+        "at": "2026-12-28T01:47:26+03:00",
+        "note": "WhatsApp-style chat, no logo or name; 20 January 2027 is a Wednesday, last message 21:42, post 21:43; proverb exact; no photo; new render if moved."
       }
     },
     {
@@ -3450,7 +3457,8 @@
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-26T10:44:39+03:00",
-        "note": "1 Jan 2027 is a Friday, 10:34 equals time; new render seen at full size: no clock, brand or person; no credit on the picture, as the rule wants; Pexels page not opened by the gate"
+        "note": "1 Jan 2027 is a Friday, 10:34 equals time; new render seen at full size: no clock, brand or person; no credit on the picture, as the rule wants; Pexels page not opened by the gate",
+        "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
       }
     },
     {
@@ -3893,7 +3901,8 @@
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-27T10:41:26+03:00",
-        "note": "Opened and brightened: bed, two lamps, socket, no person, no brand. Pexels page: Диана Дунаева, Free. Monday 22:43 matches the calendar."
+        "note": "Opened and brightened: bed, two lamps, socket, no person, no brand. Pexels page: Диана Дунаева, Free. Monday 22:43 matches the calendar.",
+        "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
       },
       "approval": {
         "standing": "2026-12-24",
@@ -3918,7 +3927,8 @@
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-27T10:41:26+03:00",
-        "note": "Opened and brightened: cat in a tree with lights, no person, no brand, line clear of the face. Pexels page: Jessica Lewis, Free. Sunday 21:36 matches the calendar."
+        "note": "Opened and brightened: cat in a tree with lights, no person, no brand, line clear of the face. Pexels page: Jessica Lewis, Free. Sunday 21:36 matches the calendar.",
+        "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
       },
       "approval": {
         "standing": "2026-12-24",
@@ -3943,7 +3953,8 @@
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-27T10:41:26+03:00",
-        "note": "Opened and zoomed: tea glass, bench, rail, sea, no person, no readable brand. Pexels page: Gül Işık, Free. Saturday 15:52 matches the calendar."
+        "note": "Opened and zoomed: tea glass, bench, rail, sea, no person, no readable brand. Pexels page: Gül Işık, Free. Saturday 15:52 matches the calendar.",
+        "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
       },
       "approval": {
         "standing": "2026-12-24",
@@ -4299,12 +4310,12 @@
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-27T12:36:55+03:00",
-        "note": "1 January 2027 is a Friday; no real messenger copied; more than two hours after story N48 (second round)"
+        "at": "2026-12-28T01:47:26+03:00",
+        "note": "WhatsApp-style chat, no logo or name; 1 January 2027 is a Friday, last message 09:03 before the post; own joke, no photo."
       },
       "approval": {
         "standing": "2026-12-24",
-        "gate": "2026-12-27T12:36:55+03:00"
+        "gate": "2026-12-28T01:47:26+03:00"
       },
       "decision": {
         "verdict": "yes",
