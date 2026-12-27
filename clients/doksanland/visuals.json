@@ -1568,43 +1568,6 @@
   ]
  },
  {
-  "id": "n81-1",
-  "format": "post",
-  "look": "cetvel",
-  "title": "Kumanda pilinin ömrü",
-  "marks": [
-   {
-    "y": 0,
-    "t": "takıldı"
-   },
-   {
-    "y": 34,
-    "t": "avuca vuruldu"
-   },
-   {
-    "y": 48,
-    "t": "pillerin yeri değişti"
-   },
-   {
-    "y": 60,
-    "t": "çevrildi, bir daha çevrildi"
-   },
-   {
-    "y": 72,
-    "t": "duvar saatinden pil alındı"
-   },
-   {
-    "y": 84,
-    "t": "saat durdu",
-    "pen": "kirmizi"
-   },
-   {
-    "y": 100,
-    "t": "“pil alalım” (3 yıldır)"
-   }
-  ]
- },
- {
   "id": "n80-1",
   "format": "post",
   "photo": "yuz-mariah",
@@ -1656,5 +1619,21 @@
   "photo": "ai-insan-veda",
   "text": "“Hadi biz kaçtık.”\nÜçüncü gün.",
   "at": "top"
+ },
+ {
+  "id": "n81-1",
+  "format": "post",
+  "photo": "yuz-downey",
+  "text": "Aynı şirkete\nbaşka pozisyonda döndü.",
+  "at": "bottom",
+  "focus": "50% 30%"
+ },
+ {
+  "id": "n87-1",
+  "format": "post",
+  "photo": "yuz-vargas",
+  "text": "Taşmak üzere olan\nsütü görünce ben.",
+  "at": "bottom",
+  "focus": "50% 45%"
  }
 ]

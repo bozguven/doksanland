@@ -937,6 +937,32 @@
    "people": "AI-made adults, nobody real",
    "checked": "2026-12-27",
    "retouched": "badge on the jacket, stickers on the box"
+  },
+  "yuz-downey": {
+   "source": "commons",
+   "checked": "2026-12-27",
+   "id": 24868896,
+   "by": "Paul Bird",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Downey,_Jr._2012.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Robert_Downey%2C_Jr._2012.jpg",
+   "person": "Robert Downey Jr.",
+   "people": "Robert Downey Jr.",
+   "shows": "Robert Downey Jr. in tinted glasses and a dark suit looks down, not amused",
+   "occasion": "film premiere of Marvel Avengers Assemble, Westfield London, 19 April 2012"
+  },
+  "yuz-vargas": {
+   "source": "commons",
+   "checked": "2026-12-27",
+   "id": 189563073,
+   "by": "Zafer",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Melissa_Vargas_44_Fenerbah%C3%A7e_WV_TWVL_20260416_(10).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Melissa_Vargas_44_Fenerbah%C3%A7e_WV_TWVL_20260416_%2810%29.jpg",
+   "person": "Melissa Vargas",
+   "people": "Melissa Vargas",
+   "shows": "Melissa Vargas in the air, whole body stretched, before she hits the ball",
+   "occasion": "league match Fenerbahçe against VakıfBank, Istanbul, 16 April 2026"
   }
  }
 }
