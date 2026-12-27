@@ -1573,7 +1573,8 @@
   "photo": "yuz-mariah",
   "text": "Mariah Carey sezonu kapandı.\nKasımda yeniden açılır.",
   "at": "bottom",
-  "focus": "50% 0%"
+  "focus": "50% 0%",
+  "type": "serif"
  },
  {
   "id": "n82-1",
@@ -1637,7 +1638,7 @@
   "id": "n87-1",
   "format": "post",
   "photo": "yuz-vargas",
-  "text": "Taşmak üzere olan\nsütü görünce ben.",
+  "text": "Taşmak üzere olan\nsütü görünce\nben.",
   "at": "bottom",
   "focus": "50% 40%",
   "zoom": 1.4,
@@ -1654,7 +1655,8 @@
     2.6,
     4.6
    ]
-  ]
+  ],
+  "type": "karisik"
  },
  {
   "id": "n54-c4",

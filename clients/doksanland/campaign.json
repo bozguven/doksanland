@@ -4585,11 +4585,12 @@
       ],
       "design": {
         "tried": [
+          "serif",
           "duz",
           "manset",
           "film"
         ],
-        "why": "it reads like a shop notice with opening hours; the headline letters turn Mariah into MARİAH, the film title loses the opening hours"
+        "why": "novel letters give the end of a season its false drama; the headline turns Mariah into MARİAH, the film title loses the opening hours"
       }
     },
     {
@@ -5022,11 +5023,12 @@
       ],
       "design": {
         "tried": [
+          "karisik",
           "duz",
           "etiket",
           "film"
         ],
-        "why": "one sentence in one breath, like the jump; the label cut it into two and the film title lost the word ben"
+        "why": "the sentence runs up and lands on one huge \"ben\", like the jump does; the label only cut it in two"
       }
     },
     {
