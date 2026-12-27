@@ -4012,6 +4012,35 @@
         "yıldırım"
       ],
       "notes": "Third and last version of N74, after the second chooser's opinion (picks 69, 71, 72): the photo of N74 again, a plain 2026 written into the side mirror by our template (field inside), her line, the well-known New Year wish turned around. No speedometer: it is not in this photo and she does not need it. Her sparkles stay off the picture (voice-tr: no emoji on the line). The AI picture ai-ayna is not used. N74 stays on 5 January until this one has passed. Never both: same photo, same idea. Pick 75 (fire in the mirror) looked at and left out: 1 January is the first anniversary of the Crans-Montana bar fire (40 dead). Fourth version (pick 76): a real thunderstorm photo in the sky of the mirror, so one sees why somebody drives away; no fire, no firecracker. Fallback without the storm: n75-1. A deadly storm or lightning strike in the news: use n75-1. Fifth version (pick 77), offered as a draft only: n75-3, a cat at the wheel with its paw on the door, AI picture ai-kedi-sofor; the caption then ends with \"Görsel: yapay zeka\" instead of the photographers. A dog was tried and dropped: the post she once shared shows a dog driving away from the year. Decided after pick 78: n75-2 it is. The cat of n75-3 looks out of the side window, so nobody believes that it drives. One more round (yil-kedi-yol, two models) missed it too: the cat still looks to the side, and in one picture the steering wheel faces backwards. Third AI round, so no more."
+    },
+    {
+      "id": "N76",
+      "date": "2027-01-10",
+      "time": "20:12",
+      "desk": "konuk",
+      "pick": 80,
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "“2027 çok güzel geçecek. Kalan can: 8.” (kedi ve taş, yapay zeka)",
+      "caption_tr": "dokuzuncusu 2026'da gitti. şimdi taşa güveniyoruz.\n\nGörsel: yapay zeka",
+      "visuals": [
+        "n76-1"
+      ],
+      "credit": null,
+      "needs": [
+        "Rights gate. The editor confirms the day: it needs a post without an AI picture between it and N54 (8 January), and no more than three posts of this desk that week",
+        "Compare with the shared post: Instagram does not show it to us, only her description is known (somebody touches a crystal for a good 2027). A screenshot would settle it"
+      ],
+      "status": "draft",
+      "approval": null,
+      "star": "hayvan",
+      "send_to": "the friend who bought a stone for luck",
+      "subjects": [
+        "yeni yıl",
+        "kedi"
+      ],
+      "notes": "Second chooser's idea: serious trust in a crystal, a cat instead of the original's figure, another stone, and the lives of a cat as the counter. Three searches on Pexels (cat with crystal ball, cat with amethyst, black cat with healing stones) showed no cat touching a stone, so AI. Two models, mai chosen for the face; kedi-tas-flux is the fallback. The gate should look at the right front paw, it reaches far out behind the stone."
     }
   ]
 }
