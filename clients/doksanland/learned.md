@@ -1,51 +1,53 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-27T08:41:13.214Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-27T09:11:01.765Z. Do not edit by hand: judgement goes into lessons.md.
 
-Posts old enough to count: 6. Followers: 10. "Sends" = shares per 1,000 people reached, the number that decides.
+Posts old enough to count: 7. Followers: 10. "Sends" = shares per 1,000 people reached, the number that decides.
 
-Middle post: 159.7 sends, 0.0 saves, 366.7 likes per 1,000 reached.
+Middle post: 83.3 sends, 0.0 saves, 250.0 likes per 1,000 reached.
 
 ## Desk
 
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| gundem | 2 | 414.3 | 0.0 | 23 | hint only |
-| mizah | 2 | 247.3 | 0.0 | 64 | hint only |
-| yapay | 2 | 55.2 | 0.0 | 109 | hint only |
+| mizah | 2 | 237.3 | 0.0 | 65 | hint only |
+| gundem | 3 | 222.2 | 0.0 | 36 | hint only |
+| yapay | 2 | 51.3 | 0.0 | 110 | hint only |
 
 ## Format
 
 | Format | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| reel | 2 | 333.0 | 0.0 | 58 | hint only |
-| carousel | 1 | 228.6 | 0.0 | 35 | hint only |
-| post | 3 | 90.9 | 0.0 | 21 | hint only |
+| carousel | 1 | 222.2 | 0.0 | 36 | hint only |
+| post | 3 | 83.3 | 0.0 | 22 | hint only |
+| reel | 3 | 65.4 | 0.0 | 99 | hint only |
 
 ## Music
 
 | Music | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| Sugar Plum Fairy 15s | 1 | 600.0 | 0.0 | 10 | hint only |
-| March of the Toy Soldiers | 1 | 66.0 | 0.0 | 106 | hint only |
+| Sugar Plum Fairy 15s | 1 | 545.5 | 0.0 | 11 | hint only |
+| March of the Toy Soldiers | 1 | 65.4 | 0.0 | 107 | hint only |
+| Vivaldi's Winter, second movement | 1 | 0.0 | 10.1 | 99 | hint only |
 
 ## Hour in Istanbul
 
 | Hour in Istanbul | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| 07-11 | 1 | 428.6 | 0.0 | 21 | hint only |
-| 17-21 | 4 | 159.7 | 0.0 | 23 | hint only |
-| 11-17 | 1 | 66.0 | 0.0 | 106 | hint only |
+| 07-11 | 1 | 409.1 | 0.0 | 22 | hint only |
+| 17-21 | 4 | 152.8 | 0.0 | 24 | hint only |
+| 11-17 | 2 | 32.7 | 5.1 | 103 | hint only |
 
 ## Best
 
-- N41 "Hogwarts mektubunuz dağıtıma çıktı (baykuş)" (gundem, reel, Sugar Plum Fairy 15s): 600.0 sends, reach 10
-- N02 "Yetersiz bakiye (kedi)" (mizah, post): 428.6 sends, reach 21
-- N01 "17 yapay zekâ işi bırakıp düğün yaptı" (gundem, carousel): 228.6 sends, reach 35
-- N40 "“Kim o?” “Benim.” (Noel Baba apartman zilinde, yapay zekâ)" (yapay, post): 90.9 sends, reach 11
-- N13 "Öğle yemeğine çıkan ekip" (mizah, reel, March of the Toy Soldiers): 66.0 sends, reach 106
+- N41 "Hogwarts mektubunuz dağıtıma çıktı (baykuş)" (gundem, reel, Sugar Plum Fairy 15s): 545.5 sends, reach 11
+- N02 "Yetersiz bakiye (kedi)" (mizah, post): 409.1 sends, reach 22
+- N01 "17 yapay zekâ işi bırakıp düğün yaptı" (gundem, carousel): 222.2 sends, reach 36
+- N40 "“Kim o?” “Benim.” (Noel Baba apartman zilinde, yapay zekâ)" (yapay, post): 83.3 sends, reach 12
+- N13 "Öğle yemeğine çıkan ekip" (mizah, reel, March of the Toy Soldiers): 65.4 sends, reach 107
 
 ## Weakest
 
-- N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 19.4 sends, reach 206
+- N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 19.3 sends, reach 207
+- N23 "İstanbul'da kar yağan tek yer: WhatsApp" (gundem, reel, Vivaldi's Winter, second movement): 0.0 sends, reach 99
 
