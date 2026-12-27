@@ -1573,7 +1573,7 @@
   "photo": "yuz-mariah",
   "text": "Mariah Carey sezonu kapandı.\nKasımda yeniden açılır.",
   "at": "bottom",
-  "focus": "50% 20%"
+  "focus": "50% 0%"
  },
  {
   "id": "n82-1",
@@ -1626,7 +1626,8 @@
   "photo": "yuz-vargas",
   "text": "Taşmak üzere olan\nsütü görünce ben.",
   "at": "bottom",
-  "focus": "50% 45%"
+  "focus": "50% 40%",
+  "zoom": 1.4
  },
  {
   "id": "n54-c4",
@@ -1764,5 +1765,13 @@
     "t": "Kabuğu da görevli."
    }
   ]
+ },
+ {
+  "id": "n81-1",
+  "format": "post",
+  "photo": "yuz-downey",
+  "text": "Aynı şirkete\nbaşka pozisyonda döndü.",
+  "at": "bottom",
+  "focus": "50% 30%"
  }
 ]
