@@ -145,7 +145,8 @@
    "name": "Is 31 December still a full working day? If leave is announced, take N38 out",
    "at": "2026-12-31 07:52",
    "desk": "haklar",
-   "state": "planned"
+   "state": "done",
+   "result": "Not needed: the editor took N38 out on 27 Dec 2026"
   },
   {
    "id": "first-pick",
