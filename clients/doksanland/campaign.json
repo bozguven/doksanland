@@ -3971,6 +3971,34 @@
           "at": "2026-12-27T16:13:49.221Z"
         }
       }
+    },
+    {
+      "id": "N75",
+      "date": "2027-01-01",
+      "time": "15:41",
+      "desk": "konuk",
+      "pick": 69,
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "“Arayı açıyorum.” (aynada 2026, ibre 120'de, yapay zeka)",
+      "caption_tr": "mola vermeyi düşünmüyorum.\n\nGörsel: yapay zeka",
+      "visuals": [
+        "n75-1"
+      ],
+      "credit": null,
+      "needs": [
+        "Rights gate. The editor confirms the day. When this passes, retire N74 (same idea, first version)"
+      ],
+      "status": "draft",
+      "approval": null,
+      "star": "esya",
+      "send_to": "the friend who has had enough of 2026",
+      "subjects": [
+        "yeni yıl",
+        "trafik kazası"
+      ],
+      "notes": "Second version of N74 after the second chooser's opinion: the year in the mirror and the needle at 120 are in the picture, the line only says the rest. 1 January, when the year has just been left behind; N74 stays on 5 January until this one has passed. Never both."
     }
   ]
 }

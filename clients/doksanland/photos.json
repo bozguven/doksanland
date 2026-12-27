@@ -805,6 +805,18 @@
    "shows": "dirt road that splits in the fields, clear sky",
    "people": "none",
    "checked": "2026-12-27"
+  },
+  "ai-ayna": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (MAI-Image-2.7 through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/yil-b-mai-r.jpg",
+   "prompt_id": "yil-b",
+   "shows": "AI: view over a steering wheel, the stone number 2026 stands on the road in the rear-view mirror, the needle at 120",
+   "people": "none",
+   "checked": "2026-12-27",
+   "retouched": "numbers 120 to 180 and the needle of the dial redrawn, the model had them in the wrong order"
   }
  }
 }
