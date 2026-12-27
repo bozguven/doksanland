@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       handles: { description: 'handles, separated by spaces', default: 'halkekmag' }
+      sheet: { description: 'true = their last pictures on one sheet each (look-<handle>.jpg), for the weekly look at styles', default: 'false' }
 permissions:
   contents: write
 jobs:
@@ -14,15 +15,32 @@ jobs:
     env:
       META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW }}
       HANDLES: ${{ github.event.inputs.handles }}
+      SHEET: ${{ github.event.inputs.sheet }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node tools/publish/peers.mjs $HANDLES
+      - if: env.SHEET == 'true'
+        run: |
+          pip install -q pillow && python3 - <<'PY'
+          import glob, os
+          from PIL import Image, ImageOps
+          for d in sorted(glob.glob('sheet/*/')):
+              f = sorted(glob.glob(d + '*.jpg'))
+              if not f: continue
+              S = Image.new('RGB', (6 * 306, -(-len(f) // 6) * 381), 'white')
+              for k, x in enumerate(f):
+                  S.paste(ImageOps.fit(Image.open(x).convert('RGB'), (300, 375)), (k % 6 * 306, k // 6 * 381))
+              S.save('look-' + os.path.basename(d[:-1]) + '.jpg', quality=80)
+          PY
       - name: Keep it in the draft release
         run: |
           ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" --jq '[.[]|select(.draft and .name=="inbox")][0].id // empty')
           [ -n "$ID" ] || ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" -f tag_name=inbox -f name=inbox -F draft=true --jq .id)
-          for A in $(gh api "repos/$GITHUB_REPOSITORY/releases/$ID/assets" --jq '.[]|select(.name=="peers.json").id'); do gh api -X DELETE "repos/$GITHUB_REPOSITORY/releases/assets/$A"; done
-          curl -sf -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/json" --data-binary @peers.json "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/$ID/assets?name=peers.json" >/dev/null && echo saved
+          for F in peers.json look-*.jpg; do
+            [ -f "$F" ] || continue
+            for A in $(gh api "repos/$GITHUB_REPOSITORY/releases/$ID/assets?per_page=100" --jq ".[]|select(.name==\"$F\").id"); do gh api -X DELETE "repos/$GITHUB_REPOSITORY/releases/assets/$A"; done
+            curl -sf -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @"$F" "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/$ID/assets?name=$F" >/dev/null && echo "saved $F"
+          done
