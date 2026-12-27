@@ -3306,7 +3306,7 @@
       "format": "carousel",
       "mode": "auto",
       "title": "Aralık / ayının / uzunluğu. (uzun köpek, yapay zeka)",
-      "caption_tr": "kedi ayın on beşinde geldi. öbür tarafa geçmeyi bekliyor.\n\nGörsel: yapay zeka",
+      "caption_tr": "kedi ayın on beşinde geldi. karşıya geçmeyi bekliyor.\n\nGörsel: yapay zeka",
       "visuals": [
         "n56-1",
         "n56-2",
@@ -3314,15 +3314,23 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "ready",
+      "status": "approved",
       "send_to": "the friend who says this month never ends",
       "subjects": [
         "aralık ayı"
       ],
       "fixed": "last days of December",
       "notes": "Idea of the second chooser (this December is far too long), our own picture and words: one picture in three slides, the dog goes on while you swipe. On 28 Dec and not on the 27th: more time to stop it, and the 27th already had its own carousel with a dog on the cover (N53). 27 Dec: new line, one sentence over the three slides, an opinion of the second chooser that the editor took; new rights gate because the words changed.",
-      "gate": null,
-      "approval": null,
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T14:17:33+03:00",
+        "note": "New line on all three slides checked at full size and joined: spelling right, one sentence over one dog, seams fit, no letters, brand, child or person. Caption fits, wording 'karşıya geçmeyi' covered by this pass, ends with Görsel: yapay zeka, source ai. 129 min after N64, no same joke nearby."
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T14:17:33+03:00"
+      },
       "star": "hayvan"
     },
     {
