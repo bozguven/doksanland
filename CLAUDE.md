@@ -88,6 +88,7 @@ out/doksanland/     renders (not in git); approved media go to the orphan branch
 
 Only `approved` + `mode: auto` items with every file present, no open `needs` and no `[DOĞRULANACAK]`, at the exact minute in the calendar. Images are fetched by
 Instagram from the public `publish-media` branch (JPEG); Reels and video stories are uploaded directly.
+Two locks against a double post (meta.mjs `newest`, `alreadyOut`): in the last second the run reads the newest calendar (already out, stopped or moved → it leaves the post alone) and asks Instagram whether the same words are already on the page.
 `PUBLISH_ENABLED=true` (GitHub variable) is the master switch; anything else is a dry run.
 Instagram's API cannot add stickers (link, poll, countdown) or edit the bio. Since June 2026 it can add music (Audio API).
 Bertuğ's picks (`tools/publish/suggest.mjs`, in community.yml): and those of our second chooser: only these two conversations are read. Comment text and names never go into a file or a log here: this repository is public. They stay in the draft release `inbox`.

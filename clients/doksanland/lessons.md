@@ -71,3 +71,4 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 - 24 Dec 2026: look at the finished image: nothing lies on the joke (a box covered the cat's face), and every clock, date and screen in it fits the line.
 - 24 Dec 2026: a line that only names what the clip shows (N15) is weak: the post would be the same without us.
 - 24 to 26 Dec 2026: copy the author's name from the photo's own page and store the full Pexels link with the title in it (`/video/<title>-<id>/`), the short one cannot be opened. In an animal clip look at the bottom too, and at the space between words at phone size.
+- 27 Dec 2026: N53 was on the page twice. GitHub's own timer queued a second run while the first one was posting, and it worked from the calendar of the minute it was queued. Now every run reads the newest calendar in the last second and asks Instagram whether the post is already there. After a post, look at the page itself, not only at our calendar.

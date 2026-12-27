@@ -41,6 +41,8 @@ jobs:
       META_FACEBOOK: ${{ vars.META_FACEBOOK }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # the newest calendar when the run STARTS; without this a queued run works from an old one and posts twice (N53, 27 Dec 2026)
       - uses: actions/setup-node@v4
         with:
           node-version: 22

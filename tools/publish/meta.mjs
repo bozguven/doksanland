@@ -22,6 +22,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 import { plain } from './ours.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -204,6 +205,30 @@ async function publishInstagram(i, t) {
   const pub = await api('POST', `${ig}/media_publish`, { creation_id: container });
   return pub.id;
 }
+// Two locks against a double post (N53 went out twice on 27 Dec 2026: a queued run still had the calendar from before the first one posted):
+// 1. the newest calendar on GitHub, read again in the last second: already out, stopped or moved → this run leaves it alone;
+// 2. Instagram itself: the same words are already on the page and no other item owns that post → it is written down, not posted again.
+function newest(i) {
+  if (!process.env.GITHUB_ACTIONS) return null;
+  const at = (ref) => JSON.parse(execFileSync('git', ['show', `${ref}:clients/doksanland/campaign.json`], { cwd: ROOT, maxBuffer: 64e6, stdio: 'pipe' }).toString()).items.find((x) => x.id === i.id);
+  try {
+    execFileSync('git', ['fetch', '-q', 'origin', 'main'], { cwd: ROOT, stdio: 'pipe' });   // no --depth here: it would cut the history the save step needs
+    const n = at('FETCH_HEAD'), was = at('HEAD');
+    if (!n) return { status: 'gone' };
+    return { ...n, moved: !!was && (n.date !== was.date || n.time !== was.time) };
+  } catch (e) { throw new Error(`cannot read the newest calendar: ${e.message.slice(0, 160)}`); }
+}
+const sameWords = (a, b) => { const n = (x) => (x || '').normalize('NFC').replace(/\s+/g, ' ').trim(); return n(a) !== '' && n(a) === n(b); };
+function alreadyOut(list, i, t, due, words, known) {
+  const free = (list || []).filter((m) => !known.has(m.id));
+  if (t.kind === 'story') return free.find((m) => Math.abs(Date.parse(m.timestamp) - due) < 10 * 6e4)?.id;
+  return free.find((m) => Date.parse(m.timestamp) > due - 864e5 && sameWords(m.caption, words))?.id;
+}
+async function onInstagram(i, t, due) {
+  const { ig } = await ids();
+  const r = await api('GET', `${ig}/${t.kind === 'story' ? 'stories' : 'media'}`, { fields: t.kind === 'story' ? 'id,timestamp' : 'id,caption,timestamp', limit: '15' });
+  return alreadyOut(r.data, i, t, +due, t.kind === 'story' ? '' : caption(i), new Set(c.items.flatMap((x) => Object.values(x.published || {}).map((p) => p.id))));
+}
 async function rupload(url, data) {
   return api('POST', url, {}, { offset: '0', file_size: String(data.length), 'Content-Type': 'application/octet-stream' }, data);
 }
@@ -316,7 +341,7 @@ if (cmd === 'plan') {
 } else if (cmd === 'run') {
   const only = args[0] === '--now' ? args[1] : null;
   if (LIVE && !TOKEN) { log('PUBLISH_ENABLED is true but META_PAGE_TOKEN is missing.'); process.exit(1); }
-  let changed = false, failures = 0;
+  let changed = false, failures = 0; const left = new Set();
   for (const { i, due } of queue) {
     if (only ? i.id !== only : (due - now > AHEAD_MS)) continue;
     if (i.status === 'draft') continue;
@@ -332,6 +357,16 @@ if (cmd === 'plan') {
       if (done(i, t)) continue;
       const key = `${t.net}_${t.kind}`;
       if (!LIVE) { log(`[dry run] would publish ${i.id} → ${key} (${t.file})`); continue; }
+      if (t.net === 'instagram') {
+        try {
+          const n = newest(i);
+          if (n && (n.published?.[key] || !['approved', 'publishing'].includes(n.status) || (!only && n.moved))) {
+            log(`leave ${i.id}: the newest calendar says ${n.published?.[key] ? 'already published' : `${n.status}, ${n.date} ${n.time}`}`); left.add(i.id); break;
+          }
+          const id = await onInstagram(i, t, due);
+          if (id) { i.published = { ...(i.published || {}), [key]: { id, at: new Date().toISOString(), found: true } }; changed = true; save(c); log(`${i.id} is already on Instagram (${id}): written down, not posted again`); continue; }
+        } catch (e) { failures++; left.add(i.id); log(`wait ${i.id}: could not check for a double post, next run tries again (${e.message})`); break; }
+      }
       i.status = 'publishing'; i.attempts = i.attempts || {};
       i.attempts[key] = (i.attempts[key] || 0) + 1;
       try {
@@ -347,7 +382,7 @@ if (cmd === 'plan') {
       }
       changed = true; save(c); // record after every target, so a crash never double-posts
     }
-    if (LIVE && targets(i).every((t) => done(i, t))) { i.status = 'published'; changed = true; }
+    if (LIVE && !left.has(i.id) && targets(i).every((t) => done(i, t))) { i.status = 'published'; changed = true; }
   }
   if (changed) save(c);
   if (failures) process.exitCode = 1;
