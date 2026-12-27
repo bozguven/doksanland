@@ -32,6 +32,19 @@ In `photos.json` every picture with a famous face has `person: "<name>"` and eit
 2. One idea for the next open place of `magazin`, without a face, so the desk never stands still.
 3. A yes has come: the post is made that day, with the credit exactly as the owner wants it.
 
+## Clip hunt (Bertuğ, 27 Dec 2026: "an agent go out looking to find this video somewhere where we can use it")
+
+Somebody shares a video of a famous person, or you see one that rises: find the version we may use. Look in this order and write down what you found:
+
+1. **Where does it come from?** Show, film, year, producer, channel. The page that posted it is almost never the owner; "no copyright intended" on YouTube means a copy without rights.
+2. **Is there an official door?** The owner's press room, a free licence (CC0, CC BY) by the real owner, a clip sale. A price: note it, Bertuğ decides. Stock agencies sell news use, check that a humor page is allowed.
+3. **Is there a sister scene that is easier to get?** The same person doing the same thing in a film with a Turkish distributor: they answer in Turkish and like the attention.
+4. **Ask:** the owner in Türkiye with the standing mail, through `haklar-guvenlik`. An owner abroad needs an English text or a form: prepare it, Bertuğ says yes first.
+5. **Official post on Instagram?** Then the Repost button is the way that needs no file (his yes per post).
+6. Meanwhile our own version of the joy in it, as with the peacock (N57).
+
+Say after one round what is possible and stop: yes, asked, costs money, or no way. Never take the file from a fan page, never cut a watermark, never download "to have it ready".
+
 ## Hand over, per candidate
 
 `line` · `look` · `star` · `format` · `caption_tr` · `photo` or the paper look · `sources` · `subjects` (names, so the radar sees a sad piece of news and stops the post) · `send_to`.

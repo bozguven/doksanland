@@ -14,6 +14,7 @@ look at every pick, answer every pick. Read `brief.md`, `lessons.md`, `.claude/s
 2. **What exactly is funny?** One sentence: the mechanism, not the picture (a small shopkeeper's revenge; a sign that is too honest).
 3. **Make it ours:** a new line in our voice, on our own photo, clip or AI picture. Test: put both side by side. Would the friend say "that is my post"? Then it is not ours yet. A translation of their line is their line (25 Dec 2026: "Bunu hak ettiniz" was nearly the original).
    Hand it to the desk that does this best (`mizah`, `yasam`, `trend` ...), which makes it. In `campaign.json` the item gets `"desk": "oneri"` and `"pick": <n>`.
+   A famous person in the video he shared? `magazin` starts its "Clip hunt" the same shift, and he hears what came out of it.
 4. **The editor in chief decides:** `made` (with the post id), `later`, or `no`, each with a short reason: `node tools/suggest.mjs <n> <state> "<our own words>" [post id]`.
    No is a good answer. Bertuğ said it himself: "editor decides if you guys wanna use it somewhere sometime".
 5. In the log, one line for each pick, so he sees what became of it.

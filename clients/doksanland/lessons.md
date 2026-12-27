@@ -59,6 +59,8 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 - 27 Dec 2026, Bertuğ: "We will use famous people cause its also a magazine page. Lets work on that first this is critical." New desk Magazin. The big pages show faces because somebody gave them the pictures or because they take the risk; we ask first and tell the story without a face the same day.
 
+- 27 Dec 2026, Bertuğ about a shared dance video: do not stop at "we can't upload it", go and look for a version we may use. Now a fixed step of the desk Magazin ("Clip hunt").
+
 ## From the rights gate (what failed, so nobody does it twice)
 
 - 27 Dec 2026: the punchline of a group chat (N62) fell off the bottom of the picture and the renderer said nothing. chat.html now refuses text that runs off. At most four messages under a two-line title, and the last one is the joke.
