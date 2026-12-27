@@ -4015,21 +4015,22 @@
     },
     {
       "id": "N76",
-      "date": "2027-01-10",
-      "time": "20:12",
+      "date": "2026-12-30",
+      "time": "21:23",
       "desk": "konuk",
-      "pick": 80,
+      "pick": 81,
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "“2027 çok güzel geçecek. Kalan can: 8.” (kedi ve taş, yapay zeka)",
+      "title": "“2027’ye kaç saat kaldı? Kalan can: 8.” (kedi ve taş, yapay zeka)",
       "caption_tr": "dokuzuncusu 2026'da gitti. şimdi taşa güveniyoruz.\n\nGörsel: yapay zeka",
       "visuals": [
-        "n76-1"
+        "n76-2"
       ],
       "credit": null,
       "needs": [
-        "Rights gate. The editor confirms the day: it needs a post without an AI picture between it and N54 (8 January), and no more than three posts of this desk that week",
+        "Rights gate for n76-2 (new line, same picture)",
+        "The editor finds the place, next shift: the line counts the hours to 2027, so it works only until 31 December. 30 December 21:23 is a proposal, the day is full (four posts, N42 is a pick too) and the week already has three picks of this desk (N56, N42, N58). Way out: N58 to Sunday 10 January, 18:22; then N76 or N75 takes its place, and N42 gives up its day (its own `fixed`: last days of the year). Not next to N34 (29 December, also a cat). No place before New Year: back to n76-1 with the old line on 10 January, 20:12",
         "Compare with the shared post: Instagram does not show it to us, only her description is known (somebody touches a crystal for a good 2027). A screenshot would settle it"
       ],
       "status": "draft",
@@ -4040,7 +4041,8 @@
         "yeni yıl",
         "kedi"
       ],
-      "notes": "Second chooser's idea: serious trust in a crystal, a cat instead of the original's figure, another stone, and the lives of a cat as the counter. Three searches on Pexels (cat with crystal ball, cat with amethyst, black cat with healing stones) showed no cat touching a stone, so AI. Two models, mai chosen for the face; kedi-tas-flux is the fallback. The gate should look at the right front paw, it reaches far out behind the stone."
+      "notes": "Second chooser's idea: serious trust in a crystal, a cat instead of the original's figure, another stone, and the lives of a cat as the counter. Three searches on Pexels (cat with crystal ball, cat with amethyst, black cat with healing stones) showed no cat touching a stone, so AI. Two models, mai chosen for the face; kedi-tas-flux is the fallback. The gate should look at the right front paw, it reaches far out behind the stone. Second version (pick 81): the picture stays, she finds it sweet and different; her new first line asks how many hours are left until 2027, because the cat cannot wait. That ties it to the last days of the year. n76-1 (old line) is the fallback for January; remove `fixed` then.",
+      "fixed": "before midnight on 31 December"
     }
   ]
 }
