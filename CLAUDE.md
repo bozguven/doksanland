@@ -33,6 +33,7 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
   `clients/doksanland/permission-mail.md`, list in `permissions.json` (`node tools/permissions.mjs`). Haklar ve Güvenlik sends it and reads the answers; yes → the editor in chief posts it, no → it is deleted. Never used before the yes.
 - **Photos:** real photos first. Each one is in `photos.json` with source, licence and author, or it does not render. Found on social
   media = permission first; a credit is not a permission. No TV stills, ad clips or real children. Music only through Instagram's Audio API.
+- **Famous people (Bertuğ, 27 Dec 2026):** yes, desk `magazin`, brief "Famous people". A face only with the owner's written yes or a picture given to us; a credit alone is not a permission. Until then the story runs without a face.
 - **Off-limits:** party politics, religion, NSFW/alcohol, economy/crisis/price comparisons, mocking people.
 - **No logins, tokens or passwords in this repo or the chat.** They live in GitHub Secrets and each tool's settings.
 - **Ads are never launched by the agent.**
@@ -59,7 +60,7 @@ clients/doksanland/
   jobs.json         every promised job that is not a post, and when each shift last ran (tools/jobs.mjs)
   room.json         shift times and account status shown in the control room
   lessons.md        the shared notebook: what to do differently next time
-.claude/agents/     genel-yayin-yonetmeni (editor) · gundem · trend · mizah · yasam · yapay (AI pictures) · nostalji · repost · oneri (Bertuğ's own picks, by direct message) · konuk (picks of a friend he trusts) · hikaye (stories)
+.claude/agents/     genel-yayin-yonetmeni (editor) · gundem · trend · magazin (famous people) · mizah · yasam · yapay (AI pictures) · nostalji · repost · oneri (Bertuğ's own picks, by direct message) · konuk (picks of a friend he trusts) · hikaye (stories)
                     · fotograf (photo editor) · tasarim (design) · video · haklar-guvenlik (rights gate) · analitik · teknik (health check, one improvement a day)
 .claude/commands/   gunluk (daily newsroom run)
 .claude/skills/     voice-tr · ses (sound) · hyperframes · hyperframes-cli · social

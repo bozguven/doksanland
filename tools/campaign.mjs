@@ -134,6 +134,7 @@ if (cmd === 'today') {
     if ((i.needs || []).length) no.push(`needs: ${i.needs.join('; ')}`);
     if (/DOĞRULANACAK/.test(JSON.stringify(i))) no.push('[DOĞRULANACAK]');
     if (i.desk === 'gundem' && (i.sources || []).length < 2) no.push('news needs two sources, the original one first');
+    if (i.desk === 'magazin' && (i.sources || []).length < 2) no.push('a story about a famous person needs two sources');
     if (i.desk === 'repost' && !i.permission && !i.licensed) no.push("someone else's work needs the author's yes or a licence");
     // Picks of the two choosers: extra posts, so they never push out the plan
     const PICK = ['oneri', 'konuk'], week = (d) => { const t = new Date(d + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() - (t.getUTCDay() + 6) % 7); return t.toISOString().slice(0, 10); };

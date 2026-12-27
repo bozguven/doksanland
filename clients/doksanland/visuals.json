@@ -1324,5 +1324,12 @@
   "sub": "Annen görür.",
   "tone": 6,
   "count": "6/6"
+ },
+ {
+  "id": "n62-1",
+  "format": "post",
+  "photo": "koltuk-battaniye",
+  "text": "Televizyondakiler\nyeni yıla 20 Aralık'ta girdi.\nBabam giremeden uyuyacak.",
+  "at": "top"
  }
 ]

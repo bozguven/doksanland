@@ -107,10 +107,11 @@ and `analitik` reads who our followers are (from 100 followers). News never fall
 
 | Desk | Job | Share |
 | --- | --- | --- |
-| **Gündem** | What everybody talks about today: weather, outages, Wrapped, a viral thing, a strange or warm story. One dry line, the same day | 30% |
+| **Gündem** | What everybody talks about today: weather, outages, Wrapped, a viral thing, a strange or warm story. One dry line, the same day | 25% |
 | **Trend** | What everybody repeats this week: a phrase, a sound, a meme, a series scene. Our own clip, their sentence, within two days (from 25 Dec 2026; it took over Ekran) | 20% |
 | **Mizah** (until 25 Dec: Teneffüs) | Pure humor: animals with human jobs, **Mesai** (office), **Kardeş** (siblings), wrapped, fake charts | 20% |
-| **Yaşam** | Home, guests, tea, city, ferry, weather: the small true thing | 15% |
+| **Yaşam** | Home, guests, tea, city, ferry, weather: the small true thing | 10% |
+| **Magazin** | Famous people, films, series, music, TV nights: what they did in their work, told kindly (from 27 Dec 2026, section "Famous people") | 10% |
 | **Nostalji** | 90s and 2000s objects and habits | 5% |
 | **Hikaye** | The page's own stories, "Şu an" | stories only |
 | **Yapay** | AI pictures of scenes no camera could take, with a true line and always with Instagram's AI label (from 25 Dec 2026) | 10%, at most 15% |
@@ -154,6 +155,17 @@ He asked a lawyer: parody is fine in Türkiye. So a parody needs no request and 
 5. In doubt whether it is a parody: it is not. Ask for the right, or drop it.
 
 Why the line is there: Turkish copyright law has no article that names parody; it rests on interpretation (see `permission-mail.md`), faces are protected separately, and Instagram takes posts down by its own rules.
+
+## Famous people (Bertuğ, 27 December 2026)
+
+"We will use famous people cause its also a magazine page… this is critical, you will use famous people faces and give credits accordingly." Desk **Magazin**.
+
+1. **Yes to famous people**, by name, as soon as the story is true, from two sources, about their work and kind. The joke is about us watching them.
+2. **A face needs a picture we may use**: the owner's written yes (`permission: "<id>"`), or a picture that Bertuğ or the famous person gave us for it (`supplied: "<who, what right, date>"`). Then the credit, as the owner wants it.
+3. **A credit alone is not enough.** Two rights sit in one photo: the photographer's (FSEK 68: up to three times the fee; the name under it is a separate duty, not a permission) and the person's (FSEK 86 and TMK 24: known people may be shown with a current event, not for our own promotion). Read 27 Dec 2026: hukukcularevi.com guide of 13 Nov 2026, Yargıtay 11. HD 2013/20398. We are not lawyers.
+4. No photo from a newspaper, an agency, Google or somebody's Instagram, no TV frame, no AI face, no changed face.
+5. No picture yet: the story goes out without a face, the same day. The request runs beside it.
+6. Never: private life, looks, illness, children, courts, money, politics, religion, deaths, "iddia". Invented quotes never.
 
 ## People
 

@@ -10,7 +10,8 @@ Desk: **Haklar ve Güvenlik**. The list of all requests: `permissions.json` (`no
 | Free licence (Pexels, CC0, CC BY) | No |
 | **Parody:** our own joke in our own words, on our own picture (rules in the brief, "Parody") | No |
 | Somebody's photo, clip, drawing, film still, poster, press picture, character or logo | **Yes, always** |
-| A famous person's face in something we make | Yes: the person, not only the studio |
+| A press picture with a famous face (desk Magazin) | Yes: the producer, channel, label or agency that gives it to the press. Say in the mail that faces are in it, and only for the work it was made for |
+| A famous person's face in something we make ourselves | Yes: the person, not only the studio |
 
 ## How it runs, without Bertuğ (standing approval of 25 December 2026: "this agent must send it automatically")
 

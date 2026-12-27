@@ -783,6 +783,17 @@
    "shows": "dark corridor of a flat, open doors",
    "people": "none",
    "checked": "2026-12-27"
+  },
+  "koltuk-battaniye": {
+   "source": "pexels",
+   "id": 269141,
+   "by": "Pixabay",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/person-lying-on-sofa-269141/",
+   "url": "https://images.pexels.com/photos/269141/pexels-photo-269141.jpeg?auto=compress&cs=tinysrgb&w=2600",
+   "shows": "somebody asleep on a sofa under a blue blanket, face hidden",
+   "people": "one, face covered",
+   "checked": "2026-12-27"
   }
  }
 }

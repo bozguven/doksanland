@@ -117,6 +117,8 @@ function blockers(i) {
   }
   // Something that is not ours and has no free licence: only with a written yes (permission-mail.md)
   for (const x of (i.visuals || []).map((q) => VIS[String(q).replace(/^video:/, '')] || VIS[q])) for (const m of [PHO[x?.photo], CLI[x?.clip]].filter(Boolean)) if (m.permission ? ASK[m.permission]?.status !== 'yes' : /^permission/i.test(m.license || '')) b.push(`${x.id}: no written permission yet (${m.permission || 'no request named'})`);
+  // A famous face (person): only with a request that says yes, or a picture that was given to us (brief, "Famous people"). A licence for the photo alone is not enough
+  for (const x of (i.visuals || []).map((q) => VIS[String(q).replace(/^video:/, '')] || VIS[q])) for (const m of [PHO[x?.photo], PHO[x?.photo2], CLI[x?.clip]].filter(Boolean)) if (m.person && !(m.permission && ASK[m.permission]?.status === 'yes') && !(typeof m.supplied === 'string' && m.supplied.length > 14)) b.push(`${x.id}: ${m.person} is in the picture, without a written yes`);
   for (const p of i.permissions || []) if (ASK[p]?.status !== 'yes') b.push(`no written permission yet (${p})`);
   if (isAI(i) && i.format !== 'story' && !/yapay zek/i.test(i.caption_tr || '')) b.push('an AI picture, but the caption does not say so ("Görsel: yapay zeka")');
   if (!targets(i).length) b.push('no Instagram/Facebook target or no media');

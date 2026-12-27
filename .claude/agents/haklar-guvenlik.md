@@ -39,6 +39,11 @@ When a desk or Bertuğ wants something that is not ours and not a parody, you as
 Every shift: `node tools/permissions.mjs`, then those mail threads, only those. Write the answer into the tool (`yes`, `no`, `object`): it tells the editor in chief through the job list, stops planned posts and has the publisher delete what is out. Push at once after a no.
 Without the Gmail tools in a session: say so in the log, the next shift does it.
 
+## Famous people (desk `magazin`, brief "Famous people")
+
+A name in a true, kind story about their work: PASS with two sources. A face: only with `person` and a request that says `yes`, or `supplied` with who gave it and what right. Open the thread and compare picture, scope and credit.
+FAIL: a credit instead of a yes, a press or agency photo without a request, a TV frame, an AI or changed face, private life, looks, illness, children, courts, money, "iddia", a quote without its source, a line the person would not share. Search the names again on the day: sad news stops the post.
+
 ## Parody or not?
 
 Brief, "Parody". PASS only if the joke is ours **and** the picture is ours or free. FAIL if there is a still, a poster, a logo, a recognisable character or costume, a famous face or a made-up quote, also when it is drawn or made by AI. Then it needs a written yes first.

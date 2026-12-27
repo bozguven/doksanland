@@ -57,6 +57,8 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 - 26 Dec 2026, Bertuğ: a trendy idea goes out on its day, and a waiting post is pulled forward when the news makes it fit. Until then the radar did the opposite: "we have that already", and woke nobody.
 
+- 27 Dec 2026, Bertuğ: "We will use famous people cause its also a magazine page. Lets work on that first this is critical." New desk Magazin. The big pages show faces because somebody gave them the pictures or because they take the risk; we ask first and tell the story without a face the same day.
+
 ## From the rights gate (what failed, so nobody does it twice)
 
 - 27 Dec 2026: compare a new post with the stories of the same days too, not only with posts ("geliyorum" stood in a story, a post and the new one). The same clock time in three captions (23.40) is a repeat as well. And open the corner of the photo that the paper leaves free: a flag and foreign letters sat there (N68).

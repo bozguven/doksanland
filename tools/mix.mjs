@@ -5,7 +5,7 @@
 // towards the average and its luckiest post does not count, so one hit changes nothing. A step is at most 5 points a week; every desk keeps a small place, or we would never learn.
 import { readFileSync, writeFileSync } from 'node:fs';
 const D = 'clients/doksanland/', J = (f) => JSON.parse(readFileSync(D + f, 'utf8'));
-const MIN_POSTS = 20, MIN_REACH = 3000, MIN_DESK = 4, STEP = 5, PULL = 400, FLOOR = { gundem: 20, trend: 10, mizah: 10, yasam: 5, nostalji: 5, yapay: 5, repost: 0 }, CEIL = 40, TOP = { yapay: 15 }; // a page of real photos
+const MIN_POSTS = 20, MIN_REACH = 3000, MIN_DESK = 4, STEP = 5, PULL = 400, FLOOR = { gundem: 20, trend: 10, mizah: 10, yasam: 5, magazin: 5, nostalji: 5, yapay: 5, repost: 0 }, CEIL = 40, TOP = { yapay: 15 }; // a page of real photos
 export function next(mix, posts) {
   const tot = posts.reduce((a, p) => ({ r: a.r + p.reach, s: a.s + (p.shares || 0), l: a.l + (p.likes || 0), v: a.v + (p.saves || 0) }), { r: 0, s: 0, l: 0, v: 0 }), score = {};
   for (const d of Object.keys(mix)) {
