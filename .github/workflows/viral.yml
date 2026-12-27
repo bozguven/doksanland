@@ -22,8 +22,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
       - run: node tools/publish/viral.mjs "$KEY" "$HANDLE" "$LINK"
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
       - name: Contact sheet
         run: |
           ffprobe -v error -show_entries stream=codec_type,width,height,duration -of csv=p=0 "clip-$KEY.mp4"
