@@ -341,6 +341,14 @@
    "at": "2027-01-03 14:37",
    "how": "Together with fotograf: the bag full of bags, the drawer with old cables, the key nobody knows and three more. New photos, none from our other posts. Then editor and rights gate; date 24 January.",
    "state": "planned"
+  },
+  {
+   "id": "faces-day-check",
+   "name": "Search the news before a famous face or a sensitive scene goes out",
+   "desk": "haklar-guvenlik",
+   "at": "2026-12-29 08:30",
+   "how": "Morning of the day, web search: N80 Mariah Carey 29 Dec, N82 Macaulay Culkin 31 Dec, N87 Melissa Vargas 2 Jan, N83 Timothée Chalamet 3 Jan, N81 Robert Downey Jr. 7 Jan, N85 gas and carbon monoxide 14 Jan, N86 earthquake 30 Jan. Sad or legal news: hold the post. After each one set `at` to the morning of the next one.",
+   "state": "planned"
   }
  ],
  "ran": {
