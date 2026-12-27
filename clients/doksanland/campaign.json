@@ -2519,7 +2519,7 @@
         "id": "4650417888346814",
         "title": "Blue Danube",
         "artist": "Mike Block",
-        "alt": "2360424210925601",
+        "alt": "2124222354497919",
         "source": "Instagram Audio API"
       },
       "notes": "Was an open place for a trend; this week everybody asks this question, and Yaşam is below its share. The trend of the week goes out on 28 Dec (N55)."
@@ -3329,6 +3329,21 @@
       ],
       "needs": [],
       "status": "draft"
+    },
+    {
+      "id": "N62",
+      "date": "2026-12-29",
+      "time": "15:08",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "caption_tr": "",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "credit": null
     }
   ]
 }
