@@ -944,7 +944,8 @@
   "text": "Kardeşini dövme,\nşarj aletini sakla.",
   "at": "top",
   "type": "duz",
-  "layer": "text"
+  "layer": "text",
+  "down": -52
  },
  {
   "id": "n56-1",
@@ -974,7 +975,8 @@
   "text": "“Yılbaşında\nneredesin?”",
   "at": "top",
   "type": "duz",
-  "layer": "text"
+  "layer": "text",
+  "down": -52
  },
  {
   "id": "n36-2-text",
@@ -983,13 +985,14 @@
   "text": "“Burada.”",
   "at": "top",
   "type": "duz",
-  "layer": "text"
+  "layer": "text",
+  "down": -52
  },
  {
   "id": "n58-1",
   "format": "post",
   "photo": "beagle-masa",
-  "text": "Beklenen açıklama geldi:\nyarın pazartesi.",
+  "text": "Beklenen\naçıklama geldi:\nyarın pazartesi.",
   "at": "top"
  },
  {
