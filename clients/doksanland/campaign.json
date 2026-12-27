@@ -4558,11 +4558,12 @@
         "n80-1"
       ],
       "credit": null,
-      "needs": [
-        "rights gate"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:47:00+03:00"
+      },
       "star": "insan",
       "hook": "All I Want for Christmas Is You is No. 1 of the Billboard Hot 100 dated 26 December 2026, 25th week; Christmas is over",
       "sources": [
@@ -4576,10 +4577,9 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:18Z",
-        "why": "A singer with opening hours like an ice cream shop: understood at once, a face everybody knows, and it only works while the song still rings in our ears. It takes a made place, so the evening stays open.",
-        "over": "N34 for the place on 29 December",
-        "of": "1bqqle2"
+        "at": "2026-12-27T22:46Z",
+        "why": "A singer with opening hours like a shop is understood at once, and the novel letters give the end of her season the right false drama; it only works while the song is still in our ears.",
+        "of": "1fbmq3c"
       },
       "moved": [
         {
@@ -4597,6 +4597,12 @@
           "film"
         ],
         "why": "novel letters give the end of a season its false drama; the headline turns Mariah into MARİAH, the film title loses the opening hours"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:47:00+03:00",
+        "note": "Hot 100 dated 26 Dec 2026: No. 1, 25 weeks in total (Creative Disc, Eastern Herald read); chart date and source stand in the caption; Commons log OK, CC BY 4.0 with address and change note; public stage; no letters or bystanders; no sad news found, the song lawsuit ended in her favour."
       }
     },
     {
@@ -4613,11 +4619,12 @@
         "n82-1"
       ],
       "credit": null,
-      "needs": [
-        "rights gate"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:47:00+03:00"
+      },
       "star": "insan",
       "hook": "New Year's Eve, when every house is full; a new Home Alone with Culkin is reported to be in early development",
       "sources": [
@@ -4631,10 +4638,9 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:18Z",
-        "why": "The film everybody knows from these weeks, turned into what we all wish for on a full evening. The grown-up face and the caption with eleven guests make it land.",
-        "over": "N38 on 31 December",
-        "of": "12guya6"
+        "at": "2026-12-27T22:46Z",
+        "why": "On the evening when every house is full, being home alone is what we all wish for, and the big last line now lands that wish by itself.",
+        "of": "zijw79"
       },
       "moved": [
         {
@@ -4652,12 +4658,18 @@
           "karisik"
         ],
         "why": "the wish of 2026 is the punchline and stands alone in the big last line; labels made both years equal"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:47:00+03:00",
+        "note": "'hayalimiz' is in, so it reads as us and not as his quote; new film in early development (FOX 4, Manşet Haber read); Turkish title right; public Q&A, adult; Commons log OK, CC BY 4.0 with address and change note; no bad news about him found."
       }
     },
     {
       "id": "N83",
       "date": "2027-01-03",
-      "time": "11:52",
+      "time": "13:46",
       "desk": "magazin",
       "channel": "instagram",
       "format": "post",
@@ -4668,11 +4680,12 @@
         "n83-1"
       ],
       "credit": null,
-      "needs": [
-        "rights gate"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:47:00+03:00"
+      },
       "star": "insan",
       "hook": "Dune: Part Three is in cinemas in Türkiye since 18 December 2026, best opening of the series here",
       "sources": [
@@ -4686,9 +4699,9 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:18Z",
-        "why": "A world star on the cover, and all that counts is that he wears his hat. That is every mother, and the look carries the joke.",
-        "of": "1yru4vb"
+        "at": "2026-12-27T22:46Z",
+        "why": "A world star on the cover, and the only news is that he wears his hat: every mother will send this, and the small cover lines make it better.",
+        "of": "1ue9gso"
       },
       "design": {
         "tried": [
@@ -4697,6 +4710,12 @@
           "altyazi"
         ],
         "why": "a mother's sentence treated as the cover story of the month; as a plain line it was only advice"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:47:00+03:00",
+        "note": "PASS after the move past 12:34: five days after N65; the rest checked on 28 Dec."
       }
     },
     {
@@ -4713,11 +4732,12 @@
         "n84-1"
       ],
       "credit": null,
-      "needs": [
-        "rights gate: new lettering, look again"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:47:00+03:00"
+      },
       "star": "insan",
       "subjects": [
         "=dosya"
@@ -4726,9 +4746,9 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:18Z",
-        "why": "Everything we put off in December sits behind her as a mountain, and she drinks her tea. A strong picture for the first hour of the first working day.",
-        "of": "1t8fjqj"
+        "at": "2026-12-27T22:46Z",
+        "why": "Everybody has said this sentence in December, and the two small labels leave the mountain of files and her tired face to answer it on the first working morning.",
+        "of": "102rp53"
       },
       "moved": [
         {
@@ -4745,6 +4765,12 @@
           "film"
         ],
         "why": "two short labels leave the mountain of files bright and whole; the big letters covered its top"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:47:00+03:00",
+        "note": "New lettering seen: labels leave face and files free; no readable or half letters, hands and glass in order; nobody known comes to mind; invented adult; caption ends with 'Görsel: yapay zeka', source ai."
       }
     },
     {
@@ -4761,23 +4787,25 @@
         "n85-1"
       ],
       "credit": null,
-      "needs": [
-        "rights gate: new lettering, look again"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:47:00+03:00"
+      },
       "star": "insan",
       "subjects": [
         "kombi",
-        "doğalgaz"
+        "doğalgaz",
+        "karbonmonoksit"
       ],
       "send_to": "the sibling who turned it up",
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:18Z",
-        "why": "A father investigating half a degree with a magnifying glass is a scene from every home, played completely seriously. It gets a week of its own, away from the stove and the other invented people.",
-        "of": "hrxv3j"
+        "at": "2026-12-27T22:46Z",
+        "why": "A father investigates half a degree like a crime, and the headline with the yellow marker matches the tape in front of him; every family has this man.",
+        "of": "pz304h"
       },
       "moved": [
         {
@@ -4794,6 +4822,12 @@
           "film"
         ],
         "why": "a headline turns half a degree into the news of the house, the marker points at the crime"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:47:00+03:00",
+        "note": "New lettering seen, KOMBİYE with its dot; thermostat, notebook and tape without letters; hands in order; nobody known comes to mind; temperature only, no prices; AI line and source ai. Search gas and carbon monoxide news on 14 January before it goes out."
       }
     },
     {
@@ -4810,22 +4844,25 @@
         "n86-1"
       ],
       "credit": null,
-      "needs": [
-        "rights gate: new lettering, look again"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:47:00+03:00"
+      },
       "star": "insan",
       "subjects": [
-        "=misafir"
+        "=misafir",
+        "çadır",
+        "deprem"
       ],
       "send_to": "the mother who says goodbye for an hour",
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:19Z",
-        "why": "The guests camping at the door need distance to the guest receipt, or the second one is only a repeat. A Saturday evening is still the right moment.",
-        "of": "1w6h0cd"
+        "at": "2026-12-27T22:46Z",
+        "why": "The calm film title and 'Üçüncü gün.' turn a goodbye at the door into a series, and the tent and the teapot tell the rest without a word.",
+        "of": "3rzhg2"
       },
       "moved": [
         {
@@ -4848,6 +4885,12 @@
           "film"
         ],
         "why": "an opening title and a day number turn a goodbye at the door into a series"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:47:00+03:00",
+        "note": "New lettering seen; four invented adults, hands in order, no letters or brands; 17 days after N71, 24 after N14; AI line and source ai. A tent beside a worn wall: search earthquake news on 30 January before it goes out."
       }
     },
     {
@@ -4922,7 +4965,7 @@
     },
     {
       "id": "N81",
-      "date": "2027-01-05",
+      "date": "2027-01-07",
       "time": "14:23",
       "desk": "magazin",
       "channel": "instagram",
@@ -4934,11 +4977,12 @@
         "n81-1"
       ],
       "credit": null,
-      "needs": [
-        "rights gate"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:47:00+03:00"
+      },
       "star": "insan",
       "hook": "Avengers: Doomsday had the best opening weekend in Türkiye in five years, 18 to 20 December 2026",
       "sources": [
@@ -4954,9 +4998,9 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:23Z",
-        "why": "A face everybody knows at once, and a look like the first day back in the old office: the line about the new position fits it perfectly. It goes out in the first working week, while his film is in the cinemas.",
-        "of": "13vhwtf"
+        "at": "2026-12-27T22:46Z",
+        "why": "Everybody knows the face, and his look is exactly the first day back in the old office, with the small label leaving it free; on Thursday it no longer stands right behind two other office jokes, one of them with the same white label.",
+        "of": "y5f5tr"
       },
       "moved": [
         {
@@ -4979,6 +5023,12 @@
           "manset"
         ],
         "why": "a small label leaves his whole face free, and the look on it is half of the joke; the big letters covered his chin"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:47:00+03:00",
+        "note": "Iron Man gone in Endgame, back as Doctor Doom (Variety, Gulf News read); Doomsday opening read at Box Office Türkiye; Commons log OK, CC BY 2.0 with title, address and change note, year 2012 named; bystander is a blurred adult, poster unreadable; third-person line, not a quote; no sad or legal news found."
       }
     },
     {
@@ -4995,11 +5045,12 @@
         "n87-1"
       ],
       "credit": null,
-      "needs": [
-        "rights gate"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T01:47:00+03:00"
+      },
       "star": "insan",
       "hook": "Volleyball World's list of the best players of 2026, first place, completed on 27 December 2026",
       "sources": [
@@ -5011,13 +5062,13 @@
         "=voleybol"
       ],
       "send_to": "whoever in the house watches the milk",
-      "notes": "N72 told the news as a chart without a face on 27 Dec; this one is about us and the milk, the news is only in the caption.",
+      "notes": "N72 told the news as a chart without a face on 27 Dec; this one is about us and the milk, the news is only in the caption. Never this picture near a product or a partner; nothing about her health in comments.",
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:18Z",
-        "why": "The jump and the milk fit so perfectly that you laugh before you read the caption. A famous face, a warm joke and a sentence people will use themselves. Best post of this round.",
-        "of": "3i8kfh"
+        "at": "2026-12-27T22:46Z",
+        "why": "The jump is exactly how we run to the milk, and the one huge 'ben' lands like she does; it is the strongest of the eight.",
+        "of": "he62nz"
       },
       "moved": [
         {
@@ -5035,6 +5086,12 @@
           "film"
         ],
         "why": "the sentence runs up and lands on one huge \"ben\", like the jump does; the label only cut it in two"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T01:47:00+03:00",
+        "note": "Vargas first on Volleyball World's 2026 list (Voleybol Gündem read, more Turkish papers in the search); ball girl at the lower left and the second spot are blurred, no child recognisable; league match; Commons log OK, CC BY 4.0 with address and change note; the milk joke is about us; N72 told the same news six days earlier with another joke."
       }
     },
     {
