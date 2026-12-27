@@ -3497,13 +3497,13 @@
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "Televizyon yeni yıla erken girmiş. “Sonunu söylemeyin.” (aile grubu)",
+      "title": "Televizyon yeni yıla erken girmiş. “Söylemeyin, izleyeceğim.” (aile grubu)",
       "caption_tr": "babam 2027'yi 31 Aralık'ta herkesle beraber öğrenecek.\n\nO Ses Türkiye Yılbaşı Özel perşembe akşamı TV8'de. jüride Murat Boz var.\n\nKaynak: Milli Gazete, Sporx",
       "visuals": [
         "n62-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "credit": null,
       "star": "yazi",
       "sources": [
@@ -3516,7 +3516,17 @@
         "yılbaşı programı"
       ],
       "send_to": "the family group",
-      "notes": "First post of the desk Magazin, 27 Dec 2026. No face, no TV frame. The taping date and Murat Boz's own announcement are confirmed; the rest of the jury and the guests only by reports, so they are not in it."
+      "notes": "First post of the desk Magazin, 27 Dec 2026. No face, no TV frame. The taping date and Murat Boz's own announcement are confirmed; the rest of the jury and the guests only by reports, so they are not in it.",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T12:58:03+03:00",
+        "note": "Taping 20 Dec, airing 31 Dec on TV8 and Murat Boz on the jury confirmed by Milli Gazete and Sporx; no face, no TV frame; repeat with N56 removed; a second, independent gate judged the changed line; n62-check on 29 Dec must be clean"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T12:58:03+03:00"
+      }
     },
     {
       "id": "N63",
