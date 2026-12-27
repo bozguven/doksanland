@@ -55,6 +55,7 @@ clients/doksanland/
   styles.json       our thirteen looks and the limits for variety (tools/looks.mjs; desk Tasarım, new look every Sunday)
   learned.md        our numbers by desk, format, music, hour (tools/learn.mjs, after every count)
   permissions.json  every request to use somebody's work, and its answer (tools/permissions.mjs, rules in permission-mail.md)
+  viral-video.md    how the big pages get viral videos, what the law and Instagram say, our order of steps
   suggestions.json  what became of our two choosers' picks, in our own words (tools/suggest.mjs); the picks themselves are private, in the draft release `inbox`
   konuk-notes.md    the second chooser's own taste, only for the desk konuk
   services.json     everything we run on, its plan and its limit; usage.json: what we used (tools/usage.mjs, no AI). Page Usage of the control room
