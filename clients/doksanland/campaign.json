@@ -3117,7 +3117,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-26T17:00:05+03:00"
@@ -3141,6 +3141,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-26T17:00:05+03:00",
         "note": "Three slides opened at 1080x1350 and zoomed: adult hand only, no child, name or plate found; three Pexels pages opened, free, authors match; Onedio (26 Dec) opened, trend phrase exact; bread sentence confirmed by a page title only, page not opened; originals at 2200 px blocked, compared with 700 px copies; reddish streak under the dog’s eye read as tear staining; no repeat in 14 days"
+      },
+      "attempts": {
+        "instagram_carousel": 1
+      },
+      "published": {
+        "instagram_carousel": {
+          "id": "18359095603271224",
+          "at": "2026-12-27T08:38:29.699Z"
+        }
       }
     },
     {
