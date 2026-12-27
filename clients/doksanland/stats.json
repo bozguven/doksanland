@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27T22:11:00.066Z",
- "followers": 10,
+ "at": "2026-12-27T22:40:57.909Z",
+ "followers": 11,
  "posts_count": 13,
  "account": {
   "d7": {
@@ -8,7 +8,7 @@
    "reach": 596,
    "accounts_engaged": 18,
    "total_interactions": 216,
-   "profile_views": 142,
+   "profile_views": 143,
    "shares": 81,
    "saves": 1
   },
@@ -17,7 +17,7 @@
    "reach": 596,
    "accounts_engaged": 18,
    "total_interactions": 216,
-   "profile_views": 142,
+   "profile_views": 143,
    "shares": 81,
    "saves": 1
   },
@@ -67,11 +67,11 @@
    "views": 522,
    "reach": 225,
    "interactions": 66,
-   "visits": 38
+   "visits": 39
   },
   {
    "day": "2026-12-28",
-   "followers": 10,
+   "followers": 11,
    "posts": 13
   }
  ],
