@@ -1,5 +1,6 @@
 // Renders the visuals in clients/<client>/visuals.json to out/<client>/ (PNG, plus JPG for Instagram).
 //   node render.mjs [client] [visual-id ...]
+// An entry with "look" uses templates/looks.html (the other looks, clients/doksanland/styles.json).
 // An entry with "photo" uses templates/photo.html (real photo); an entry with "kind" uses templates/card.html (charts, lists).
 import { createRequire } from 'node:module';
 import { readFileSync, mkdirSync, existsSync } from 'node:fs';
@@ -26,6 +27,7 @@ export function photoUrl(key) {
   // our own AI pictures: from the copy of the branch ai-images in out/ai (GitHub refuses to serve them to its own machines now and then)
   const own = resolve(here, 'out/ai', (p.url || '').split('/').pop());
   if (p.source === 'ai' && existsSync(own)) return pathToFileURL(own).href;
+  const seen = resolve(here, 'out/look', `p${p.id}.jpg`); if (process.env.DRAFT && existsSync(seen)) return pathToFileURL(seen).href;   // DRAFT=1: small copies from the branch clip-look, only to look at a layout
   return process.env.PHOTO_PLACEHOLDER || p.url;
 }
 
@@ -37,11 +39,11 @@ for (const v of visuals) {
   try {
     if (v.clip && !clips[v.clip]?.license) throw new Error(`clip "${v.clip}" has no licence in clips.json`);
     for (const k of Object.keys(v)) if (typeof v[k] === 'string') v[k] = plain(v[k]); // no hats on letters
-    const card = v.photo ? { ...v, photo_url: photoUrl(v.photo) } : v.clip ? { ...v, layer: 'text' } : v;
+    const card = v.photo ? { ...v, photo_url: photoUrl(v.photo), ...(v.photo2 && { photo2_url: photoUrl(v.photo2) }) } : v.clip ? { ...v, layer: 'text' } : v;
     await page.addInitScript((c) => { window.CARD = c; }, card);
-    await page.goto(pathToFileURL(resolve(here, 'templates', v.chat ? 'chat.html' : v.photo || v.clip ? 'photo.html' : 'card.html')).href);
+    await page.goto(pathToFileURL(resolve(here, 'templates', v.look ? 'looks.html' : v.chat ? 'chat.html' : v.photo || v.clip ? 'photo.html' : 'card.html')).href);
     await page.waitForSelector('body[data-ready]', { timeout: 45000, state: 'attached' });
-    if (await page.evaluate(() => document.body.dataset.ready) !== '1') throw new Error('photo did not load');
+    const ok = await page.evaluate(() => document.body.dataset.ready); if (ok !== '1') throw new Error(ok === 'too long' ? 'the text runs off the paper: shorten it' : 'photo did not load');
     const el = page.locator('.card');
     await el.screenshot({ path: resolve(outDir, `${v.id}.png`), omitBackground: !!v.clip || v.layer === 'text' || !!v.transparent });
     if (!v.layer && !v.clip) await el.screenshot({ path: resolve(outDir, `${v.id}.jpg`), type: 'jpeg', quality: 93 });

@@ -993,7 +993,8 @@
           "id": "18039919439857277",
           "at": "2026-12-24T16:36:54.224Z"
         }
-      }
+      },
+      "star": "insan"
     },
     {
       "id": "N02",
@@ -1032,7 +1033,8 @@
           "id": "18391379167237305",
           "at": "2026-12-25T05:43:41.644Z"
         }
-      }
+      },
+      "star": "hayvan"
     },
     {
       "id": "N03",
@@ -1069,7 +1071,8 @@
           "id": "18234424438339645",
           "at": "2026-12-26T16:38:08.047Z"
         }
-      }
+      },
+      "star": "esya"
     },
     {
       "id": "N04",
@@ -1138,7 +1141,8 @@
       "subjects": [
         "walkman",
         "kasetçalar"
-      ]
+      ],
+      "star": "esya"
     },
     {
       "id": "N06",
@@ -1164,7 +1168,7 @@
     {
       "id": "N07",
       "date": "2027-01-03",
-      "time": "20:08",
+      "time": "13:08",
       "desk": "nostalji",
       "channel": "instagram",
       "format": "post",
@@ -1207,7 +1211,9 @@
           "on": "2026-12-26T07:36",
           "why": "the snail's first run (N47) is on 2 January: two koşusu lines on one day look like a repeat"
         }
-      ]
+      ],
+      "star": "esya",
+      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2027-01-03 20:08: stands between two animals."
     },
     {
       "id": "N08",
@@ -1233,7 +1239,8 @@
         "=soba",
         "sobalı",
         "=sobadan"
-      ]
+      ],
+      "star": "esya"
     },
     {
       "id": "N09",
@@ -1257,7 +1264,8 @@
       "stock": true,
       "subjects": [
         "mandalina"
-      ]
+      ],
+      "star": "esya"
     },
     {
       "id": "N10",
@@ -1274,19 +1282,21 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "retired",
       "approval": {
         "bertug": "2026-12-24"
       },
       "subjects": [
         "kaplumbağa"
       ],
-      "fixed": "before New Year"
+      "fixed": "before New Year",
+      "star": "hayvan",
+      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Taken out: its line belongs to the days before New Year and there the note on the fridge stands now."
     },
     {
       "id": "N11",
-      "date": "2027-01-04",
-      "time": "10:21",
+      "date": "2027-01-23",
+      "time": "14:36",
       "desk": "mizah",
       "channel": "instagram",
       "format": "post",
@@ -1306,7 +1316,9 @@
       "subjects": [
         "sesli mesaj",
         "telefonda konuş"
-      ]
+      ],
+      "star": "hayvan",
+      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2027-01-04 10:21: a timeless joke can wait."
     },
     {
       "id": "N12",
@@ -1326,7 +1338,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "retired",
       "approval": {
         "bertug": "2026-12-24"
       },
@@ -1334,7 +1346,9 @@
         "=kedi",
         "kediler"
       ],
-      "fixed": "last days of the year"
+      "fixed": "last days of the year",
+      "star": "hayvan",
+      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Taken out: the summary of the year comes as numbers now (N66)."
     },
     {
       "id": "N14",
@@ -1391,7 +1405,8 @@
           "why": "the evening before is a cat Reel too (N24); a quiet Wednesday has nothing yet"
         }
       ],
-      "notes": "New caption on 27 Dec: the old one made the same second joke as N24 (mother saw it)."
+      "notes": "New caption on 27 Dec: the old one made the same second joke as N24 (mother saw it).",
+      "star": "hayvan"
     },
     {
       "id": "N13",
@@ -1442,7 +1457,8 @@
         }
       },
       "notes": "Silent, but it stays: Bertuğ, 25 Dec 16:13 Paris.",
-      "silent_ok": "Bertuğ, 25 Dec 2026: it stays"
+      "silent_ok": "Bertuğ, 25 Dec 2026: it stays",
+      "star": "hayvan"
     },
     {
       "id": "N15",
@@ -1526,7 +1542,8 @@
       "subjects": [
         "misafir",
         "çay demle"
-      ]
+      ],
+      "star": "esya"
     },
     {
       "id": "N17",
@@ -1569,7 +1586,8 @@
       "stock": true,
       "subjects": [
         "ördek"
-      ]
+      ],
+      "star": "hayvan"
     },
     {
       "id": "N01S",
@@ -2009,7 +2027,8 @@
         "state": "done",
         "reason": "went out without its song; Bertuğ in the chat, 25 Dec 16:13 Paris: repost the owl",
         "asked": "2026-12-25"
-      }
+      },
+      "star": "hayvan"
     },
     {
       "id": "N23",
@@ -2065,12 +2084,13 @@
           "at": "2026-12-26T08:47:11.451Z",
           "sound": "MUSIC"
         }
-      }
+      },
+      "star": "yer"
     },
     {
       "id": "N24",
-      "date": "2027-01-01",
-      "time": "21:12",
+      "date": "2027-01-13",
+      "time": "20:41",
       "desk": "mizah",
       "channel": "instagram",
       "format": "reel",
@@ -2109,12 +2129,14 @@
           "why": "a sibling joke goes out tomorrow with the trend of the week (N55); on New Year's Day everybody is at home with the family"
         }
       ],
-      "gate_move": "27 Dec: new date checked by haklar-guvenlik, words unchanged"
+      "gate_move": "27 Dec: new date checked by haklar-guvenlik, words unchanged",
+      "star": "hayvan",
+      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2027-01-01 21:12: a timeless joke can wait."
     },
     {
       "id": "N25",
-      "date": "2026-12-29",
-      "time": "17:37",
+      "date": "2027-01-18",
+      "time": "19:22",
       "desk": "yasam",
       "channel": "instagram",
       "format": "reel",
@@ -2147,7 +2169,9 @@
       },
       "subjects": [
         "kapı zili"
-      ]
+      ],
+      "star": "hayvan",
+      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2026-12-29 17:37: a timeless joke can wait."
     },
     {
       "id": "N26",
@@ -2164,7 +2188,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "retired",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-25T10:34:34+03:00"
@@ -2183,7 +2207,9 @@
         "at": "2026-12-25T10:34:34+03:00",
         "note": "Round 2: author read on the Pexels page"
       },
-      "fixed": "New Year's Eve"
+      "fixed": "New Year's Eve",
+      "star": "hayvan",
+      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Taken out: a second animal on New Year's Eve; the notice on the wall takes the late place."
     },
     {
       "id": "N27",
@@ -2303,7 +2329,8 @@
           "id": "18001345925839722",
           "at": "2026-12-26T13:52:42.292Z"
         }
-      }
+      },
+      "star": "hayvan"
     },
     {
       "id": "N31",
@@ -2348,7 +2375,8 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-26T10:44:39+03:00",
         "note": "Five words and vote end (Tue 29 Dec, 17.30) match NTV and Euronews; Pexels page: Attila Oláh, free licence; new render seen every second, face free; both songs OK; no clash in 14 days"
-      }
+      },
+      "star": "hayvan"
     },
     {
       "id": "N32",
@@ -2386,12 +2414,13 @@
           "id": "18104557526212835",
           "at": "2026-12-25T17:58:28.154Z"
         }
-      }
+      },
+      "star": "esya"
     },
     {
       "id": "N33",
-      "date": "2026-12-28",
-      "time": "10:43",
+      "date": "2026-12-30",
+      "time": "13:52",
       "desk": "gundem",
       "channel": "instagram",
       "format": "carousel",
@@ -2422,19 +2451,20 @@
         "2027 tatil"
       ],
       "fixed": "the Monday before 1 January (a Friday)",
-      "notes": "Dates checked at two sources and by weekday. Only what the calendar does to work; no joke about the days themselves or about the feast. 15 July is left out on purpose.",
+      "notes": "Dates checked at two sources and by weekday. Only what the calendar does to work; no joke about the days themselves or about the feast. 15 July is left out on purpose. 27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2026-12-28 10:43: more room between two animals.",
       "credit": null,
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-26T10:44:39+03:00",
         "note": "Dates match CottGroup and calendar; 6 new slides seen, no names or people; 4 of 6 Pexels authors read by the gate, Ospina and Croes by the desk only; calendar facts, no joke on the feast"
-      }
+      },
+      "star": "hayvan"
     },
     {
       "id": "N34",
       "date": "2026-12-29",
-      "time": "12:34",
+      "time": "17:37",
       "desk": "trend",
       "channel": "instagram",
       "format": "post",
@@ -2461,13 +2491,14 @@
         "=üzüm ritüel"
       ],
       "fixed": "before New Year's Eve",
-      "notes": "Ritual of New Year's Eve, back in the news since 21 Dec 2026; it rises until the 31st, so three days ahead is right. First version was a clip with a dog and a person who may be a child: refused by the rights gate.",
+      "notes": "Ritual of New Year's Eve, back in the news since 21 Dec 2026; it rises until the 31st, so three days ahead is right. First version was a clip with a dog and a person who may be a child: refused by the rights gate. 27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2026-12-29 12:34: more room between two animals, still two days before the ritual.",
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-26T10:44:39+03:00",
         "note": "New photo, no person; Pexels page: Helena Jankovičová Kováčová, free licence; ritual under the table confirmed at mansethaber (21 Dec); text off the face; no same joke in 14 days"
-      }
+      },
+      "star": "hayvan"
     },
     {
       "id": "N35",
@@ -2498,7 +2529,8 @@
       },
       "subjects": [
         "dondurma kutu"
-      ]
+      ],
+      "star": "esya"
     },
     {
       "id": "N36",
@@ -2514,7 +2546,7 @@
         "video:reel-n36"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "retired",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T10:41:26+03:00"
@@ -2533,13 +2565,14 @@
         "alt": "2124222354497919",
         "source": "Instagram Audio API"
       },
-      "notes": "Was an open place for a trend; this week everybody asks this question, and Yaşam is below its share. The trend of the week goes out on 28 Dec (N55).",
+      "notes": "Was an open place for a trend; this week everybody asks this question, and Yaşam is below its share. The trend of the week goes out on 28 Dec (N55). 27 Dec 2026, Bertuğ: animals all the time and every post the same look. Taken out: a third animal that week.",
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-27T10:41:26+03:00",
         "note": "17 frames plus both sides of the line change at 3.4 s: line never on the face, no person, no sign. Pexels page: Joolsmagools, Free. No other koala or same punchline within 14 days."
-      }
+      },
+      "star": "hayvan"
     },
     {
       "id": "N37",
@@ -2588,7 +2621,8 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-26T10:44:39+03:00",
         "note": "Forecast words found at CNN Türk (2024) and BirGün (2021); Pexels author and free licence read; new render seen, no plates or names; both songs OK. Check storm news on 30 Dec before it goes out"
-      }
+      },
+      "star": "yer"
     },
     {
       "id": "N38",
@@ -2625,7 +2659,8 @@
       "subjects": [
         "yarım gün"
       ],
-      "fixed": "31 December"
+      "fixed": "31 December",
+      "star": "yer"
     },
     {
       "id": "N39",
@@ -2665,7 +2700,8 @@
           "on": "2026-12-27T07:20",
           "why": "a cat as building manager twelve days after the cat sticker in the building group (N54): too close, says the rights gate"
         }
-      ]
+      ],
+      "star": "hayvan"
     },
     {
       "id": "N40",
@@ -2702,7 +2738,8 @@
           "id": "17923762317540520",
           "at": "2026-12-25T16:24:19.872Z"
         }
-      }
+      },
+      "star": "insan"
     },
     {
       "id": "N41",
@@ -2752,7 +2789,8 @@
           "at": "2026-12-25T15:20:08.133Z",
           "sound": "MUSIC"
         }
-      }
+      },
+      "star": "hayvan"
     },
     {
       "id": "N42",
@@ -2786,7 +2824,8 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-26T23:43:21+03:00",
         "note": "Retouched original and new render seen at full size: badges, stickers and letters gone, no visible spots. No recognisable face, AI source and caption line set, Wednesday right, no duplicate."
-      }
+      },
+      "star": "esya"
     },
     {
       "id": "N43",
@@ -2833,7 +2872,8 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-26T23:43:21+03:00",
         "note": "Sat 16 Jan 2027 checked: no other donkey, proverb or ex joke within 14 days, no other chooser pick that day. Pexels licence and author read on the page, proverb wording found in several sources."
-      }
+      },
+      "star": "hayvan"
     },
     {
       "id": "N44",
@@ -2948,7 +2988,8 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-26T23:43:21+03:00",
         "note": "Own castle, no film design or logo, only the name used. New caption makes no claim about the series. AI source and label line set, Monday right. News check on 4 Jan stays open in needs."
-      }
+      },
+      "star": "yer"
     },
     {
       "id": "N47",
@@ -2961,7 +3002,7 @@
       "visuals": [
         "video:reel-n47"
       ],
-      "status": "approved",
+      "status": "retired",
       "send_to": "the friend who starts running on 2 January and shares every run",
       "subjects": [
         "=salyangoz",
@@ -2988,7 +3029,9 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-26T10:44:39+03:00",
         "note": "Pexels page: Street Donkey, free licence; new render seen every second, nothing readable, no people; both songs OK; no factual claim; Saturday right; N07 now on 3 Jan, no snail in 14 days"
-      }
+      },
+      "star": "hayvan",
+      "notes": "27 Dec 2026, Bertuğ: animals all the time and every post the same look. Taken out: an animal beside another one."
     },
     {
       "id": "N48",
@@ -3157,7 +3200,8 @@
         "id": "17971668219239080",
         "kept": "18359095603271224",
         "at": "2026-12-27T09:06:47.830Z"
-      }
+      },
+      "star": "hayvan"
     },
     {
       "channel": "instagram",
@@ -3203,12 +3247,13 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-27T10:41:26+03:00",
         "note": "Second gate after a FAIL on 27 Dec: clean outline, spelling right, no messenger logo or colours, no private name; five points checked one by one. New date 8 Jan checked: nothing in the chats lies in the future, N39 18 days later."
-      }
+      },
+      "star": "yazi"
     },
     {
       "id": "N55",
       "date": "2026-12-28",
-      "time": "18:24",
+      "time": "14:47",
       "desk": "trend",
       "channel": "instagram",
       "format": "reel",
@@ -3238,7 +3283,7 @@
         "alt": "511511280752446",
         "source": "Instagram Audio API"
       },
-      "notes": "Trend on X since about 23 Dec 2026 (Onedio list of 26 Dec, own topic at eksisozluk with several pages): the sentence \"fakiri dövme, montunu yırt\", adapted to every job and relation. We take only the pattern: our own sentence about siblings, no poverty in it, no user's version. It works without the trend: a squirrel takes something, looks around and runs off with it.",
+      "notes": "Trend on X since about 23 Dec 2026 (Onedio list of 26 Dec, own topic at eksisozluk with several pages): the sentence \"fakiri dövme, montunu yırt\", adapted to every job and relation. We take only the pattern: our own sentence about siblings, no poverty in it, no user's version. It works without the trend: a squirrel takes something, looks around and runs off with it. 27 Dec 2026, Bertuğ: animals all the time and every post the same look. Moved from 2026-12-28 18:24: more room between two animals.",
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
@@ -3248,7 +3293,8 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T10:41:26+03:00"
-      }
+      },
+      "star": "hayvan"
     },
     {
       "id": "N56",
@@ -3284,7 +3330,8 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T10:41:26+03:00"
-      }
+      },
+      "star": "hayvan"
     },
     {
       "id": "N58",
@@ -3322,7 +3369,8 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T10:41:26+03:00"
-      }
+      },
+      "star": "hayvan"
     },
     {
       "id": "N57",
@@ -3363,7 +3411,8 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T10:41:26+03:00"
-      }
+      },
+      "star": "hayvan"
     },
     {
       "id": "N60",
@@ -3454,6 +3503,221 @@
       "needs": [],
       "status": "planned",
       "credit": null
+    },
+    {
+      "id": "N63",
+      "date": "2026-12-28",
+      "time": "10:43",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "“Dolapta baklava var. 24 tane. Saydım.” (buzdolabındaki not)",
+      "caption_tr": "tepsi bulundu. boştu, üstü örtülüydü.",
+      "visuals": [
+        "n63-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "credit": null,
+      "star": "yazi",
+      "send_to": "the brother or sister who eats one and says nothing",
+      "subjects": [
+        "=baklava"
+      ]
+    },
+    {
+      "id": "N64",
+      "date": "2026-12-28",
+      "time": "18:24",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "“Az koy.” “Az koydum.”",
+      "caption_tr": "“bitirmedin, beğenmedin mi?”\n\nFotoğraflar: Nicu Cobasnean, ENESFİLM / Pexels",
+      "visuals": [
+        "n64-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "credit": null,
+      "star": "esya",
+      "send_to": "your mother or your aunt",
+      "subjects": [
+        "az koy"
+      ]
+    },
+    {
+      "id": "N65",
+      "date": "2026-12-29",
+      "time": "12:34",
+      "desk": "mizah",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Yılın Kişisi: Çaydanlık (dergi kapağı)",
+      "caption_tr": "ödülünü almaya gelemedi, ocaktaydı.\n\nFotoğraf: Yaşar Başkurt / Pexels",
+      "visuals": [
+        "n65-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "credit": null,
+      "star": "esya",
+      "send_to": "the one who puts the kettle on again at 23.40",
+      "subjects": [
+        "yılın kişisi",
+        "=çaydanlık"
+      ],
+      "fixed": "last days of the year"
+    },
+    {
+      "id": "N66",
+      "date": "2026-12-30",
+      "time": "11:12",
+      "desk": "trend",
+      "channel": "instagram",
+      "format": "carousel",
+      "mode": "auto",
+      "title": "2026 özetin hazır. “Geliyorum” dedin: 214 kere.",
+      "caption_tr": "rakamlar uydurma. utanç gerçek.",
+      "visuals": [
+        "n66-1",
+        "n66-2",
+        "n66-3",
+        "n66-4",
+        "n66-5",
+        "n66-6"
+      ],
+      "needs": [],
+      "status": "draft",
+      "credit": null,
+      "star": "yazi",
+      "send_to": "the friend who writes \"geliyorum\" from the sofa",
+      "subjects": [
+        "yıl özeti",
+        "2026 özet"
+      ],
+      "fixed": "last days of the year"
+    },
+    {
+      "id": "N67",
+      "date": "2026-12-31",
+      "time": "11:23",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Yılbaşı sofrası oturma planı",
+      "caption_tr": "itirazlar tatlıdan sonra alınacaktır. kumanda hariç.",
+      "visuals": [
+        "n67-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "credit": null,
+      "star": "insan",
+      "send_to": "the family group, or the cousin at the children's table",
+      "subjects": [
+        "yılbaşı sofra",
+        "oturma planı"
+      ],
+      "fixed": "New Year's Eve"
+    },
+    {
+      "id": "N68",
+      "date": "2026-12-31",
+      "time": "21:52",
+      "desk": "mizah",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Apartman duyurusu: geri sayımda 3 numaranın televizyonu esas alınacaktır",
+      "caption_tr": "merdiven boşluğunda prova 23.40'ta.\n\nFotoğraf: Алексей Виноградов / Pexels",
+      "visuals": [
+        "n68-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "credit": null,
+      "star": "yazi",
+      "send_to": "a neighbour, or the building's group",
+      "subjects": [
+        "geri sayım",
+        "apartman"
+      ],
+      "fixed": "New Year's Eve"
+    },
+    {
+      "id": "N69",
+      "date": "2027-01-01",
+      "time": "11:13",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "1 Ocak, 09.04: “Kalktın mı.” “Uyandırmak istemedim.” (kilit ekranı)",
+      "caption_tr": "telefon sessizdeydi. annem değildi.\n\nFotoğraf: Phil Desforges / Pexels",
+      "visuals": [
+        "n69-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "credit": null,
+      "star": "insan",
+      "send_to": "your brother or sister, who got the same six calls",
+      "subjects": [
+        "1 ocak sabah",
+        "=annem yaz"
+      ],
+      "fixed": "1 January"
+    },
+    {
+      "id": "N70",
+      "date": "2027-01-02",
+      "time": "11:27",
+      "desk": "mizah",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Spor salonu 365, erken kalkmak 364, buzdolabı 0 (yol tabelası)",
+      "caption_tr": "yol üstünde tek tesis var, o da sağda. hep açık.\n\nFotoğraf: Emre Photography / Pexels",
+      "visuals": [
+        "n70-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "credit": null,
+      "star": "yer",
+      "send_to": "the friend who starts sport on 1 January",
+      "subjects": [
+        "yeni yıl kararı",
+        "=spor salonu"
+      ],
+      "fixed": "first days of January"
+    },
+    {
+      "id": "N71",
+      "date": "2027-01-10",
+      "time": "20:17",
+      "desk": "yasam",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Misafirlik fişi: çay x7, “hadi kalkalım” x5, toplam 5 saat",
+      "caption_tr": "asansörde el sallama iade edilemez.\n\nFotoğraf: Faruk Tokluoğlu / Pexels",
+      "visuals": [
+        "n71-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "credit": null,
+      "star": "yazi",
+      "send_to": "the friends who say goodbye for forty minutes",
+      "subjects": [
+        "misafir"
+      ]
     }
   ]
 }

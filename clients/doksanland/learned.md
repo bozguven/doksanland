@@ -22,6 +22,22 @@ Middle post: 83.3 sends, 0.0 saves, 250.0 likes per 1,000 reached.
 | post | 3 | 83.3 | 0.0 | 22 | hint only |
 | reel | 3 | 65.4 | 0.0 | 99 | hint only |
 
+## Look
+
+| Look | Posts | Sends | Saves | Reach | Trust |
+| --- | --- | --- | --- | --- | --- |
+| foto | 4 | 152.8 | 0.0 | 29 | hint only |
+| klip | 3 | 65.4 | 0.0 | 99 | hint only |
+
+## Who plays in it
+
+| Who plays in it | Posts | Sends | Saves | Reach | Trust |
+| --- | --- | --- | --- | --- | --- |
+| hayvan | 3 | 409.1 | 0.0 | 22 | hint only |
+| insan | 2 | 152.8 | 0.0 | 24 | hint only |
+| esya | 1 | 19.3 | 0.0 | 207 | hint only |
+| yer | 1 | 0.0 | 10.1 | 99 | hint only |
+
 ## Music
 
 | Music | Posts | Sends | Saves | Reach | Trust |

@@ -100,6 +100,7 @@ if (cmd === 'today') {
   for (const [d, want] of Object.entries(mix)) { const n = P.filter((i) => i.desk === d).length, is = Math.round(100 * n / (P.length || 1)); console.log(`${d.padEnd(10)} plan ${String(want).padStart(2)}%  now ${String(is).padStart(2)}% (${n})  ${is < want - 5 ? 'too few' : is > want + 5 ? 'too many' : 'ok'}`); }
   const J = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'clients', CLIENT, f), 'utf8')), V = Object.fromEntries(J('visuals.json').map((v) => [v.id, v])), H = J('photos.json').photos, ai = Q.filter((i) => (i.visuals || []).some((q) => H[V[q]?.photo]?.source === 'ai')).length;
   console.log(`AI pictures, all desks together: ${ai} of ${Q.length} (${Math.round(100 * ai / (Q.length || 1))}%, at most 25%)`);
+  const lk = (await import('./looks.mjs')).report(c.items), p = (o) => Object.entries(o).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(', '); console.log(`Looks: ${p(lk.looks)} · who plays: ${p(lk.stars)} · due now: ${lk.due.slice(0, 4).join(', ')} (more: node tools/looks.mjs)`);
 } else if (cmd === 'list') {
   const [from = '0000', to = '9999'] = args;
   for (const i of [...c.items].sort(byTime)) {
@@ -143,6 +144,7 @@ if (cmd === 'today') {
       if (on.filter((x) => x.desk === i.desk && week(x.date) === week(i.date)).length >= 3) no.push('three picks of this chooser in this week already');
       if (on.filter((x) => x.date === i.date).length >= 4) no.push('the day already has four posts'); }
     if (i.mode !== 'auto') no.push(`mode ${i.mode}`);
+    no.push(...(await import('./looks.mjs')).check(c.items, i));   // variety: animals, looks (styles.json)
     const h = (new Date(`${i.date}T${i.time}:00+03:00`) - Date.now()) / 36e5, min = i.desk === 'gundem' ? 1 / 3 : i.today && (i.sources || []).length ? 1 : 6; // `today`: why it only works today. Türkiye is UTC+3 all year
     if (!i.after && h < min) no.push(`goes out in ${h.toFixed(1)} h, Bertuğ must be able to see it ${min < 1 ? '20 minutes' : min === 1 ? 'one hour' : '6 hours'} before`);
     if (no.length) { console.error(`${id} NOT approved: ${no.join(' · ')}`); process.exitCode = 1; continue; }

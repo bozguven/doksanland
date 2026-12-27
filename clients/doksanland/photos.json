@@ -706,6 +706,83 @@
    "shows": "a full glass of tea on a bench of an Istanbul ferry, the sea behind the rail",
    "people": "none",
    "checked": "2026-12-27"
+  },
+  "tabak-az": {
+   "source": "pexels",
+   "id": 19748941,
+   "by": "Nicu Cobasnean",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/gourmet-dinner-with-meat-19748941/",
+   "url": "https://images.pexels.com/photos/19748941/pexels-photo-19748941.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "three tiny bites on a big white restaurant plate",
+   "people": "none",
+   "checked": "2026-12-27"
+  },
+  "tabak-dolu": {
+   "source": "pexels",
+   "id": 8360237,
+   "by": "ENESFİLM",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/close-up-of-a-plate-with-a-variety-of-food-8360237/",
+   "url": "https://images.pexels.com/photos/8360237/pexels-photo-8360237.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "a heaped plate: sarma, borek, kofte, two salads",
+   "people": "only a hand at the edge",
+   "checked": "2026-12-27"
+  },
+  "caydanliklar": {
+   "source": "pexels",
+   "id": 39338767,
+   "by": "Yaşar Başkurt",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/traditional-tea-kettles-in-rustic-kitchen-39338767/",
+   "url": "https://images.pexels.com/photos/39338767/pexels-photo-39338767.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "steel double teapots in a row in a tea kitchen",
+   "people": "none",
+   "checked": "2026-12-27"
+  },
+  "apartman-duvar": {
+   "source": "pexels",
+   "id": 9937634,
+   "by": "Алексей Виноградов",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/mailboxes-in-the-hallway-9937634/",
+   "url": "https://images.pexels.com/photos/9937634/pexels-photo-9937634.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "entrance of an old apartment building, wall half blue half white",
+   "people": "none",
+   "checked": "2026-12-27"
+  },
+  "yol-aksam": {
+   "source": "pexels",
+   "id": 40316442,
+   "by": "Emre Photography",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/scenic-road-at-sunset-with-power-lines-40316442/",
+   "url": "https://images.pexels.com/photos/40316442/pexels-photo-40316442.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "empty road at sunset, power lines, hills",
+   "people": "none",
+   "checked": "2026-12-27"
+  },
+  "yatak-gunes": {
+   "source": "pexels",
+   "id": 15185102,
+   "by": "Phil Desforges",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/sun-shining-on-a-bed-with-white-bed-sheets-15185102/",
+   "url": "https://images.pexels.com/photos/15185102/pexels-photo-15185102.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "unmade bed in the sun",
+   "people": "none",
+   "checked": "2026-12-27"
+  },
+  "koridor-kapi": {
+   "source": "pexels",
+   "id": 8123019,
+   "by": "Faruk Tokluoğlu",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/hallway-of-a-apartment-8123019/",
+   "url": "https://images.pexels.com/photos/8123019/pexels-photo-8123019.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "dark corridor of a flat, open doors",
+   "people": "none",
+   "checked": "2026-12-27"
   }
  }
 }

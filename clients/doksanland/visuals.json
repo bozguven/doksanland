@@ -1025,5 +1025,304 @@
   "photo": "vapur-bank-cay",
   "text": "Cumartesi, 15:52.\nVapur yanaşıyor.\nÇaya yeni başladık.",
   "at": "top"
+ },
+ {
+  "id": "n63-1",
+  "format": "post",
+  "look": "not",
+  "notes": [
+   {
+    "t": "Dolapta baklava var.\n24 tane. Saydım.\nAnnen",
+    "pen": "mavi",
+    "size": 92,
+    "tilt": -2
+   },
+   {
+    "t": "22. eline sağlık",
+    "pen": "kirmizi",
+    "size": 80,
+    "tilt": 1.5,
+    "x": 150
+   },
+   {
+    "t": "21. o bir tane babamdı",
+    "pen": "siyah",
+    "size": 70,
+    "tilt": -1,
+    "x": 10
+   },
+   {
+    "t": "17. hesap makinesi bozuk",
+    "pen": "kursun",
+    "size": 76,
+    "tilt": 1,
+    "x": 70
+   },
+   {
+    "t": "tepsi kimde?",
+    "pen": "mavi",
+    "size": 104,
+    "tilt": -4,
+    "x": 190
+   }
+  ]
+ },
+ {
+  "id": "n64-1",
+  "format": "post",
+  "look": "bolu",
+  "photo": "tabak-az",
+  "focus": "55% 50%",
+  "text": "“Az koy.”",
+  "photo2": "tabak-dolu",
+  "focus2": "50% 58%",
+  "text2": "“Az koydum.”"
+ },
+ {
+  "id": "n65-1",
+  "format": "post",
+  "look": "kapak",
+  "photo": "caydanliklar",
+  "focus": "100% 40%",
+  "zoom": 1.35,
+  "no": "Yıl sonu özel sayısı",
+  "no2": "Aralık 2026",
+  "top": "365 gün. Bir gün izin yok.",
+  "title": "Yılın Kişisi:",
+  "italic": "Çaydanlık",
+  "lines": [
+   "Demlik konuştu: “Üstteyim ama mutlu değilim.”",
+   "Tartışma: Dibinde kalanı kim içecek?",
+   "“Tamam, içmeyeceğim” diyenler, saat 23.40"
+  ]
+ },
+ {
+  "id": "n67-1",
+  "format": "post",
+  "look": "sema",
+  "title": "Yılbaşı sofrası\noturma planı",
+  "table": "iki masa\nbirleştirildi,\nörtü yetmedi",
+  "seats": [
+   {
+    "who": "Kumanda",
+    "note": "Enişte. Geri sayıma kadar kimseye vermez.",
+    "x": 2.5,
+    "y": 3
+   },
+   {
+    "who": "“Ben doydum”",
+    "note": "Teyze. Üç tabak sonra yine doyacak.",
+    "x": 2.5,
+    "y": 27
+   },
+   {
+    "who": "Işık düğmesi",
+    "note": "Kuzen. Yaslanınca salon kararıyor.",
+    "x": 2.5,
+    "y": 51
+   },
+   {
+    "who": "“Bir şey anlatayım”",
+    "note": "Amca. Tatlıya kadar bitmez.",
+    "x": 68.5,
+    "y": 3
+   },
+   {
+    "who": "Tombala",
+    "note": "Hala. Kendi kartını kendi seçti.",
+    "x": 68.5,
+    "y": 27
+   },
+   {
+    "who": "Mutfağa yakın",
+    "note": "Sen. Çay bitince herkes sana bakacak.",
+    "x": 68.5,
+    "y": 51
+   }
+  ],
+  "extra": {
+   "who": "Çocuk masası",
+   "note": "Kuzen, 34 yaşında. Sandalye yetmedi."
+  }
+ },
+ {
+  "id": "n68-1",
+  "format": "post",
+  "look": "duyuru",
+  "photo": "apartman-duvar",
+  "focus": "0% 62%",
+  "zoom": 1.5,
+  "head": "DUYURU",
+  "body": [
+   "Sayın apartman sakinleri,",
+   "Geçen yıl binamız yeni yıla dört ayrı saniyede girmiştir.",
+   "Bu gece geri sayımda 3 numaranın televizyonu esas alınacaktır. Erken sevinen daire ilk toplantıda açıklama yapacaktır."
+  ],
+  "sign": "Yönetim",
+  "pen": "bizimki uydudan,\n6 saniye geç. daire 7"
+ },
+ {
+  "id": "n69-1",
+  "format": "post",
+  "look": "bildirim",
+  "photo": "yatak-gunes",
+  "day": "1 Ocak Cuma",
+  "clock": "09.04",
+  "list": [
+   {
+    "from": "Annem",
+    "t": "Kalktın mı",
+    "at": "08.10"
+   },
+   {
+    "from": "Annem",
+    "t": "Uyandırmak istemedim",
+    "at": "08.11"
+   },
+   {
+    "from": "Annem",
+    "t": "Kalkınca yaz",
+    "at": "08.11"
+   },
+   {
+    "from": "Annem",
+    "t": "Cevapsız arama (6)",
+    "at": "08.12"
+   },
+   {
+    "from": "Annem",
+    "t": "Neyse sen uyu",
+    "at": "09.03"
+   }
+  ]
+ },
+ {
+  "id": "n70-1",
+  "format": "post",
+  "look": "tabela",
+  "ground": "mavi",
+  "photo": "yol-aksam",
+  "focus": "50% 70%",
+  "rows": [
+   {
+    "to": "Spor salonu",
+    "km": "365",
+    "arrow": "up"
+   },
+   {
+    "to": "Erken kalkmak",
+    "km": "364",
+    "arrow": "up"
+   },
+   {
+    "to": "Buzdolabı",
+    "km": "0",
+    "arrow": "right"
+   }
+  ]
+ },
+ {
+  "id": "n71-1",
+  "format": "post",
+  "look": "fis",
+  "photo": "koridor-kapi",
+  "focus": "60% 50%",
+  "head": "MİSAFİRLİK",
+  "sub": "giriş 19.30   “beş dakika uğradık”",
+  "rows": [
+   [
+    "Çay",
+    "x7"
+   ],
+   [
+    "“Zahmet etmeseydin”",
+    "x4"
+   ],
+   [
+    "Meyve tabağı",
+    "x1"
+   ],
+   [
+    "“Hadi kalkalım”",
+    "x5"
+   ],
+   [
+    "Ayakta sohbet",
+    "25 dk"
+   ],
+   [
+    "Kapıda sohbet",
+    "40 dk"
+   ],
+   [
+    "Asansörde el sallama",
+    "x1"
+   ]
+  ],
+  "total": [
+   "TOPLAM",
+   "5 saat"
+  ],
+  "foot": "Bize de bekleriz.\nGelirken boş gelmeyin demedik."
+ },
+ {
+  "id": "n66-1",
+  "format": "post",
+  "look": "ozet",
+  "small": "2026 özetin\nhazır.",
+  "big": "",
+  "sub": "Sen bir yıl boyunca\nbunları yaptın.",
+  "tone": 1,
+  "count": "1/6"
+ },
+ {
+  "id": "n66-2",
+  "format": "post",
+  "look": "ozet",
+  "small": "“Geliyorum” dedin:",
+  "big": "214 kere",
+  "sub": "Evden çıkmıştın: 9.",
+  "tone": 2,
+  "count": "2/6"
+ },
+ {
+  "id": "n66-3",
+  "format": "post",
+  "look": "ozet",
+  "small": "En çok dinlediğin tür:",
+  "big": "Sesli mesaj",
+  "sub": "2x hızda. Yine de uzun.",
+  "tone": 3,
+  "count": "3/6"
+ },
+ {
+  "id": "n66-4",
+  "format": "post",
+  "look": "ozet",
+  "small": "Açık sekmelerin:",
+  "big": "63",
+  "sub": "Hepsi lazım olacak.",
+  "tone": 4,
+  "count": "4/6"
+ },
+ {
+  "id": "n66-5",
+  "format": "post",
+  "look": "ozet",
+  "small": "“Buluşalım” dediğin\nkişi sayısı:",
+  "big": "41",
+  "sub": "Buluştuğun: 3.\nBiri asansördeydi.",
+  "tone": 5,
+  "count": "5/6"
+ },
+ {
+  "id": "n66-6",
+  "format": "post",
+  "look": "ozet",
+  "small": "Bunu paylaşma.",
+  "big": "",
+  "sub": "Annen görür.",
+  "tone": 6,
+  "count": "6/6"
  }
 ]
