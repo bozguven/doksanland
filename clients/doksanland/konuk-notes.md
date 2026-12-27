@@ -23,6 +23,7 @@ The desk adds one line after every feedback, the same day. More than 25 lines: m
 
 - **One sentence stretched over the swipe.** On N56 we had three small sentences, she wanted one, cut in three: the sentence is as long as the dog. In a carousel try one sentence across the slides before writing one per slide. (27 Dec 2026)
 - **Taking a message literally:** an odd everyday phone notification, answered with a dead serious explanation from history. One name is the whole joke. (27 Dec 2026)
+- **Playful internet grammar:** the ending of the noun left out on purpose ("... ayının uzunluk", like "şunun tatlılık"). The small wrongness is the joke. Never correct such a word, and never use it more than now and then. (27 Dec 2026)
 
 ## What takes the laugh away
 
