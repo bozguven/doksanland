@@ -3518,13 +3518,23 @@
         "n63-1"
       ],
       "needs": [],
-      "status": "ready",
+      "status": "approved",
       "credit": null,
       "star": "yazi",
       "send_to": "the brother or sister who eats one and says nothing",
       "subjects": [
         "=baklava"
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T12:36:55+03:00",
+        "note": "line breaks fine, countdown reads at once; a note people answer, no copy (second round)"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T12:36:55+03:00"
+      }
     },
     {
       "id": "N64",
@@ -3540,13 +3550,23 @@
         "n64-1"
       ],
       "needs": [],
-      "status": "ready",
+      "status": "approved",
       "credit": null,
       "star": "esya",
       "send_to": "your mother or your aunt",
       "subjects": [
         "az koy"
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T12:36:55+03:00",
+        "note": "no brand; both Pexels pages opened, free; joke ours (second round)"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T12:36:55+03:00"
+      }
     },
     {
       "id": "N65",
@@ -3562,7 +3582,7 @@
         "n65-1"
       ],
       "needs": [],
-      "status": "ready",
+      "status": "approved",
       "credit": null,
       "star": "esya",
       "send_to": "the one who puts the kettle on again at 23.40",
@@ -3570,7 +3590,17 @@
         "yılın kişisi",
         "=çaydanlık"
       ],
-      "fixed": "last days of the year"
+      "fixed": "last days of the year",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T12:36:55+03:00",
+        "note": "new third cover line, no repeat of N16; Pexels page: Yaşar Başkurt, free (second round)"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T12:36:55+03:00"
+      }
     },
     {
       "id": "N66",
@@ -3591,7 +3621,7 @@
         "n66-6"
       ],
       "needs": [],
-      "status": "ready",
+      "status": "approved",
       "credit": null,
       "star": "yazi",
       "send_to": "the friend who answers \"tamam\" without reading",
@@ -3599,7 +3629,17 @@
         "yıl özeti",
         "2026 özet"
       ],
-      "fixed": "last days of the year"
+      "fixed": "last days of the year",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T12:36:55+03:00",
+        "note": "slide 2 changed, no clash with N27 and N17; caption says the numbers are invented; no app copied (second round)"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T12:36:55+03:00"
+      }
     },
     {
       "id": "N67",
@@ -3615,7 +3655,7 @@
         "n67-1"
       ],
       "needs": [],
-      "status": "ready",
+      "status": "approved",
       "credit": null,
       "star": "insan",
       "send_to": "the family group, or the cousin at the children's table",
@@ -3623,7 +3663,17 @@
         "yılbaşı sofra",
         "oturma planı"
       ],
-      "fixed": "New Year's Eve"
+      "fixed": "New Year's Eve",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T12:36:55+03:00",
+        "note": "new caption, larger notes readable on a phone (second round)"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T12:36:55+03:00"
+      }
     },
     {
       "id": "N68",
@@ -3639,7 +3689,7 @@
         "n68-1"
       ],
       "needs": [],
-      "status": "ready",
+      "status": "approved",
       "credit": null,
       "star": "yazi",
       "send_to": "a neighbour, or the building's group",
@@ -3647,7 +3697,17 @@
         "geri sayım",
         "apartman"
       ],
-      "fixed": "New Year's Eve"
+      "fixed": "New Year's Eve",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T12:36:55+03:00",
+        "note": "only bare wall visible; internet stream late confirmed; Pexels page opened, free (second round)"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T12:36:55+03:00"
+      }
     },
     {
       "id": "N69",
@@ -3663,7 +3723,7 @@
         "n69-1"
       ],
       "needs": [],
-      "status": "ready",
+      "status": "approved",
       "credit": null,
       "star": "insan",
       "send_to": "your brother or sister, who got the same six calls",
@@ -3671,7 +3731,17 @@
         "1 ocak sabah",
         "=annem yaz"
       ],
-      "fixed": "1 January"
+      "fixed": "1 January",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T12:36:55+03:00",
+        "note": "1 January 2027 is a Friday; no real messenger copied; more than two hours after story N48 (second round)"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T12:36:55+03:00"
+      }
     },
     {
       "id": "N70",
@@ -3687,7 +3757,7 @@
         "n70-1"
       ],
       "needs": [],
-      "status": "ready",
+      "status": "approved",
       "credit": null,
       "star": "yer",
       "send_to": "the friend who starts sport on 1 January",
@@ -3695,7 +3765,17 @@
         "yeni yıl kararı",
         "=spor salonu"
       ],
-      "fixed": "first days of January"
+      "fixed": "first days of January",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T12:36:55+03:00",
+        "note": "own sign, no plates or brands; poles to the edge (second round)"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T12:36:55+03:00"
+      }
     },
     {
       "id": "N71",
@@ -3711,13 +3791,23 @@
         "n71-1"
       ],
       "needs": [],
-      "status": "ready",
+      "status": "approved",
       "credit": null,
       "star": "yazi",
       "send_to": "the friends who say goodbye for forty minutes",
       "subjects": [
         "misafir"
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-27T12:36:55+03:00",
+        "note": "19 days after N16; torn edge clean; no other guest post between N14 and N25 (second round)"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-27T12:36:55+03:00"
+      }
     }
   ]
 }
