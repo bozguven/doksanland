@@ -20,7 +20,7 @@ Desk: **Haklar ve Güvenlik**. The list of all requests: `permissions.json` (`no
 3. **Haklar ve Güvenlik sends the mail itself** from Bertuğ's Gmail (`send_message`), with the text below: only the two brackets change, no attachment, no link, one recipient. Then `node tools/permissions.mjs <id> sent`, push, one line in the control room log.
    His yes covers this text to the owner of a work, plus one reminder after 7 days in the same thread, plus a thank-you after an answer. Anything else in his name (a contract, a price, a deal, a new text, a private person's address) is asked first.
 4. **The same day the editor in chief gets our own version** of the subject (parody, licensed photo, AI scene), so nothing waits for the answer. **The owner's picture is not used before a written yes:** a sent mail is a question, not a permission, and silence is not a yes.
-5. **All three shifts read the answers**, in those threads only (`subject:"Doksanland izin talebi"`). Never open another mail of his.
+5. **All three shifts read the answers**, in those threads only (`subject:"Doksanland izin talebi"`, and for owners abroad `subject:"Doksanland: may we use"`, first one on 27 Dec 2026 to Open Mike Productions, sent with Bertuğ's yes). Never open another mail of his.
 
 | Answer | Haklar ve Güvenlik | Genel Yayın Yönetmeni, by itself through the job list |
 | --- | --- | --- |

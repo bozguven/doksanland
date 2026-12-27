@@ -41,6 +41,7 @@ Somebody shares a video of a famous person, or you see one that rises: find the 
 3. **Is there a sister scene that is easier to get?** The same person doing the same thing in a film with a Turkish distributor: they answer in Turkish and like the attention.
 4. **Ask:** the owner in Türkiye with the standing mail, through `haklar-guvenlik`. An owner abroad needs an English text or a form: prepare it, Bertuğ says yes first.
 5. **Official post on Instagram?** Then the Repost button is the way that needs no file (his yes per post).
+   **After a no** (or no answer in 21 days) the file is closed for us, also a fan's copy and also by Repost of a fan page. What stays: the owner's or the star's own official post by Repost, a sister scene from another owner, our own joke about it without the picture.
 6. Meanwhile our own version of the joy in it, as with the peacock (N57).
 
 Say after one round what is possible and stop: yes, asked, costs money, or no way. Never take the file from a fan page, never cut a watermark, never download "to have it ready".
