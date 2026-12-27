@@ -673,6 +673,39 @@
    "shows": "a beagle rests its chin on a wooden table and looks ahead with heavy eyes",
    "people": "none",
    "checked": "2026-12-27"
+  },
+  "yatak-lamba": {
+   "source": "pexels",
+   "id": 11907611,
+   "by": "Диана Дунаева",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/lamp-near-bed-11907611/",
+   "url": "https://images.pexels.com/photos/11907611/pexels-photo-11907611.jpeg?auto=compress&cs=tinysrgb&w=2200",
+   "shows": "an unmade bed at night, a small lamp next to it",
+   "people": "none",
+   "checked": "2026-12-27"
+  },
+  "kedi-agacta": {
+   "source": "pexels",
+   "id": 3339534,
+   "by": "Jessica Lewis 🦋 thepaintedsquare",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/shallow-focus-photo-of-white-and-brown-cat-3339534/",
+   "url": "https://images.pexels.com/photos/3339534/pexels-photo-3339534.jpeg?auto=compress&cs=tinysrgb&w=3200",
+   "shows": "a cat sits inside a New Year tree with lights and stares into the camera",
+   "people": "none",
+   "checked": "2026-12-27"
+  },
+  "vapur-bank-cay": {
+   "source": "pexels",
+   "id": 2128010,
+   "by": "Gül Işık",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/clear-glass-turkish-teacup-beside-window-2128010/",
+   "url": "https://images.pexels.com/photos/2128010/pexels-photo-2128010.jpeg?auto=compress&cs=tinysrgb&w=2200",
+   "shows": "a full glass of tea on a bench of an Istanbul ferry, the sea behind the rail",
+   "people": "none",
+   "checked": "2026-12-27"
   }
  }
 }

@@ -1338,8 +1338,8 @@
     },
     {
       "id": "N14",
-      "date": "2026-12-28",
-      "time": "21:52",
+      "date": "2027-01-02",
+      "time": "20:36",
       "desk": "yasam",
       "channel": "instagram",
       "format": "reel",
@@ -1376,6 +1376,14 @@
       },
       "subjects": [
         "misafir bardağ"
+      ],
+      "moved": [
+        {
+          "from": "2026-12-28 21:52",
+          "to": "2027-01-02 20:36",
+          "on": "2026-12-27T07:34",
+          "why": "Monday belongs to December and to the trend; Saturday evening is guest time"
+        }
       ]
     },
     {
@@ -2054,8 +2062,8 @@
     },
     {
       "id": "N24",
-      "date": "2026-12-27",
-      "time": "14:36",
+      "date": "2027-01-01",
+      "time": "21:12",
       "desk": "mizah",
       "channel": "instagram",
       "format": "reel",
@@ -2085,7 +2093,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-25T10:34:34+03:00",
         "note": "Round 2: author read on the Pexels page; line 2 lands with the paw"
-      }
+      },
+      "moved": [
+        {
+          "from": "2026-12-27 14:36",
+          "to": "2027-01-01 21:12",
+          "on": "2026-12-27T07:34",
+          "why": "a sibling joke goes out tomorrow with the trend of the week (N55); on New Year's Day everybody is at home with the family"
+        }
+      ]
     },
     {
       "id": "N25",
@@ -3115,8 +3131,8 @@
       "format": "carousel",
       "mode": "auto",
       "id": "N54",
-      "date": "2027-01-02",
-      "time": "17:23",
+      "date": "2027-01-08",
+      "time": "20:52",
       "desk": "konuk",
       "pick": 37,
       "title": "“Benim her grupta sticker olma işi.” (üç grup, aynı sticker, yapay zeka)",
@@ -3139,7 +3155,15 @@
         "apartman grubu"
       ],
       "send_to": "the group that still uses your worst photo",
-      "notes": "Version four: a carousel of three open group chats, more realistic, our own colours and no messenger logo or look. She asked for exactly this (picks 44, 45); the first slide goes to her by direct message on 26 Dec 2026. The words in the three groups are livelier; version two already made her laugh, no more rounds. The headline says it like a friend, the same sticker sits in three different groups, the closing bubble that explained the joke is gone. Own chat design (templates/chat.html), no messenger copied, no names. Compared with the original: the shared post was seen on 26 Dec (photo to the group, sticker for ever); the headline and the words in the three groups are not from it, the second chooser wrote them herself for our draft on 26 Dec; chat, cat and layout are ours. Gate of 27 Dec: outline of the sticker rounded off, no word taken from a real messenger any more, N39 moved away, N50 at 14:18."
+      "notes": "Version four: a carousel of three open group chats, more realistic, our own colours and no messenger logo or look. She asked for exactly this (picks 44, 45); the first slide goes to her by direct message on 26 Dec 2026. The words in the three groups are livelier; version two already made her laugh, no more rounds. The headline says it like a friend, the same sticker sits in three different groups, the closing bubble that explained the joke is gone. Own chat design (templates/chat.html), no messenger copied, no names. Compared with the original: the shared post was seen on 26 Dec (photo to the group, sticker for ever); the headline and the words in the three groups are not from it, the second chooser wrote them herself for our draft on 26 Dec; chat, cat and layout are ours. Gate of 27 Dec: outline of the sticker rounded off, no word taken from a real messenger any more, N39 moved away, N50 at 14:18.",
+      "moved": [
+        {
+          "from": "2027-01-02 17:23",
+          "to": "2027-01-08 20:52",
+          "on": "2026-12-27T07:34",
+          "why": "the two timely ideas of the same chooser go first (three a week); at 20:52 every time in the chats is already over"
+        }
+      ]
     },
     {
       "id": "N55",
@@ -3178,8 +3202,8 @@
     },
     {
       "id": "N56",
-      "date": "2026-12-27",
-      "time": "19:11",
+      "date": "2026-12-28",
+      "time": "20:33",
       "desk": "konuk",
       "pick": 35,
       "channel": "instagram",
@@ -3200,7 +3224,7 @@
         "aralık ayı"
       ],
       "fixed": "last days of December",
-      "notes": "Idea of the second chooser (this December is far too long), our own picture and words: one picture in three slides, the dog goes on while you swipe."
+      "notes": "Idea of the second chooser (this December is far too long), our own picture and words: one picture in three slides, the dog goes on while you swipe. Not on 27 Dec: that day already has a dog in a carousel (N53)."
     },
     {
       "id": "N58",
@@ -3224,7 +3248,11 @@
         "yarın pazartesi"
       ],
       "fixed": "Sunday evening, the last one before work starts again",
-      "notes": "Idea of the second chooser: a fact everybody knows, announced like urgent news. Our own fact and picture."
+      "notes": "Idea of the second chooser: a fact everybody knows, announced like urgent news. Our own fact and picture. Sources: only for the wording of real headlines and notices.",
+      "sources": [
+        "https://www.iscihaber.net/gundem/beklenen-aciklama-geldi-eski-uzman-cavuslar-icin-memuriyet-adimi/194870",
+        "https://www.turkiyegazetesi.com.tr/haberler/lgs-sonucuna-nasil-itiraz-edilir-2025-lgs-sonuclarina-itiraz-etme-islemi-tarihleri-1130037"
+      ]
     },
     {
       "id": "N57",
@@ -3256,6 +3284,51 @@
         "source": "Instagram Audio API"
       },
       "notes": "Bertuğ's pick: he likes somebody's dance video and leaves the use to the editor. The video itself belongs to its maker and is not used. What is kept is only the joy of dancing: our own clip, our own line. New Year's Eve, before the long night starts."
+    },
+    {
+      "id": "N60",
+      "date": "2027-01-04",
+      "time": "22:43",
+      "desk": "hikaye",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Pazartesi, 22:43. Alarm kuruldu. Beş tane.",
+      "visuals": [
+        "n60-1"
+      ],
+      "needs": [],
+      "status": "draft"
+    },
+    {
+      "id": "N61",
+      "date": "2027-01-03",
+      "time": "21:36",
+      "desk": "hikaye",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Pazar, 21:36. “Ağacı haftaya toplarız.” (ağaçtaki kedi)",
+      "visuals": [
+        "n61-1"
+      ],
+      "needs": [],
+      "status": "draft"
+    },
+    {
+      "id": "N59",
+      "date": "2027-01-02",
+      "time": "15:52",
+      "desk": "hikaye",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Cumartesi, 15:52. Vapur yanaşıyor. Çaya yeni başladık.",
+      "visuals": [
+        "n59-1"
+      ],
+      "needs": [],
+      "status": "draft"
     }
   ]
 }

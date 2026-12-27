@@ -1003,5 +1003,27 @@
   "at": "top",
   "type": "duz",
   "layer": "text"
+ },
+ {
+  "id": "n60-1",
+  "format": "story",
+  "photo": "yatak-lamba",
+  "text": "Pazartesi, 22:43.\nAlarm kuruldu. Beş tane.",
+  "at": "top"
+ },
+ {
+  "id": "n61-1",
+  "format": "story",
+  "photo": "kedi-agacta",
+  "text": "Pazar, 21:36.\n“Ağacı haftaya\ntoplarız.”",
+  "at": "top",
+  "focus": "68% 50%"
+ },
+ {
+  "id": "n59-1",
+  "format": "story",
+  "photo": "vapur-bank-cay",
+  "text": "Cumartesi, 15:52.\nVapur yanaşıyor.\nÇaya yeni başladık.",
+  "at": "top"
  }
 ]
