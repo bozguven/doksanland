@@ -1,0 +1,24 @@
+# Finds real photos of famous people under a free licence (Wikimedia Commons). Write names into clients/doksanland/face-requests.txt and push: contact sheets and
+# faces.json (author, licence, page) appear on the branch "face-look" about two minutes later. No AI, no key. It registers and publishes nothing.
+name: face-search
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['clients/doksanland/face-requests.txt', 'tools/faces.mjs', '.github/workflows/face-search.yml']
+permissions:
+  contents: write
+concurrency:
+  group: face-search
+  cancel-in-progress: true
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - run: node tools/faces.mjs faces
+      - run: |
+          cd faces && ls && git init -q -b face-look && git add -A && git -c user.name=doksanland-look -c user.email=look@users.noreply.github.com commit -qm faces
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" face-look
