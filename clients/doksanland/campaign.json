@@ -3152,8 +3152,11 @@
         }
       },
       "copy": {
-        "state": "due",
-        "yes": "Bertuğ, main chat, 27 Dec 2026"
+        "state": "done",
+        "yes": "Bertuğ, main chat, 27 Dec 2026",
+        "id": "17971668219239080",
+        "kept": "18359095603271224",
+        "at": "2026-12-27T09:06:47.830Z"
       }
     },
     {
