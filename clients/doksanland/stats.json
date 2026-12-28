@@ -1,30 +1,30 @@
 {
- "at": "2026-12-28T15:41:26.238Z",
+ "at": "2026-12-28T16:11:04.763Z",
  "followers": 11,
- "posts_count": 15,
+ "posts_count": 16,
  "account": {
   "d7": {
-   "views": 2079,
+   "views": 2088,
    "reach": 597,
    "accounts_engaged": 18,
    "total_interactions": 267,
-   "profile_views": 189,
+   "profile_views": 190,
    "shares": 103,
    "saves": 1
   },
   "d30": {
-   "views": 2079,
+   "views": 2088,
    "reach": 597,
    "accounts_engaged": 18,
    "total_interactions": 267,
-   "profile_views": 189,
+   "profile_views": 190,
    "shares": 103,
    "saves": 1
   },
   "who": {
    "views": {
-    "FOLLOWER": 1013,
-    "NON_FOLLOWER": 1066
+    "NON_FOLLOWER": 1067,
+    "FOLLOWER": 1021
    },
    "reach": {
     "NON_FOLLOWER": 593,
@@ -72,17 +72,29 @@
   {
    "day": "2026-12-28",
    "followers": 11,
-   "posts": 15,
-   "views": 265,
+   "posts": 16,
+   "views": 274,
    "reach": 11,
    "interactions": 44,
-   "visits": 41
+   "visits": 42
   }
  ],
  "people": {
   "day": "2026-12-28"
  },
  "posts": [
+  {
+   "item": "N116",
+   "permalink": "https://www.instagram.com/p/Dhf4FxXkdvj/",
+   "type": "IMAGE",
+   "at": "2026-12-28T15:57:21+0000",
+   "likes": 2,
+   "comments": 0,
+   "reach": 0,
+   "views": 7,
+   "shares": 0,
+   "saves": 0
+  },
   {
    "item": "N87",
    "permalink": "https://www.instagram.com/p/DhfbelIIX51/",
@@ -91,7 +103,7 @@
    "likes": 4,
    "comments": 0,
    "reach": 8,
-   "views": 42,
+   "views": 48,
    "shares": 6,
    "saves": 0
   },
@@ -103,7 +115,7 @@
    "likes": 7,
    "comments": 2,
    "reach": 11,
-   "views": 71,
+   "views": 77,
    "shares": 15,
    "saves": 0
   },
@@ -115,7 +127,7 @@
    "likes": 4,
    "comments": 2,
    "reach": 113,
-   "views": 173,
+   "views": 174,
    "shares": 2,
    "saves": 0
   },
@@ -289,7 +301,7 @@
   "N20": {
    "at": "2026-12-27T16:43:13+0000",
    "reach": 9,
-   "views": 46,
+   "views": 48,
    "shares": 6,
    "replies": 0
   },
