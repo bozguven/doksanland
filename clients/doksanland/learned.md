@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-28T18:11:07.693Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-28T18:41:05.032Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 13. Followers: 11. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -15,7 +15,7 @@ Middle post: 71.4 sends, 0.0 saves, 454.5 likes per 1,000 reached.
 | trend | 2 | 230.8 | 0.0 | 13 | hint only |
 | gundem | 4 | 137.8 | 0.0 | 70 | hint only |
 | nostalji | 1 | 71.4 | 0.0 | 14 | hint only |
-| yapay | 2 | 48.0 | 0.0 | 112 | hint only |
+| yapay | 2 | 47.9 | 0.0 | 112 | hint only |
 | yasam | 1 | 17.7 | 0.0 | 113 | hint only |
 
 ## Format
@@ -86,7 +86,7 @@ Middle post: 71.4 sends, 0.0 saves, 454.5 likes per 1,000 reached.
 ## Weakest
 
 - N31 "TDK 2026’nın kelimesini seçiyor. “Bizim adayımız: neyse.” (fok)" (gundem, reel, Pomp And Circumstance): 59.3 sends, reach 118
-- N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 19.0 sends, reach 210
+- N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 19.0 sends, reach 211
 - N16 "“Biz yavaştan kalkalım.” “Çayı yeni demledim.”" (yasam, reel, Beethoven Symphony No. 5 10s): 17.7 sends, reach 113
 - N30 "“Gruba yazmıştık.” (kırmızı atkı akımı, martılar, yapay zekâ)" (trend, post): 0.0 sends, reach 13
 - N23 "İstanbul'da kar yağan tek yer: WhatsApp" (gundem, reel, Vivaldi's Winter, second movement): 0.0 sends, reach 102
