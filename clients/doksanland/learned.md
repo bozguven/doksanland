@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-28T10:11:03.407Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-28T10:29:23.810Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 10. Followers: 11. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -46,6 +46,12 @@ Middle post: 74.2 sends, 0.0 saves, 458.0 likes per 1,000 reached.
 | insan | 2 | 146.6 | 0.0 | 25 | hint only |
 | esya | 2 | 45.2 | 0.0 | 112 | hint only |
 | yer | 1 | 0.0 | 9.8 | 102 | hint only |
+
+## Whose work
+
+| Whose work | Posts | Sends | Saves | Reach | Trust |
+| --- | --- | --- | --- | --- | --- |
+| ours | 10 | 74.2 | 0.0 | 18 | fair |
 
 ## Music
 

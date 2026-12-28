@@ -133,7 +133,11 @@
   "posts": 10,
   "needed": 20,
   "reach": 544,
-  "reach_needed": 3000
+  "reach_needed": 3000,
+  "shared": {
+   "posts": 0,
+   "needed": 5
+  }
  },
  "shared": 40
 }
