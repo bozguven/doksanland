@@ -33,6 +33,7 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
 - **AI pictures** only from the desk `yapay` (`ai.json`, `ai-image.yml`, branch `ai-images`): always with Instagram's AI label, never real people, known characters, brands or children. Invented adults, faces too: yes (brief, "AI people").
 - **Parody or permission (Bertuğ, 25 Dec 2026):** our own joke about something famous, on our own picture, needs no permission (brief, "Parody"). Everything else that is not ours, except viral videos (next rule), is asked for by mail first:
   `clients/doksanland/permission-mail.md`, list in `permissions.json` (`node tools/permissions.mjs`). Haklar ve Güvenlik sends it and reads the answers; yes → the editor in chief posts it, no → it is deleted. Never used before the yes.
+  No address to be found: by direct message from @doksanland, answers too (Bertuğ, 28 Dec 2026; permission-mail.md, "No address", desk Topluluk).
 - **Viral videos (Bertuğ, 27 Dec 2026): posted first, deleted at once if the owner objects.** Videos only, with the owner named and the limits in `clients/doksanland/viral-video.md`; `tools/viral.mjs` checks them. Two deletions in 30 days pause it until he says go on.
 - **Photos:** real photos first. Each one is in `photos.json` with source, licence and author, or it does not render. Found on social
   media = permission first; a credit is not a permission. No TV stills, ad clips or real children. Music only through Instagram's Audio API.

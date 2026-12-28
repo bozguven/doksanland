@@ -23,7 +23,8 @@ To answer, start the workflow with your replies (this session may read the draft
 `gh api -X POST repos/bozguven/doksanland/actions/workflows/community.yml/dispatches -f ref=main -f 'inputs[replies]=[{"comment_id":"...","message":"..."}]'`
 At most 6 go out per run, some seconds apart; the rest wait for the next run. Check the log: "N replies sent". If the commands above print nothing,
 no comment has been read yet.
-**DMs are closed:** Meta gives them to an app only after App Review; Bertuğ answers them in Instagram.
+**Direct messages:** the page's inbox belongs to Bertuğ, never open it to look around. Two exceptions: our two choosers (`oneri.md`, `konuk.md`), and since 28 Dec 2026 **permission requests by direct message**, your job:
+when the owner of a work has no mail address, we ask in a DM and carry on the talk there. `clients/doksanland/permission-mail.md`, "No address", step by step; every shift `node tools/permissions.mjs` shows which conversation needs a look.
 
 ## Sort every comment
 

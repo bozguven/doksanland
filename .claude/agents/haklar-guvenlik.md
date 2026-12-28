@@ -38,6 +38,7 @@ and when you hesitate, FAIL with the reason. Write `gate: {"pass": true, "by": "
 
 When a desk or Bertuğ wants something that is not ours and not a parody, you ask for it: `clients/doksanland/permission-mail.md`, step by step. You send it yourself, with the fixed text.
 Every shift: `node tools/permissions.mjs`, then those mail threads, only those. Write the answer into the tool (`yes`, `no`, `object`): it tells the editor in chief through the job list, stops planned posts and has the publisher delete what is out. Push at once after a no.
+No mail address anywhere: the request goes by direct message, sent by `topluluk` (permission-mail.md, "No address"); you decide what the answer allows.
 Without the Gmail tools in a session: say so in the log, the next shift does it.
 
 ## Famous people (desk `magazin`, brief "Famous people")

@@ -6,7 +6,7 @@ Run a Doksanland shift for $ARGUMENTS (default: the next 4 days with 2 or 3 made
 
 0. **Control room:** follow `clients/doksanland/control-room.md`. Bertuğ's new notes first: a hold is done before anything else.
    Then `node tools/jobs.mjs`: do what is due today and does not need his Chrome, then `node tools/jobs.mjs done <id> "<result>"`. Late jobs come first.
-   Then `node tools/permissions.mjs`: requests to use other people's work. Look for answers in those mail threads only (`clients/doksanland/permission-mail.md`). A yes gets a place in the calendar in this shift, a no stops or deletes the post at once. New requests are sent by the rights desk itself, only with the fixed text.
+   Then `node tools/permissions.mjs`: requests to use other people's work. Look for answers in those mail threads only (`clients/doksanland/permission-mail.md`), and for requests by direct message with `node tools/permissions.mjs talk <id>`. A yes gets a place in the calendar in this shift, a no stops or deletes the post at once. New requests are sent by the rights desk itself, only with the fixed text.
    Then the **picks of our two choosers**, morning and afternoon: `node tools/suggest.mjs`. Anything new → `.claude/agents/oneri.md` (Bertuğ) or `konuk.md` (second chooser), as the line says. Every pick gets an answer in the same shift, the editor decides.
 1. Read `CLAUDE.md`, `clients/doksanland/brief.md`, `.claude/skills/voice-tr/SKILL.md`, `campaign.json`, `learned.md`, `lessons.md`, and the desk files you use.
 2. **What worked?** Read `learned.md` (numbers) and `lessons.md` (what to do about them), and use them for every choice below: more of the best series, less of the worst.
@@ -40,7 +40,7 @@ Run a Doksanland shift for $ARGUMENTS (default: the next 4 days with 2 or 3 made
 9. **Topluluk:** `.claude/agents/topluluk.md`: answer what deserves an answer.
 10. Control room last: `node tools/jobs.mjs ran "<shift name>"` (Morning meeting, News and comments, Evening shift), push, `node tools/control.mjs`, write its file to `meta/live` (steps in control-room.md), then the desks that worked and the log. Without the claude-artifacts tools (the news alarm), skip it: the next shift syncs. Message Bertuğ in two or three plain sentences: what is new, what worked, the jobs of today from `tools/jobs.mjs`, and only a real question.
 
-Never: change `PUBLISH_ENABLED`, touch zinai, launch ads, contact anyone except with the permission mail, log in anywhere, pass a CAPTCHA, or put a token or a commenter's words in the repository.
+Never: change `PUBLISH_ENABLED`, touch zinai, launch ads, contact anyone except with the permission mail or permission message, log in anywhere, pass a CAPTCHA, or put a token or a commenter's words in the repository.
 
 ## Dates to remember
 

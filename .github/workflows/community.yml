@@ -6,6 +6,7 @@ on:
     inputs:
       replies: { description: 'JSON list of {comment_id, message}', default: '[]' }
       say: { description: 'JSON {id, who, text}: a short answer to one of our two choosers (tools/suggest.mjs say)', default: '' }
+      ask: { description: 'JSON {key, id, text}: our answer in the conversation of a permission request (tools/permissions.mjs say)', default: '' }
 permissions:
   contents: write
 concurrency:
@@ -28,5 +29,8 @@ jobs:
         with: { node-version: 22 }
       - run: node tools/publish/inbox.mjs
       - run: node tools/publish/suggest.mjs   # Bertuğ's picks: only his own conversation, nothing in the log
+        if: always()
+        continue-on-error: true
+      - run: node tools/publish/permission-dm.mjs   # permission requests by direct message: only those conversations, nothing in the log
         if: always()
         continue-on-error: true
