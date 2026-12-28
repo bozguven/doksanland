@@ -1864,5 +1864,13 @@
   "at": "top",
   "type": "el",
   "layer": "text"
+ },
+ {
+  "id": "n114-1",
+  "format": "story",
+  "photo": "yatak-gunes",
+  "text": "Çarşamba, 09:14.\n“Yatağı akşam\ntoplarım.”",
+  "at": "top",
+  "type": "ufak"
  }
 ]

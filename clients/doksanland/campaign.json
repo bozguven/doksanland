@@ -5561,6 +5561,24 @@
         ],
         "why": "resolutions are written by hand; the empty floor after it has driven off is the punchline, a drawn line could only say it"
       }
+    },
+    {
+      "id": "N114",
+      "date": "2027-01-06",
+      "time": "09:14",
+      "desk": "hikaye",
+      "channel": "instagram",
+      "format": "story",
+      "mode": "auto",
+      "title": "Çarşamba, 09:14. “Yatağı akşam toplarım.”",
+      "visuals": [
+        "n114-1"
+      ],
+      "needs": [
+        "rights gate"
+      ],
+      "status": "draft",
+      "approval": null
     }
   ]
 }
