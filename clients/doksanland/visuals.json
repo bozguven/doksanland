@@ -1905,9 +1905,39 @@
  {
   "id": "n117-1",
   "format": "post",
-  "look": "cumle",
-  "tone": 3,
-  "text": "Prag’da çocukların çizimlerinden sokak süsü yapmışlar. *Benimki buzdolabında iki gün kaldı.*"
+  "photo": "prag-isik-2",
+  "type": "etiket",
+  "text": "Prag’da çocukların çizimlerini\nsokağa asmışlar.\nBenimki buzdolabında\niki gün kaldı.",
+  "at": "bottom",
+  "focus": "50% 12%",
+  "count": "1/4"
+ },
+ {
+  "id": "n117-2",
+  "format": "post",
+  "photo": "prag-isik-3",
+  "type": "duz",
+  "text": "",
+  "focus": "50% 8%",
+  "count": "2/4"
+ },
+ {
+  "id": "n117-3",
+  "format": "post",
+  "photo": "prag-isik-5",
+  "type": "duz",
+  "text": "",
+  "focus": "50% 40%",
+  "count": "3/4"
+ },
+ {
+  "id": "n117-4",
+  "format": "post",
+  "photo": "prag-isik-6",
+  "type": "duz",
+  "text": "",
+  "focus": "40% 50%",
+  "count": "4/4"
  },
  {
   "id": "n118-1",

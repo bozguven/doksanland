@@ -5717,21 +5717,21 @@
       "desk": "konuk",
       "pick": 83,
       "channel": "instagram",
-      "format": "post",
+      "format": "carousel",
       "mode": "auto",
-      "title": "Prag’da çocukların çizimlerinden sokak süsü yapmışlar. Benimki buzdolabında iki gün kaldı.",
-      "caption_tr": "üstelik “çok güzel olmuş” demişlerdi.\n\nPrag 3 bölgesinde anaokullarından 12 çizim ışıklı süs oldu, 6 Ocak’a kadar iki caddede asılı.\nKaynak: Expats.cz, Good News Network",
+      "title": "Prag’da çocukların çizimlerini sokağa asmışlar. Benimki buzdolabında iki gün kaldı. (gerçek fotoğraflar)",
+      "caption_tr": "üstelik “çok güzel olmuş” demişlerdi.\n\nPrag 3 bölgesinde anaokullarından 12 çizim ışıklı süs oldu, 6 Ocak’a kadar iki caddede asılı.\nFotoğraf: Prag 3 Belediyesi (@mcpraha3)",
       "visuals": [
-        "n117-1"
+        "n117-1",
+        "n117-2",
+        "n117-3",
+        "n117-4"
       ],
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-28"
-      },
+      "status": "draft",
+      "approval": null,
       "credit": null,
-      "star": "yazi",
+      "star": "esya",
       "fixed": "the lights hang until 6 January 2027",
       "send_to": "the brother, sister or mother who decided what stayed on the fridge",
       "subjects": [
@@ -5740,31 +5740,18 @@
       ],
       "sources": [
         "https://expats.cz/czech-news/article/prague-s-christmas-lights-designed-by-kindergarten-children-go-viral",
-        "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/"
+        "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
+        "https://mymodernmet.com/prague-children-drawn-christmas-lights/"
       ],
       "design": {
         "tried": [
-          "cumle",
-          "foto",
-          "not"
+          "foto/etiket",
+          "foto/duz",
+          "muze"
         ],
-        "why": "the turn sits in the second half of the sentence; every photo of the lights belongs to somebody, and the words carry it alone"
+        "why": "the real lights are the joke; white labels stay readable over the glowing lines, the museum frame made them too small"
       },
-      "notes": "Pick 83, first true story of the art world. No photo of the lights without a yes of the district.",
-      "decision": {
-        "verdict": "yes",
-        "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-28T09:52Z",
-        "why": "Everybody has had a drawing on that fridge, and the turn lands at once. A warm smile for a mother or a sibling, on a quiet first day of the year.",
-        "over": "nothing: the afternoon of that day was free",
-        "of": "1378oqq"
-      },
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-28",
-        "note": "Words only, no picture rights. Line and caption match Expats.cz and Good News Network (read as stored copies): Prague 3, 12 kindergarten designs, Seifertova and Hartigova, until 6 January 2027. Must not move past 6 January."
-      }
+      "notes": "Pick 83 and 85, first post under the share rule of 28 Dec 2026: the district's own press photos."
     },
     {
       "id": "N118",
