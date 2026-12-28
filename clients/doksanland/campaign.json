@@ -5660,6 +5660,55 @@
         "at": "2026-12-28T10:17:10+03:00",
         "note": "6 Jan 2027 is a Wednesday, 09:14 matches. Pexels: Phil Desforges, free. No person, brand or readable text; bed photo used nowhere else."
       }
+    },
+    {
+      "id": "N116",
+      "date": "2026-12-28",
+      "time": "18:57",
+      "desk": "mizah",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "credit": null,
+      "star": "yazi",
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T09:31:07Z"
+      },
+      "title": "“Beş dakika uzanacağım”: 19.00 uzandı, 23.20 uyandı, 03.10 gözler açık",
+      "caption_tr": "ışığı kim kapattı diye de sordu.",
+      "visuals": [
+        "n116-1"
+      ],
+      "send_to": "whoever falls asleep on the sofa after work and denies it",
+      "subjects": [
+        "kanepede uyumak"
+      ],
+      "notes": "28 Dec 2026: candidate for the place of the stopped N55 (Bertuğ: \"lets find smth new for that place\").",
+      "design": {
+        "tried": [
+          "cetvel",
+          "cumle",
+          "fis"
+        ],
+        "why": "the long empty gap is the sleep itself; one sentence could only claim that it took four hours"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-28T09:30Z",
+        "why": "Everybody knows somebody who falls asleep on the sofa and says they were not sleeping. You get it from the title and the first two times, and it goes out three minutes before its own first line, on a Monday after work.",
+        "over": "a line about buying presents too late, which bites harder on the last days of the year",
+        "of": "14twzss"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T09:31:07Z",
+        "note": "Own words and drawn line, no photo or facts to source; spelling, times and caption right; 23.40 changed to 23.20 so it no longer repeats N16; no off-limits topic, no same joke within 14 days; new picture opened at full size."
+      }
     }
   ]
 }

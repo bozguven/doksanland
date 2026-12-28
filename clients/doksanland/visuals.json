@@ -1872,5 +1872,34 @@
   "text": "Çarşamba, 09:14.\n“Yatağı akşam\ntoplarım.”",
   "at": "top",
   "type": "ufak"
+ },
+ {
+  "id": "n116-1",
+  "format": "post",
+  "look": "cetvel",
+  "title": "“Beş dakika uzanacağım”",
+  "marks": [
+   {
+    "y": 0,
+    "t": "19.00: uzandı"
+   },
+   {
+    "y": 64,
+    "t": "23.20: uyandı"
+   },
+   {
+    "y": 75,
+    "t": "“uyumuyordum ki”"
+   },
+   {
+    "y": 87,
+    "t": "yatağa geçti"
+   },
+   {
+    "y": 100,
+    "t": "03.10: gözler açık",
+    "pen": "kirmizi"
+   }
+  ]
  }
 ]
