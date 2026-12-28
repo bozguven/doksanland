@@ -5512,8 +5512,9 @@
       "title": "Kept open for a trend",
       "visuals": [],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "retired",
+      "approval": null,
+      "notes": "Place taken by N117, the real lights of Prague"
     },
     {
       "channel": "instagram",
@@ -5712,8 +5713,8 @@
     },
     {
       "id": "N117",
-      "date": "2027-01-01",
-      "time": "16:07",
+      "date": "2026-12-28",
+      "time": "20:38",
       "desk": "konuk",
       "pick": 83,
       "channel": "instagram",
@@ -5728,7 +5729,7 @@
         "n117-4"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "approval": null,
       "credit": null,
       "star": "esya",
@@ -5751,7 +5752,21 @@
         ],
         "why": "the real lights are the joke; white labels stay readable over the glowing lines, the museum frame made them too small"
       },
-      "notes": "Pick 83 and 85, first post under the share rule of 28 Dec 2026: the district's own press photos."
+      "notes": "Pick 83 and 85, first post under the share rule of 28 Dec 2026: the district's own press photos.",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T13:20:00+03:00",
+        "note": "Prague 3's own photos: My Modern Met, Good News Network and Bored Panda all credit the district, praha3.cz links @mcpraha3. 12 drawings, two streets, until 6 January 2027 confirmed; no recognisable people."
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-28T10:19Z",
+        "why": "The wobbly figures in lights are funny before you read anything, and the fridge line turns a foreign story into everybody's own childhood. Today, while the whole press shows them.",
+        "over": "an open place for a trend of the evening",
+        "of": "17hxut0"
+      }
     },
     {
       "id": "N118",

@@ -440,7 +440,7 @@
    "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/mandalina-b-r.jpg",
    "prompt_id": "mandalina-b",
    "shows": "AI: office, one mandarin with a ribbon on every desk, a colleague from behind",
-   "people": "none recognisable",
+   "people": "tiny figures, one from behind, none recognisable",
    "checked": "2026-12-26"
   },
   "ai-tabak": {
@@ -451,7 +451,7 @@
    "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/tabak-d-mai.jpg",
    "prompt_id": "tabak-d",
    "shows": "AI: a far too full plate on a computer desk, a fork lifts a stuffed vine leaf with chocolate sauce",
-   "people": "none recognisable",
+   "people": "tiny figures, one from behind, none recognisable",
    "checked": "2026-12-26"
   },
   "ai-donusum": {
@@ -462,7 +462,7 @@
    "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/donusum-c-r2.jpg",
    "prompt_id": "donusum-c",
    "shows": "AI: a narrow new apartment block with an old stone castle ground floor and two tiny turrets between ordinary Istanbul apartments, an owl on the satellite dish, empty plastic chairs around a table with tea. Our own building, not the castle of the films",
-   "people": "none recognisable",
+   "people": "tiny figures, one from behind, none recognisable",
    "checked": "2026-12-26"
   },
   "ai-metrekare": {
@@ -473,7 +473,7 @@
    "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/metrekare-a-mai.jpg",
    "prompt_id": "metrekare-a",
    "shows": "AI: a big goldfish stuck in the gate of a small aquarium castle, looking into the camera",
-   "people": "none recognisable",
+   "people": "tiny figures, one from behind, none recognisable",
    "checked": "2026-12-26"
   },
   "ai-santiye": {
@@ -484,7 +484,7 @@
    "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/santiye-b-r.jpg",
    "prompt_id": "santiye-b",
    "shows": "AI: an old castle of our own invention behind a blue site fence between Istanbul apartment blocks, half in green netting, with a crane and a digger. Not the castle of the films",
-   "people": "none recognisable",
+   "people": "tiny figures, one from behind, none recognisable",
    "checked": "2026-12-26"
   },
   "esek-pencere": {
@@ -627,7 +627,7 @@
    "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/sticker-b-r2.png",
    "prompt_id": "sticker-b",
    "shows": "AI: a ginger cat in the middle of a sneeze, cut out like a sticker",
-   "people": "none recognisable",
+   "people": "tiny figures, one from behind, none recognisable",
    "checked": "2026-12-26"
   },
   "ai-aralik-1": {
@@ -1031,7 +1031,7 @@
    "file": "share-prag-isik-6.jpg",
    "license": "none (share rule)",
    "shows": "the present hanging on a lamp post, a tram behind it, by day",
-   "people": "none recognisable",
+   "people": "tiny figures, one from behind, none recognisable",
    "checked": "2026-12-28"
   }
  }
