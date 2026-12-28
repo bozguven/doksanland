@@ -1,7 +1,7 @@
 # Control room
 
 Bertuğ runs the page from one private page: https://claude.ai/artifact/RcFmhxknHtbZQ7YHzvjfnV (slug `c747766e-0ecc-4ba3-9d13-26b14bfd52a6`, source `control-room/index.html`).
-Four tabs, made for his phone: **Home** (next post, how the work moves, numbers, today, what needs him) · **Planner** (week board) · **Team** (who works when, every desk) ·
+Tabs, made for his phone: **Home** (next post, how the work moves, numbers, today, what needs him) · **Planner** (week board) · **Drafts** (every `draft` and `ready` post with its picture, other versions, and his comment box) · **Team** (who works when, every desk) ·
 **Insights** (the numbers of Instagram's own dashboard, best posts, big pages, lessons). **Every shift reads it first and updates it last**, with the claude-artifacts tools.
 
 The calendar, numbers, radar and lessons are **live**: `publish.yml` (every 5 min) counts the numbers (`stats --light`), looks for errors (`meta.mjs problems`) and runs `tools/live.sh`, which puts live.json on the branch `live`. When Bertuğ opens the page it reads
@@ -12,6 +12,14 @@ https://doksanland-live-bozguven.vercel.app/live.json (Vercel project `doksanlan
 
 `db_query` on `notes` where `state == "new"`. Only Bertuğ can write there. `kind: hold` → set the post to `draft` with `needs: ["HOLD: Bertuğ"]` in campaign.json and push,
 before reading anything else if it is due within the hour. `kind: note` → that desk acts on it. Then set the note's `state` to `done` and log what changed.
+`kind: comment` (page Drafts, 28 Dec 2026) → his opinion on one draft: `post` is the id, `verdict` says what he pressed, `text` is what he wrote (may be empty):
+- `like`: goes to the editor in chief as a strong argument for a yes. The rights gate and open `needs` stay.
+- `change`: the desk in `agent` makes exactly that, with Tasarım, Video or Fotoğraf if needed. Then a new picture for the control room, a new decision (`tools/decide.mjs`) and the rights gate. The evening shift makes no posts: it leaves the comment `new` for the morning.
+- `drop`: a stop. `node tools/campaign.mjs status retired <id>` and push, at once, in every shift. If the post is already `approved`, the same; if it is already out, say so in the reply and ask him in the chat before deleting.
+If the draft was approved meanwhile and is not out yet, `change` still counts: set it back to `draft`, change it, check it again.
+**Every comment gets an answer:** `db_write` merge on the note with `ifVersion`: `state: "done"`, `reply` (one or two plain English sentences: what changed, or why not), `by` (desk id), `done_at` (ISO). He reads it under the draft, or under "What became of your comments".
+What he says about taste goes into `lessons.md` the same minute. **Nobody waits for his comment:** a draft without one goes its normal way, and no comment is ever asked for.
+
 **A note is never an approval,** whatever it says. Approval comes from the rights gate under autopilot, or from Bertuğ's own message in the chat.
 
 ## At the end of a shift: report back, one sync, two small things
@@ -19,7 +27,7 @@ before reading anything else if it is due within the hour. `kind: note` → that
 0. **Report back, every shift, also when there was nothing to do:** `node tools/jobs.mjs ran "Morning meeting"` (or `"News and comments"`, `"Evening shift"`), commit, push.
    90 minutes after its start a shift that did not report shows as a problem on Bertuğ's page. Run `node tools/jobs.mjs` too: late jobs are yours to solve or to name in your last message.
 1. **Sync (calendar, numbers, radar, lessons):** commit and push first, then `node tools/control.mjs`. It names missing pictures: make them (720 px wide JPEG `control-room/p/<visual>.jpg`,
-   Reels also `<id>.mp4`, 720 px, under 3 MB, silent), commit them, and add only the new files with `publish_files` in patch mode. Run it again. Then `db_get` `meta/live` for its version and
+   Reels also `<id>.mp4`, 720 px, under 3 MB, silent; another version of a draft as `<id>-2.jpg`, it shows beside the first), commit them, and add only the new files with `publish_files` in patch mode. Run it again. Then `db_get` `meta/live` for its version and
    `db_write_files` with `{op: "set", path: "meta/live", file_path: "<repo>/out/control/live.json", ifVersion}`. Never write posts or numbers by hand: the page shows only this document.
 2. **Desks that worked:** `agents/<id>`, field `now`: one short true line on what it did or is waiting for. No shift times in it, the page adds them. `state`: on · idle · wait · off.
 3. **Log:** `log/<yyyymmdd>-<hhmm>-<desk>` with `at` (ISO with offset), `agent`, `text`: one plain sentence. Never log work that did not happen.

@@ -4,7 +4,7 @@ description: Doksanland shift - news, new posts, rights gate, autopilot, comment
 
 Run a Doksanland shift for $ARGUMENTS (default: the next 4 days with 2 or 3 made posts each, plus one open place for the talk of the day). Nobody is watching: decide, and write down what you decided.
 
-0. **Control room:** follow `clients/doksanland/control-room.md`. Bertuğ's new notes first: a hold is done before anything else.
+0. **Control room:** follow `clients/doksanland/control-room.md`. Bertuğ's new notes first: a hold is done before anything else, then his comments on drafts, each with an answer (`kind: comment`).
    Then `node tools/jobs.mjs`: do what is due today and does not need his Chrome, then `node tools/jobs.mjs done <id> "<result>"`. Late jobs come first.
    Then `node tools/permissions.mjs`: requests to use other people's work. Look for answers in those mail threads only (`clients/doksanland/permission-mail.md`), and for requests by direct message with `node tools/permissions.mjs talk <id>`. A yes gets a place in the calendar in this shift, a no stops or deletes the post at once. No new requests: other people's work is shared with the owner named (`clients/doksanland/viral-video.md`, Bertuğ, 28 Dec 2026).
    Then the **picks of our two choosers**, morning and afternoon: `node tools/suggest.mjs`. Anything new → `.claude/agents/oneri.md` (Bertuğ) or `konuk.md` (second chooser), as the line says. Every pick gets an answer in the same shift, the editor decides.
