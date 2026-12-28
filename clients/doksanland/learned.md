@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-28T06:11:06.126Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-28T07:11:10.498Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 9. Followers: 11. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -11,7 +11,7 @@ Middle post: 76.9 sends, 0.0 saves, 416.7 likes per 1,000 reached.
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | mizah | 2 | 237.3 | 0.0 | 65 | hint only |
-| gundem | 3 | 222.2 | 0.0 | 36 | hint only |
+| gundem | 3 | 216.2 | 0.0 | 37 | hint only |
 | nostalji | 1 | 76.9 | 0.0 | 13 | hint only |
 | yapay | 2 | 51.2 | 0.0 | 111 | hint only |
 | trend | 1 | 0.0 | 0.0 | 12 | hint only |
@@ -20,7 +20,7 @@ Middle post: 76.9 sends, 0.0 saves, 416.7 likes per 1,000 reached.
 
 | Format | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| carousel | 2 | 149.6 | 0.0 | 25 | hint only |
+| carousel | 2 | 146.6 | 0.0 | 25 | hint only |
 | reel | 3 | 65.4 | 0.0 | 101 | hint only |
 | post | 4 | 51.2 | 0.0 | 17 | hint only |
 
@@ -43,7 +43,7 @@ Middle post: 76.9 sends, 0.0 saves, 416.7 likes per 1,000 reached.
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | hayvan | 4 | 237.3 | 0.0 | 17 | hint only |
-| insan | 2 | 152.8 | 0.0 | 24 | hint only |
+| insan | 2 | 149.8 | 0.0 | 25 | hint only |
 | esya | 2 | 48.0 | 0.0 | 111 | hint only |
 | yer | 1 | 0.0 | 9.9 | 101 | hint only |
 
@@ -67,7 +67,7 @@ Middle post: 76.9 sends, 0.0 saves, 416.7 likes per 1,000 reached.
 
 - N41 "Hogwarts mektubunuz dağıtıma çıktı (baykuş)" (gundem, reel, Sugar Plum Fairy 15s): 545.5 sends, reach 11
 - N02 "Yetersiz bakiye (kedi)" (mizah, post): 409.1 sends, reach 22
-- N01 "17 yapay zekâ işi bırakıp düğün yaptı" (gundem, carousel): 222.2 sends, reach 36
+- N01 "17 yapay zekâ işi bırakıp düğün yaptı" (gundem, carousel): 216.2 sends, reach 37
 - N40 "“Kim o?” “Benim.” (Noel Baba apartman zilinde, yapay zekâ)" (yapay, post): 83.3 sends, reach 12
 - N03 "Ev telefonu çalınca evde yaşananlar" (nostalji, carousel): 76.9 sends, reach 13
 
