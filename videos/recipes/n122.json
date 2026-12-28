@@ -1,0 +1,42 @@
+{
+ "id": "n122",
+ "shots": [
+  {
+   "clip": "begonvil",
+   "start": 1,
+   "sec": 2.4,
+   "focus": 0.5
+  },
+  {
+   "clip": "masada-cay",
+   "start": 1,
+   "sec": 2.2,
+   "focus": 0.55
+  },
+  {
+   "clip": "yarim-karpuz",
+   "start": 1,
+   "sec": 2.2,
+   "focus": 0.5
+  },
+  {
+   "clip": "kucuk-ada",
+   "start": 8,
+   "sec": 3.4,
+   "focus": 0.4
+  }
+ ],
+ "sec": 10.2,
+ "lines": [
+  {
+   "v": "n122-1-text",
+   "from": 0,
+   "to": 6.8
+  },
+  {
+   "v": "n122-2-text",
+   "from": 6.8,
+   "to": 10.2
+  }
+ ]
+}

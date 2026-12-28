@@ -2000,5 +2000,23 @@
   "at": "top",
   "focus": "50% 80%",
   "type": "el"
+ },
+ {
+  "id": "n122-1-text",
+  "format": "story",
+  "clip": "begonvil",
+  "text": "Yaza kaç gün kaldı?",
+  "at": "top",
+  "type": "ufak",
+  "layer": "text"
+ },
+ {
+  "id": "n122-2-text",
+  "format": "story",
+  "clip": "kucuk-ada",
+  "text": "Saymıyorum. 161.",
+  "at": "top",
+  "type": "ufak",
+  "layer": "text"
  }
 ]

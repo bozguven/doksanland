@@ -6006,6 +6006,51 @@
         "why": "handwriting reads like a note somebody left on the bench; the big capitals shout a quiet joke, the small quote gets lost, the film title loses the second sentence"
       },
       "notes": "The number is true on 11 January only: 161 days until 21 June 2027. When the post moves, count again and render again (4 January: 168). Before it goes out, look for snow disasters in the news of that week."
+    },
+    {
+      "id": "N122",
+      "date": "2027-01-11",
+      "time": "18:23",
+      "desk": "konuk",
+      "pick": 93,
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "“Yaza kaç gün kaldı?” “Saymıyorum. 161.” (begonvil, çay, karpuz, deniz)",
+      "caption_tr": "terliği kapının önünden kaldırmadık. her an çıkabiliriz.\n\nVideo: Sheelu Cyriac, Doğan Alpaslan Demir, Kindel Media, Engin Akyurt / Pexels",
+      "visuals": [
+        "video:reel-n122"
+      ],
+      "credit": null,
+      "needs": [
+        "Videographers' names read on the four Pexels pages themselves (so far only from search results)",
+        "Editor's decision: this Reel or the snowy bench N121, never both; then the rights gate",
+        "try-audio: does Instagram accept the song"
+      ],
+      "status": "draft",
+      "approval": null,
+      "star": "yer",
+      "send_to": "the friend who starts talking about the summer holiday in January",
+      "subjects": [
+        "yaz",
+        "tatil"
+      ],
+      "audio": {
+        "id": "548014265918937",
+        "title": "The Swan",
+        "artist": "Saint-Saëns",
+        "alt": "1214305965663814",
+        "source": "Instagram Audio API"
+      },
+      "design": {
+        "tried": [
+          "altyazi",
+          "ufak",
+          "el"
+        ],
+        "why": "a small quiet sentence somebody says to themselves; handwriting is already on the bench, a subtitle would look like somebody in the picture speaks"
+      },
+      "notes": "Second way of the same idea as N121: longing instead of snow. Four small free clips, our own cut. The number is true on 11 January only: 161 days until 21 June 2027; another day needs a new count and a new render."
     }
   ]
 }
