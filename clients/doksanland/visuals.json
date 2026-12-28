@@ -1991,5 +1991,14 @@
   "at": "top",
   "focus": "52% 50%",
   "type": "etiket"
+ },
+ {
+  "id": "n121-1",
+  "format": "post",
+  "photo": "karli-bank",
+  "text": "Yaza 161 gün kaldı.\nYerimi tuttum.",
+  "at": "top",
+  "focus": "50% 80%",
+  "type": "el"
  }
 ]

@@ -5967,6 +5967,45 @@
         "why": "white labels look like a line somebody writes on their own video and leave the round body and the face free; the big capitals covered an eye"
       },
       "notes": "28 Dec, 14:00 UTC: the shared post is visible now. Same feeling, another animal, but its line is nearly our line of n120-1 (a translation of their line is their line). n120-2 has a line of our own: Yılbaşı sofrasından ancak bu kadar kalkabildim. The desk recommends n120-2; the editor chooses, then visuals and title follow. 28 Dec, 14:25 UTC: a wish for the editor: the same morning in a cosy home, a dog asleep on its bag of food, feels more like 1 January than a shore. Two rounds are done, so no third version was made; the editor may order it instead of the seal. First version made from the words of the idea only. Good on 1 January only, otherwise it goes. Fourth item of that day beside the open place N49: the editor weighs it against N69 and N35."
+    },
+    {
+      "id": "N121",
+      "date": "2027-01-11",
+      "time": "17:47",
+      "desk": "konuk",
+      "pick": 91,
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Yaza 161 gün kaldı. Yerimi tuttum. (karlı bank)",
+      "caption_tr": "havluyu da serdim. şu an karın altında.\n\nFotoğraf: Ahmet Yüksek / Pexels",
+      "visuals": [
+        "n121-1"
+      ],
+      "credit": null,
+      "needs": [
+        "Photographer's name read on the Pexels page itself (so far only from a search result)",
+        "Editor's decision, then the rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "star": "yer",
+      "send_to": "the friend who talks about the summer holiday in January",
+      "subjects": [
+        "yaz",
+        "tatil",
+        "kar"
+      ],
+      "design": {
+        "tried": [
+          "ufak",
+          "dar",
+          "el",
+          "film"
+        ],
+        "why": "handwriting reads like a note somebody left on the bench; the big capitals shout a quiet joke, the small quote gets lost, the film title loses the second sentence"
+      },
+      "notes": "The number is true on 11 January only: 161 days until 21 June 2027. When the post moves, count again and render again (4 January: 168). Before it goes out, look for snow disasters in the news of that week."
     }
   ]
 }
