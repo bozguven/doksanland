@@ -27,7 +27,7 @@ function publicVideo() {
 }
 // What the owner wrote, for the rights gate, which may not open Instagram itself: the text of the post and, for a professional account, the bio. Private (inbox), never in the log
 function words(text, bio) {
-  fs.writeFileSync(`clip-${key}.txt`, `@${h}\n\nTEXT OF THE POST\n${text || '(empty)'}\n\nBIO\n${bio ?? 'not readable here: not a professional account. Somebody has to look in the app'}\n`);
+  fs.writeFileSync(`clip-${key}.txt`, `@${h}\n\nTEXT OF THE POST\n${text || '(none came back: empty, or not given to us)'}\n\nBIO\n${bio ?? 'not readable here: not a professional account. Somebody has to look in the app'}\n`);
   if (/(no|don'?t|do not|without)\s+(re-?posts?|re-?upload)|ne pas (republier|reposter)|izinsiz|all rights reserved|tous droits/i.test(`${text || ''} ${bio || ''}`)) console.log('LOOK: the owner may not want reposts, read the text file in the inbox');
   console.log(`clip-${key}.txt: ${bio == null ? 'text of the post, no bio' : 'text of the post and bio'}`);
 }
