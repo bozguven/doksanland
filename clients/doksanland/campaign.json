@@ -5121,7 +5121,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-28T10:17:10+03:00"
@@ -5176,7 +5176,16 @@
         "at": "2026-12-28T10:17:10+03:00",
         "note": "Another joke than N72: that one was a chart of the ranking, this one is us running to the milk; the news is only in the caption. No sad, legal or health news found on 28 Dec. Commons log OK: Zafer, CC BY 4.0. Ball girl's face blurred, no child recognisable. No third Vargas post soon."
       },
-      "today": "the list is in the papers of 28 December and her name is among the topics on X in Türkiye"
+      "today": "the list is in the papers of 28 December and her name is among the topics on X in Türkiye",
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18477786823191565",
+          "at": "2026-12-28T11:47:23.467Z"
+        }
+      }
     },
     {
       "id": "N101",
