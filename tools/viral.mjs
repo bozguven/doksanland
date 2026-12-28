@@ -10,6 +10,8 @@ const AGENCY = /getty|reuters|shutterstock|alamy|depo ?photos|anadolu ajans|asso
 export const looksOf = (i, V) => (i.visuals || []).flatMap((q) => { const r = String(q).match(/^video:reel-(.+)$/)?.[1]; return r ? Object.values(V).filter((v) => String(v.id).startsWith(`${r}-`)) : [V[String(q).replace(/^video:/, '')] || V[q]]; }).filter(Boolean);
 export const clipsOf = (i, V, C) => [...new Set(looksOf(i, V).map((v) => v.clip))].filter((k) => k && isViral(C[k]));
 export const sharedOf = (i, V, P) => [...new Set(looksOf(i, V).flatMap((v) => [v.photo, v.photo2, ...(v.cells || []).map((c) => c.photo)]))].filter((k) => k && isShared(P?.[k]));
+// Whose work a post shows, for the numbers (learn.mjs, mix.mjs): ours | photo | video | screen (TV, series, film, match: `kind: "screen"` on the entry)
+export const originOf = (i, { V, C, P }) => { const c = clipsOf(i, V, C), p = sharedOf(i, V, P); return [...c.map((k) => C[k]), ...p.map((k) => P[k])].some((m) => m.kind === 'screen') ? 'screen' : c.length ? 'video' : p.length ? 'photo' : 'ours'; };
 const low = (s) => String(s || '').replace(/^@/, '').toLowerCase();
 export function viralProblems(i, { V, C, P = {}, blocked = [], items = [], go = '', now = Date.now() }) {
   const b = [], mine = clipsOf(i, V, C), pics = sharedOf(i, V, P); if (!mine.length && !pics.length) return b;

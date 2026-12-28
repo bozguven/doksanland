@@ -50,5 +50,7 @@ He was told the risk for videos on 27 December: reports can come before we delet
 
 `tools/viral.mjs` checks this in autopilot and again in the publisher: owner named, no agency, owner never said no, and at most two posts in three of two weeks (Bertuğ, 28 Dec 2026; Instagram stops recommending pages that mostly show other people's work).
 
+**How much, and does it work?** The aim across all desks is `shared` in `room.json` (40% at the start); analitik follows it every Monday (`learned.md`, table "Whose work") and it moves with the numbers. A clip or still of TV, series, film or a match gets `"kind": "screen"` in clips.json or photos.json, so it is counted on its own.
+
 **Somebody objects**, to a photo or a video (comment, mail, or Bertuğ passes on a message or a notice from Instagram): `node tools/permissions.mjs object <post id> "<owner>"`, push at once, thank them, never argue. The publisher deletes within minutes; clip and owner are closed for good.
 **Brake:** two such deletions within 30 days pause all shared work until Bertuğ says go on (`viral_go: "<date>"` at the top of clips.json). Only he can say it.

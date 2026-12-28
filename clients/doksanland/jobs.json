@@ -418,6 +418,15 @@
    "at": "2026-12-29 07:52",
    "how": "In the next message to her (or sooner, in the answer when she writes): she was right, the real photos go out on 29 December at 19:42 Turkish time with the district named, and we share real pictures from now on without asking. Send the picture n117-1. Never again that a permission is needed.",
    "state": "planned"
+  },
+  {
+   "id": "shared-check",
+   "name": "Do shared photos and clips work better than our own?",
+   "desk": "analitik",
+   "at": "2027-01-04 07:52",
+   "how": "analitik.md, point 5: learned.md, table \"Whose work\", and the aim in room.json. Fewer than 5 counted shared posts: say how many there are. Tell Bertuğ in one or two sentences: which kind works, what the aim is now, what was deleted.",
+   "repeat": "7 days",
+   "state": "planned"
   }
  ],
  "ran": {
