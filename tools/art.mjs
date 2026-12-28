@@ -9,7 +9,7 @@ import { slug } from './slug.mjs';
 const OUT = process.argv[2] || 'art', N = 12, DEAD = new Date().getFullYear() - 70, UA = { 'User-Agent': 'doksanland-photo-desk/1.0' };
 const get = async (u) => { const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(20000) }); if (!r.ok) throw new Error(`${r.status} ${new URL(u).host}`); return r.json(); };
 const q = encodeURIComponent, died = (s) => { const y = String(s || '').match(/\d{4}/g); return y ? +y.at(-1) : null; };
-const met = async (s) => { const ids = ((await get(`https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&medium=Paintings&q=${q(s)}`)).objectIDs || []).slice(0, 10);
+const met = async (s) => { const ids = ((await get(`https://collectionapi.metmuseum.org/public/collection/v1.1/search?hasImages=true&medium=Paintings&limit=14&q=${q(s)}`)).objectIDs || []).slice(0, 14);
   return (await Promise.all(ids.map((i) => get(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${i}`).catch(() => null)))).filter((o) => o?.isPublicDomain && o.primaryImage)
     .map((o) => ({ museum: 'The Met', id: o.objectID, title: o.title, by: o.artistDisplayName, died: died(o.artistEndDate), year: o.objectDate, kind: o.medium, page: o.objectURL, url: o.primaryImage, thumb: o.primaryImageSmall })); };
 const aic = async (s) => (await get(`https://api.artic.edu/api/v1/artworks/search?q=${q(s)}&limit=40&fields=id,title,artist_title,artist_display,date_display,image_id,is_public_domain,medium_display`)).data.filter((o) => o.is_public_domain && o.image_id)
