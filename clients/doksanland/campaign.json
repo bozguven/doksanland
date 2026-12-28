@@ -5529,7 +5529,7 @@
         "n111-2"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "bertug": "2026-12-28"
       },
@@ -5570,6 +5570,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-28T17:39:24Z",
         "note": "Opened n111-2 (full-size PNG and control room picture) and n111-1: same words, spelling right, both questions cream and the answer pink. Caption fits, and 21:08 is free (last post N116 at 18:57, next N65 tomorrow 12:34). Sources as in the first pass of today; the no-leave check of 20:10 was reported by the desk."
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18142203502747523",
+          "at": "2026-12-28T18:08:37.656Z"
+        }
       }
     },
     {
