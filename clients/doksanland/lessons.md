@@ -11,6 +11,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 28 Dec 2026, on tonight's dialogue N111, two minutes before it went out: "first and third must be same to understand its the same person". In a dialogue a colour stands for a speaker, never for the punchline: same person, same colour.
 - 28 Dec 2026, on the "Robert Pattinson is …" posters: "every single social media accounts uses it… start using this type of ai content". Our version: a clearly drawn cartoon in an everyday Turkish role (brief, "Famous people as a cartoon"), never photo-like. When a trend is a famous face in a new role, ask first which role every Turkish home knows. First one: N119, his answer: "I loved this yonetici idea its super funny" (he would prefer realistic pictures, but agreed to go with the drawing). More of this: a world star, seriously, in a small role from our own stairwell. Shares he sends that we can't see: a screenshot is fine for him, no webhook.
 - 28 Dec 2026, on other people's work: "how we gonna follow that?… analytics one so it follows if its successful and play with their repetition?" Now a table ("Whose work"), an aim of 40% that moves every Monday, and a line in `campaign.mjs mix`.
 - 28 Dec 2026, on the limits of the share rule: "Keep 1 but get rid of the 2 lets share these - everyone does. Loosen 3". Agency and paparazzi photos stay out; short clips of TV, series, films and matches are in; other people's work may be two posts in three (was half).

@@ -5528,13 +5528,10 @@
       "visuals": [
         "n111-2"
       ],
-      "needs": [
-        "HOLD: Bertuğ, colours of the first and third line must match"
-      ],
-      "status": "draft",
+      "needs": [],
+      "status": "approved",
       "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-28T13:44:13Z"
+        "bertug": "2026-12-28"
       },
       "caption_tr": "cevabı beğenmeyen yarın bir daha soracak.\n\n31 Aralık resmen tam iş günü.\nKaynak: CNN Türk, Yeniçağ",
       "star": "yazi",
@@ -5559,7 +5556,7 @@
         ],
         "why": "three short sentences that everybody has heard at work need no picture; the notice and the chat would stand beside N68 and N62 in the same week"
       },
-      "notes": "Same subject as N38 (retired: one more dark office photo), another joke: here the question does not accept the answer. If an administrative leave for 31 December is announced before 20:38, stop it. 28 Dec, 20:36: Bertuğ: the first and third line are the same person, so they need the same colour. Fixed: questions cream, answer pink; same words, new time 21:08.",
+      "notes": "Same subject as N38 (retired: one more dark office photo), another joke: here the question does not accept the answer. If an administrative leave for 31 December is announced before 21:08, stop it. 28 Dec, 20:36: Bertuğ: the first and third line are the same person, so they need the same colour. Fixed: questions cream, answer pink; same words, new time 21:08.",
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
@@ -5571,8 +5568,8 @@
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-28T13:44:13Z",
-        "note": "Opened CNN Türk (27 Dec 2026, 17:51: 31 Dec is neither a public holiday nor a half day, normal hours in public offices) and Yeniçağ (23 Dec: full working day, no nationwide administrative leave announced as of 23 Dec); a web search on 28 Dec showed no announcement. Full-size PNG and control room picture opened: spelling right, nothing off-limits, no photo so no rights question, no same joke within 14 days in posts or stories (N38 is retired). Search once more for an administrative leave before 20:38."
+        "at": "2026-12-28T17:39:24Z",
+        "note": "Opened n111-2 (full-size PNG and control room picture) and n111-1: same words, spelling right, both questions cream and the answer pink. Caption fits, and 21:08 is free (last post N116 at 18:57, next N65 tomorrow 12:34). Sources as in the first pass of today; the no-leave check of 20:10 was reported by the desk."
       }
     },
     {
