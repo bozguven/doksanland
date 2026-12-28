@@ -1,36 +1,36 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-28T12:56:38.842Z",
+ "at": "2026-12-28T18:24:56.304Z",
  "errors": 0,
  "findings": [
   {
    "level": "note",
-   "what": "no place for the talk of the day on 12-29",
+   "what": "no place for the talk of the day on 12-28, 12-29",
    "fix": "Move a timeless post, then campaign.mjs open"
   },
   {
    "level": "note",
-   "what": "lessons.md is long (20 KB)",
+   "what": "lessons.md is long (22 KB)",
    "fix": "Merge old lines, keep the meaning"
   },
   {
    "level": "note",
-   "what": "the job viral failed 6 times in 24 hours, but works again"
+   "what": "the job viral failed 7 times in 24 hours, but works again"
   }
  ],
  "numbers": {
-  "posts_ready_3_days": 12,
+  "posts_ready_3_days": 11,
   "stock": 5,
   "ai_share": 16
  },
  "jobs": {
   "ai-image-pro": {
-   "runs": 8,
+   "runs": 7,
    "failed": 0,
    "last": "success"
   },
   "ai-image": {
-   "runs": 8,
+   "runs": 7,
    "failed": 0,
    "last": "success"
   },
@@ -40,17 +40,17 @@
    "last": "success"
   },
   "audio": {
-   "runs": 1,
+   "runs": 3,
    "failed": 0,
    "last": "success"
   },
   "clip-look": {
-   "runs": 8,
+   "runs": 12,
    "failed": 0,
    "last": "success"
   },
   "community": {
-   "runs": 310,
+   "runs": 307,
    "failed": 0,
    "last": "success"
   },
@@ -65,22 +65,22 @@
    "last": "success"
   },
   "photo-search": {
-   "runs": 19,
+   "runs": 21,
    "failed": 0,
    "last": "success"
   },
   "publish": {
-   "runs": 293,
+   "runs": 292,
    "failed": 0,
    "last": "success"
   },
   "radar": {
-   "runs": 291,
+   "runs": 290,
    "failed": 0,
    "last": "success"
   },
   "render": {
-   "runs": 47,
+   "runs": 48,
    "failed": 2,
    "last": "success"
   },
@@ -90,7 +90,7 @@
    "last": "success"
   },
   "tech": {
-   "runs": 11,
+   "runs": 10,
    "failed": 0,
    "last": "success"
   },
@@ -100,7 +100,7 @@
    "last": "success"
   },
   "trends": {
-   "runs": 51,
+   "runs": 49,
    "failed": 1,
    "last": "success"
   },
@@ -110,8 +110,8 @@
    "last": "success"
   },
   "viral": {
-   "runs": 9,
-   "failed": 6,
+   "runs": 11,
+   "failed": 7,
    "last": "success"
   }
  }
