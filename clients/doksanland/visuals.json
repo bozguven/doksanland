@@ -1947,5 +1947,15 @@
   "text": "“Buralar eskiden\nhep dutluktu.”",
   "at": "bottom",
   "focus": "72% 40%"
+ },
+ {
+  "id": "n119-1",
+  "format": "post",
+  "photo": "yuz-pattinson",
+  "text": "Teyzenin oğlu\nyine işe girmiş.",
+  "at": "bottom",
+  "focus": "100% 0%",
+  "zoom": 1.12,
+  "type": "etiket"
  }
 ]
