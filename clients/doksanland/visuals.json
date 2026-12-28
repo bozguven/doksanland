@@ -1833,18 +1833,18 @@
   "id": "n112-1-text",
   "format": "story",
   "clip": "kumanda-kavga",
-  "text": "Üç pazar dizisi\nbu akşam *ara verdi.*",
+  "text": "Üç pazar dizisi\nbu akşam ara verdi.",
   "at": "top",
-  "type": "manset",
+  "type": "altyazi",
   "layer": "text"
  },
  {
   "id": "n112-2-text",
   "format": "story",
   "clip": "kumanda-kavga",
-  "text": "Kumanda kavgası\n*aralıksız* sürüyor.",
+  "text": "Kumanda kavgası\naralıksız sürüyor.",
   "at": "top",
-  "type": "manset",
+  "type": "altyazi",
   "layer": "text"
  },
  {
