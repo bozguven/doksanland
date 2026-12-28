@@ -4908,15 +4908,33 @@
       "id": "N90",
       "date": "2026-12-28",
       "time": "20:38",
-      "desk": "gundem",
+      "desk": "mizah",
       "channel": "instagram",
-      "format": "open",
+      "format": "post",
       "mode": "auto",
-      "title": "Kept open for today's talk",
-      "visuals": [],
+      "title": "“Bunun tuzu az.” “Baba, televizyon o.”",
+      "visuals": [
+        "n90-1"
+      ],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "draft",
+      "approval": null,
+      "caption_tr": "tabağın sunumunu da beğenmedi. kendisi şu an tost yiyor.\n\nFotoğraf: Wiki.cullin / Wikimedia Commons, CC0",
+      "credit": null,
+      "star": "esya",
+      "send_to": "the father who judges cooking shows from the sofa",
+      "subjects": [
+        "yemek yarışması",
+        "MasterChef"
+      ],
+      "notes": "Evening of a cooking show week (radar 28 Dec: MasterChef is the hottest search). No show, person or fact is named, on purpose: the news pages could not be opened in that run. A stronger talk of the day may take this place, then this one goes to another evening.",
+      "design": {
+        "tried": [
+          "altyazi",
+          "cumle"
+        ],
+        "why": "a subtitle under a restaurant plate looks like the programme itself, so the father is really talking to the television; words on a colour lose the plate"
+      }
     },
     {
       "id": "N91",
