@@ -1,15 +1,2 @@
 # One famous person a line, at most 15. Push, then look at the branch face-look. Replace the names every time.
-Robert Downey Jr.
-Melissa Vargas
-Zehra Güneş
-Arda Güler
-Ata Demirer
-Hadise
-Tarkan | singer
-Acun Ilıcalı
-Cem Yılmaz
-Haluk Bilginer
-Alperen Şengün
-Burak Özçivit
-Jack Black
-Dwayne Johnson
+Robert Pattinson
