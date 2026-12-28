@@ -2018,5 +2018,14 @@
   "at": "top",
   "type": "ufak",
   "layer": "text"
+ },
+ {
+  "id": "n123-1-text",
+  "format": "story",
+  "clip": "baca-guvercin",
+  "text": "Tatil bitti,\nişe döndüm.",
+  "at": "top",
+  "type": "dar",
+  "layer": "text"
  }
 ]

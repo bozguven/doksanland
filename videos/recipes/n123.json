@@ -1,0 +1,16 @@
+{
+ "id": "n123",
+ "clip": "baca-guvercin",
+ "start": 4,
+ "sec": 7.5,
+ "zoom": 2.2,
+ "focus": 0.52,
+ "focus_y": 0.2,
+ "lines": [
+  {
+   "v": "n123-1-text",
+   "from": 0,
+   "to": 9
+  }
+ ]
+}

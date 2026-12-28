@@ -6060,6 +6060,41 @@
         "why": "a small quiet sentence somebody says to themselves; handwriting is already on the bench, a subtitle would look like somebody in the picture speaks"
       },
       "notes": "Second way of the same idea as N121: longing instead of snow. Four small free clips, our own cut. The number is true on 11 January only: 161 days until 21 June 2027; another day needs a new count and a new render. Second chooser, 28 Dec: wants real southern places and two or three versions to compare; two rounds are done, the editor decides whether a new cut is worth it."
+    },
+    {
+      "id": "N123",
+      "date": "2027-01-04",
+      "time": "17:52",
+      "desk": "oneri",
+      "pick": 100,
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "Tatil bitti, işe döndüm. (dönen bacada güvercin)",
+      "caption_tr": "mola verince yine döneceğim.\n\nVideo: @eric_de_listrac",
+      "visuals": [
+        "video:reel-n123"
+      ],
+      "credit": null,
+      "needs": [
+        "editor and rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "send_to": "the colleague who is back at the desk after New Year and already dizzy",
+      "subjects": [
+        "=güvercin",
+        "işe dön"
+      ],
+      "audio": {
+        "id": "1265802913911788",
+        "title": "Le Moulin De Bristol (feat. Seamus Egan)",
+        "artist": "Yann Falquet",
+        "alt": "2349704265286558",
+        "source": "Instagram Audio API"
+      },
+      "star": "hayvan",
+      "notes": "Bertuğ's pick 100, his wish: this video, with music about turning. Shared by the share rule, owner named. The joke is the word dönmek: back to work and round and round. The songs he named are not in Instagram's cleared library; this one is about a mill, the second choice is called Spinning. 4 January is the first Monday after New Year. Nobody here has listened to the music."
     }
   ]
 }
