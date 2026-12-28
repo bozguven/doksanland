@@ -6086,7 +6086,7 @@
       ],
       "credit": null,
       "needs": [
-        "editor and rights gate"
+        "Bio and post text of @eric_de_listrac read in the app: no 'no repost', no other filmer named? Then the rights gate again"
       ],
       "status": "draft",
       "approval": null,
@@ -6103,7 +6103,22 @@
         "source": "Instagram Audio API"
       },
       "star": "hayvan",
-      "notes": "Bertuğ's pick 100, his wish: this video, with music about turning. Shared by the share rule, owner named. The joke is the word dönmek: back to work and round and round. The songs he named are not in Instagram's cleared library; this one is about a mill, the second choice is called Spinning. 4 January is the first Monday after New Year. Nobody here has listened to the music."
+      "notes": "Bertuğ's pick 100, his wish: this video, with music about turning. Shared by the share rule, owner named. The joke is the word dönmek: back to work and round and round. The songs he named are not in Instagram's cleared library; this one is about a mill, the second choice is called Spinning. 4 January is the first Monday after New Year. Nobody here has listened to the music.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-28T19:56Z",
+        "why": "The word dönmek does the work: he is back at work and he goes round and round, and picture and line meet within one turn. 4 January is the first Monday after New Year, so everybody has a colleague to send it to today. The flat line gives a clip many people know a meaning it did not have. The picture is soft and the bird is small, but the turning is clear from the first second.",
+        "over": "the castle draft of the same evening, which has nothing to do with this day",
+        "of": "1ddsmz9"
+      },
+      "gate": {
+        "pass": false,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T19:57:46Z",
+        "note": "Picture, silent track, music, text and viral.mjs OK. Open: the owner's bio and post text, Instagram refuses automated reading"
+      },
+      "ask": "Pigeon Reel: does the profile or the post of @eric_de_listrac say 'no repost' or name another filmer? One look in the app is enough."
     }
   ]
 }

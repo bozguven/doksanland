@@ -446,7 +446,9 @@
    "desk": "oneri",
    "at": "2026-12-28 20:53",
    "how": "The file is there (backup in the workflow viral). Bertuğ asked on 28 December for the next shift: test the music with try-audio first. Draft for 4 January, 17:52 Turkish time: a separate editor decides, then haklar-guvenlik, then autopilot. That day also has N84, N33 and an open place.",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-28 20:58",
+   "result": "Music accepted, editor yes, rights gate waits for one look at the owner's profile"
   },
   {
    "id": "viral-prompts",
@@ -456,11 +458,19 @@
    "how": "shifts.md, note 'Waits for Bertuğ': compare with the real prompts. Not changed yet: one line to Bertuğ, and the project rule in viral-video.md holds meanwhile.",
    "state": "done",
    "last": "2026-12-28 19:22"
+  },
+  {
+   "id": "baca-look",
+   "name": "Pigeon Reel (N123): did Bertuğ look at the owner's profile?",
+   "desk": "oneri",
+   "at": "2027-01-02 07:52",
+   "how": "Music OK and editor's yes on 28 December. The gate only misses the owner's bio and post text (needs on the item). Bertuğ says it is clean: note who looked and when, gate again, then autopilot for 4 January. No answer by 3 January evening: move it to a later Monday after a holiday or a weekend. Either way N46 does not stay on 4 January beside it: that day has N84 and N33 already.",
+   "state": "planned"
   }
  ],
  "ran": {
   "Morning meeting": "2026-12-28 08:20",
-  "Evening shift": "2026-12-27 20:54",
+  "Evening shift": "2026-12-28 20:58",
   "News and comments": "2026-12-28 14:44"
  }
 }

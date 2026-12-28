@@ -23,14 +23,21 @@ function publicVideo() {
   if (!by.includes(h.toLowerCase())) { console.log(`posted by ${by.join(' / ') || 'nobody we can read'}, not by @${h}: not taken`); process.exit(1); }
   y('-f', 'bv*+ba/b', '--merge-output-format', 'mp4', '--max-filesize', '200M', '-o', `clip-${key}.mp4`);
   if (!fs.existsSync(`clip-${key}.mp4`)) { console.log('the backup saved no file'); process.exit(1); }
-  console.log(`clip-${key}.mp4 by the backup (yt-dlp, no login): @${h}, ${i.duration || '?'} s, posted ${i.upload_date || '?'}`); process.exit(0);
+  console.log(`clip-${key}.mp4 by the backup (yt-dlp, no login): @${h}, ${i.duration || '?'} s, posted ${i.upload_date || '?'}`); words(i.description, null); process.exit(0);
 }
-let after = '', m, n = 0;
+// What the owner wrote, for the rights gate, which may not open Instagram itself: the text of the post and, for a professional account, the bio. Private (inbox), never in the log
+function words(text, bio) {
+  fs.writeFileSync(`clip-${key}.txt`, `@${h}\n\nTEXT OF THE POST\n${text || '(empty)'}\n\nBIO\n${bio ?? 'not readable here: not a professional account. Somebody has to look in the app'}\n`);
+  if (/(no|don'?t|do not|without)\s+(re-?posts?|re-?upload)|ne pas (republier|reposter)|izinsiz|all rights reserved|tous droits/i.test(`${text || ''} ${bio || ''}`)) console.log('LOOK: the owner may not want reposts, read the text file in the inbox');
+  console.log(`clip-${key}.txt: ${bio == null ? 'text of the post, no bio' : 'text of the post and bio'}`);
+}
+let after = '', m, n = 0, bio = '';
 for (let k = 0; k < 6 && !m; k++) {
-  const a = (await get(ig, { fields: `business_discovery.username(${h}){media.limit(50)${after ? `.after(${after})` : ''}{id,timestamp,media_type,media_product_type,permalink,media_url,children{media_type,media_url}}}` }).catch((e) => { if (!/invalid user id/i.test(e.message)) throw e; console.log(`@${h} is not a professional account, trying the backup`); publicVideo(); })).business_discovery;
-  const l = a.media?.data || []; n += l.length; m = l.find((x) => code(x.permalink) === code(link)); after = a.media?.paging?.cursors?.after; if (!after || !l.length) break;
+  const a = (await get(ig, { fields: `business_discovery.username(${h}){biography,media.limit(50)${after ? `.after(${after})` : ''}{id,caption,timestamp,media_type,media_product_type,permalink,media_url,children{media_type,media_url}}}` }).catch((e) => { if (!/invalid user id/i.test(e.message)) throw e; console.log(`@${h} is not a professional account, trying the backup`); publicVideo(); })).business_discovery;
+  bio = a.biography || ''; const l = a.media?.data || []; n += l.length; m = l.find((x) => code(x.permalink) === code(link)); after = a.media?.paging?.cursors?.after; if (!after || !l.length) break;
 }
 if (!m) { console.log(`NOT FOUND in the last ${n} posts of @${h}: is it really the owner's own post?`); process.exit(1); }
+words(m.caption, bio);
 if (m.media_type !== 'VIDEO') {
   const l = (m.children?.data || [m]).filter((x) => x.media_type === 'IMAGE' && x.media_url); let k = 0;
   for (const x of l) { const r = await fetch(x.media_url); if (r.ok) fs.writeFileSync(`share-${key}-${++k}.jpg`, Buffer.from(await r.arrayBuffer())); }

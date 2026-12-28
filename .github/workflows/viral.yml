@@ -40,7 +40,7 @@ jobs:
         run: |
           ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" --jq '[.[]|select(.draft and .name=="inbox")][0].id // empty')
           [ -n "$ID" ] || { echo "no private inbox"; exit 1; }
-          for F in clip-$KEY.mp4 clip-$KEY.jpg share-$KEY-*.jpg; do [ -f "$F" ] || continue
+          for F in clip-$KEY.mp4 clip-$KEY.jpg clip-$KEY.txt share-$KEY-*.jpg; do [ -f "$F" ] || continue
             for A in $(gh api "repos/$GITHUB_REPOSITORY/releases/$ID/assets?per_page=100" --jq ".[]|select(.name==\"$F\").id"); do gh api -X DELETE "repos/$GITHUB_REPOSITORY/releases/assets/$A"; done
             curl -sf -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @"$F" "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/$ID/assets?name=$F" >/dev/null && echo "saved $F"
           done
