@@ -59,10 +59,12 @@
    "id": "first-lessons",
    "name": "First lessons from our own numbers",
    "desk": "analitik",
-   "at": "2026-12-28 07:52",
+   "at": "2027-01-04 07:52",
    "how": "morning shift, every Monday (gunluk.md, step 2)",
    "repeat": "7 days",
-   "state": "planned"
+   "state": "planned",
+   "last": "2026-12-28 08:07",
+   "result": "Three lessons in lessons.md: compare only posts seen by 100 people or more, prefer Reels, put a character in the clip"
   },
   {
    "id": "first-mix",
@@ -250,7 +252,9 @@
    "desk": "magazin",
    "at": "2026-12-28 07:52",
    "how": ".claude/agents/magazin.md, \"Every morning\". Films, series, music and TV until the end of January, at most two more requests by the permission mail, address only from the owner's own site. BKM (Pervaneler, opens 8 January) was asked on 27 Dec 2026",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-28 08:07",
+   "result": "No new request today: January's other films are for children or foreign, nothing we need; four older requests have no answer yet"
   },
   {
    "id": "pervaneler",
@@ -290,8 +294,8 @@
    "id": "balkon-ask",
    "name": "Ask the musician of the balcony concerts in Ortaköy for her clip",
    "desk": "haklar",
-   "at": "2026-12-28 07:52",
-   "how": "Bertuğ's pick 68: a verified artist plays from her balcony in Ortaköy every Sunday (\"Balkon Sessions\", part 4 on 27 Dec 2026, instagram.com/reel/DhdT4pQu3c5). The contact address stands on her own verified page: that counts as the owner's own site here. Only the fixed text of permission-mail.md: up to 20 seconds of one of the balcony videos, her name as she wants it. Passers-by are in the picture: no close faces of strangers",
+   "at": "2026-12-29 14:37",
+   "how": "Bertuğ's pick 68: a verified artist plays from her balcony in Ortaköy every Sunday (\"Balkon Sessions\", part 4 on 27 Dec 2026, instagram.com/reel/DhdT4pQu3c5; 28 Dec: her address was never written down and a web search does not find it, asked Bertuğ for it). The contact address stands on her own verified page: that counts as the owner's own site here. Only the fixed text of permission-mail.md: up to 20 seconds of one of the balcony videos, her name as she wants it. Passers-by are in the picture: no close faces of strangers",
    "state": "planned"
   },
   {
@@ -308,7 +312,9 @@
    "desk": "magazin",
    "at": "2026-12-28 07:52",
    "how": "Bertuğ asked on 27 Dec 2026 why N72 has no face. Look for the owner (federation, club press room, photographer) and an address on the owner's own site; one request by the fixed mail in permission-mail.md, through haklar-guvenlik, inside the daily limit of three. Without a yes no face, brief \"Famous people\". He sent another page's carousel of the same news with faces that evening (pick 74): that is the look he wants, the pictures in it are not ours",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-28 08:07",
+   "result": "Solved without a mail: free photos on Wikimedia Commons, the post with Melissa Vargas (N87) uses one"
   },
   {
    "id": "n76-place",
@@ -324,14 +330,16 @@
    "id": "konuk-answer",
    "name": "Tell the second chooser what the editor decided: the first mirror stays, the storm mirror and the cat with the stone do not run, and why",
    "at": "2026-12-28 07:52",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-28 08:07",
+   "result": "Handed over; Instagram delivers it as soon as the second chooser writes again"
   },
   {
    "id": "first-viral",
    "name": "The first viral video under the new rule",
    "desk": "repost",
-   "at": "2026-12-28 07:52",
-   "how": "Steps in viral-video.md. One candidate, owner found, file through the workflow viral, Reel with our line, rights gate, editor, open place N90 (28 December, evening). Nothing fits: try again in the afternoon, then Tuesday. Write down whether the workflow gave the file.",
+   "at": "2026-12-28 14:37",
+   "how": "Steps in viral-video.md. One candidate, owner found, file through the workflow viral, Reel with our line, rights gate, editor, open place N90 (28 December, evening). Nothing fits: try again in the afternoon, then Tuesday. Write down whether the workflow gave the file. 28 Dec morning: looked, nothing fits. The video everybody shares (wizards dancing to a darbuka) comes from a film and its maker is not known; the big Turkish Reels of the week are finished jokes of their makers, our line would add nothing.",
    "state": "planned"
   },
   {
@@ -356,7 +364,9 @@
    "desk": "yonetmen",
    "at": "2026-12-29 07:52",
    "how": "Not an office joke (N84 and N33 on 4 January, N81 on 7 January) and not a plain photo with a line if another look fits. Editor, rights gate, autopilot, upload as always",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-28 08:07",
+   "result": "N113: resolutions of 1 January as a robot vacuum that drives away, 12:47"
   }
  ],
  "ran": {
