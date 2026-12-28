@@ -1,17 +1,17 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-28T09:34:23.506Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-28T09:41:05.473Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 10. Followers: 11. "Sends" = shares per 1,000 people reached, the number that decides.
 
-Middle post: 77.4 sends, 0.0 saves, 477.3 likes per 1,000 reached.
+Middle post: 77.4 sends, 0.0 saves, 458.0 likes per 1,000 reached.
 
 ## Desk
 
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| trend | 2 | 250.0 | 0.0 | 12 | hint only |
-| mizah | 2 | 237.3 | 0.0 | 65 | hint only |
+| trend | 2 | 250.0 | 0.0 | 13 | hint only |
+| mizah | 2 | 237.0 | 0.0 | 65 | hint only |
 | gundem | 3 | 216.2 | 0.0 | 37 | hint only |
 | nostalji | 1 | 71.4 | 0.0 | 14 | hint only |
 | yapay | 2 | 51.2 | 0.0 | 111 | hint only |
@@ -21,15 +21,15 @@ Middle post: 77.4 sends, 0.0 saves, 477.3 likes per 1,000 reached.
 | Format | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | carousel | 3 | 216.2 | 0.0 | 14 | hint only |
-| reel | 3 | 65.4 | 0.0 | 102 | hint only |
-| post | 4 | 51.2 | 0.0 | 17 | hint only |
+| reel | 3 | 64.8 | 0.0 | 102 | hint only |
+| post | 4 | 51.2 | 0.0 | 18 | hint only |
 
 ## Look
 
 | Look | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | foto | 7 | 83.3 | 0.0 | 14 | fair |
-| klip | 3 | 65.4 | 0.0 | 102 | hint only |
+| klip | 3 | 64.8 | 0.0 | 102 | hint only |
 
 ## Lettering
 
@@ -42,7 +42,7 @@ Middle post: 77.4 sends, 0.0 saves, 477.3 likes per 1,000 reached.
 
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| hayvan | 5 | 409.1 | 0.0 | 12 | fair |
+| hayvan | 5 | 409.1 | 0.0 | 13 | fair |
 | insan | 2 | 149.8 | 0.0 | 25 | hint only |
 | esya | 2 | 45.3 | 0.0 | 112 | hint only |
 | yer | 1 | 0.0 | 9.8 | 102 | hint only |
@@ -52,7 +52,7 @@ Middle post: 77.4 sends, 0.0 saves, 477.3 likes per 1,000 reached.
 | Music | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | Sugar Plum Fairy 15s | 1 | 500.0 | 0.0 | 12 | hint only |
-| March of the Toy Soldiers | 1 | 65.4 | 0.0 | 107 | hint only |
+| March of the Toy Soldiers | 1 | 64.8 | 0.0 | 108 | hint only |
 | Vivaldi's Winter, second movement | 1 | 0.0 | 9.8 | 102 | hint only |
 
 ## Hour in Istanbul
@@ -61,7 +61,7 @@ Middle post: 77.4 sends, 0.0 saves, 477.3 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | 07-11 | 1 | 409.1 | 0.0 | 22 | hint only |
 | 17-21 | 5 | 83.3 | 0.0 | 14 | fair |
-| 11-17 | 4 | 32.7 | 0.0 | 57 | hint only |
+| 11-17 | 4 | 32.4 | 0.0 | 58 | hint only |
 
 ## Best
 
@@ -74,8 +74,8 @@ Middle post: 77.4 sends, 0.0 saves, 477.3 likes per 1,000 reached.
 ## Weakest
 
 - N03 "Ev telefonu çalınca evde yaşananlar" (nostalji, carousel): 71.4 sends, reach 14
-- N13 "Öğle yemeğine çıkan ekip" (mizah, reel, March of the Toy Soldiers): 65.4 sends, reach 107
+- N13 "Öğle yemeğine çıkan ekip" (mizah, reel, March of the Toy Soldiers): 64.8 sends, reach 108
 - N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 19.1 sends, reach 209
-- N30 "“Gruba yazmıştık.” (kırmızı atkı akımı, martılar, yapay zekâ)" (trend, post): 0.0 sends, reach 12
+- N30 "“Gruba yazmıştık.” (kırmızı atkı akımı, martılar, yapay zekâ)" (trend, post): 0.0 sends, reach 13
 - N23 "İstanbul'da kar yağan tek yer: WhatsApp" (gundem, reel, Vivaldi's Winter, second movement): 0.0 sends, reach 102
 
