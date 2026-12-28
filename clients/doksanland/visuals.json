@@ -1957,5 +1957,14 @@
   "focus": "100% 0%",
   "zoom": 1.12,
   "type": "etiket"
+ },
+ {
+  "id": "n119-2",
+  "format": "post",
+  "photo": "cizgi-yonetici",
+  "text": "Yönetici",
+  "sub": "Başrolde Robert Pattinson.\nSadakat. Disiplin. Aidat.",
+  "at": "bottom",
+  "type": "film"
  }
 ]

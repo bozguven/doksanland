@@ -1046,6 +1046,18 @@
    "people": "Robert Pattinson",
    "person": "Robert Pattinson",
    "occasion": "fan event for Twilight, 23 October 2011"
+  },
+  "cizgi-yonetici": {
+   "source": "ai",
+   "checked": "2026-12-28",
+   "by": "Doksanland",
+   "license": "AI picture made by us (mai-image-2.7, Vercel AI Gateway)",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/cizgi-yonetici-mai.jpg",
+   "prompt_id": "cizgi-yonetici",
+   "person": "Robert Pattinson",
+   "people": "Robert Pattinson as a drawn cartoon",
+   "drawn": true,
+   "shows": "Cartoon with ink outlines: Robert Pattinson in a knitted vest with keys and a red notebook in front of an apartment building"
   }
  }
 }

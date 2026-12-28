@@ -5842,39 +5842,39 @@
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "Teyzenin oğlu yine işe girmiş. (Robert Pattinson, gerçek yüz)",
-      "caption_tr": "bu sefer James Bond olmuş. sen daha yeni kalktın.\n\nFotoğraf (2011): “Robert Pattinson 3, 2011”, Elen Nivrae / Wikimedia Commons, CC BY 2.0 (creativecommons.org/licenses/by/2.0), kırpıldı, üzerine yazı eklendi",
+      "title": "Yönetici, başrolde Robert Pattinson (çizim film afişi)",
+      "caption_tr": "her rolü ona veriyorlar, bunu da versinler. toplantıya kimse gelmeyince de oynar.\n\nÇizim: yapay zeka",
       "visuals": [
-        "n119-1"
+        "n119-2"
       ],
       "credit": null,
       "needs": [
-        "Open the two sources and read them (this run could only see them in the search results)",
-        "Editor in chief: yes or no, and the day (N49 is the open trend place at this minute)"
+        "Editor in chief: yes or no, and the day"
       ],
       "status": "draft",
       "approval": null,
       "star": "insan",
       "trend": "alone",
-      "hook": "Named the next James Bond on 16 November 2026; since then the internet jokes that he gets every role",
+      "hook": "The internet gives Robert Pattinson every role, with film posters made by fans; named the next James Bond on 16 November 2026",
       "sources": [
         "https://www.aboutamazon.com/news/entertainment/james-bond-robert-pattinson-cast-amazon-mgm-film",
-        "https://www.cbsnews.com/news/james-bond-007-robert-pattinson/"
+        "https://www.cbsnews.com/news/james-bond-007-robert-pattinson/",
+        "https://knowyourmeme.com/memes/robert-pattinson-casting-announcement-parodies-robert-pattinson-taking-jobs"
       ],
       "subjects": [
         "Robert Pattinson",
         "James Bond"
       ],
-      "send_to": "the cousin your mother always compares you with",
+      "send_to": "the manager of your own building",
       "design": {
         "tried": [
+          "film",
           "dar",
-          "etiket",
-          "manset"
+          "serif"
         ],
-        "why": "the small label leaves his look free, the big letters covered his mouth"
+        "why": "thin wide film lettering makes it a film poster at first sight; the big condensed letters looked like a headline and covered the notebook"
       },
-      "notes": "Works without the trend: every family has this cousin. No AI face and no film character drawn (brief, Parody 3 and Famous people 4)."
+      "notes": "Bertuğ's pick 87/88 (the Pattinson role posters), as a clearly drawn cartoon: brief, 'Famous people as a cartoon'. An everyday role, no film character. Before: his real photo with 'Teyzenin oğlu yine işe girmiş' (visual n119-1, still in visuals.json)."
     }
   ]
 }
