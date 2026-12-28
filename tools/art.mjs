@@ -12,9 +12,9 @@ const q = encodeURIComponent, died = (s) => { const y = String(s || '').match(/\
 const met = async (s) => { const ids = ((await get(`https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&medium=Paintings&q=${q(s)}`)).objectIDs || []).slice(0, 10);
   return (await Promise.all(ids.map((i) => get(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${i}`).catch(() => null)))).filter((o) => o?.isPublicDomain && o.primaryImage)
     .map((o) => ({ museum: 'The Met', id: o.objectID, title: o.title, by: o.artistDisplayName, died: died(o.artistEndDate), year: o.objectDate, kind: o.medium, page: o.objectURL, url: o.primaryImage, thumb: o.primaryImageSmall })); };
-const aic = async (s) => (await get(`https://api.artic.edu/api/v1/artworks/search?q=${q(s)}&query[term][is_public_domain]=true&limit=8&fields=id,title,artist_title,artist_display,date_display,image_id,is_public_domain,medium_display`)).data.filter((o) => o.is_public_domain && o.image_id)
+const aic = async (s) => (await get(`https://api.artic.edu/api/v1/artworks/search?q=${q(s)}&limit=40&fields=id,title,artist_title,artist_display,date_display,image_id,is_public_domain,medium_display`)).data.filter((o) => o.is_public_domain && o.image_id)
     .map((o) => ({ museum: 'Art Institute of Chicago', id: o.id, title: o.title, by: o.artist_title, died: died(o.artist_display), year: o.date_display, kind: o.medium_display, page: `https://www.artic.edu/artworks/${o.id}`, url: `https://www.artic.edu/iiif/2/${o.image_id}/full/1686,/0/default.jpg`, thumb: `https://www.artic.edu/iiif/2/${o.image_id}/full/400,/0/default.jpg` }));
-const cma = async (s) => (await get(`https://openaccess-api.clevelandart.org/api/artworks/?q=${q(s)}&cc0=1&has_image=1&type=Painting&limit=8`)).data.filter((o) => o.share_license_status === 'CC0' && o.images?.print)
+const cma = async (s) => (await get(`https://openaccess-api.clevelandart.org/api/artworks/?q=${q(s)}&cc0=1&has_image=1&type=Painting&limit=14`)).data.filter((o) => o.share_license_status === 'CC0' && o.images?.print)
     .map((o) => ({ museum: 'The Cleveland Museum of Art', id: o.id, title: o.title, by: (o.creators?.[0]?.description || '').split(' (')[0], died: +o.creators?.[0]?.death_year || null, year: o.creation_date, kind: o.technique, page: o.url, url: o.images.print.url, thumb: o.images.web.url }));
 fs.mkdirSync(OUT, { recursive: true }); const all = {};
 for (const s of fs.readFileSync('clients/doksanland/art-requests.txt', 'utf8').split('\n').map((x) => x.trim()).filter((x) => x && !x.startsWith('#'))) {
@@ -25,6 +25,6 @@ for (const s of fs.readFileSync('clients/doksanland/art-requests.txt', 'utf8').s
     execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', `${OUT}/t.img`, '-frames:v', '1', '-vf', `scale=400:500:force_original_aspect_ratio=decrease,pad=400:500:(ow-iw)/2:(oh-ih)/2,drawtext=text='${n + 1}':x=8:y=8:fontsize=44:fontcolor=yellow:box=1:boxcolor=black`, `${OUT}/s${n}.jpg`]); n++; } catch (e) { p.n = null; p.failed = String(e.message).slice(0, 60); } delete p.thumb; }
   if (n) execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', `${OUT}/s%d.jpg`, '-vf', `tile=4x${Math.ceil(n / 4)}`, '-frames:v', '1', '-q:v', '3', `${OUT}/${key}.jpg`]);
   for (let i = 0; i < n; i++) fs.unlinkSync(`${OUT}/s${i}.jpg`); fs.rmSync(`${OUT}/t.img`, { force: true });
-  all[key] = { search: s, works: L.filter((p) => p.n) }; console.log(`${s}: ${n} to look at`);
+  all[key] = { search: s, works: L.filter((p) => p.n) }; console.log(`${s}: ${n} to look at (found ${T.map((t) => t.length).join(' + ')})`);
 }
 fs.writeFileSync(`${OUT}/art.json`, JSON.stringify(all, null, 1));

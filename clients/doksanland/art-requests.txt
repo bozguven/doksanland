@@ -1,13 +1,16 @@
-# One English search a line, at most 15. What the picture shows, not the joke (brief, "Art").
-woman reading letter
-man asleep in chair
-woman looking out of window
-bored at dinner table
-crowded table guests meal
-woman on sofa
-man waiting
-tired laundress
-surprised face portrait
-people whispering
-winter street people snow
-musician audience
+# One or two English words a line, at most 15: the museums look for every word. What the picture shows, not the joke (brief, "Art").
+reading
+sleeping
+window
+supper
+letter
+musician
+interior
+portrait man
+laundress
+tavern
+family
+winter
+conversation
+mother
+dentist
