@@ -11,6 +11,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 28 Dec 2026: "if we dont have an art department i think we must have it with a repertition percentage and also find pages to follow of course for inspiration". New desk Sanat (`sanat.md`), 10%; Gündem, Trend and Mizah gave 3, 3 and 4 points.
 - 28 Dec 2026, on the squirrel Reel "Kardeşini dövme, şarj aletini sakla." (N55, stopped): "i dont find it funny also hard to understand". The line leaned on a sentence pattern from X that you had to know, and a squirrel with a nut is not a charger: two things to work out before the laugh. Picture and line must meet at first sight.
 - 28 Dec 2026, a few minutes later, on our new rule that a trend joke must also be funny without the trend: "im not so sure maybe we can also use the trend even thonits not funny than do the analysis if its well?" So no such rule: we test it (`trend.md`, "Trend test") and the numbers decide.
 - 27 Dec 2026, late: "this must be whatsapp as well right so its not according to our new things… run through all of our upcoming posts and apply these rules". Mother's messages of 1 January still stood on a locked phone, and all eight waiting stories had one lettering. A new rule is finished only when every waiting post and story follows it.

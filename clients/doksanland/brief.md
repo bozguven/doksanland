@@ -107,11 +107,12 @@ and `analitik` reads who our followers are (from 100 followers). News never fall
 
 | Desk | Job | Share |
 | --- | --- | --- |
-| **Gündem** | What everybody talks about today: weather, outages, Wrapped, a viral thing, a strange or warm story. One dry line, the same day | 25% |
-| **Trend** | What everybody repeats this week: a phrase, a sound, a meme, a series scene. Our own clip, their sentence, within two days (from 25 Dec 2026; it took over Ekran) | 20% |
-| **Mizah** (until 25 Dec: Teneffüs) | Pure humor: animals with human jobs, **Mesai** (office), **Kardeş** (siblings), wrapped, fake charts | 20% |
+| **Gündem** | What everybody talks about today: weather, outages, Wrapped, a viral thing, a strange or warm story. One dry line, the same day | 22% |
+| **Trend** | What everybody repeats this week: a phrase, a sound, a meme, a series scene. Our own clip, their sentence, within two days (from 25 Dec 2026; it took over Ekran) | 17% |
+| **Mizah** (until 25 Dec: Teneffüs) | Pure humor: animals with human jobs, **Mesai** (office), **Kardeş** (siblings), wrapped, fake charts | 16% |
 | **Yaşam** | Home, guests, tea, city, ferry, weather: the small true thing | 10% |
 | **Magazin** | Famous people, films, series, music, TV nights: what they did in their work, told kindly (from 27 Dec 2026, section "Famous people") | 10% |
+| **Sanat** | Old paintings with our line, true stories from the art world, art in our streets and homes (from 28 Dec 2026, section "Art") | 10% |
 | **Nostalji** | 90s and 2000s objects and habits | 5% |
 | **Hikaye** | The page's own stories, "Şu an" | stories only |
 | **Yapay** | AI pictures of scenes no camera could take, with a true line and always with Instagram's AI label (from 25 Dec 2026) | 10%, at most 15% |
@@ -174,6 +175,13 @@ Why the line is there: Turkish copyright law has no article that names parody; i
 4. No photo from a newspaper, an agency, Google or somebody's Instagram, no TV frame, no AI face, no changed face.
 5. No picture we may use, after a look at Commons: the story goes out without a face, the same day. The request runs beside it.
 6. Never: private life, looks, illness, children, courts, money, politics, religion, deaths, "iddia". Invented quotes never.
+
+## Art (Bertuğ, 28 December 2026)
+
+Desk **Sanat**, 10% of the posts, about two a week. Art is the actor, the joke is our life; it must work for somebody who never goes to a museum. A painting counts as a real picture.
+1. **Free:** works whose artist died more than 70 years ago (FSEK 27), in a picture the museum gives away as CC0 (`art-search`). Cropped only, artist and museum in the caption.
+2. **Asked for first:** living artists, artists who died later, murals and sculptures as the subject of a photo, exhibition photos, posts of other pages. A credit is not a permission.
+3. **True stories** need two sources. No nudity, religious scenes, alcohol, politics, children; no AI picture in somebody's style.
 
 ## AI people (Bertuğ, 27 December 2026)
 

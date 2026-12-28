@@ -47,6 +47,10 @@ A name in a true, kind story about their work: PASS with two sources. A face, th
 For the free photo: open its page (or the entry in `faces.json` on the branch `face-look`), compare author, licence and who is shown; a public occasion, an adult, only cropped; author and licence in the caption; our line can't be read as a quote of the person and is not about looks, age or private life. For a yes: open the thread and compare picture, scope and credit.
 FAIL: a credit instead of a yes, a press or agency photo without a request, a TV frame, an AI or changed face, private life, looks, illness, children, courts, money, "iddia", a quote without its source, a line the person would not share. Search the names again on the day: sad news stops the post.
 
+## Art (desk `sanat`, brief "Art")
+
+A painting: open its page (or the entry in `art.json` on the branch `art-look`), CC0 there, the artist died more than 70 years ago, artist and museum in the caption, only cropped. FAIL: a living or later artist without a written yes, a mural or sculpture as the subject of a photo without the artist's yes, nudity, religious scenes, alcohol as the subject, a recognisable ruler as the joke, a child, AI in somebody's style. A true story needs two sources opened that day.
+
 ## Parody or not?
 
 Brief, "Parody". PASS only if the joke is ours **and** the picture is ours or free. FAIL if there is a still, a poster, a logo, a recognisable character or costume, a famous face or a made-up quote, also when it is drawn or made by AI. Then it needs a written yes first.
