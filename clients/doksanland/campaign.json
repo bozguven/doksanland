@@ -4070,8 +4070,8 @@
     },
     {
       "id": "N64",
-      "date": "2026-12-28",
-      "time": "14:47",
+      "date": "2027-01-02",
+      "time": "13:08",
       "desk": "yasam",
       "channel": "instagram",
       "format": "post",
@@ -4112,6 +4112,18 @@
           "to": "2026-12-28 14:47",
           "on": "2026-12-27T21:59",
           "why": "Two plates and two half sentences: every mother and aunt in one look, understood in a second. The most sendable post of the day."
+        },
+        {
+          "from": "2026-12-28 14:47",
+          "to": "2027-01-02 16:37",
+          "on": "2026-12-28T07:13",
+          "why": "Step one of a swap: makes room for the volleyball post that belongs to today's news."
+        },
+        {
+          "from": "2027-01-02 16:37",
+          "to": "2027-01-02 13:08",
+          "on": "2026-12-28T07:13",
+          "why": "Timeless and just as true after the New Year table; takes the place of the volleyball post."
         }
       ]
     },
@@ -5072,8 +5084,8 @@
     },
     {
       "id": "N87",
-      "date": "2027-01-02",
-      "time": "13:08",
+      "date": "2026-12-28",
+      "time": "14:47",
       "desk": "magazin",
       "channel": "instagram",
       "format": "post",
@@ -5115,6 +5127,12 @@
           "to": "2027-01-02 13:08",
           "on": "2026-12-27T22:18",
           "why": "The jump and the milk fit so perfectly that you laugh before you read the caption. A famous face, a warm joke and a sentence people will use themselves. Best post of this round."
+        },
+        {
+          "from": "2027-01-02 13:08",
+          "to": "2026-12-28 14:47",
+          "on": "2026-12-28T07:13",
+          "why": "She is in the papers and among the topics today; on 2 January nobody talks about that list. Yesterday's chart told the news, this one is a joke about us and the milk."
         }
       ],
       "design": {
@@ -5519,7 +5537,15 @@
         ],
         "why": "television is gone, so its subtitles run under real life; a headline was tried but the post before it is a headline too, words on a colour lose the two hands"
       },
-      "notes": "Two opened sources on 28 Dec 2026. Look at the programme again on the day: if one of the three series is on after all, change the line."
+      "notes": "Two opened sources on 28 Dec 2026. Look at the programme again on the day: if one of the three series is on after all, change the line.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-28T07:13Z",
+        "why": "Everybody at home knows this hand on the remote, and the turn from ara to aralıksız lands on the grab itself. It belongs to this one evening; the programme is checked again that day.",
+        "over": "leaving that evening to the open place alone",
+        "of": "1q1zvru"
+      }
     },
     {
       "channel": "instagram",
@@ -5527,7 +5553,8 @@
       "mode": "auto",
       "credit": null,
       "needs": [
-        "editor and rights gate"
+        "editor and rights gate",
+        "Editor: The idea is good, the timing is not: eight seconds of a turning vacuum before the joke, and the punchline stands for under two seconds. Cut the first part to about four seconds and hold the empty floor with 5 Ocak for three."
       ],
       "status": "draft",
       "approval": null,
@@ -5560,6 +5587,13 @@
           "film"
         ],
         "why": "resolutions are written by hand; the empty floor after it has driven off is the punchline, a drawn line could only say it"
+      },
+      "decision": {
+        "verdict": "later",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-28T07:13Z",
+        "why": "The idea is good, the timing is not: eight seconds of a turning vacuum before the joke, and the punchline stands for under two seconds. Cut the first part to about four seconds and hold the empty floor with 5 Ocak for three.",
+        "of": "dj17ep"
       }
     },
     {
