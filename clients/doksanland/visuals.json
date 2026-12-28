@@ -1820,5 +1820,13 @@
   "at": "bottom",
   "focus": "50% 30%",
   "type": "etiket"
+ },
+ {
+  "id": "n90-1",
+  "format": "post",
+  "photo": "tabak-tarak",
+  "text": "“Bunun tuzu az.”\n“Baba, televizyon o.”",
+  "at": "bottom",
+  "type": "altyazi"
  }
 ]
