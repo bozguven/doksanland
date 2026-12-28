@@ -148,6 +148,7 @@ Short clips and stills of TV, series, films and matches: yes, by the share rule 
 
 His words on 28 December: "You should stop worrying about sharing things and getting permissions and start sharing everything… and start being a real social media account." So **nobody is asked any more**: public photos and videos of others go out with the owner named, and are deleted at once if the owner objects.
 A true story shows the real thing, not a card with words. A public place, a street, a shop window or a decoration never needs anybody's permission. Steps and the short list of what we still leave alone: `viral-video.md`.
+**Getting the file (28 December 2026: "this is perfect, we must use this all the time"):** every desk uses the workflow `viral` for it, and nobody asks Bertuğ to download something by hand before that was tried. It asks Instagram's API first and takes the backup yt-dlp when the API can't see the account.
 
 ## Parody (Bertuğ, 25 December 2026)
 

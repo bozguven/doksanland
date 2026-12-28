@@ -32,7 +32,7 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
 - **Never invent facts.** Unconfirmed → `[DOĞRULANACAK]`; the publisher refuses text that holds it.
 - **AI pictures** only from the desk `yapay` (`ai.json`, `ai-image.yml`, branch `ai-images`): always with Instagram's AI label, never photo-like pictures of real people, known characters, brands or children. Famous people only as a clearly drawn cartoon (brief, "Famous people as a cartoon"). Invented adults, faces too: yes (brief, "AI people").
 - **Share rule (Bertuğ, 27 and 28 Dec 2026): we ask nobody any more.** Public photos and videos of others go out with the owner named and are deleted at once if the owner objects. Steps and the short list "Still never" (agencies, private accounts, children, an owner who said no) in
-  `clients/doksanland/viral-video.md`; `tools/viral.mjs` checks them. A true story shows the real thing. Two deletions in 30 days pause it until he says go on. Five old requests are still open (`node tools/permissions.mjs`): only read the answers.
+  `clients/doksanland/viral-video.md`; `tools/viral.mjs` checks them. **The file always comes from the workflow `viral`** (Instagram's API first, for accounts it can't see the backup yt-dlp; Bertuğ, 28 Dec 2026: "we must use this all the time"): one picked video at a time, no login. A true story shows the real thing. Two deletions in 30 days pause it until he says go on. Five old requests are still open (`node tools/permissions.mjs`): only read the answers.
 - **Photos:** real photos first. Each one is in `photos.json` with source, owner or author, and licence or share rule, or it does not render. No agency photos, ad clips or real children. Short clips and stills of TV, series, films and matches: yes, by the share rule. Music only through Instagram's Audio API.
 - **Famous people (Bertuğ, 27 Dec 2026):** yes, desk `magazin`, brief "Famous people". A face with a free photo from Wikimedia Commons (`face-search`, no mail needed), or a shared one from their own page or the producer's, owner named. At least two faces a week.
 - **Off-limits:** party politics, religion, NSFW/alcohol, economy/crisis/price comparisons, mocking people.
@@ -72,7 +72,7 @@ templates/chat.html an open group chat in WhatsApp's colours, never its logo or 
 templates/card.html chart jokes only: cover | text | list | tazo | chart, post 1080x1350 / story 1080x1920
 render.mjs          node render.mjs doksanland [ids]  (CHROME_PATH=/usr/bin/google-chrome if Chromium can't download)
 tools/campaign.mjs  today | list | mix | move (editor in chief only) | pending | approve | status | board | pack
-tools/viral.mjs     the checks for other people's photos and videos (rule: viral-video.md); viral.yml fetches them into the private inbox
+tools/viral.mjs     the checks for other people's photos and videos (rule: viral-video.md); viral.yml fetches them into the private inbox (API, then the backup yt-dlp)
 tools/decide.mjs    the editor in chief's yes, later or no for every post, with the reason; `days` shows open places
 tools/merge-data.py joins two versions of the calendar after a git conflict, post by post
 tools/control.mjs   builds out/control/live.json, the one document the control room page shows (last step of every shift)

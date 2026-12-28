@@ -447,6 +447,14 @@
    "at": "2026-12-29 07:52",
    "how": "The file is there (backup in the workflow viral). Draft for 4 January, 17:52 Turkish time: a separate editor decides, then haklar-guvenlik, then autopilot. That day also has N84, N33 and an open place.",
    "state": "planned"
+  },
+  {
+   "id": "viral-prompts",
+   "name": "Do the shift prompts allow the video backup?",
+   "desk": "teknik",
+   "at": "2026-12-29 20:53",
+   "how": "shifts.md, note 'Waits for Bertuğ': compare with the real prompts. Not changed yet: one line to Bertuğ, and the project rule in viral-video.md holds meanwhile.",
+   "state": "planned"
   }
  ],
  "ran": {

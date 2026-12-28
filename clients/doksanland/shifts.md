@@ -14,6 +14,8 @@ Since 27 December 2026 the four timed tasks live in the Claude project Doksanlan
 
 One-time reminders that are over are not copied.
 
+**Waits for Bertuğ (28 Dec 2026):** in every prompt here, after "do not scrape Instagram" (follows: "no scraping"), add: "(one picked video at a time through the GitHub workflow viral, with its backup, is allowed and wanted)". Only the task settings in Claude change it; delete this note when all prompts have it.
+
 ## Doksanland sabah toplantısı
 
 ```

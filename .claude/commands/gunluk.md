@@ -16,7 +16,7 @@ Run a Doksanland shift for $ARGUMENTS (default: the next 4 days with 2 or 3 made
    No good story is a fine answer. Never fill the slot with a weak one.
    Speed rules: `gundem.md`.
    **Trend, in the same step:** what does everybody repeat this week? `.claude/agents/trend.md`, morning and afternoon. A trend post goes out within two days or not at all.
-   **Repost, in the same step:** is there one video everybody shares today? `viral-video.md`, morning and afternoon: posted first, deleted if the owner objects. It takes the open place of the day.
+   **Repost, in the same step:** is there one video everybody shares today? `viral-video.md`, morning and afternoon: the workflow `viral` gets the file (always try it, it has a backup), posted first, deleted if the owner objects. It takes the open place of the day.
    **Magazin, in the same step:** what did a famous person, a film, a series or a song really do this week? `.claude/agents/magazin.md`, morning and afternoon. Without a yes for a picture the story runs without a face, the same day; the request runs beside it.
    **Sanat, morning only:** an old painting with our line, a true story from the art world, or art in our streets. `.claude/agents/sanat.md`, two a week.
    **No message stays without an answer:** `node tools/suggest.mjs` must end with nothing marked NEW, and with no `ANSWER … waiting` older than an hour. Something waits? Find out why before anything else.

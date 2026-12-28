@@ -55,6 +55,13 @@
    "name": "Pexels and Wikimedia",
    "for": "Real photos and clips",
    "plan": "Free"
+  },
+  {
+   "id": "yt-dlp",
+   "name": "yt-dlp",
+   "for": "Backup that fetches one picked public video when Instagram's own way can't see the account",
+   "plan": "Free, open source",
+   "link": "https://github.com/yt-dlp/yt-dlp"
   }
  ]
 }
