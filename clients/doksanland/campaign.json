@@ -5835,31 +5835,32 @@
     },
     {
       "id": "N119",
-      "date": "2027-01-01",
-      "time": "20:57",
+      "date": "2027-01-05",
+      "time": "17:43",
       "desk": "oneri",
       "pick": 87,
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
       "title": "Yönetici, başrolde Robert Pattinson (çizim film afişi)",
-      "caption_tr": "her rolü ona veriyorlar, bunu da versinler. toplantıya kimse gelmeyince de oynar.\n\nÇizim: yapay zeka",
+      "caption_tr": "her rolü ona veriyorlar, bunu da versinler. asansör bozulunca beşinci kata dublörsüz çıkar.\n\nÇizim: yapay zeka",
       "visuals": [
         "n119-2"
       ],
       "credit": null,
-      "needs": [
-        "Editor in chief: yes or no, and the day"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28"
+      },
       "star": "insan",
       "trend": "alone",
-      "hook": "The internet gives Robert Pattinson every role, with film posters made by fans; named the next James Bond on 16 November 2026",
+      "hook": "The internet jokes that Robert Pattinson takes every job; named the next James Bond on 16 November 2026",
       "sources": [
         "https://www.aboutamazon.com/news/entertainment/james-bond-robert-pattinson-cast-amazon-mgm-film",
         "https://www.cbsnews.com/news/james-bond-007-robert-pattinson/",
-        "https://knowyourmeme.com/memes/robert-pattinson-casting-announcement-parodies-robert-pattinson-taking-jobs"
+        "https://www.khaleejtimes.com/entertainment/robert-pattinson-responds-viral-memes-stealing-hollywood-jobs"
       ],
       "subjects": [
         "Robert Pattinson",
@@ -5874,7 +5875,21 @@
         ],
         "why": "thin wide film lettering makes it a film poster at first sight; the big condensed letters looked like a headline and covered the notebook"
       },
-      "notes": "Bertuğ's pick 87/88 (the Pattinson role posters), as a clearly drawn cartoon: brief, 'Famous people as a cartoon'. An everyday role, no film character. Before: his real photo with 'Teyzenin oğlu yine işe girmiş' (visual n119-1, still in visuals.json)."
+      "notes": "Bertuğ's pick 87/88 (the Pattinson role posters), as a clearly drawn cartoon: brief, 'Famous people as a cartoon'. An everyday role, no film character. Before: his real photo with 'Teyzenin oğlu yine işe girmiş' (visual n119-1, still in visuals.json).",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-28T12:55Z",
+        "why": "A film star casting joke that lands in our own stairwell: knitted vest, keys, and the third word Aidat is the laugh. Everybody has one building manager to send it to. Not 1 January: the building notice N68 and the AI picture N35 stand too close",
+        "over": "its first version with the real photo, which needed the trend to be understood",
+        "of": "yrb95s"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28",
+        "note": "drawn cartoon, everyday role, Bond casting and trend confirmed in opened sources; search his name again on 5 Jan"
+      }
     }
   ]
 }

@@ -427,6 +427,14 @@
    "how": "analitik.md, point 5: learned.md, table \"Whose work\", and the aim in room.json. Fewer than 5 counted shared posts: say how many there are. Tell Bertuğ in one or two sentences: which kind works, what the aim is now, what was deleted.",
    "repeat": "7 days",
    "state": "planned"
+  },
+  {
+   "id": "pattinson-check",
+   "name": "Last look at the news about Robert Pattinson before the cartoon goes out",
+   "desk": "magazin",
+   "at": "2027-01-05 07:52",
+   "how": "Search his name. Sad news, or an objection of his to such pictures: stop N119 (17:43 Turkish time) and tell Bertuğ. Otherwise done.",
+   "state": "planned"
   }
  ],
  "ran": {
