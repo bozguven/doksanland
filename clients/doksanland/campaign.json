@@ -4092,12 +4092,12 @@
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-27T12:36:55+03:00",
-        "note": "no brand; both Pexels pages opened, free; joke ours (second round)"
+        "at": "2026-12-28T10:17:10+03:00",
+        "note": "Move checked: 101 minutes after N70, 164 before story N59. No same joke within 14 days; N67 is a seating plan. Picture has no date, brand or face."
       },
       "approval": {
         "standing": "2026-12-24",
-        "gate": "2026-12-27T12:36:55+03:00"
+        "gate": "2026-12-28T10:17:10+03:00"
       },
       "decision": {
         "verdict": "yes",
@@ -4125,7 +4125,15 @@
           "on": "2026-12-28T07:13",
           "why": "Timeless and just as true after the New Year table; takes the place of the volleyball post."
         }
-      ]
+      ],
+      "design": {
+        "tried": [
+          "bolu",
+          "cumle",
+          "sohbet"
+        ],
+        "why": "compared side by side on 28 Dec: the two plates are understood in one second, a sentence and a chat only tell what they show"
+      }
     },
     {
       "id": "N65",
@@ -5100,13 +5108,15 @@
       "status": "approved",
       "approval": {
         "standing": "2026-12-24",
-        "gate": "2026-12-28T01:47:00+03:00"
+        "gate": "2026-12-28T10:17:10+03:00"
       },
       "star": "insan",
       "hook": "Volleyball World's list of the best players of 2026, first place, completed on 27 December 2026",
       "sources": [
         "https://noataque.com.br/volei/noticia/2026/12/27/melhor-jogadora-de-volei-em-2026-e-anunciada-veja-o-top-10/",
-        "https://www.tgrthaber.com/spor/2026-yilinin-en-iyi-kadin-voleybolculari-belli-oldu-zirvede-melissa-vargas-ve-zehra-g-3379588"
+        "https://www.tgrthaber.com/spor/2026-yilinin-en-iyi-kadin-voleybolculari-belli-oldu-zirvede-melissa-vargas-ve-zehra-g-3379588",
+        "https://www.fotomac.com.tr/fenerbahce/2026/12/28/melissa-vargas-zirvede",
+        "https://www.hurriyet.com.tr/sporarena/melissa-vargasa-buyuk-onur-yilin-en-iyi-oyuncusu-secildi-43428535"
       ],
       "subjects": [
         "Melissa Vargas",
@@ -5147,9 +5157,10 @@
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-28T01:47:00+03:00",
-        "note": "Vargas first on Volleyball World's 2026 list (Voleybol Gündem read, more Turkish papers in the search); ball girl at the lower left and the second spot are blurred, no child recognisable; league match; Commons log OK, CC BY 4.0 with address and change note; the milk joke is about us; N72 told the same news six days earlier with another joke."
-      }
+        "at": "2026-12-28T10:17:10+03:00",
+        "note": "Another joke than N72: that one was a chart of the ranking, this one is us running to the milk; the news is only in the caption. No sad, legal or health news found on 28 Dec. Commons log OK: Zafer, CC BY 4.0. Ball girl's face blurred, no child recognisable. No third Vargas post soon."
+      },
+      "today": "the list is in the papers of 28 December and her name is among the topics on X in Türkiye"
     },
     {
       "id": "N101",
@@ -5494,11 +5505,12 @@
       "format": "reel",
       "mode": "auto",
       "credit": null,
-      "needs": [
-        "editor and rights gate"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T10:17:10+03:00"
+      },
       "id": "N112",
       "date": "2027-01-03",
       "time": "20:08",
@@ -5545,6 +5557,12 @@
         "why": "Everybody at home knows this hand on the remote, and the turn from ara to aralıksız lands on the grab itself. It belongs to this one evening; the programme is checked again that day.",
         "over": "leaving that evening to the open place alone",
         "of": "1q1zvru"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T10:17:10+03:00",
+        "note": "Ekranom (27 Dec) and Onedio (28 Dec): Teşkilat, Daha 17 and Ömür Usta have no new episode on 3 Jan; caption says no more. Pexels: T Leish, free. Hands only, no face or brand. Song accepted by try-audio. N101 is about batteries, another joke."
       }
     },
     {
@@ -5608,11 +5626,18 @@
       "visuals": [
         "n114-1"
       ],
-      "needs": [
-        "rights gate"
-      ],
-      "status": "draft",
-      "approval": null
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T10:17:10+03:00"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T10:17:10+03:00",
+        "note": "6 Jan 2027 is a Wednesday, 09:14 matches. Pexels: Phil Desforges, free. No person, brand or readable text; bed photo used nowhere else."
+      }
     }
   ]
 }
