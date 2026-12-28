@@ -24,6 +24,7 @@ jobs:
       - name: Our own AI pictures
         run: git fetch -q --depth 1 origin ai-images && mkdir -p out/ai && git archive FETCH_HEAD | tar -x -C out/ai
       - name: Images
+        env: { GH_TOKEN: '${{ github.token }}' }   # photos under the share rule wait in the private draft release
         run: node render.mjs doksanland
       - name: Reels
         if: success() || failure()   # one broken picture must not hide all the others; the run still ends red

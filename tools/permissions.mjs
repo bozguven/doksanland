@@ -12,7 +12,7 @@ import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { goodReply, plain, print } from './publish/ours.mjs';
 import { paris } from './jobs.mjs';
-import { clipsOf } from './viral.mjs';
+import { clipsOf, sharedOf } from './viral.mjs';
 const D = 'clients/doksanland/', rd = (f) => JSON.parse(fs.readFileSync(D + f, 'utf8')), wr = (f, x, n = 1) => fs.writeFileSync(D + f, JSON.stringify(x, null, n) + '\n');
 const j = rd('permissions.json'), today = paris().slice(0, 10), [a1, a2, a3, a4, a5, a6] = process.argv.slice(2), age = (d) => Math.floor((Date.parse(today) - Date.parse(d)) / 864e5);
 function pull(test, why) {
@@ -43,6 +43,7 @@ if (a1 === 'talk' || a1 === 'say') {
   process.exit(0);
 }
 if (a1 === 'add') {
+  throw new Error('We ask nobody any more (Bertuğ, 28 Dec 2026): share it with the owner named, clients/doksanland/viral-video.md');
   if (a5 && (a5 !== 'dm' || !/^[a-z0-9._]{2,30}$/.test(a6 || ''))) throw new Error('by direct message: add <id> "<owner>" "<work>" dm <user name>');
   if (a5 && j.asks.some((x) => x.to === print(a6))) throw new Error('this account was asked before: do not start a second conversation');
   if (!a2 || !a3 || !a4) throw new Error('add <id> "<owner>" "<work>"');
@@ -56,7 +57,9 @@ if (a1 === 'add') {
   const c = rd('campaign.json'); if (!c.items.some((x) => x.id === a2)) throw new Error('unknown post: ' + a2);
   if (!a3) throw new Error('who objects? the company or page, no private names');
   { const V = Object.fromEntries(rd('visuals.json').map((v) => [v.id, v])), K = rd('clips.json'), ks = clipsOf(c.items.find((x) => x.id === a2), V, K.clips);
-    if (ks.length) { for (const k of ks) K.clips[k].removed = today; wr('clips.json', K); console.log(`${ks.join(', ')}: never rendered or used again, and nothing else of this owner`); } }
+    if (ks.length) { for (const k of ks) K.clips[k].removed = today; wr('clips.json', K); console.log(`${ks.join(', ')}: never rendered or used again, and nothing else of this owner`); }
+    const PH = rd('photos.json'), ps = sharedOf(c.items.find((x) => x.id === a2), V, PH.photos);
+    if (ps.length) { for (const k of ps) PH.photos[k].removed = today; wr('photos.json', PH); console.log(`${ps.join(', ')}: never rendered or used again, and nothing else of this owner`); } }
   const h = pull((i) => i.id === a2, `${a3} does not want this`); if (h.length) job(`refill-${a2}`, `Fill the place of ${a2}: its owner objected`, 'yonetmen', 'Next post of the stock or a new one. Never the same picture again.');
 } else if (a1) {
   const a = j.asks.find((x) => x.id === a1); if (!a) throw new Error('unknown request: ' + a1);
@@ -74,6 +77,6 @@ if (a1 === 'add') {
 }
 for (const a of j.asks) {
   const days = a.sent ? age(a.sent) : 0;
-  const step = a.status === 'draft' ? (a.via === 'dm' ? 'send the first message in his Chrome (permission-mail.md, "No address")' : 'send the mail now') : a.status === 'sent' ? (days >= 21 ? 'no answer in 21 days: set silent' : days >= 7 && !a.reminded && a.via !== 'dm' ? `no answer in ${days} days: send one reminder, then set "reminded"` : a.via === 'dm' ? `read the answers: node tools/permissions.mjs talk ${a.id}` : 'check the thread for an answer') : a.status === 'yes' ? `allowed: ${a.scope}. Look for a change of mind in the thread` : 'not used';
+  const step = a.status === 'draft' ? (a.via === 'dm' ? 'send the first message in his Chrome (permission-mail.md, "No address")' : 'send the mail now') : a.status === 'sent' ? (days >= 21 ? 'no answer in 21 days: set silent' : days >= 7 && !a.reminded && a.via !== 'dm' ? 'no reminder any more, only read' : a.via === 'dm' ? `read the answers: node tools/permissions.mjs talk ${a.id}` : 'check the thread for an answer') : a.status === 'yes' ? `allowed: ${a.scope}. Look for a change of mind in the thread` : 'not used';
   console.log(`${a.status.padEnd(6)} ${a.id}: ${a.work} (${a.owner}) → ${step}`);
 }

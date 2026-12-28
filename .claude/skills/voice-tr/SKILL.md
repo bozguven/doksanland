@@ -60,7 +60,7 @@ in one line, and does not explain the joke. It laughs at life, never at people.
 - [ ] Can any word go? Then it goes.
 - [ ] Clear of every off-limits topic, and nobody private is the joke?
 - [ ] Facts confirmed today, stock photo on news marked "temsili"?
-- [ ] Photo in `photos.json` with a licence, photographer credited?
+- [ ] Photo in `photos.json` with a licence or as `shared`, photographer or owner credited?
 - [ ] Real-life wording exact? A machine, announcement, sign, game, jingle or saying is quoted **word for word as people know it**, looked up
       today. (Bertuğ caught "Bakiyeniz yetersiz"; the İstanbulkart machine says "Yetersiz Bakiye". One wrong word kills the joke.)
 - [ ] Spelling right (ğ ş ı ö ü ç, de/da, ki)?

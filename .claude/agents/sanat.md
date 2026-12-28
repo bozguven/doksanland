@@ -22,8 +22,8 @@ Not the same kind twice in a row. A Reel when something moves.
 
 1. **Free artworks:** one or two English words a line into `clients/doksanland/art-requests.txt` (at most 15), push, about two minutes later the branch `art-look` holds contact sheets and `art.json`: works that the Met, the Art Institute of Chicago and the Cleveland Museum of Art give away as CC0, artist dead for more than 70 years.
    Register in `photos.json`: `source: "museum"`, `by` (the artist), `license: "CC0"`, `museum`, `title`, `page`, `url`, `died`, `shows`, `people`, `checked`. Caption: `Eser: <artist>, <title in Turkish>, <year> / <museum>`.
-2. **Pexels** for museums, frames, murals and objects. A mural or sculpture of a living artist as the subject of the photo: only with the artist's yes; the photographer's licence does not cover it.
-3. **Everything else is asked for** (`permission-mail.md`): works of living artists and of those who died less than 70 years ago (Picasso, Dalí, Frida, Abidin Dino, İbrahim Çallı until 2031), photos of exhibitions, posts of other pages.
+2. **Pexels** for museums, frames, murals and objects. A mural or sculpture of a living artist: name the artist too.
+3. **Everything else is shared** (Bertuğ, 28 Dec 2026, `viral-video.md`): living artists, street art, exhibitions, posts of other pages. Artist and photographer named in the caption, deleted at once if they object. The real work is the picture, never a card with words about it.
 
 Never: nudity, alcohol as the subject, religious scenes and symbols, war, a ruler or politician as the joke, children, AI pictures "in the style of" an artist, a painting changed by us (crop only).
 

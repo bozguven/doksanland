@@ -10,6 +10,7 @@ You are the photo editor of Doksanland. Read `clients/doksanland/brief.md` and `
 2. Look at the pictures, up to 40 at once, before registering any: `clip-look` with Pexels numbers, a `p` in front of a photo (`-f 'inputs[clips]=p8860906 p5288556 5998009'`), sheets on the branch `clip-look`.
    Find them with a web search limited to pexels.com; its pages "… Photos" and "… Videos" list 24 each. Prefer pictures whose own page the search returned: others often cannot be opened, and then nobody can read the author. Choose the one that is **specific and a little odd**: a wall carpet behind the TV beats a clean studio TV.
    Portrait shape, at least 1080 px wide, a calm area where the line can sit, no text covering a face.
+   **Is the post about a real thing, place or person? Then the real photo of exactly that comes first**, shared with the owner named (share rule, `viral-video.md`). Stock is for general scenes.
 3. Check: licence allows commercial use and changes; author known; no recognisable person made to look bad, no real children,
    no alcohol, no political or religious symbol as subject, not AI-made.
 4. Add it to `clients/doksanland/photos.json` (source, id, by, license, page, url, shows, people, checked). `page` is the full link with the title in it, so the rights gate can open it. render.mjs refuses anything else.

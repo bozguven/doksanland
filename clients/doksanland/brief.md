@@ -116,7 +116,7 @@ and `analitik` reads who our followers are (from 100 followers). News never fall
 | **Nostalji** | 90s and 2000s objects and habits | 5% |
 | **Hikaye** | The page's own stories, "Şu an" | stories only |
 | **Yapay** | AI pictures of scenes no camera could take, with a true line and always with Instagram's AI label (from 25 Dec 2026) | 10%, at most 15% |
-| **Repost** | Great photos and clips by others, with a licence or the author's yes | 0%, rises when creators say yes |
+| **Repost** | Great photos and clips by others, owner named (share rule) | 0% of its own: every desk shares |
 
 Plus **Fotoğraf** (photos and clips for everyone), **Tasarım**, **Video**, **Haklar ve Güvenlik**, **Yayıncı**, **Topluluk**, **Analitik**, **Teknik** (checks and improves the machine every evening).
 
@@ -136,28 +136,28 @@ Sound: small life, grand music, from Instagram's own cleared library through its
 
 1. **Free licence:** Pexels, Unsplash, Pixabay; Wikimedia Commons and Openverse with CC0, public domain or CC BY.
    Not CC BY-SA (we would have to share our post under it), not NC, not ND.
-2. **Permission:** the owner said yes in writing, by the mail in `permission-mail.md`. Haklar ve Güvenlik sends it and watches for the answer, by itself. All requests: `permissions.json`; without a `yes` there the publisher refuses the post.
+2. **Shared (Bertuğ, 28 Dec 2026):** somebody else's public photo, with the owner named, posted without asking and deleted at once if the owner objects. Next section.
 3. **Sent by followers:** "arşivini gönder". The sender owns it and agrees we may post it. No children's faces.
 4. **Ours:** photos Bertuğ takes.
 
-Credit the photographer in the post's caption every time, even when the licence does not ask for it. A credit is not a
-permission: a photo found on Instagram, X or in the press is not used until the owner says yes.
+Credit the photographer in the post's caption every time, even when the licence does not ask for it.
 AI-made images are never passed off as real photos: the publisher sets Instagram's AI label by itself and the caption says `Görsel: yapay zeka`. Invented adults are welcome in them, faces too (section "AI people"). No real or famous people, known characters, brands or children in them, and never on a news post. A stock photo on a news post is called "temsili" in the caption.
-No TV stills, film frames, ad clips or commercial music. A brand visible in a street photo is fine; a logo as decoration is not.
+No clips of TV, films, series or matches, no ad clips, no commercial music from a file. Press pictures of a film or series from its own page: yes, as shared. A brand visible in a street photo is fine; a logo as decoration is not.
 
-## Viral videos (Bertuğ, 27 December 2026)
+## Share rule (Bertuğ, 27 and 28 December 2026)
 
-His choice between four ways: post first, delete if the owner objects. Rule, limits and steps: `viral-video.md`. Only videos; a photo or a face on a photo still needs its licence or its yes.
+His words on 28 December: "You should stop worrying about sharing things and getting permissions and start sharing everything… and start being a real social media account." So **nobody is asked any more**: public photos and videos of others go out with the owner named, and are deleted at once if the owner objects.
+A true story shows the real thing, not a card with words. A public place, a street, a shop window or a decoration never needs anybody's permission. Steps and the short list of what we still leave alone: `viral-video.md`.
 
 ## Parody (Bertuğ, 25 December 2026)
 
-He asked a lawyer: parody is fine in Türkiye. So a parody needs no request and runs on autopilot like any other post. **Everything that is not a parody is asked for first**, except viral videos (viral-video.md, 27 Dec 2026). What counts as a parody here:
+He asked a lawyer: parody is fine in Türkiye. So a parody needs no request and runs on autopilot like any other post. What is not a parody and not ours goes by the share rule above. What counts as a parody here:
 
 1. **Our own joke, in our own words, about** a film, a series, an ad, a brand's habit or something famous. It says something of its own; it does not only show the thing.
 2. **On our own picture:** a real licensed photo, or an AI scene from Yapay. The film or series may be named in the line or the caption.
-3. **Never inside it:** a still, poster, clip or music from the original; its characters, costumes, logo or lettering drawn again, also not by AI; a real person's face or a made-up quote of one. That is a copy or a person, not a joke, and needs a written yes.
+3. **Never inside it:** a still, poster, clip or music from the original; its characters, costumes, logo or lettering drawn again, also not by AI; a real person's face or a made-up quote of one. That is not a parody. A real press picture can still be shared, by the share rule.
 4. Not for an ad or a deal, and never politics, religion or a private person.
-5. In doubt whether it is a parody: it is not. Ask for the right, or drop it.
+5. In doubt whether it is a parody: it is not. Use the share rule.
 
 Why the line is there: Turkish copyright law has no article that names parody; it rests on interpretation (see `permission-mail.md`), faces are protected separately, and Instagram takes posts down by its own rules.
 
@@ -166,21 +166,21 @@ Why the line is there: Turkish copyright law has no article that names parody; i
 "We will use famous people cause its also a magazine page… this is critical, you will use famous people faces and give credits accordingly." Desk **Magazin**.
 
 1. **Yes to famous people**, by name, as soon as the story is true, from two sources, about their work and kind. The joke is about us watching them.
-2. **A face needs a picture we may use.** Three ways: **(a) a free photo from Wikimedia Commons** (CC0, public domain, CC BY), found with `face-search`; this is the everyday way and needs no mail (from 27 Dec 2026, evening) ·
+2. **A face needs a real picture.** Four ways: **(d) since 28 Dec 2026 a shared one:** the person's own post, the channel's, label's or producer's press picture, owner named, with `hook` and two sources (share rule) · **(a) a free photo from Wikimedia Commons** (CC0, public domain, CC BY), found with `face-search`; this is the everyday way and needs no mail (from 27 Dec 2026, evening) ·
    (b) the owner's written yes (`permission: "<id>"`) · (c) a picture that Bertuğ or the famous person gave us for it (`supplied: "<who, what right, date>"`). Then the credit.
    **Rules for (a):** taken at a public occasion (stage, premiere, match, press talk; `occasion` in photos.json), never private or paparazzi · a true story of now (`hook` and two sources on the post) · the person is an adult in the picture · the photo is only cropped, never changed ·
    the line is ours, about us or about their work, and can't be read as their quote · never beside a product, a partner or a paid post · in the caption `Fotoğraf: <author> / Wikimedia Commons, CC BY 4.0 (creativecommons.org/licenses/by/4.0), kırpıldı, üzerine yazı eklendi` (the licence asks for its address and the change; CC BY 2.0 and 3.0 also want the photo's title before the author; CC0 needs only the author). If the person or the author objects, it goes at once.
    **At least two posts with a famous face a week**, from the desks Magazin, Gündem and Trend together, and Turkish names first when a good free photo exists.
 3. **A credit alone is not enough,** a free licence is: it is the photographer's yes, given in advance. Two rights sit in one photo: the photographer's (FSEK 68: up to three times the fee; the name under it is a separate duty, not a permission) and the person's (FSEK 86 and TMK 24: people known in the whole country and pictures of daily events may be shown without asking, FSEK 86/2; not for promotion, and this is an exception that a court reads narrowly). Read 27 Dec 2026: hukukcularevi.com guide of 13 Nov 2026, Yargıtay 11. HD 2013/20398. We are not lawyers.
-4. No photo from a newspaper, an agency, Google or somebody's Instagram, no TV frame, no AI face, no changed face.
-5. No picture we may use, after a look at Commons: the story goes out without a face, the same day. The request runs beside it.
+4. No agency or paparazzi photo, no TV frame, no AI face, no changed face.
+5. No picture: the story goes out without a face, the same day.
 6. Never: private life, looks, illness, children, courts, money, politics, religion, deaths, "iddia". Invented quotes never.
 
 ## Art (Bertuğ, 28 December 2026)
 
 Desk **Sanat**, 10% of the posts, about two a week. Art is the actor, the joke is our life; it must work for somebody who never goes to a museum. A painting counts as a real picture.
 1. **Free:** works whose artist died more than 70 years ago (FSEK 27), in a picture the museum gives away as CC0 (`art-search`). Cropped only, artist and museum in the caption.
-2. **Asked for first:** living artists, artists who died later, murals and sculptures as the subject of a photo, exhibition photos, posts of other pages. A credit is not a permission.
+2. **Shared, nobody asked (28 Dec 2026):** living artists, street art, murals, sculptures, exhibitions, posts of other pages. Artist and photographer named, share rule.
 3. **True stories** need two sources. No nudity, religious scenes, alcohol, politics, children; no AI picture in somebody's style.
 
 ## AI people (Bertuğ, 27 December 2026)
@@ -220,7 +220,7 @@ Bertuğ in the conversation: "this projject needs less of me and must bbe fully 
 3. `node tools/campaign.mjs autopilot <ids>` approves only what has that pass, no open `needs`, no `[DOĞRULANACAK]`, and for news two opened sources.
 4. It is in the control room before it goes out: made items at least 6 hours, news at least 20 minutes, a post that only works today at least one hour (`today` with sources; Bertuğ, 26 Dec 2026: a trendy idea goes out on the day, for all desks).
 
-**Still only with his own yes in the chat:** someone else's work without a licence or a written yes from its owner (viral videos: standing yes of 27 Dec 2026, viral-video.md) · a mail to anybody that is not our permission mail · any deal or paid post · ads · a named private person ·
+**Still only with his own yes in the chat:** a mail or message to anybody outside · any deal or paid post · ads · a named private person ·
 anything near an off-limits topic · deleting a post (except when its owner says no: then it goes at once, permission-mail.md) · changing these rules.
 
 **The editor in chief decides whether a post is worth publishing** (Bertuğ, 26 Dec 2026: "lets keep the editor as a decider for now"). No extra lock in the code. He is asked again at 10K followers (`jobs.json`, editor-lock).

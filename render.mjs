@@ -3,7 +3,8 @@
 // An entry with "look" uses templates/looks.html (the other looks, clients/doksanland/styles.json).
 // An entry with "photo" uses templates/photo.html (real photo); an entry with "kind" uses templates/card.html (charts, lists).
 import { createRequire } from 'node:module';
-import { readFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { plain } from './tools/publish/ours.mjs';
@@ -23,6 +24,19 @@ export function photoUrl(key) {
   const p = photos[key];
   if (!p) throw new Error(`photo "${key}" is not in photos.json: every photo needs a source and a licence`);
   if (!p.license) throw new Error(`photo "${key}" has no licence`);
+  if (p.removed) throw new Error(`photo "${key}": the owner does not want it`);
+  // somebody else's photo (share rule, viral-video.md): waits in the private draft release "inbox"
+  if (p.source === 'shared' && p.file) {
+    const f = resolve(here, 'out/share', p.file);
+    if (!existsSync(f)) {
+      mkdirSync(dirname(f), { recursive: true });
+      const gh = (...x) => execFileSync('gh', ['api', ...x], { maxBuffer: 1e8 }), R = 'repos/bozguven/doksanland/releases';
+      const id = JSON.parse(gh(`${R}?per_page=30`)).find((x) => x.draft && x.name === 'inbox')?.assets.find((x) => x.name === p.file)?.id;
+      if (!id) throw new Error(`${p.file} is not in the inbox: run the workflow viral first`);
+      writeFileSync(f, gh('-H', 'Accept: application/octet-stream', `${R}/assets/${id}`));
+    }
+    return pathToFileURL(f).href;
+  }
   if (p.file) return pathToFileURL(resolve(here, p.file)).href;
   // our own AI pictures: from the copy of the branch ai-images in out/ai (GitHub refuses to serve them to its own machines now and then)
   const own = resolve(here, 'out/ai', (p.url || '').split('/').pop());

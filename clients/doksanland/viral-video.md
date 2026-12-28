@@ -1,4 +1,4 @@
-# Viral videos: how the big pages get them, and what we do
+# Share rule: other people's photos and videos
 
 Read on 27 Dec 2026 after Bertuğ's question ("even bbc even le monde… do they do the same?"). Facts with sources; the rules stay in brief.md and permission-mail.md. We are not lawyers.
 
@@ -13,28 +13,39 @@ Read on 27 Dec 2026 after Bertuğ's question ("even bbc even le monde… do they
 ## What applies to us
 
 - **News exception (FSEK 37):** parts of a work, for news of the day, no more than the information needs. Entertainment and promotion fall outside, so it is weak for a humor page.
-- **Quotation (FSEK 35):** a closed list, not a general "fair use". A credit is not a permission.
+- **Quotation (FSEK 35):** a closed list, not a general "fair use". In law a credit is not a permission: that is the risk Bertuğ takes, knowingly for videos since 27 Dec and for everything since 28 Dec 2026.
 - **Money:** up to three times the fee (FSEK 68). Real case: a news site paid 3,000 TL for six agency photos (Yargıtay 11. HD, 24 June 2026, unfair competition).
 - **Instagram:** its terms allow closing an account that infringes repeatedly; we found no published number. Separately, a page whose last 30 days are mostly other people's work is not recommended to strangers.
   A real line of ours can make a clip count as original; it does not replace the permission.
 
-## The rule: post first, delete if the owner objects (Bertuğ, 27 Dec 2026)
+## The rule: post first, delete if the owner objects (Bertuğ, 27 Dec 2026 for videos, 28 Dec 2026 for everything)
 
-He chose this on a decision card that named the risk: copyright reports can come before we delete, and Instagram can close accounts that repeat it. It replaces "ask first" for viral videos only.
-Photos, faces on photos, drawings, film stills and logos keep their own rules (brief, permission-mail.md). His earlier "let's wait" on the dance clip (openmike-dance, birfilm-chuck) stands.
+He was told the risk for videos on 27 December: reports can come before we delete, and Instagram can close accounts that repeat it. On 28 December he widened it: "stop worrying about sharing things and getting permissions and start sharing everything". Nobody is asked first any more, by mail or by message.
 
-**Which videos:** one that is everywhere now, on the public account of an adult or a page. Our line must add something: cover it, and if the Reel says the same, it is not a post.
-**Never, also under this rule:** private accounts and what a friend sent · children · accidents, violence, somebody humiliated · off-limits topics · TV, film, series, music videos and league or match footage (big owners have them removed by machine) ·
-news agency video · a bio that says "no repost" · a cut or covered watermark · an owner who said no before.
+**What:** any public photo or video that makes the post better: from Instagram, X, a news story, an office, a museum, an artist, a brand, a film's own page. Our line adds something of ours; a plain credit under it is enough.
+**Still never** (few, and each for a reason):
+- news and stock agencies (AA, DHA, İHA, Reuters, AP, AFP, Getty) and paparazzi: they send bills for every use. The tool refuses them. The same event nearly always has a photo by the place, the person or a visitor
+- clips of TV, films, series, music videos and matches: machines remove them within minutes and it counts against the page
+- private accounts and what a friend sent · recognisable children · accidents, violence, somebody humiliated · off-limits topics
+- an owner who said no before, or whose bio says "no repost" · a cut or covered watermark
+- the five owners we asked before 28 December and who have not answered: we wrote to them that we do not post without their yes, so we keep that word (`permissions.json`)
 
+**Photos:**
+1. **Whose is it?** The photographer, or the page or office that published it as its own. Unknown after one round: another photo of the same thing.
+2. **The file:** `gh api -X POST repos/bozguven/doksanland/actions/workflows/viral.yml/dispatches -f ref=main -f 'inputs[key]=<name>' -f 'inputs[handle]=<owner>' -f 'inputs[link]=<the Instagram post, or picture addresses with commas>'`. It puts `share-<name>-1.jpg` … and a contact sheet `clip-<name>.jpg` into the private inbox.
+3. **Register** in `photos.json`: `"source": "shared"`, `"owner": "@…"` or the name, `"page"` (the owner's post or the article that names the owner), `"file": "share-<name>-1.jpg"`, `"license": "none (share rule)"`, `"shows"`, `"people"`, `"checked"`; a famous person: `"person"`, and on the item `hook` and two `sources`.
+4. Caption: `Fotoğraf: <owner>`, written exactly as in `owner`. On a story, which has no caption, small at the bottom (`by`).
+5. Gate, editor, autopilot as for every post.
+
+**Videos:**
 1. **Who filmed it?** The owner's own post, not the page that shared it. Unknown after one round: only our own version.
 2. **The file:** `gh api -X POST repos/bozguven/doksanland/actions/workflows/viral.yml/dispatches -f ref=main -f 'inputs[key]=<name>' -f 'inputs[handle]=<owner>' -f 'inputs[link]=<the owner's post>'`
    (Meta's official API, professional accounts only). It puts `clip-<name>.mp4` and a contact sheet into the private inbox. Tested on 27 Dec 2026: most pages give the file (heterosavar 13 of 14 videos, uberkuloz 48 of 49), some never (nuri.cetin 0 of 50); `key=probe` with handles counts it. No file there: Repost button or our own version. We do not download it another way.
 3. **Register** in `clips.json`: `"source": "viral"`, `"owner": "@…"`, `"page"`, `"file": "clip-<name>.mp4"`, `"why"` (where it is everywhere), `"license": "none (viral rule)"`, `"shows"`, `"people"`, `"checked"`; a famous person: `"person"`, and on the item `hook` and two `sources`.
 4. **Reel** as always (desk Video), 7 to 12 seconds, not the whole video. Sound: Instagram's library, or `own_sound` when the sound is the joke and holds no song. Caption: `Video: @owner`.
-5. **Rights gate, editor, autopilot** as for every post. No extra yes from Bertuğ per video.
+5. **Rights gate, editor, autopilot** as for every post. No extra yes from Bertuğ.
 
-`tools/viral.mjs` checks this in autopilot and again in the publisher: owner named, owner never said no, at most one post in four of two weeks (Instagram hides pages that mostly show other people's work).
+`tools/viral.mjs` checks this in autopilot and again in the publisher: owner named, no agency, owner never said no, and at most half of two weeks (Instagram stops recommending pages that mostly show other people's work).
 
-**Somebody objects** (comment, mail, or Bertuğ passes on a message or a notice from Instagram): `node tools/permissions.mjs object <post id> "<owner>"`, push at once, thank them, never argue. The publisher deletes within minutes; clip and owner are closed for good.
-**Brake:** two such deletions within 30 days pause all viral videos until Bertuğ says go on (`viral_go: "<date>"` at the top of clips.json). Only he can say it.
+**Somebody objects**, to a photo or a video (comment, mail, or Bertuğ passes on a message or a notice from Instagram): `node tools/permissions.mjs object <post id> "<owner>"`, push at once, thank them, never argue. The publisher deletes within minutes; clip and owner are closed for good.
+**Brake:** two such deletions within 30 days pause all shared work until Bertuğ says go on (`viral_go: "<date>"` at the top of clips.json). Only he can say it.

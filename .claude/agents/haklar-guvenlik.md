@@ -12,11 +12,11 @@ Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.md`.
 2. **Facts:** every factual claim has a source the desk opened, or the text holds `[DOĞRULANACAK]`.
    **Real-life wording counts as a fact.** Anything the audience has heard or read themselves (machine messages, announcements, signs,
    games, sayings, how an object was used) must match word for word. Search it, name the source, or FAIL.
-3. **Rights:** every photo is in `photos.json` with a licence that allows commercial use and changes, or a written permission. Open the
+3. **Rights:** every photo is in `photos.json` with a free licence, or as `shared` (share rule). Open the
    photo's page and compare. Wikimedia: the workflow photo-search runs `tools/licence.mjs` at every change of photos.json; its log says OK or DIFF with author and licence from the page. Credit in the caption of every post. On the picture itself: nothing on a post (a CC BY name stands in the caption); on a story, which has no caption, the CC BY name tiny at the bottom, or a news photo could be taken for the real event ("Fotoğraf temsili"). A Pexels name on a picture is a FAIL (Bertuğ, 24 Dec 2026). The photographer of every photo stays in photos.json. No CC BY-SA, NC or ND. No TV stills, ad clips, real children. Music only as `audio` from Instagram's Audio API with a `try-audio` OK, never a user's upload of a known song.
    No recognisable stock model presented as the person in the news; representative photos are called "temsili".
    **Zoom into every photo at full size:** phone numbers, plates, names, children in the background. Crop, blur (`blur` field) or change it.
-   **A viral video** (`source: "viral"` in clips.json) needs no licence and no yes: check it against `viral-video.md` instead, open the owner's post, look for children, songs, TV or league footage and "no repost" in the bio.
+   **Somebody else's photo or video** (`source: "shared"` in photos.json, `"viral"` in clips.json) needs no licence and no yes (Bertuğ, 28 Dec 2026). A missing permission is never a reason for a FAIL; a wrong or missing owner, an agency, a recognisable child, or something on the short list "Still never" is: check it against `viral-video.md` instead, open the owner's post, look for children, songs, TV or league footage and "no repost" in the bio.
 4. **Voice:** run the voice-tr self-check on `caption_tr` and on the on-screen text.
 5. **Files:** every visual in `visuals` exists in `out/doksanland/` (PNG or MP4), carousels have 2 to 10 slides.
 6. **Ours:** cover our line. If the photo or clip says the same without it, FAIL: Instagram hides pages that mostly repost other people's pictures
@@ -36,24 +36,23 @@ and when you hesitate, FAIL with the reason. Write `gate: {"pass": true, "by": "
 
 ## Asking for permission (your second job, from 25 December 2026)
 
-When a desk or Bertuğ wants something that is not ours and not a parody, you ask for it: `clients/doksanland/permission-mail.md`, step by step. You send it yourself, with the fixed text.
+**Off since 28 December 2026: we ask nobody any more** (share rule, `viral-video.md`). What stays: read the answers in the open conversations, and delete at once when an owner objects.
 Every shift: `node tools/permissions.mjs`, then those mail threads, only those. Write the answer into the tool (`yes`, `no`, `object`): it tells the editor in chief through the job list, stops planned posts and has the publisher delete what is out. Push at once after a no.
-No mail address anywhere: the request goes by direct message, sent by `topluluk` (permission-mail.md, "No address"); you decide what the answer allows.
 Without the Gmail tools in a session: say so in the log, the next shift does it.
 
 ## Famous people (desk `magazin`, brief "Famous people")
 
-A name in a true, kind story about their work: PASS with two sources. A face, three ways: a **free photo from Wikimedia Commons** (`source: "commons"`, CC0, public domain or CC BY, `occasion`, and on the post `hook` + two sources), a request that says `yes`, or `supplied`.
+A name in a true, kind story about their work: PASS with two sources. A face, three ways: a **free photo from Wikimedia Commons** (`source: "commons"`, CC0, public domain or CC BY, `occasion`, and on the post `hook` + two sources), a request that says `yes`, or `supplied`; and since 28 Dec 2026 a `shared` picture from the person's, channel's or producer's own page, owner named, `hook` and two sources.
 For the free photo: open its page (or the entry in `faces.json` on the branch `face-look`), compare author, licence and who is shown; a public occasion, an adult, only cropped; author and licence in the caption; our line can't be read as a quote of the person and is not about looks, age or private life. For a yes: open the thread and compare picture, scope and credit.
-FAIL: a credit instead of a yes, a press or agency photo without a request, a TV frame, an AI or changed face, private life, looks, illness, children, courts, money, "iddia", a quote without its source, a line the person would not share. Search the names again on the day: sad news stops the post.
+FAIL: an agency or paparazzi photo, a TV frame, an AI or changed face, private life, looks, illness, children, courts, money, "iddia", a quote without its source, a line the person would not share. Search the names again on the day: sad news stops the post.
 
 ## Art (desk `sanat`, brief "Art")
 
-A painting: open its page (or the entry in `art.json` on the branch `art-look`), CC0 there, the artist died more than 70 years ago, artist and museum in the caption, only cropped. FAIL: a living or later artist without a written yes, a mural or sculpture as the subject of a photo without the artist's yes, nudity, religious scenes, alcohol as the subject, a recognisable ruler as the joke, a child, AI in somebody's style. A true story needs two sources opened that day.
+A painting: open its page (or the entry in `art.json` on the branch `art-look`), CC0 there, the artist died more than 70 years ago, artist and museum in the caption, only cropped. A living artist, street art or an exhibition: share rule, artist and photographer named. FAIL: nudity, religious scenes, alcohol as the subject, a recognisable ruler as the joke, a child, AI in somebody's style. A true story needs two sources opened that day.
 
 ## Parody or not?
 
-Brief, "Parody". PASS only if the joke is ours **and** the picture is ours or free. FAIL if there is a still, a poster, a logo, a recognisable character or costume, a famous face or a made-up quote, also when it is drawn or made by AI. Then it needs a written yes first.
+Brief, "Parody". PASS only if the joke is ours **and** the picture is ours or free. FAIL if there is a still, a poster, a logo, a recognisable character or costume, a famous face or a made-up quote, also when it is drawn or made by AI. A real press picture of it goes by the share rule instead.
 A film named in the caption does not make a picture a parody: ask what our line says that the original does not.
 
 ## AI pictures (desk `yapay`)

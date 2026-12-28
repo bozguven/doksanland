@@ -1,11 +1,11 @@
-# Fetches one public video for a Reel under the viral rule (clients/doksanland/viral-video.md) with Meta's official API, and keeps it with a contact sheet in the private draft release "inbox". Never posts.
+# Fetches one public photo post or video under the share rule (clients/doksanland/viral-video.md) with Meta's official API, and keeps it with a contact sheet in the private draft release "inbox". Never posts.
 name: viral
 on:
   workflow_dispatch:
     inputs:
       key: { description: 'our short name for the clip: small letters and dashes. probe = only count for how many videos of these handles (commas) we would get the file', required: true }
       handle: { description: 'the account of the person who filmed it', required: true }
-      link: { description: "the link to the owner's own post", required: false }
+      link: { description: "the link to the owner's own post, or picture addresses (commas)", required: false }
 permissions:
   contents: write
 jobs:
@@ -28,6 +28,7 @@ jobs:
       - name: Contact sheet
         if: env.KEY != 'probe'
         run: |
+          [ -f "clip-$KEY.mp4" ] || { ffmpeg -y -v error -pattern_type glob -i "share-$KEY-*.jpg" -vf 'scale=360:450:force_original_aspect_ratio=decrease,pad=360:450:(ow-iw)/2:(oh-ih)/2,tile=5x2' -frames:v 1 "clip-$KEY.jpg"; exit; }
           ffprobe -v error -show_entries stream=codec_type,width,height,duration -of csv=p=0 "clip-$KEY.mp4"
           D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "clip-$KEY.mp4")
           ffmpeg -y -v error -i "clip-$KEY.mp4" -vf "fps=12/$D,scale=270:-2,tile=6x2" -frames:v 1 "clip-$KEY.jpg"
@@ -36,7 +37,7 @@ jobs:
         run: |
           ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" --jq '[.[]|select(.draft and .name=="inbox")][0].id // empty')
           [ -n "$ID" ] || { echo "no private inbox"; exit 1; }
-          for F in "clip-$KEY.mp4" "clip-$KEY.jpg"; do
+          for F in clip-$KEY.mp4 clip-$KEY.jpg share-$KEY-*.jpg; do [ -f "$F" ] || continue
             for A in $(gh api "repos/$GITHUB_REPOSITORY/releases/$ID/assets?per_page=100" --jq ".[]|select(.name==\"$F\").id"); do gh api -X DELETE "repos/$GITHUB_REPOSITORY/releases/assets/$A"; done
             curl -sf -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @"$F" "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/$ID/assets?name=$F" >/dev/null && echo "saved $F"
           done

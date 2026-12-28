@@ -149,9 +149,9 @@ if (cmd === 'today') {
     if (/DOĞRULANACAK/.test(JSON.stringify(i))) no.push('[DOĞRULANACAK]');
     if (i.desk === 'gundem' && (i.sources || []).length < 2) no.push('news needs two sources, the original one first');
     if (i.desk === 'magazin' && (i.sources || []).length < 2) no.push('a story about a famous person needs two sources');
-    { const { clipsOf, viralProblems } = await import('./viral.mjs'), J = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'clients', CLIENT, f), 'utf8')), V = Object.fromEntries(J('visuals.json').map((v) => [v.id, v])), K = J('clips.json');
-      no.push(...viralProblems(i, { V, C: K.clips, blocked: J('do-not-repost.json').blocked, items: c.items, go: K.viral_go }));   // viral-video.md
-      if (i.desk === 'repost' && !i.permission && !i.licensed && !clipsOf(i, V, K.clips).length) no.push("someone else's work needs the author's yes, a licence, or the viral rule"); }
+    { const { clipsOf, sharedOf, viralProblems } = await import('./viral.mjs'), J = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'clients', CLIENT, f), 'utf8')), V = Object.fromEntries(J('visuals.json').map((v) => [v.id, v])), K = J('clips.json'), P = J('photos.json').photos;
+      no.push(...viralProblems(i, { V, C: K.clips, P, blocked: J('do-not-repost.json').blocked, items: c.items, go: K.viral_go }));   // viral-video.md
+      if (i.desk === 'repost' && !i.permission && !i.licensed && !clipsOf(i, V, K.clips).length && !sharedOf(i, V, P).length) no.push("someone else's work needs source shared or viral with its owner, a licence or a yes (viral-video.md)"); }
     // Picks of the two choosers: extra posts, so they never push out the plan
     const PICK = ['oneri', 'konuk'], week = (d) => { const t = new Date(d + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() - (t.getUTCDay() + 6) % 7); return t.toISOString().slice(0, 10); };
     if (PICK.includes(i.desk)) { const on = c.items.filter((x) => x !== i && x.format !== 'story' && ['approved', 'published', 'publishing'].includes(x.status));
