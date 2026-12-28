@@ -9,6 +9,7 @@
     "gundem",
     "trend",
     "magazin",
+    "sanat",
     "mizah",
     "yasam",
     "nostalji",
@@ -118,11 +119,12 @@
   "how": "Bertuğ's screenshot of the dashboard"
  },
  "mix": {
-  "gundem": 25,
-  "trend": 20,
-  "mizah": 20,
+  "gundem": 22,
+  "trend": 17,
+  "mizah": 16,
   "yasam": 10,
   "magazin": 10,
+  "sanat": 10,
   "yapay": 10,
   "nostalji": 5,
   "repost": 0
@@ -130,7 +132,7 @@
  "learn": {
   "posts": 10,
   "needed": 20,
-  "reach": 541,
+  "reach": 544,
   "reach_needed": 3000
  }
 }

@@ -1,0 +1,24 @@
+# Finds old artworks that museums give away themselves (CC0). Write searches into clients/doksanland/art-requests.txt and push: contact sheets and art.json (artist, year, museum, page)
+# appear on the branch "art-look" about two minutes later. No AI, no key. It registers and publishes nothing.
+name: art-search
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['clients/doksanland/art-requests.txt', 'tools/art.mjs', '.github/workflows/art-search.yml']
+permissions:
+  contents: write
+concurrency:
+  group: art-search
+  cancel-in-progress: true
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - run: node tools/art.mjs art
+      - run: |
+          cd art && ls && git init -q -b art-look && git add -A && git -c user.name=doksanland-look -c user.email=look@users.noreply.github.com commit -qm art
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" art-look
