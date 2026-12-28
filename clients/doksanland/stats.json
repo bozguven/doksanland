@@ -1,30 +1,30 @@
 {
- "at": "2026-12-28T17:11:20.313Z",
+ "at": "2026-12-28T17:41:07.296Z",
  "followers": 11,
  "posts_count": 16,
  "account": {
   "d7": {
-   "views": 2135,
+   "views": 2171,
    "reach": 597,
    "accounts_engaged": 18,
    "total_interactions": 274,
-   "profile_views": 194,
+   "profile_views": 197,
    "shares": 103,
    "saves": 1
   },
   "d30": {
-   "views": 2135,
+   "views": 2171,
    "reach": 597,
    "accounts_engaged": 18,
    "total_interactions": 274,
-   "profile_views": 194,
+   "profile_views": 197,
    "shares": 103,
    "saves": 1
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 1068,
-    "FOLLOWER": 1067
+    "NON_FOLLOWER": 1075,
+    "FOLLOWER": 1096
    },
    "reach": {
     "NON_FOLLOWER": 593,
@@ -73,10 +73,10 @@
    "day": "2026-12-28",
    "followers": 11,
    "posts": 16,
-   "views": 321,
-   "reach": 11,
+   "views": 357,
+   "reach": 12,
    "interactions": 51,
-   "visits": 46
+   "visits": 49
   }
  ],
  "people": {
@@ -88,10 +88,10 @@
    "permalink": "https://www.instagram.com/p/Dhf4FxXkdvj/",
    "type": "IMAGE",
    "at": "2026-12-28T15:57:21+0000",
-   "likes": 4,
+   "likes": 5,
    "comments": 2,
-   "reach": 6,
-   "views": 29,
+   "reach": 8,
+   "views": 36,
    "shares": 0,
    "saves": 0
   },
@@ -103,7 +103,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 8,
-   "views": 62,
+   "views": 68,
    "shares": 6,
    "saves": 0
   },
@@ -115,7 +115,7 @@
    "likes": 7,
    "comments": 2,
    "reach": 11,
-   "views": 87,
+   "views": 89,
    "shares": 15,
    "saves": 0
   },
@@ -139,7 +139,7 @@
    "likes": 6,
    "comments": 0,
    "reach": 11,
-   "views": 68,
+   "views": 69,
    "shares": 6,
    "saves": 0
   },
@@ -151,7 +151,7 @@
    "likes": 5,
    "comments": 6,
    "reach": 118,
-   "views": 193,
+   "views": 195,
    "shares": 7,
    "saves": 0
   },
@@ -163,7 +163,7 @@
    "likes": 8,
    "comments": 0,
    "reach": 13,
-   "views": 60,
+   "views": 63,
    "shares": 6,
    "saves": 0
   },
@@ -175,7 +175,7 @@
    "likes": 8,
    "comments": 2,
    "reach": 14,
-   "views": 80,
+   "views": 81,
    "shares": 1,
    "saves": 0
   },
@@ -187,7 +187,7 @@
    "likes": 6,
    "comments": 2,
    "reach": 13,
-   "views": 83,
+   "views": 84,
    "shares": 0,
    "saves": 0
   },
@@ -199,7 +199,7 @@
    "likes": 6,
    "comments": 0,
    "reach": 102,
-   "views": 144,
+   "views": 145,
    "shares": 0,
    "saves": 1
   },
@@ -211,7 +211,7 @@
    "likes": 11,
    "comments": 6,
    "reach": 210,
-   "views": 384,
+   "views": 389,
    "shares": 4,
    "saves": 0
   },
@@ -223,7 +223,7 @@
    "likes": 8,
    "comments": 0,
    "reach": 13,
-   "views": 100,
+   "views": 104,
    "shares": 1,
    "saves": 0
   },
