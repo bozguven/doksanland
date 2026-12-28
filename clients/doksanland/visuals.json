@@ -1833,7 +1833,7 @@
   "id": "n112-1-text",
   "format": "story",
   "clip": "kumanda-kavga",
-  "text": "Üç pazar dizisi\nbu akşam ara verdi.",
+  "text": "İki pazar dizisi\nbu akşam ara verdi.",
   "at": "top",
   "type": "altyazi",
   "layer": "text"
@@ -1966,5 +1966,12 @@
   "sub": "Başrolde Robert Pattinson.\nSadakat. Disiplin. Aidat.",
   "at": "bottom",
   "type": "film"
+ },
+ {
+  "id": "n111-1",
+  "format": "post",
+  "look": "cumle",
+  "tone": 3,
+  "text": "“Perşembe yarım gün mü?”\n“Tam gün.”\n*“Tamam da, öğlen mi çıkıyoruz?”*"
  }
 ]

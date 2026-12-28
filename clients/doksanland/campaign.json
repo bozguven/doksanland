@@ -5517,13 +5517,39 @@
       "time": "20:38",
       "desk": "trend",
       "channel": "instagram",
-      "format": "open",
+      "format": "post",
       "mode": "auto",
-      "title": "Kept open for a trend",
-      "visuals": [],
+      "title": "“Perşembe yarım gün mü?” “Tam gün.” “Tamam da, öğlen mi çıkıyoruz?”",
+      "visuals": [
+        "n111-1"
+      ],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "draft",
+      "approval": null,
+      "caption_tr": "cevabı beğenmeyen yarın bir daha soracak.\n\n31 Aralık resmen tam iş günü.\nKaynak: CNN Türk, Yeniçağ",
+      "star": "yazi",
+      "trend": "alone",
+      "credit": null,
+      "send_to": "the colleague who asks every day whether Thursday is a half day",
+      "subjects": [
+        "yarım gün",
+        "idari izin"
+      ],
+      "fixed": "before 31 December, while everybody asks",
+      "today": "three days before New Year's Eve the whole country asks whether 31 December is a half day; the papers answered it again on 27 and 28 December",
+      "sources": [
+        "https://cnnturk.com/turkiye/2027-yilbasi-tatili-kac-gun-yilbasi-tatili-hangi-gunlere-denk-geliyor-1-gun-izinle-4-gunluk-tatil-nasil-yapilir-31-aralik-persembe-3513300",
+        "https://www.yenicaggazetesi.com/31-aralik-2026-yarim-gun-degil-yilbasi-tatili-1-3-ocak-arasinda-3-gun-1099687h.htm"
+      ],
+      "design": {
+        "tried": [
+          "cumle",
+          "duyuru",
+          "sohbet"
+        ],
+        "why": "three short sentences that everybody has heard at work need no picture; the notice and the chat would stand beside N68 and N62 in the same week"
+      },
+      "notes": "Same subject as N38 (retired: one more dark office photo), another joke: here the question does not accept the answer. If an administrative leave for 31 December is announced before 20:38, stop it."
     },
     {
       "channel": "instagram",
@@ -5531,32 +5557,29 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-28T10:17:10+03:00"
-      },
+      "status": "draft",
+      "approval": null,
       "id": "N112",
       "date": "2027-01-03",
       "time": "20:08",
       "desk": "gundem",
-      "title": "Üç pazar dizisi bu akşam ara verdi. Kumanda kavgası aralıksız sürüyor.",
-      "caption_tr": "izleyecek bir şey yok. yine de vermiyor.\n\nTeşkilat, Daha 17 ve Ömür Usta bu akşam yeni bölümsüz.\nKaynak: Ekranom, Onedio\n\nVideo: T Leish / Pexels",
+      "title": "İki pazar dizisi bu akşam ara verdi. Kumanda kavgası aralıksız sürüyor.",
+      "caption_tr": "Teşkilat var. kumanda yine de paylaşılamadı.\n\nDaha 17 ve Ömür Usta bu akşam yeni bölümsüz.\nKaynak: Ekranom, Onedio\n\nVideo: T Leish / Pexels",
       "visuals": [
         "video:reel-n112"
       ],
       "star": "insan",
       "send_to": "the parents who both hold the remote control",
       "subjects": [
-        "Teşkilat",
         "Daha 17",
         "Ömür Usta",
         "=kumanda"
       ],
-      "fixed": "Sunday 3 January, the evening without the three series",
+      "fixed": "Sunday 3 January, the evening without the two series",
       "sources": [
+        "https://onedio.com/haber/trt-yilbasi-tatili-planini-iptal-etti-ara-verecegi-duyurulan-dizi-yayinlanacak-1406158",
         "https://ekranom.com/daha-17-yeni-bolum-3-ocak/",
-        "https://onedio.com/haber/yeni-bolumler-birer-birer-iptal-ediliyor-yilbasi-haftasinda-ara-veren-dizi-sayisi-4-oldu-hangileri-yok-1406096",
+        "https://muzikonair.com/daha-17-ve-omur-usta-dizilerine-yilbasi-molasi-3-ocakta-yeni-bolum-yok/",
         "https://www.sporx.com/daha-17-32-bolum-ne-zaman-3-ocak-ta-yeni-bolum-var-mi-tekrar-mi-yayinlanacak-SXHBQ1188816SXQ"
       ],
       "audio": {
@@ -5574,21 +5597,7 @@
         ],
         "why": "television is gone, so its subtitles run under real life; a headline was tried but the post before it is a headline too, words on a colour lose the two hands"
       },
-      "notes": "Two opened sources on 28 Dec 2026. Look at the programme again on the day: if one of the three series is on after all, change the line.",
-      "decision": {
-        "verdict": "yes",
-        "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-28T07:13Z",
-        "why": "Everybody at home knows this hand on the remote, and the turn from ara to aralıksız lands on the grab itself. It belongs to this one evening; the programme is checked again that day.",
-        "over": "leaving that evening to the open place alone",
-        "of": "1q1zvru"
-      },
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-28T10:17:10+03:00",
-        "note": "Ekranom (27 Dec) and Onedio (28 Dec): Teşkilat, Daha 17 and Ömür Usta have no new episode on 3 Jan; caption says no more. Pexels: T Leish, free. Hands only, no face or brand. Song accepted by try-audio. N101 is about batteries, another joke."
-      }
+      "notes": "Two opened sources on 28 Dec 2026. Look at the programme again on the day: if one of the three series is on after all, change the line. 28 Dec, afternoon: TRT changed its mind, Teşkilat is on after all (Onedio, GZT). Three became two, in the picture and the caption; decision and gate again."
     },
     {
       "channel": "instagram",
