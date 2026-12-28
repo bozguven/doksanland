@@ -77,6 +77,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From the rights gate (what failed, so nobody does it twice)
 
+- 28 Dec 2026: another lettering has another height. In N55 the big capitals (`dar`) lay on the squirrel's ears, and the tail of the Ş ran into the line below. After a change of lettering look at every second again, not only at the first picture.
 - 28 Dec 2026: when a post moves, count the days again to the post that its old gate note named. N71 had passed because it stood 19 days after N16; the move made it 10. The same joke needs 14 days.
 - 28 Dec 2026: a number from a chart needs the date of the chart: a new one can come out between writing and posting (N80).
 - 27 Dec 2026, first famous faces (N80, N82, N83, N87): a CC BY credit needs the licence address and what we changed; a line beside somebody with a microphone reads as their quote, so say "we"; look for ball kids, fans and book covers at the edge of a match or premiere photo; a chart position needs its date and source.

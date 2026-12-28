@@ -856,7 +856,7 @@
   "clip": "sincap-kacan",
   "text": "Kardeşini dövme,\nşarj aletini sakla.",
   "at": "top",
-  "type": "dar",
+  "type": "altyazi",
   "layer": "text",
   "down": -52
  },

@@ -5570,12 +5570,12 @@
       "format": "reel",
       "mode": "auto",
       "credit": null,
-      "needs": [
-        "editor and rights gate",
-        "Editor: The idea is good, the timing is not: eight seconds of a turning vacuum before the joke, and the punchline stands for under two seconds. Cut the first part to about four seconds and hold the empty floor with 5 Ocak for three."
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T10:20:32+03:00"
+      },
       "id": "N113",
       "date": "2027-01-05",
       "time": "12:47",
@@ -5607,11 +5607,18 @@
         "why": "resolutions are written by hand; the empty floor after it has driven off is the punchline, a drawn line could only say it"
       },
       "decision": {
-        "verdict": "later",
+        "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-28T07:13Z",
-        "why": "The idea is good, the timing is not: eight seconds of a turning vacuum before the joke, and the punchline stands for under two seconds. Cut the first part to about four seconds and hold the empty floor with 5 Ocak for three.",
+        "at": "2026-12-28T07:19Z",
+        "why": "The new cut fixes the timing: four seconds of setup, 5 Ocak arrives while the vacuum is leaving and stands for over three seconds, the last two on an empty floor. The joke only works on this day, and an object leads between a file mountain and a cat.",
+        "over": "its own first cut of eight seconds, and one more January joke with an animal or a printed line",
         "of": "dj17ep"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T10:20:32+03:00",
+        "note": "Pexels page: Kindel Media, free. No brand name or logo readable, no person. 5 Jan 2027 is a Tuesday and matches the line, only on that day. Song and second choice accepted by try-audio. N70 and N84 are other jokes; no fourth new-year joke."
       }
     },
     {
