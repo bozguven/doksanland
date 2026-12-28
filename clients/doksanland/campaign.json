@@ -4992,8 +4992,9 @@
       "title": "Kept open for a trend",
       "visuals": [],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "retired",
+      "approval": null,
+      "notes": "Place taken by N117, the real lights of Prague"
     },
     {
       "id": "N92",
@@ -5512,9 +5513,8 @@
       "title": "Kept open for a trend",
       "visuals": [],
       "needs": [],
-      "status": "retired",
-      "approval": null,
-      "notes": "Place taken by N117, the real lights of Prague"
+      "status": "planned",
+      "approval": null
     },
     {
       "channel": "instagram",
@@ -5713,8 +5713,8 @@
     },
     {
       "id": "N117",
-      "date": "2026-12-28",
-      "time": "20:38",
+      "date": "2026-12-29",
+      "time": "19:42",
       "desk": "konuk",
       "pick": 83,
       "channel": "instagram",
@@ -5729,8 +5729,11 @@
         "n117-4"
       ],
       "needs": [],
-      "status": "ready",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T13:20:00+03:00"
+      },
       "credit": null,
       "star": "esya",
       "fixed": "the lights hang until 6 January 2027",
@@ -5763,7 +5766,7 @@
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
         "at": "2026-12-28T10:19Z",
-        "why": "The wobbly figures in lights are funny before you read anything, and the fridge line turns a foreign story into everybody's own childhood. Today, while the whole press shows them.",
+        "why": "The wobbly figures in lights are funny before you read anything, and the fridge line turns a foreign story into everybody's own childhood. Now, while the whole press shows them; not on the 28th, because a pick of the same desk is out that day already.",
         "over": "an open place for a trend of the evening",
         "of": "17hxut0"
       }
