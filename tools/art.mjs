@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { slug } from './slug.mjs';
 const OUT = process.argv[2] || 'art', N = 12, DEAD = new Date().getFullYear() - 70, UA = { 'User-Agent': 'doksanland-photo-desk/1.0' };
-const get = async (u) => { const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(20000) }); if (!r.ok) throw new Error(`${r.status} ${new URL(u).host}`); return r.json(); };
+const get = async (u) => { const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(9000) }); if (!r.ok) throw new Error(`${r.status} ${new URL(u).host}`); return r.json(); };
 const q = encodeURIComponent, died = (s) => { const y = String(s || '').match(/\d{4}/g); return y ? +y.at(-1) : null; };
 const met = async (s) => { const ids = ((await get(`https://collectionapi.metmuseum.org/public/collection/v1.1/search?hasImages=true&medium=Paintings&limit=14&q=${q(s)}`)).objectIDs || []).slice(0, 14);
   return (await Promise.all(ids.map((i) => get(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${i}`).catch(() => null)))).filter((o) => o?.isPublicDomain && o.primaryImage)
@@ -21,8 +21,9 @@ for (const s of fs.readFileSync('clients/doksanland/art-requests.txt', 'utf8').s
   const key = slug(s), T = await Promise.all([met, aic, cma].map((f) => f(s).catch((e) => (console.log(`${s}: ${e.message}`), []))));
   // one from each museum in turn, so no museum fills the sheet; an unknown artist or a late death is left out
   const L = []; for (let k = 0; k < 10; k++) for (const t of T) if (t[k] && t[k].by && t[k].died && t[k].died < DEAD && L.length < N) L.push(t[k]);
-  let n = 0; for (const p of L) { p.n = n + 1; try { const r = await fetch(p.thumb, { headers: UA, signal: AbortSignal.timeout(20000) }); if (!r.ok) throw new Error(r.status); fs.writeFileSync(`${OUT}/t.img`, Buffer.from(await r.arrayBuffer()));
-    execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', `${OUT}/t.img`, '-frames:v', '1', '-vf', `scale=400:500:force_original_aspect_ratio=decrease,pad=400:500:(ow-iw)/2:(oh-ih)/2,drawtext=text='${n + 1}':x=8:y=8:fontsize=44:fontcolor=yellow:box=1:boxcolor=black`, `${OUT}/s${n}.jpg`]); n++; } catch (e) { p.n = null; p.failed = String(e.message).slice(0, 60); } delete p.thumb; }
+  const img = await Promise.all(L.map(async (p) => { try { const r = await fetch(p.thumb, { headers: UA, signal: AbortSignal.timeout(9000) }); if (!r.ok) throw new Error(r.status); return Buffer.from(await r.arrayBuffer()); } catch (e) { console.log(`${s}: no picture from ${p.museum}, ${String(e.message).slice(0, 60)}`); return null; } }));
+  let n = 0; for (const [k, p] of L.entries()) { p.n = null; delete p.thumb; if (!img[k]) continue; fs.writeFileSync(`${OUT}/t.img`, img[k]);
+    try { execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', `${OUT}/t.img`, '-frames:v', '1', '-vf', `scale=400:500:force_original_aspect_ratio=decrease,pad=400:500:(ow-iw)/2:(oh-ih)/2,drawtext=text='${n + 1}':x=8:y=8:fontsize=44:fontcolor=yellow:box=1:boxcolor=black`, `${OUT}/s${n}.jpg`]); p.n = ++n; } catch { console.log(`${s}: ${p.title} could not be read`); } }
   if (n) execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', `${OUT}/s%d.jpg`, '-vf', `tile=4x${Math.ceil(n / 4)}`, '-frames:v', '1', '-q:v', '3', `${OUT}/${key}.jpg`]);
   for (let i = 0; i < n; i++) fs.unlinkSync(`${OUT}/s${i}.jpg`); fs.rmSync(`${OUT}/t.img`, { force: true });
   all[key] = { search: s, works: L.filter((p) => p.n) }; console.log(`${s}: ${n} to look at (found ${T.map((t) => t.length).join(' + ')})`);

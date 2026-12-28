@@ -5709,6 +5709,45 @@
         "at": "2026-12-28T09:31:07Z",
         "note": "Own words and drawn line, no photo or facts to source; spelling, times and caption right; 23.40 changed to 23.20 so it no longer repeats N16; no off-limits topic, no same joke within 14 days; new picture opened at full size."
       }
+    },
+    {
+      "id": "N117",
+      "date": "2027-01-01",
+      "time": "16:07",
+      "desk": "konuk",
+      "pick": 83,
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Prag’da çocukların çizimlerini sokak ışığı yapmışlar. Benimki buzdolabında iki gün kaldı.",
+      "caption_tr": "üstelik “çok güzel olmuş” demişlerdi.\n\nPrag 3 bölgesinde anaokullarından 12 çizim iki caddeyi süslüyor, 6 Ocak’a kadar.\nKaynak: Expats.cz, Good News Network",
+      "visuals": [
+        "n117-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "star": "yazi",
+      "fixed": "the lights hang until 6 January 2027",
+      "send_to": "the brother, sister or mother who decided what stayed on the fridge",
+      "subjects": [
+        "çocuk çizimleri",
+        "=Prag"
+      ],
+      "sources": [
+        "https://expats.cz/czech-news/article/prague-s-christmas-lights-designed-by-kindergarten-children-go-viral",
+        "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/"
+      ],
+      "design": {
+        "tried": [
+          "cumle",
+          "foto",
+          "not"
+        ],
+        "why": "the turn sits in the second half of the sentence; every photo of the lights belongs to somebody, and the words carry it alone"
+      },
+      "notes": "Pick 83, first true story of the art world. No photo of the lights without a yes of the district."
     }
   ]
 }
