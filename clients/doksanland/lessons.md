@@ -11,6 +11,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 28 Dec 2026, on the squirrel Reel "Kardeşini dövme, şarj aletini sakla." (N55, stopped): "i dont find it funny also hard to understand". The line leaned on a sentence pattern from X that you had to know, and a squirrel with a nut is not a charger: two things to work out before the laugh. A trend line must be funny to somebody who never saw the trend, and picture and line must meet at first sight.
 - 27 Dec 2026, late: "this must be whatsapp as well right so its not according to our new things… run through all of our upcoming posts and apply these rules". Mother's messages of 1 January still stood on a locked phone, and all eight waiting stories had one lettering. A new rule is finished only when every waiting post and story follows it.
 - 27 Dec 2026, on viral videos everybody uses ("but we dont use anythingg we send an email"): he chose "Post first, delete if they object". Rule and limits: `viral-video.md`. Photos stay as they were.
 - 27 Dec 2026, evening: "every post is going on a same style same design" and chats "should be able to use the same color no?". The looks existed since noon, but 34 of 37 photo posts and clips had one lettering, and the blue chat was a caution of ours, not a rule of anybody. Now: three ways tried for every post (`design` on the item), eleven letterings, five more looks, chats in WhatsApp's colours. Before you write "never" into a file, check that somebody really forbids it.
