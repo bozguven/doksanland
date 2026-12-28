@@ -5725,8 +5725,11 @@
         "n117-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28"
+      },
       "credit": null,
       "star": "yazi",
       "fixed": "the lights hang until 6 January 2027",
@@ -5755,6 +5758,12 @@
         "why": "Everybody has had a drawing on that fridge, and the turn lands at once. A warm smile for a mother or a sibling, on a quiet first day of the year.",
         "over": "nothing: the afternoon of that day was free",
         "of": "1378oqq"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28",
+        "note": "Words only, no picture rights. Line and caption match Expats.cz and Good News Network (read as stored copies): Prague 3, 12 kindergarten designs, Seifertova and Hartigova, until 6 January 2027. Must not move past 6 January."
       }
     },
     {
@@ -5771,8 +5780,11 @@
         "n118-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28"
+      },
       "credit": null,
       "star": "insan",
       "send_to": "the father or uncle who says it in every street",
@@ -5799,6 +5811,12 @@
         "why": "The arm and the sentence meet at first sight, and everybody knows the uncle who says it. A nobleman of the 16th century saying it makes it new, and it looks like nothing else that day.",
         "over": "the other art idea of this round, which is only a smile",
         "of": "te9jt0"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28",
+        "note": "Lorenzo Lotto (died 1556), 1533–34, Cleveland Museum of Art 1950.250, public domain, only cropped. Artist and museum in the caption, saying confirmed word for word."
       }
     }
   ]
