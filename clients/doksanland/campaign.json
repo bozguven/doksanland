@@ -5929,6 +5929,44 @@
         "at": "2026-12-28",
         "note": "drawn cartoon, everyday role, Bond casting and trend confirmed in opened sources; search his name again on 5 Jan"
       }
+    },
+    {
+      "id": "N120",
+      "date": "2027-01-01",
+      "time": "15:37",
+      "desk": "konuk",
+      "pick": 89,
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "POV: yılbaşı gecesinden sonra ben (yatan fok)",
+      "caption_tr": "“bir tabak daha?” dediler. hayır demek ayıp olurdu.\n\nFotoğraf: Francisco Feliciani / Pexels",
+      "visuals": [
+        "n120-1"
+      ],
+      "credit": null,
+      "needs": [
+        "Photographer's name read on the Pexels page itself (so far only from a search result)",
+        "Editor's decision, then the rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "star": "hayvan",
+      "send_to": "the cousin who took a third plate on New Year's Eve",
+      "subjects": [
+        "yılbaşı sofrası",
+        "1 ocak"
+      ],
+      "fixed": "1 January",
+      "design": {
+        "tried": [
+          "etiket",
+          "karisik",
+          "dar"
+        ],
+        "why": "white labels look like a line somebody writes on their own video and leave the round body and the face free; the big capitals covered an eye"
+      },
+      "notes": "The shared post could not be seen; made from the words of the idea only. Good on 1 January only, otherwise it goes. Fourth item of that day beside the open place N49: the editor weighs it against N69 and N35."
     }
   ]
 }

@@ -1973,5 +1973,14 @@
   "look": "cumle",
   "tone": 3,
   "text": "“Perşembe yarım gün mü?”\n“Tam gün.”\n*“Tamam da, öğlen mi çıkıyoruz?”*"
+ },
+ {
+  "id": "n120-1",
+  "format": "post",
+  "photo": "fok-yatan",
+  "text": "POV:\nyılbaşı gecesinden\nsonra ben",
+  "at": "top",
+  "focus": "52% 50%",
+  "type": "etiket"
  }
 ]
