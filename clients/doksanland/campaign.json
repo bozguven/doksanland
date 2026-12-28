@@ -5721,7 +5721,7 @@
       "credit": null,
       "star": "yazi",
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-28T09:31:07Z"
@@ -5757,6 +5757,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-28T09:31:07Z",
         "note": "Own words and drawn line, no photo or facts to source; spelling, times and caption right; 23.40 changed to 23.20 so it no longer repeats N16; no off-limits topic, no same joke within 14 days; new picture opened at full size."
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18044517815893162",
+          "at": "2026-12-28T15:57:24.085Z"
+        }
       }
     },
     {
