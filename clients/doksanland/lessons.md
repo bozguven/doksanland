@@ -11,6 +11,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 28 Dec 2026, on the limits of the share rule: "Keep 1 but get rid of the 2 lets share these - everyone does. Loosen 3". Agency and paparazzi photos stay out; short clips of TV, series, films and matches are in; other people's work may be two posts in three (was half).
 - 28 Dec 2026, after the second chooser had asked for the real Prague lights and heard that the town hall must agree first: "is this a joke? Cant you share street pictures without s governtment permission. You should stop worrying about sharing things and getting permissions and start sharing everything… start being a real social media account." Share rule (`viral-video.md`): owner named, nobody asked, deleted when somebody objects. A true story shows the real thing.
 - 28 Dec 2026: "if we dont have an art department i think we must have it with a repertition percentage and also find pages to follow of course for inspiration". New desk Sanat (`sanat.md`), 10%; Gündem, Trend and Mizah gave 3, 3 and 4 points.
 - 28 Dec 2026, on the squirrel Reel "Kardeşini dövme, şarj aletini sakla." (N55, stopped): "i dont find it funny also hard to understand". The line leaned on a sentence pattern from X that you had to know, and a squirrel with a nut is not a charger: two things to work out before the laugh. Picture and line must meet at first sight.

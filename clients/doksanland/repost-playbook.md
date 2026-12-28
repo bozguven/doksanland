@@ -64,8 +64,8 @@ prefer re-dressing the *idea* in our template over reuploading.
 ## Who not to repost
 
 1. Caps and meme aggregators — crediting them credits a thief. Ten posts a day in six styles = aggregator.
-2. Pages built on TV stills, dizi screenshots, film frames or ad clips. **This is the trap with
-   Turkish nostalgia pages: the genre is TV stills.** Watch for ideas, never reuse the images.
+2. Pages built on TV stills, dizi screenshots, film frames or ad clips: they are not the owner. A scene comes from
+   the channel's or producer's own account and names it (share rule, `viral-video.md`, Bertuğ, 28 Dec 2026).
 3. Game-IP and character pages (Pokémon, Mario, cartoon characters).
 4. Hidden-camera, prank and "social experiment" accounts — people filmed without real consent.
 5. Accounts mixing in politics or religion, even at 10%. Their handle on our page invites their

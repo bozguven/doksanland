@@ -48,7 +48,7 @@ No date is promised. If a step stalls for 4 weeks, the plan is wrong, not the au
   (creators.instagram.com, "Rewarding original creators on Instagram"). A border, a logo, subtitles or a credit do not make it ours. Text that adds
   a context or a point of view the picture doesn't have does. Instagram counts most of the last 30 days. Our photos and clips are licensed stock,
   so the line, the edit and the design must carry the post. **If the post is still the same without our line, it is not ours: drop it.**
-  A stock clip that many pages already used is a bad clip (a viral video: viral-video.md, at most one post in four). Every week at least 3 posts that nobody else could have: designed carousels, charts, Reels cut
+  A stock clip that many pages already used is a bad clip (other people's work: viral-video.md, at most two posts in three). Every week at least 3 posts that nobody else could have: designed carousels, charts, Reels cut
   from several shots, photos our followers sent.
 - **Answering comments under our own posts** goes with about 21% more engagement (Buffer, 700,000 posts). That is Topluluk's job.
 - **Liking or commenting on other pages' posts** is not a way to more reach in anything Instagram has published, and likes or comments made by a
@@ -142,7 +142,7 @@ Sound: small life, grand music, from Instagram's own cleared library through its
 
 Credit the photographer in the post's caption every time, even when the licence does not ask for it.
 AI-made images are never passed off as real photos: the publisher sets Instagram's AI label by itself and the caption says `Görsel: yapay zeka`. Invented adults are welcome in them, faces too (section "AI people"). No real or famous people, known characters, brands or children in them, and never on a news post. A stock photo on a news post is called "temsili" in the caption.
-No clips of TV, films, series or matches, no ad clips, no commercial music from a file. Press pictures of a film or series from its own page: yes, as shared. A brand visible in a street photo is fine; a logo as decoration is not.
+Short clips and stills of TV, series, films and matches: yes, by the share rule (Bertuğ, 28 Dec 2026). No ad clips, no commercial music from a file. Press pictures of a film or series from its own page: yes, as shared. A brand visible in a street photo is fine; a logo as decoration is not.
 
 ## Share rule (Bertuğ, 27 and 28 December 2026)
 
@@ -172,7 +172,7 @@ Why the line is there: Turkish copyright law has no article that names parody; i
    the line is ours, about us or about their work, and can't be read as their quote · never beside a product, a partner or a paid post · in the caption `Fotoğraf: <author> / Wikimedia Commons, CC BY 4.0 (creativecommons.org/licenses/by/4.0), kırpıldı, üzerine yazı eklendi` (the licence asks for its address and the change; CC BY 2.0 and 3.0 also want the photo's title before the author; CC0 needs only the author). If the person or the author objects, it goes at once.
    **At least two posts with a famous face a week**, from the desks Magazin, Gündem and Trend together, and Turkish names first when a good free photo exists.
 3. **A credit alone is not enough,** a free licence is: it is the photographer's yes, given in advance. Two rights sit in one photo: the photographer's (FSEK 68: up to three times the fee; the name under it is a separate duty, not a permission) and the person's (FSEK 86 and TMK 24: people known in the whole country and pictures of daily events may be shown without asking, FSEK 86/2; not for promotion, and this is an exception that a court reads narrowly). Read 27 Dec 2026: hukukcularevi.com guide of 13 Nov 2026, Yargıtay 11. HD 2013/20398. We are not lawyers.
-4. No agency or paparazzi photo, no TV frame, no AI face, no changed face.
+4. No agency or paparazzi photo, no AI face, no changed face.
 5. No picture: the story goes out without a face, the same day.
 6. Never: private life, looks, illness, children, courts, money, politics, religion, deaths, "iddia". Invented quotes never.
 

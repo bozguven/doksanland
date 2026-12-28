@@ -34,8 +34,8 @@ export function viralProblems(i, { V, C, P = {}, blocked = [], items = [], go = 
   // Two owners said no within 30 days: this way stops by itself until Bertuğ has looked at it (viral_go in clips.json = the day he said go on)
   const no = items.filter((x) => x.takedown && viral(x) && Date.parse(x.takedown.at) > Math.max(Date.parse(go) || 0, now - 30 * 864e5));
   if (no.length >= 2) b.push(`other people's work is paused: ${no.map((x) => x.id).join(' and ')} had to be deleted within 30 days, ask Bertuğ`);
-  // Instagram stops recommending pages whose last 30 days are mostly other people's work: so ours stay the bigger half of the 14 days before it (Bertuğ wants to share much more, 28 Dec 2026; before it was 1 in 4)
+  // Instagram stops recommending pages whose last 30 days are mostly other people's work: so at least 1 post in 3 of the 14 days before it stays ours (Bertuğ loosened it on 28 Dec 2026)
   const t = Date.parse(i.date), near = items.filter((x) => x !== i && x.id !== i.id && x.format !== 'story' && ['approved', 'published', 'publishing'].includes(x.status) && Date.parse(x.date) <= t && Date.parse(x.date) > t - 14 * 864e5);
-  if (i.format !== 'story' && (near.filter(viral).length + 1) * 2 > near.length + 1) b.push('more than half of these two weeks would be somebody else\'s work, Instagram stops recommending such pages');
+  if (i.format !== 'story' && (near.filter(viral).length + 1) * 3 > (near.length + 1) * 2) b.push('more than two posts in three of these two weeks would be somebody else\'s work, Instagram stops recommending such pages');
   return b;
 }
