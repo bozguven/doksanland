@@ -2,7 +2,8 @@
 //   node tools/publish/viral.mjs <key> <handle> <link to the owner's post>     writes clip-<key>.mp4, or share-<key>-1.jpg … for a photo post; viral.yml keeps it in the private draft release "inbox"
 //   node tools/publish/viral.mjs <key> <handle or name> <https picture address>[,<address>…]   photos from the owner's own site or the press: share-<key>-1.jpg …
 // Instagram gives no file when the sound is copyrighted or the owner switched downloads off: then we do not take it from anywhere else.
-import fs from 'node:fs';
+// The account is not a professional one ("Invalid user id")? Then, for ONE video a desk or a chooser picked, yt-dlp fetches the public post without any login (Bertuğ's yes, 28 Dec 2026). Never in bulk, never with cookies or a password.
+import fs from 'node:fs'; import { execFileSync } from 'node:child_process';
 const T = process.env.META_PAGE_TOKEN, G = 'https://graph.facebook.com/v25.0', [key, who, link] = process.argv.slice(2), h = String(who || '').replace(/^@/, ''), code = (u) => String(u || '').match(/instagram\.com\/(?:[\w.]+\/)?(?:p|reel|reels|tv)\/([\w-]+)/)?.[1];
 const PICS = String(link || '').split(',').filter((u) => /^https:\/\//.test(u) && !/instagram\.com/.test(u));
 if (/^[a-z0-9-]{2,40}$/.test(key || '') && PICS.length) {
@@ -15,9 +16,18 @@ const ig = (await get('me', { fields: 'instagram_business_account' })).instagram
 if (PROBE) { for (const x of String(who).split(',').filter((y) => /^[\w.]+$/.test(y))) try {
   const v = ((await get(ig, { fields: `business_discovery.username(${x}){media.limit(50){media_type,media_url}}` })).business_discovery.media?.data || []).filter((y) => y.media_type === 'VIDEO'); console.log(`@${x}: file for ${v.filter((y) => y.media_url).length} of ${v.length} videos`); } catch (e) { console.log(`@${x}: ${e.message}`); }
   process.exit(0); }
+function publicVideo() {
+  const y = (...x) => execFileSync('yt-dlp', ['--ignore-config', '--no-playlist', '--no-warnings', ...x, `https://www.instagram.com/reel/${code(link)}/`], { encoding: 'utf8', timeout: 180000, maxBuffer: 5e7 });
+  let i; try { i = JSON.parse(y('-J')); } catch (e) { console.log(`the backup got nothing either: ${String(e.stderr || e.message).trim().split('\n').at(-1).slice(0, 400)}`); process.exit(1); }
+  const by = [i.channel, i.uploader_id, i.uploader].filter(Boolean).map((x) => String(x).replace(/^@/, '').toLowerCase());
+  if (!by.includes(h.toLowerCase())) { console.log(`posted by ${by.join(' / ') || 'nobody we can read'}, not by @${h}: not taken`); process.exit(1); }
+  y('-f', 'bv*+ba/b', '--merge-output-format', 'mp4', '--max-filesize', '200M', '-o', `clip-${key}.mp4`);
+  if (!fs.existsSync(`clip-${key}.mp4`)) { console.log('the backup saved no file'); process.exit(1); }
+  console.log(`clip-${key}.mp4 by the backup (yt-dlp, no login): @${h}, ${i.duration || '?'} s, posted ${i.upload_date || '?'}`); process.exit(0);
+}
 let after = '', m, n = 0;
 for (let k = 0; k < 6 && !m; k++) {
-  const a = (await get(ig, { fields: `business_discovery.username(${h}){media.limit(50)${after ? `.after(${after})` : ''}{id,timestamp,media_type,media_product_type,permalink,media_url,children{media_type,media_url}}}` })).business_discovery;
+  const a = (await get(ig, { fields: `business_discovery.username(${h}){media.limit(50)${after ? `.after(${after})` : ''}{id,timestamp,media_type,media_product_type,permalink,media_url,children{media_type,media_url}}}` }).catch((e) => { if (!/invalid user id/i.test(e.message)) throw e; console.log(`@${h} is not a professional account, trying the backup`); publicVideo(); })).business_discovery;
   const l = a.media?.data || []; n += l.length; m = l.find((x) => code(x.permalink) === code(link)); after = a.media?.paging?.cursors?.after; if (!after || !l.length) break;
 }
 if (!m) { console.log(`NOT FOUND in the last ${n} posts of @${h}: is it really the owner's own post?`); process.exit(1); }

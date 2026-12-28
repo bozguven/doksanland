@@ -22,9 +22,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: node tools/publish/viral.mjs "$KEY" "$HANDLE" "$LINK"
       - if: env.KEY != 'probe'
         run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - name: Backup tool for accounts the official API can't see (one public video, no login)
+        if: env.KEY != 'probe'
+        run: pipx install yt-dlp==2026.12.12
+      - run: node tools/publish/viral.mjs "$KEY" "$HANDLE" "$LINK"
       - name: Contact sheet
         if: env.KEY != 'probe'
         run: |
