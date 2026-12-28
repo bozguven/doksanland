@@ -55,7 +55,7 @@ in one line, and does not explain the joke. It laughs at life, never at people.
 ## Self-check (one fail = the item stays a draft)
 
 - [ ] Would I send this to one specific friend? Which one?
-- [ ] Is it funny or striking with the caption covered?
+- [ ] Is it funny or striking with the caption covered? (Not needed for a trend test, `trend: "test"`: there it must be clear at once to whoever knows the trend.)
 - [ ] Does the line do something the photo does not?
 - [ ] Can any word go? Then it goes.
 - [ ] Clear of every off-limits topic, and nobody private is the joke?

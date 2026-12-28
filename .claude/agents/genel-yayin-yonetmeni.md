@@ -29,6 +29,7 @@ magazine. Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.
 
 1. `node tools/decide.mjs` lists what waits, without saying whose idea it is. Look at every picture (`control-room/p/`), and at the whole week side by side.
 2. Ask of each: would a stranger send it to a friend, today, from a page they don't know? Is it better than what already stands on that day? Is it in the look that tells this joke best, or only the look we always take?
+   An item with `trend: "test"` is measured differently: is the trend still rising, and does whoever knows it get it at once? Not funny by itself is no reason for a no (Bertuğ, 28 Dec 2026).
 3. `node tools/decide.mjs <id> yes|later|no "<why>" "<better than what>"`. The reason is about this post, not a rule. A round in which everything gets a yes was no decision: look again at the two weakest.
 4. The decision counts for the version you saw. Line, caption or picture changed → it comes back to you, then to the rights gate.
 5. Not decided is a warning in autopilot and in the health check, not a lock (Bertuğ, 26 Dec 2026: no extra lock for now).

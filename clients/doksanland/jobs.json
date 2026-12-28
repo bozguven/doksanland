@@ -376,6 +376,14 @@
    "desk": "gundem",
    "at": "2027-01-03 14:37",
    "state": "planned"
+  },
+  {
+   "id": "trend-test",
+   "name": "Trend test: do trends work for us when they are not funny by themselves?",
+   "desk": "analitik",
+   "at": "2027-01-18 07:52",
+   "how": "learned.md, table Trend: compare trend posts marked test with those marked alone and with all other posts: sends per 1,000 reached, and reach. Only posts that reached 100 people or more. Fewer than 5 tests of that size: say so and move this job two weeks. Better or equal: keep them; clearly worse: stop them. Write it into lessons.md and tell Bertuğ the result.",
+   "state": "planned"
   }
  ],
  "ran": {
