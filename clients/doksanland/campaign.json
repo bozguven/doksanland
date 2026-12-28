@@ -5519,14 +5519,14 @@
     {
       "id": "N111",
       "date": "2026-12-28",
-      "time": "20:38",
+      "time": "21:08",
       "desk": "trend",
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
       "title": "“Perşembe yarım gün mü?” “Tam gün.” “Tamam da, öğlen mi çıkıyoruz?”",
       "visuals": [
-        "n111-1"
+        "n111-2"
       ],
       "needs": [
         "HOLD: Bertuğ, colours of the first and third line must match"
@@ -5559,7 +5559,7 @@
         ],
         "why": "three short sentences that everybody has heard at work need no picture; the notice and the chat would stand beside N68 and N62 in the same week"
       },
-      "notes": "Same subject as N38 (retired: one more dark office photo), another joke: here the question does not accept the answer. If an administrative leave for 31 December is announced before 20:38, stop it.",
+      "notes": "Same subject as N38 (retired: one more dark office photo), another joke: here the question does not accept the answer. If an administrative leave for 31 December is announced before 20:38, stop it. 28 Dec, 20:36: Bertuğ: the first and third line are the same person, so they need the same colour. Fixed: questions cream, answer pink; same words, new time 21:08.",
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",

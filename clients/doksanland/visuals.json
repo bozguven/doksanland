@@ -1968,11 +1968,11 @@
   "type": "film"
  },
  {
-  "id": "n111-1",
+  "id": "n111-2",
   "format": "post",
   "look": "cumle",
   "tone": 3,
-  "text": "“Perşembe yarım gün mü?”\n“Tam gün.”\n*“Tamam da, öğlen mi çıkıyoruz?”*"
+  "text": "“Perşembe yarım gün mü?”\n*“Tam gün.”*\n“Tamam da, öğlen mi çıkıyoruz?”"
  },
  {
   "id": "n120-1",
