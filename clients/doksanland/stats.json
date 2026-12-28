@@ -1,14 +1,14 @@
 {
- "at": "2026-12-28T07:11:10.498Z",
+ "at": "2026-12-28T07:44:02.373Z",
  "followers": 11,
- "posts_count": 13,
+ "posts_count": 14,
  "account": {
   "d7": {
    "views": 1807,
    "reach": 597,
    "accounts_engaged": 18,
    "total_interactions": 216,
-   "profile_views": 147,
+   "profile_views": 148,
    "shares": 81,
    "saves": 1
   },
@@ -17,7 +17,7 @@
    "reach": 597,
    "accounts_engaged": 18,
    "total_interactions": 216,
-   "profile_views": 147,
+   "profile_views": 148,
    "shares": 81,
    "saves": 1
   },
@@ -27,8 +27,8 @@
     "FOLLOWER": 775
    },
    "reach": {
-    "FOLLOWER": 9,
-    "NON_FOLLOWER": 593
+    "NON_FOLLOWER": 593,
+    "FOLLOWER": 9
    }
   }
  },
@@ -67,18 +67,30 @@
    "views": 584,
    "reach": 227,
    "interactions": 66,
-   "visits": 43
+   "visits": 44
   },
   {
    "day": "2026-12-28",
    "followers": 11,
-   "posts": 13
+   "posts": 14
   }
  ],
  "people": {
   "day": "2026-12-28"
  },
  "posts": [
+  {
+   "item": "N56",
+   "permalink": "https://www.instagram.com/p/Dhe_ksCDaur/",
+   "type": "CAROUSEL_ALBUM",
+   "at": "2026-12-28T07:43:30+0000",
+   "likes": 0,
+   "comments": 0,
+   "reach": 0,
+   "views": 0,
+   "shares": 0,
+   "saves": 0
+  },
   {
    "item": "N16",
    "permalink": "https://www.instagram.com/reel/DhdgJ5XqzzU/",
@@ -111,7 +123,7 @@
    "likes": 4,
    "comments": 6,
    "reach": 117,
-   "views": 175,
+   "views": 176,
    "shares": 7,
    "saves": 0
   },
@@ -261,7 +273,7 @@
   "N20": {
    "at": "2026-12-27T16:43:13+0000",
    "reach": 7,
-   "views": 24,
+   "views": 25,
    "shares": 6,
    "replies": 0
   }
