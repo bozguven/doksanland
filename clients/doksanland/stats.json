@@ -1,10 +1,10 @@
 {
- "at": "2026-12-28T11:41:01.583Z",
+ "at": "2026-12-28T12:10:59.598Z",
  "followers": 11,
- "posts_count": 14,
+ "posts_count": 15,
  "account": {
   "d7": {
-   "views": 1977,
+   "views": 1978,
    "reach": 597,
    "accounts_engaged": 18,
    "total_interactions": 250,
@@ -13,7 +13,7 @@
    "saves": 1
   },
   "d30": {
-   "views": 1977,
+   "views": 1978,
    "reach": 597,
    "accounts_engaged": 18,
    "total_interactions": 250,
@@ -23,8 +23,8 @@
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 1057,
-    "FOLLOWER": 920
+    "FOLLOWER": 921,
+    "NON_FOLLOWER": 1057
    },
    "reach": {
     "NON_FOLLOWER": 593,
@@ -72,8 +72,8 @@
   {
    "day": "2026-12-28",
    "followers": 11,
-   "posts": 14,
-   "views": 163,
+   "posts": 15,
+   "views": 164,
    "reach": 8,
    "interactions": 27,
    "visits": 28
@@ -84,6 +84,18 @@
  },
  "posts": [
   {
+   "item": "N87",
+   "permalink": "https://www.instagram.com/p/DhfbelIIX51/",
+   "type": "IMAGE",
+   "at": "2026-12-28T11:47:20+0000",
+   "likes": 3,
+   "comments": 0,
+   "reach": 2,
+   "views": 12,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "item": "N56",
    "permalink": "https://www.instagram.com/p/Dhe_ksCDaur/",
    "type": "CAROUSEL_ALBUM",
@@ -91,7 +103,7 @@
    "likes": 6,
    "comments": 2,
    "reach": 9,
-   "views": 44,
+   "views": 52,
    "shares": 9,
    "saves": 0
   },
@@ -103,7 +115,7 @@
    "likes": 4,
    "comments": 2,
    "reach": 113,
-   "views": 167,
+   "views": 168,
    "shares": 2,
    "saves": 0
   },
@@ -115,7 +127,7 @@
    "likes": 6,
    "comments": 0,
    "reach": 11,
-   "views": 64,
+   "views": 65,
    "shares": 6,
    "saves": 0
   },
@@ -284,7 +296,7 @@
   "N21": {
    "at": "2026-12-28T09:19:34+0000",
    "reach": 6,
-   "views": 8,
+   "views": 9,
    "shares": 0,
    "replies": 0
   }
