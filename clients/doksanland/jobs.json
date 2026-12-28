@@ -340,8 +340,8 @@
    "id": "first-viral",
    "name": "The first viral video under the new rule",
    "desk": "repost",
-   "at": "2026-12-28 14:37",
-   "how": "Steps in viral-video.md. One candidate, owner found, file through the workflow viral, Reel with our line, rights gate, editor, open place N90 (28 December, evening). Nothing fits: try again in the afternoon, then Tuesday. Write down whether the workflow gave the file. 28 Dec morning: looked, nothing fits. The video everybody shares (wizards dancing to a darbuka) comes from a film and its maker is not known; the big Turkish Reels of the week are finished jokes of their makers, our line would add nothing.",
+   "at": "2026-12-29 07:52",
+   "how": "Steps in viral-video.md. One candidate, owner found, file through the workflow viral, Reel with our line, rights gate, editor, open place N90 (28 December, evening). Nothing fits: try again in the afternoon, then Tuesday. Write down whether the workflow gave the file. 28 Dec morning: looked, nothing fits. The video everybody shares (wizards dancing to a darbuka) comes from a film and its maker is not known; the big Turkish Reels of the week are finished jokes of their makers, our line would add nothing. 28 Dec afternoon: one lead, a record breaker who burst 747 balloons with boxing gloves in a minute (UPI, 28 Dec, page not readable for us; earlier records on his own site, account @recordbreakerrush). Needs his own post with the link and one more source; without them drop it.",
    "state": "planned"
   },
   {
@@ -375,7 +375,9 @@
    "name": "Series post (N112): are Daha 17 and Ömür Usta really off tonight, and is Teşkilat on? Look at the TV programme, else stop it before 20:08 Turkish time",
    "desk": "gundem",
    "at": "2027-01-03 14:37",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-28 14:42",
+   "result": "Not needed: N112 taken out on 28 Dec, TRT put Teşkilat back on"
   },
   {
    "id": "trend-test",
@@ -400,7 +402,9 @@
    "desk": "yonetmen",
    "at": "2026-12-28 14:37",
    "how": "The editor in chief, as a separate subagent, looks at the date again: before New Year, 11 January as planned, or out. The argument: the picture is about a year that would not end, and in mid-January people already joke about 2027. The post stays approved until the editor says otherwise; a new date goes through the rights gate again (caption speaks of writing 2026 on a form). The result goes to konuk for the next answer.",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-28 14:42",
+   "result": "The editor moved it to Thursday 7 January, 09:42 (28 Dec): before New Year the caption is not true yet, the 11th is late. Tell konuk in the next answer"
   },
   {
    "id": "prag-permission",
@@ -416,7 +420,7 @@
    "name": "Tell the second chooser that she was right about the Prague lights",
    "desk": "konuk",
    "at": "2026-12-29 07:52",
-   "how": "In the next message to her (or sooner, in the answer when she writes): she was right, the real photos go out on 29 December at 19:42 Turkish time with the district named, and we share real pictures from now on without asking. Send the picture n117-1. Never again that a permission is needed.",
+   "how": "In the next message to her (or sooner, in the answer when she writes): she was right, the real photos go out on 29 December at 19:42 Turkish time with the district named, and we share real pictures from now on without asking. Send the picture n117-1. Never again that a permission is needed. Also: the editor moved the car mirror (N74) from 11 to 7 January, 09:42, partly because of her doubt about the date; before New Year the caption is not true yet.",
    "state": "planned"
   },
   {
@@ -440,6 +444,6 @@
  "ran": {
   "Morning meeting": "2026-12-28 08:20",
   "Evening shift": "2026-12-27 20:54",
-  "News and comments": "2026-12-27 14:46"
+  "News and comments": "2026-12-28 14:44"
  }
 }

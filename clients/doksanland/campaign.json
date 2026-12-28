@@ -1116,7 +1116,7 @@
     },
     {
       "id": "N74",
-      "date": "2027-01-11",
+      "date": "2027-01-07",
       "time": "09:42",
       "desk": "konuk",
       "format": "post",
@@ -1132,7 +1132,7 @@
       "needs": [],
       "approval": {
         "standing": "2026-12-24",
-        "gate": "2026-12-27T19:43:23+03:00"
+        "gate": "2026-12-28T13:44:13Z"
       },
       "pick": 53,
       "star": "esya",
@@ -1141,13 +1141,11 @@
       "subjects": [
         "yeni yıl"
       ],
-      "fixed": "first working days of January",
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-27T19:43:23+03:00",
-        "note": "second round: new caption natural, 5 Jan is a Tuesday, no repeat in 14 days, third konuk post of the week; photo, licence and mirror wording ok; final render compared, no readable plate",
-        "restyled": "28 Dec 2026, haklar-guvenlik: PASS for the new lettering or chat colours, every word unchanged"
+        "at": "2026-12-28T13:44:13Z",
+        "note": "Rechecked for the move to Thu 7 Jan 2027, 09:42 (weekday computed): still writing 2026 fits the first working week, and line and caption name no day. Compared line and caption with all posts and stories from 24 Dec to 21 Jan: no same joke (N75, same photo, is retired); 4 h 41 min before N81; control room picture opened, no readable plate; photo page and mirror wording not reopened, unchanged since the pass of 27 Dec."
       },
       "decision": {
         "verdict": "yes",
@@ -1162,8 +1160,15 @@
           "to": "2027-01-11 09:42",
           "on": "2026-12-27T22:19",
           "why": "Of the four posts that compete for this week it is the plainest, and people still write the old year on a Monday in mid-January. The other three are stronger in the week after the holiday."
+        },
+        {
+          "from": "2027-01-11 09:42",
+          "to": "2027-01-07 09:42",
+          "on": "2026-12-28T13:44",
+          "why": "A joke about 2026 being close behind is strongest in the first working week of 2027; before New Year the caption would not be true yet, on the 11th people already joke about 2027."
         }
-      ]
+      ],
+      "fixed": "first working days of January"
     },
     {
       "id": "N73",
@@ -5524,8 +5529,11 @@
         "n111-1"
       ],
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-28T13:44:13Z"
+      },
       "caption_tr": "cevabı beğenmeyen yarın bir daha soracak.\n\n31 Aralık resmen tam iş günü.\nKaynak: CNN Türk, Yeniçağ",
       "star": "yazi",
       "trend": "alone",
@@ -5536,7 +5544,7 @@
         "idari izin"
       ],
       "fixed": "before 31 December, while everybody asks",
-      "today": "three days before New Year's Eve the whole country asks whether 31 December is a half day; the papers answered it again on 27 and 28 December",
+      "today": "three days before New Year's Eve the whole country asks whether 31 December is a half day; CNN Türk answered it again on 27 December",
       "sources": [
         "https://cnnturk.com/turkiye/2027-yilbasi-tatili-kac-gun-yilbasi-tatili-hangi-gunlere-denk-geliyor-1-gun-izinle-4-gunluk-tatil-nasil-yapilir-31-aralik-persembe-3513300",
         "https://www.yenicaggazetesi.com/31-aralik-2026-yarim-gun-degil-yilbasi-tatili-1-3-ocak-arasinda-3-gun-1099687h.htm"
@@ -5549,7 +5557,21 @@
         ],
         "why": "three short sentences that everybody has heard at work need no picture; the notice and the chat would stand beside N68 and N62 in the same week"
       },
-      "notes": "Same subject as N38 (retired: one more dark office photo), another joke: here the question does not accept the answer. If an administrative leave for 31 December is announced before 20:38, stop it."
+      "notes": "Same subject as N38 (retired: one more dark office photo), another joke: here the question does not accept the answer. If an administrative leave for 31 December is announced before 20:38, stop it.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-28T13:42Z",
+        "why": "Everybody at work has heard this exchange this week, and the last question is the joke: he accepts the answer and asks the same thing again. You think of one colleague at once. Three days before New Year's Eve is the right evening. The rejected post only gave the answer over a dark empty office; this one has a person in it and needs no photo.",
+        "over": "an empty place tonight, and the rejected office photo on the same subject",
+        "of": "jendll"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-28T13:44:13Z",
+        "note": "Opened CNN Türk (27 Dec 2026, 17:51: 31 Dec is neither a public holiday nor a half day, normal hours in public offices) and Yeniçağ (23 Dec: full working day, no nationwide administrative leave announced as of 23 Dec); a web search on 28 Dec showed no announcement. Full-size PNG and control room picture opened: spelling right, nothing off-limits, no photo so no rights question, no same joke within 14 days in posts or stories (N38 is retired). Search once more for an administrative leave before 20:38."
+      }
     },
     {
       "channel": "instagram",
@@ -5557,7 +5579,7 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "retired",
       "approval": null,
       "id": "N112",
       "date": "2027-01-03",
@@ -5597,7 +5619,15 @@
         ],
         "why": "television is gone, so its subtitles run under real life; a headline was tried but the post before it is a headline too, words on a colour lose the two hands"
       },
-      "notes": "Two opened sources on 28 Dec 2026. Look at the programme again on the day: if one of the three series is on after all, change the line. 28 Dec, afternoon: TRT changed its mind, Teşkilat is on after all (Onedio, GZT). Three became two, in the picture and the caption; decision and gate again."
+      "notes": "Two opened sources on 28 Dec 2026. Look at the programme again on the day: if one of the three series is on after all, change the line. 28 Dec, afternoon: TRT changed its mind, Teşkilat is on after all (Onedio, GZT). Three became two, in the picture and the caption; decision and gate again.",
+      "decision": {
+        "verdict": "no",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-28T13:42Z",
+        "why": "With one of the big series back on, the evening is no longer empty, so the line loses its reason: two titles are off, one is on, and the caption has to explain it. What stays is a play on words over hands with a remote control, without a character you would send to somebody. The programme changed once already and may change again.",
+        "over": "nothing: the day keeps two stronger posts and an open evening place for what people really talk about",
+        "of": "524dtk"
+      }
     },
     {
       "channel": "instagram",

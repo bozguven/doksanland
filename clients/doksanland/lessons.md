@@ -85,6 +85,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From the rights gate (what failed, so nobody does it twice)
 
+- 28 Dec 2026: a TV programme changes within hours. N112 joked about three series that were off; the same afternoon the channel put one back and the joke had no ground left. A post about a programme is made on its own day, not six days before.
 - 28 Dec 2026: another lettering has another height. In N55 the big capitals (`dar`) lay on the squirrel's ears, and the tail of the Ş ran into the line below. After a change of lettering look at every second again, not only at the first picture.
 - 28 Dec 2026: when a post moves, count the days again to the post that its old gate note named. N71 had passed because it stood 19 days after N16; the move made it 10. The same joke needs 14 days.
 - 28 Dec 2026: a number from a chart needs the date of the chart: a new one can come out between writing and posting (N80).
