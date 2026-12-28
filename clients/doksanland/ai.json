@@ -324,6 +324,15 @@
     "flux"
    ],
    "prompt": "Documentary photograph, upright 4:5, eye level, looking up a narrow sloping street in an old Istanbul neighbourhood on a winter evening, deep blue sky just after sunset, wet asphalt, ordinary old apartment buildings with balconies on both sides, warm light in a few windows. Hanging high across the street on thin cables, large in the middle of the picture, one single LED rope-light street decoration that copies a clumsy crayon drawing, made only of crooked, wobbly glowing outlines on a thin dark wire frame, with the dark blue sky visible through it: two pointed zigzag mountains side by side, a round sun with uneven straight rays peeking out exactly between the two mountains, in front of them a simple crooked square house with a triangle roof, one door, two windows with crosses, and a chimney with a curly spiral of smoke, and two birds drawn as flat letter-m curves. The lines are uneven and do not quite meet, warm yellow light with a little red and green. Below, a grey street cat sits on the kerb and looks up at it. The street is empty. The upper fifth of the picture is only plain dark blue sky. Muted natural colours, available light, 35mm documentary photograph, slight film grain, completely serious. Plain unmarked surfaces everywhere: no writing, no letters, no logos."
+  },
+  {
+   "id": "cizgi-yonetici",
+   "models": [
+    "mai",
+    "flux",
+    "seedream"
+   ],
+   "prompt": "Hand-drawn newspaper cartoon, upright 4:5, clearly a drawing and not a photo: thick uneven black ink outlines, flat poster colours, visible paper texture, simple shapes, slightly large head, friendly caricature style. A friendly caricature of the actor Robert Pattinson, tousled brown hair, strong eyebrows, serious heroic look into the distance, as the manager of an ordinary Turkish apartment building. He wears a brown knitted vest over a checked shirt, holds a thick receipt book under one arm and a big ring of keys in the other hand. Behind him a beige apartment building with balconies and a stormy dramatic evening sky, composed like a grand film poster. He fills the middle, the lower third is only dark plain background, empty. Plain unmarked surfaces everywhere: no writing, no letters, no logos."
   }
  ]
 }

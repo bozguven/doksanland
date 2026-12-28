@@ -155,7 +155,7 @@ He asked a lawyer: parody is fine in Türkiye. So a parody needs no request and 
 
 1. **Our own joke, in our own words, about** a film, a series, an ad, a brand's habit or something famous. It says something of its own; it does not only show the thing.
 2. **On our own picture:** a real licensed photo, or an AI scene from Yapay. The film or series may be named in the line or the caption.
-3. **Never inside it:** a still, poster, clip or music from the original; its characters, costumes, logo or lettering drawn again, also not by AI; a real person's face or a made-up quote of one. That is not a parody. A real press picture can still be shared, by the share rule.
+3. **Never inside it:** a still, poster, clip or music from the original; its characters, costumes, logo or lettering drawn again, also not by AI; a made-up quote of a real person, or their face, except as a cartoon ("Famous people as a cartoon"). That is not a parody. A real press picture can still be shared, by the share rule.
 4. Not for an ad or a deal, and never politics, religion or a private person.
 5. In doubt whether it is a parody: it is not. Use the share rule.
 
@@ -172,9 +172,20 @@ Why the line is there: Turkish copyright law has no article that names parody; i
    the line is ours, about us or about their work, and can't be read as their quote · never beside a product, a partner or a paid post · in the caption `Fotoğraf: <author> / Wikimedia Commons, CC BY 4.0 (creativecommons.org/licenses/by/4.0), kırpıldı, üzerine yazı eklendi` (the licence asks for its address and the change; CC BY 2.0 and 3.0 also want the photo's title before the author; CC0 needs only the author). If the person or the author objects, it goes at once.
    **At least two posts with a famous face a week**, from the desks Magazin, Gündem and Trend together, and Turkish names first when a good free photo exists.
 3. **A credit alone is not enough,** a free licence is: it is the photographer's yes, given in advance. Two rights sit in one photo: the photographer's (FSEK 68: up to three times the fee; the name under it is a separate duty, not a permission) and the person's (FSEK 86 and TMK 24: people known in the whole country and pictures of daily events may be shown without asking, FSEK 86/2; not for promotion, and this is an exception that a court reads narrowly). Read 27 Dec 2026: hukukcularevi.com guide of 13 Nov 2026, Yargıtay 11. HD 2013/20398. We are not lawyers.
-4. No agency or paparazzi photo, no AI face, no changed face.
+4. No agency or paparazzi photo, no changed face, no AI picture that looks like a photo of a real person. A drawn cartoon: yes, next section.
 5. No picture: the story goes out without a face, the same day.
 6. Never: private life, looks, illness, children, courts, money, politics, religion, deaths, "iddia". Invented quotes never.
+
+## Famous people as a cartoon (28 December 2026)
+
+Bertuğ asked for the famous-face AI jokes that every page has ("Robert Pattinson is …"). What we do of it: **a cartoon, clearly drawn, that nobody can take for a photo.** Chosen by Claude as the closest version; photo-like AI pictures of real people stay out, also with a label.
+
+1. Thick outlines, flat colours, big simple shapes. If a small copy on a phone could pass for a photo or a film still, it fails.
+2. Only people famous for their work, adults, and a trend or true story of now (`hook`, two sources). Kind: the role is the joke, never looks, body, age, origin or private life. No politics, religion, alcohol, crime, nudity, product or partner.
+3. The role is an everyday Turkish one that nobody owns (building manager, minibus driver, the uncle at the barbecue). No film character, no club badge, no second real person.
+4. No made-up quote, and no line that could be read as real news of a film.
+5. In `photos.json`: `source: "ai"`, `person: "<name>"`, `drawn: true`. Caption ends with `Çizim: yapay zeka`, Instagram's AI label as always. One a week to start with; deleted if the person objects.
+6. Wants the joke a photo-like person: an invented adult plays it ("AI people"), or the real, unchanged photo carries our line.
 
 ## Art (Bertuğ, 28 December 2026)
 

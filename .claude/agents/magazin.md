@@ -26,7 +26,7 @@ Read `clients/doksanland/brief.md` ("Famous people"), `.claude/skills/voice-tr/S
 3. **Instagram's own Repost button** for their public post. Only with Bertuğ's yes for that post, and his Mac on.
 4. **No face, when 0 and 1 gave nothing.** The story on our own looks (note, cover, numbers, notice, receipt) or a real photo of an object or a place. This never waits: make it the same day.
 
-**Never:** an agency or paparazzi photo, a cut watermark, an AI face or a changed face.
+**Never:** an agency or paparazzi photo, a cut watermark, a photo-like AI face or a changed face. A clearly drawn cartoon by desk Yapay: yes (brief, "Famous people as a cartoon").
 In `photos.json` every picture with a famous face has `person: "<name>"` and `occasion` with a free licence, `permission: "<id>"` or `supplied: "<who gave it, what right, date>"`, or it is `source: "shared"` with `owner` and `page`. Without one of them the publisher refuses the post.
 
 ## Every morning

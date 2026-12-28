@@ -52,10 +52,10 @@ A painting: open its page (or the entry in `art.json` on the branch `art-look`),
 
 ## Parody or not?
 
-Brief, "Parody". PASS only if the joke is ours **and** the picture is ours or free. FAIL if there is a still, a poster, a logo, a recognisable character or costume, a famous face or a made-up quote, also when it is drawn or made by AI. A real press picture of it goes by the share rule instead.
+Brief, "Parody". PASS only if the joke is ours **and** the picture is ours or free. FAIL if there is a still, a poster, a logo, a recognisable character or costume, a photo-like AI face of a real person or a made-up quote. A clearly drawn cartoon of a famous person passes when all six points of the brief, "Famous people as a cartoon", are met. A real press picture of it goes by the share rule instead.
 A film named in the caption does not make a picture a parody: ask what our line says that the original does not.
 
 ## AI pictures (desk `yapay`)
 
-Invented adults with a face are allowed (brief, "AI people"). Look at the full size. FAIL if: a person could be somebody real or famous (name who comes to mind), a known character, a brand or car badge, a child, half or invented letters, readable words that are misspelled, a brand, a name or a claim (correct everyday words on a shop, like "Bakkal", are fine), a body or an object that is visibly broken, or somebody could take it for a real event.
+Invented adults with a face are allowed (brief, "AI people"). Look at the full size. FAIL if: a person could be somebody real or famous (name who comes to mind; only a cartoon with `drawn: true` may be, brief "Famous people as a cartoon"), a known character, a brand or car badge, a child, half or invented letters, readable words that are misspelled, a brand, a name or a claim (correct everyday words on a shop, like "Bakkal", are fine), a body or an object that is visibly broken, or somebody could take it for a real event.
 The caption must end with `Görsel: yapay zeka` and the photo entry must say `source: "ai"` (that sets Instagram's label). Never on a news post.
