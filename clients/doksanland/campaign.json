@@ -5748,6 +5748,42 @@
         "why": "the turn sits in the second half of the sentence; every photo of the lights belongs to somebody, and the words carry it alone"
       },
       "notes": "Pick 83, first true story of the art world. No photo of the lights without a yes of the district."
+    },
+    {
+      "id": "N118",
+      "date": "2027-01-02",
+      "time": "16:19",
+      "desk": "sanat",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "“Buralar eskiden hep dutluktu.” (Lorenzo Lotto, tablo)",
+      "caption_tr": "“şu balkon da yoktu.”\n\nEser: Lorenzo Lotto, Bir Erkek Portresi, 1533–34 / The Cleveland Museum of Art",
+      "visuals": [
+        "n118-1"
+      ],
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "credit": null,
+      "star": "insan",
+      "send_to": "the father or uncle who says it in every street",
+      "subjects": [
+        "dutluk"
+      ],
+      "sources": [
+        "https://clevelandart.org/art/1950.250",
+        "https://www.milligazete.com.tr/buralar-eskiden-hep-dutluktu"
+      ],
+      "design": {
+        "tried": [
+          "duz",
+          "altyazi",
+          "balon"
+        ],
+        "why": "the arm says it all, so the line must be read in the same second; the bubble covered the hand and the subtitle was too small"
+      },
+      "notes": "First post of the new desk Sanat, 28 Dec 2026: an old painting with our line."
     }
   ]
 }

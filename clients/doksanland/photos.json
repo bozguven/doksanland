@@ -975,6 +975,20 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Pan_seared_scallops_with_grilled_asparagus_fine_dining_appetizer.jpg",
    "shows": "a restaurant plate: seared scallops with grilled asparagus",
    "people": "none"
+  },
+  "tablo-lotto-isaret": {
+   "source": "museum",
+   "id": 127571,
+   "title": "Portrait of a Man, Possibly Girolamo Rosati",
+   "by": "Lorenzo Lotto",
+   "died": 1556,
+   "license": "CC0",
+   "museum": "The Cleveland Museum of Art",
+   "page": "https://clevelandart.org/art/1950.250",
+   "url": "https://openaccess-cdn.clevelandart.org/1950.250/1950.250_print.jpg",
+   "shows": "a man in black on a balcony points far away with his whole arm, painted 1533-34",
+   "people": "painted portrait, possibly Girolamo Rosati, 16th century",
+   "checked": "2026-12-28"
   }
  }
 }
