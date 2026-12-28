@@ -5528,8 +5528,10 @@
       "visuals": [
         "n111-1"
       ],
-      "needs": [],
-      "status": "approved",
+      "needs": [
+        "HOLD: Bertuğ, colours of the first and third line must match"
+      ],
+      "status": "draft",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-28T13:44:13Z"
