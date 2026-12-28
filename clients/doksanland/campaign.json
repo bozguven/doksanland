@@ -3496,7 +3496,7 @@
     {
       "id": "N51",
       "date": "2027-01-03",
-      "time": "20:08",
+      "time": "22:19",
       "desk": "gundem",
       "format": "open",
       "title": "Kept open for today's talk",
@@ -5470,6 +5470,97 @@
       "needs": [],
       "status": "planned",
       "approval": null
+    },
+    {
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "credit": null,
+      "needs": [
+        "editor and rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "id": "N112",
+      "date": "2027-01-03",
+      "time": "20:08",
+      "desk": "gundem",
+      "title": "Üç pazar dizisi bu akşam ara verdi. Kumanda kavgası aralıksız sürüyor.",
+      "caption_tr": "izleyecek bir şey yok. yine de vermiyor.\n\nTeşkilat, Daha 17 ve Ömür Usta bu akşam yeni bölümsüz.\nKaynak: Ekranom, Onedio\n\nVideo: T Leish / Pexels",
+      "visuals": [
+        "video:reel-n112"
+      ],
+      "star": "insan",
+      "send_to": "the parents who both hold the remote control",
+      "subjects": [
+        "Teşkilat",
+        "Daha 17",
+        "Ömür Usta",
+        "=kumanda"
+      ],
+      "fixed": "Sunday 3 January, the evening without the three series",
+      "sources": [
+        "https://ekranom.com/daha-17-yeni-bolum-3-ocak/",
+        "https://onedio.com/haber/yeni-bolumler-birer-birer-iptal-ediliyor-yilbasi-haftasinda-ara-veren-dizi-sayisi-4-oldu-hangileri-yok-1406096",
+        "https://www.sporx.com/daha-17-32-bolum-ne-zaman-3-ocak-ta-yeni-bolum-var-mi-tekrar-mi-yayinlanacak-SXHBQ1188816SXQ"
+      ],
+      "audio": {
+        "id": "1158755602470949",
+        "title": "Day At The Races",
+        "artist": "TRC Orchestral",
+        "alt": "511511280752446",
+        "source": "Instagram Audio API"
+      },
+      "design": {
+        "tried": [
+          "manset",
+          "altyazi",
+          "cumle"
+        ],
+        "why": "the break is told like news and the fight like the second headline; the hands show what the words only claim"
+      },
+      "notes": "Two opened sources on 28 Dec 2026. Look at the programme again on the day: if one of the three series is on after all, change the line."
+    },
+    {
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "credit": null,
+      "needs": [
+        "editor and rights gate"
+      ],
+      "status": "draft",
+      "approval": null,
+      "id": "N113",
+      "date": "2027-01-05",
+      "time": "12:47",
+      "desk": "mizah",
+      "title": "1 Ocak’ta aldığım kararlar: 5 Ocak. (robot süpürge)",
+      "caption_tr": "en son mutfağa doğru görüldü.\n\nVideo: Kindel Media / Pexels",
+      "visuals": [
+        "video:reel-n113"
+      ],
+      "star": "esya",
+      "send_to": "the friend who bought a new planner for January",
+      "subjects": [
+        "=robot süpürge"
+      ],
+      "fixed": "5 January, the date is in the line",
+      "audio": {
+        "id": "524096181829983",
+        "title": "Chopin Waltz No.12 in F Minor",
+        "artist": "Hugh Sung",
+        "alt": "2420027874987028",
+        "source": "Instagram Audio API"
+      },
+      "design": {
+        "tried": [
+          "el",
+          "cetvel",
+          "film"
+        ],
+        "why": "resolutions are written by hand; the empty floor after it has driven off is the punchline, a drawn line could only say it"
+      }
     }
   ]
 }

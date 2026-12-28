@@ -1828,5 +1828,41 @@
   "text": "“Bunun tuzu az.”\n“Baba, televizyon o.”",
   "at": "bottom",
   "type": "altyazi"
+ },
+ {
+  "id": "n112-1-text",
+  "format": "story",
+  "clip": "kumanda-kavga",
+  "text": "Üç pazar dizisi\nbu akşam *ara verdi.*",
+  "at": "top",
+  "type": "manset",
+  "layer": "text"
+ },
+ {
+  "id": "n112-2-text",
+  "format": "story",
+  "clip": "kumanda-kavga",
+  "text": "Kumanda kavgası\n*aralıksız* sürüyor.",
+  "at": "top",
+  "type": "manset",
+  "layer": "text"
+ },
+ {
+  "id": "n113-1-text",
+  "format": "story",
+  "clip": "robot-supurge",
+  "text": "1 Ocak’ta\naldığım kararlar:",
+  "at": "top",
+  "type": "el",
+  "layer": "text"
+ },
+ {
+  "id": "n113-2-text",
+  "format": "story",
+  "clip": "robot-supurge",
+  "text": "5 Ocak.",
+  "at": "top",
+  "type": "el",
+  "layer": "text"
  }
 ]

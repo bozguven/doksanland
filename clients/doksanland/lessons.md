@@ -5,7 +5,9 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From our numbers (analitik, Mondays)
 
-- None yet: the first post went out on 24 Dec 2026.
+- 28 Dec 2026, reading the numbers: compare sends only between posts that reached 100 people or more. The top of `learned.md` is six posts seen by 11 to 36 people (N41: 6 sends, reach 11), probably mostly people who already know us; we cannot see who sent. Above 100 there are only three counted posts: N13 7 sends of 107, N32 4 of 209, N23 0 of 101. So no desk, look, lettering, star, song or hour has won or lost yet: do not copy or drop any because of these tables.
+- 28 Dec 2026, reach (hint, 13 posts, four of them under 24 hours old): make an idea a Reel when a good real clip exists. Four of five Reels reached 101 to 117 people; seven of eight photo posts and carousels stayed at 10 to 36. Exceptions: N32 (broom photo, 209, on the day the Harry Potter series started) and N41 (owl Reel, 11, the second upload of the same clip; why so low, we can't tell).
+- 28 Dec 2026, sends (hint, one post against another): put somebody in the clip who stands for a friend. N13 (penguins as colleagues at lunch) got 7 sends of 107; N23 (an empty rainy window and a WhatsApp feature you must know about) got 0 of 101. The missing character is our best guess, not proven: song, lettering and day differed too. Test it with the next Reels.
 
 ## From Bertuğ (word for word when possible)
 

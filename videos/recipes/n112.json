@@ -1,0 +1,19 @@
+{
+ "id": "n112",
+ "clip": "kumanda-kavga",
+ "start": 9,
+ "sec": 9,
+ "focus": 0.24,
+ "lines": [
+  {
+   "v": "n112-1-text",
+   "from": 0,
+   "to": 3.6
+  },
+  {
+   "v": "n112-2-text",
+   "from": 3.6,
+   "to": 10
+  }
+ ]
+}

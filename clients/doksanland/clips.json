@@ -180,6 +180,26 @@
    "shows": "a peacock with its tail wide open turns round and round on the grass, shaking its feathers",
    "people": "none",
    "checked": "2026-12-27"
+  },
+  "kumanda-kavga": {
+   "source": "pexels",
+   "id": 6975848,
+   "by": "T Leish",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/elderly-couple-fighting-over-a-remote-control-6975848/",
+   "shows": "an elderly couple on a sofa, from about second 8 only their hands: both want the remote control",
+   "people": "two adults; we use the part with the hands only",
+   "checked": "2026-12-28"
+  },
+  "robot-supurge": {
+   "source": "pexels",
+   "id": 8566782,
+   "by": "Kindel Media",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/a-robotic-vacuum-cleaner-for-housekeeping-8566782/",
+   "shows": "a robot vacuum turns in front of a hall table and drives out of the picture, the floor stays empty",
+   "people": "none",
+   "checked": "2026-12-28"
   }
  }
 }
