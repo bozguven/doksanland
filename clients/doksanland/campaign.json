@@ -4906,8 +4906,8 @@
     },
     {
       "id": "N90",
-      "date": "2026-12-28",
-      "time": "20:38",
+      "date": "2027-01-05",
+      "time": "21:23",
       "desk": "mizah",
       "channel": "instagram",
       "format": "post",
@@ -4916,7 +4916,9 @@
       "visuals": [
         "n90-1"
       ],
-      "needs": [],
+      "needs": [
+        "Tasarım: a third look or a stronger picture (brighter plate, or a living room with a television, no show frame), then the editor's decision and the rights gate"
+      ],
       "status": "draft",
       "approval": null,
       "caption_tr": "tabağın sunumunu da beğenmedi. kendisi şu an tost yiyor.\n\nFotoğraf: Wiki.cullin / Wikimedia Commons, CC0",
@@ -4927,14 +4929,22 @@
         "yemek yarışması",
         "MasterChef"
       ],
-      "notes": "Evening of a cooking show week (radar 28 Dec: MasterChef is the hottest search). No show, person or fact is named, on purpose: the news pages could not be opened in that run. A stronger talk of the day may take this place, then this one goes to another evening.",
+      "notes": "Line and caption are good and stay (editor, 28 Dec). No show, person or fact is named: news pages could not be opened in that run. If the MasterChef final is confirmed for another evening, that evening is better.",
       "design": {
         "tried": [
           "altyazi",
           "cumle"
         ],
         "why": "a subtitle under a restaurant plate looks like the programme itself, so the father is really talking to the television; words on a colour lose the plate"
-      }
+      },
+      "moved": [
+        {
+          "from": "2026-12-28 20:38",
+          "to": "2027-01-05 21:23",
+          "on": "2026-12-28T06:16",
+          "why": "Same day as another plate of food with two spoken lines, and it names nothing that belongs to today. The MasterChef final evening would be better once its date is confirmed."
+        }
+      ]
     },
     {
       "id": "N91",
@@ -5442,6 +5452,20 @@
       "format": "open",
       "mode": "auto",
       "title": "Kept open for today's talk",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N111",
+      "date": "2026-12-28",
+      "time": "20:38",
+      "desk": "trend",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for a trend",
       "visuals": [],
       "needs": [],
       "status": "planned",
