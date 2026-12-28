@@ -1,26 +1,26 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-28T08:11:00.400Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-28T08:41:14.758Z. Do not edit by hand: judgement goes into lessons.md.
 
-Posts old enough to count: 9. Followers: 11. "Sends" = shares per 1,000 people reached, the number that decides.
+Posts old enough to count: 10. Followers: 11. "Sends" = shares per 1,000 people reached, the number that decides.
 
-Middle post: 76.9 sends, 0.0 saves, 416.7 likes per 1,000 reached.
+Middle post: 80.1 sends, 0.0 saves, 435.6 likes per 1,000 reached.
 
 ## Desk
 
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
+| trend | 2 | 250.0 | 0.0 | 12 | hint only |
 | mizah | 2 | 237.3 | 0.0 | 65 | hint only |
 | gundem | 3 | 216.2 | 0.0 | 37 | hint only |
 | nostalji | 1 | 76.9 | 0.0 | 13 | hint only |
 | yapay | 2 | 51.2 | 0.0 | 111 | hint only |
-| trend | 1 | 0.0 | 0.0 | 12 | hint only |
 
 ## Format
 
 | Format | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| carousel | 2 | 146.6 | 0.0 | 25 | hint only |
+| carousel | 3 | 216.2 | 0.0 | 13 | hint only |
 | reel | 3 | 65.4 | 0.0 | 101 | hint only |
 | post | 4 | 51.2 | 0.0 | 17 | hint only |
 
@@ -28,21 +28,21 @@ Middle post: 76.9 sends, 0.0 saves, 416.7 likes per 1,000 reached.
 
 | Look | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| foto | 6 | 80.1 | 0.0 | 18 | fair |
+| foto | 7 | 83.3 | 0.0 | 13 | fair |
 | klip | 3 | 65.4 | 0.0 | 101 | hint only |
 
 ## Lettering
 
 | Lettering | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| duz | 8 | 80.1 | 0.0 | 18 | fair |
+| duz | 9 | 83.3 | 0.0 | 13 | fair |
 | serif | 1 | 0.0 | 9.9 | 101 | hint only |
 
 ## Who plays in it
 
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| hayvan | 4 | 237.3 | 0.0 | 17 | hint only |
+| hayvan | 5 | 409.1 | 0.0 | 12 | fair |
 | insan | 2 | 149.8 | 0.0 | 25 | hint only |
 | esya | 2 | 48.0 | 0.0 | 111 | hint only |
 | yer | 1 | 0.0 | 9.9 | 101 | hint only |
@@ -61,18 +61,19 @@ Middle post: 76.9 sends, 0.0 saves, 416.7 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | 07-11 | 1 | 409.1 | 0.0 | 22 | hint only |
 | 17-21 | 5 | 83.3 | 0.0 | 13 | fair |
-| 11-17 | 3 | 0.0 | 0.0 | 101 | hint only |
+| 11-17 | 4 | 32.7 | 0.0 | 57 | hint only |
 
 ## Best
 
 - N41 "Hogwarts mektubunuz dağıtıma çıktı (baykuş)" (gundem, reel, Sugar Plum Fairy 15s): 545.5 sends, reach 11
+- N53 "“Sana ne mesajlar geliyordur.” “Gelirken ekmek al.” (Afgan tazısı)" (trend, carousel): 500.0 sends, reach 12
 - N02 "Yetersiz bakiye (kedi)" (mizah, post): 409.1 sends, reach 22
 - N01 "17 yapay zekâ işi bırakıp düğün yaptı" (gundem, carousel): 216.2 sends, reach 37
 - N40 "“Kim o?” “Benim.” (Noel Baba apartman zilinde, yapay zekâ)" (yapay, post): 83.3 sends, reach 12
-- N03 "Ev telefonu çalınca evde yaşananlar" (nostalji, carousel): 76.9 sends, reach 13
 
 ## Weakest
 
+- N03 "Ev telefonu çalınca evde yaşananlar" (nostalji, carousel): 76.9 sends, reach 13
 - N13 "Öğle yemeğine çıkan ekip" (mizah, reel, March of the Toy Soldiers): 65.4 sends, reach 107
 - N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 19.1 sends, reach 209
 - N30 "“Gruba yazmıştık.” (kırmızı atkı akımı, martılar, yapay zekâ)" (trend, post): 0.0 sends, reach 12

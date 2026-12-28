@@ -1,30 +1,30 @@
 {
- "at": "2026-12-28T08:11:00.400Z",
+ "at": "2026-12-28T08:41:14.758Z",
  "followers": 11,
  "posts_count": 14,
  "account": {
   "d7": {
-   "views": 1814,
+   "views": 1826,
    "reach": 597,
    "accounts_engaged": 18,
-   "total_interactions": 223,
-   "profile_views": 148,
+   "total_interactions": 225,
+   "profile_views": 152,
    "shares": 87,
    "saves": 1
   },
   "d30": {
-   "views": 1814,
+   "views": 1826,
    "reach": 597,
    "accounts_engaged": 18,
-   "total_interactions": 223,
-   "profile_views": 148,
+   "total_interactions": 225,
+   "profile_views": 152,
    "shares": 87,
    "saves": 1
   },
   "who": {
    "views": {
     "NON_FOLLOWER": 1033,
-    "FOLLOWER": 781
+    "FOLLOWER": 793
    },
    "reach": {
     "FOLLOWER": 9,
@@ -73,10 +73,10 @@
    "day": "2026-12-28",
    "followers": 11,
    "posts": 14,
-   "views": 0,
-   "reach": 0,
-   "interactions": 0,
-   "visits": 0
+   "views": 12,
+   "reach": 3,
+   "interactions": 2,
+   "visits": 4
   }
  ],
  "people": {
@@ -88,10 +88,10 @@
    "permalink": "https://www.instagram.com/p/Dhe_ksCDaur/",
    "type": "CAROUSEL_ALBUM",
    "at": "2026-12-28T07:43:30+0000",
-   "likes": 1,
-   "comments": 0,
-   "reach": 2,
-   "views": 4,
+   "likes": 4,
+   "comments": 1,
+   "reach": 5,
+   "views": 19,
    "shares": 0,
    "saves": 0
   },
@@ -103,7 +103,7 @@
    "likes": 3,
    "comments": 2,
    "reach": 112,
-   "views": 155,
+   "views": 160,
    "shares": 2,
    "saves": 0
   },
@@ -115,7 +115,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 10,
-   "views": 46,
+   "views": 52,
    "shares": 6,
    "saves": 0
   },
@@ -127,7 +127,7 @@
    "likes": 4,
    "comments": 6,
    "reach": 117,
-   "views": 176,
+   "views": 180,
    "shares": 7,
    "saves": 0
   },
@@ -139,7 +139,7 @@
    "likes": 7,
    "comments": 0,
    "reach": 12,
-   "views": 50,
+   "views": 51,
    "shares": 6,
    "saves": 0
   },
@@ -163,7 +163,7 @@
    "likes": 5,
    "comments": 2,
    "reach": 12,
-   "views": 74,
+   "views": 75,
    "shares": 0,
    "saves": 0
   },
@@ -175,7 +175,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 101,
-   "views": 140,
+   "views": 141,
    "shares": 0,
    "saves": 1
   },
@@ -187,7 +187,7 @@
    "likes": 10,
    "comments": 6,
    "reach": 209,
-   "views": 376,
+   "views": 379,
    "shares": 4,
    "saves": 0
   },
@@ -199,7 +199,7 @@
    "likes": 7,
    "comments": 0,
    "reach": 12,
-   "views": 91,
+   "views": 94,
    "shares": 1,
    "saves": 0
   },
@@ -211,7 +211,7 @@
    "likes": 7,
    "comments": 0,
    "reach": 11,
-   "views": 44,
+   "views": 46,
    "shares": 6,
    "saves": 0
   },
