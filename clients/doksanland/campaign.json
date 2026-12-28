@@ -5719,8 +5719,8 @@
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "Prag’da çocukların çizimlerini sokak ışığı yapmışlar. Benimki buzdolabında iki gün kaldı.",
-      "caption_tr": "üstelik “çok güzel olmuş” demişlerdi.\n\nPrag 3 bölgesinde anaokullarından 12 çizim iki caddeyi süslüyor, 6 Ocak’a kadar.\nKaynak: Expats.cz, Good News Network",
+      "title": "Prag’da çocukların çizimlerinden sokak süsü yapmışlar. Benimki buzdolabında iki gün kaldı.",
+      "caption_tr": "üstelik “çok güzel olmuş” demişlerdi.\n\nPrag 3 bölgesinde anaokullarından 12 çizim ışıklı süs oldu, 6 Ocak’a kadar iki caddede asılı.\nKaynak: Expats.cz, Good News Network",
       "visuals": [
         "n117-1"
       ],
@@ -5747,7 +5747,15 @@
         ],
         "why": "the turn sits in the second half of the sentence; every photo of the lights belongs to somebody, and the words carry it alone"
       },
-      "notes": "Pick 83, first true story of the art world. No photo of the lights without a yes of the district."
+      "notes": "Pick 83, first true story of the art world. No photo of the lights without a yes of the district.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-28T09:52Z",
+        "why": "Everybody has had a drawing on that fridge, and the turn lands at once. A warm smile for a mother or a sibling, on a quiet first day of the year.",
+        "over": "nothing: the afternoon of that day was free",
+        "of": "1378oqq"
+      }
     },
     {
       "id": "N118",
@@ -5783,7 +5791,15 @@
         ],
         "why": "the arm says it all, so the line must be read in the same second; the bubble covered the hand and the subtitle was too small"
       },
-      "notes": "First post of the new desk Sanat, 28 Dec 2026: an old painting with our line."
+      "notes": "First post of the new desk Sanat, 28 Dec 2026: an old painting with our line.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-28T09:52Z",
+        "why": "The arm and the sentence meet at first sight, and everybody knows the uncle who says it. A nobleman of the 16th century saying it makes it new, and it looks like nothing else that day.",
+        "over": "the other art idea of this round, which is only a smile",
+        "of": "te9jt0"
+      }
     }
   ]
 }
