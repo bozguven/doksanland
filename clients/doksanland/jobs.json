@@ -205,7 +205,7 @@
    "name": "Castle post (N46): no sad news about buildings or an earthquake? Then approve it, out at 17:26 Paris",
    "desk": "yonetmen",
    "at": "2027-01-04 07:52",
-   "how": "One news search and the radar clashes. Clear: remove the open need, autopilot, upload, plan. Bad news: move it at least a week. The editor said yes on 26 Dec, Bertuğ is not asked",
+   "how": "One news search and the radar clashes. Clear: remove the open need, autopilot, upload, plan. Bad news: move it at least a week. The editor said yes on 26 Dec, Bertuğ is not asked. Since 28 December N123 takes the third place of 4 January, so autopilot refuses N46 there: the editor moves it to another day first.",
    "state": "planned"
   },
   {
@@ -465,7 +465,9 @@
    "desk": "oneri",
    "at": "2027-01-02 07:52",
    "how": "Music OK and editor's yes on 28 December. The gate only misses the owner's bio and post text (needs on the item). Bertuğ says it is clean: note who looked and when, gate again, then autopilot for 4 January. No answer by 3 January evening: move it to a later Monday after a holiday or a weekend. Either way N46 does not stay on 4 January beside it: that day has N84 and N33 already.",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-28 21:58",
+   "result": "Bertuğ looked on 28 December: clean. Gate passed, approved for 4 January"
   }
  ],
  "ran": {

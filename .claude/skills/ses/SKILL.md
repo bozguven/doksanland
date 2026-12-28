@@ -55,5 +55,6 @@ When a trending song in the library fits the joke by itself, take it: that is th
 
 ## His ear so far
 
+- 28 Dec 2026, about "Le Moulin De Bristol" (Yann Falquet, N123, a pigeon that goes round and round): "Checked the music it is good".
 - 25 Dec 2026, about the morning shift: "the music is good for 3 reels". He did not name them; most likely the three new pieces: Sugar Plum Fairy (N22), Dance of the Reed Flutes (N25), The Swan (N26).
 - Plucked, synthesised tune: "really bad". Gone for good.
