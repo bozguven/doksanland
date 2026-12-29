@@ -4290,7 +4290,7 @@
     {
       "id": "N65",
       "date": "2026-12-29",
-      "time": "12:34",
+      "time": "16:24",
       "desk": "mizah",
       "channel": "instagram",
       "format": "post",
@@ -4342,6 +4342,14 @@
           "key": "instagram_post",
           "at": "2026-12-29T09:40:52.848Z",
           "error": "GET /v25.0/18115601816101772: (#4) Application request limit reached"
+        }
+      ],
+      "moved": [
+        {
+          "from": "2026-12-29 12:34",
+          "to": "2026-12-29 16:24",
+          "on": "2026-12-29T09:42",
+          "why": "Meta's hourly limit closed the door at 12:34; the free hour of the afternoon"
         }
       ]
     },

@@ -85,7 +85,7 @@ if (cmd === 'today') {
     if (!/^\d{4}-\d\d-\d\d$/.test(date || '') || !/^\d\d:\d\d$/.test(time || '') || !t) no.push('date and time as 2026-12-27 14:36'); else {
       if (t - Date.now() < 20 * 6e4) no.push('at least 20 minutes from now, so Bertuğ can still stop it');
       if (+time.slice(3) % 15 === 0) no.push('no round minute');
-      if (day.length >= (PICK.includes(i.desk) ? 5 : 4)) no.push('the day is full: move one of them away first');   // posts of the two creators may be the fifth (Bertuğ, 29 Dec 2026)
+      if (i.date !== date && day.length >= (PICK.includes(i.desk) ? 5 : 4)) no.push('the day is full: move one of them away first');   // posts of the two creators may be the fifth (Bertuğ, 29 Dec 2026)
       const near = day.find((x) => Math.abs(at(x) - t) < 60 * 6e4); if (near) no.push(`${near.id} goes out at ${near.time}, less than an hour away`);
       }
     if (why.length < 10) no.push('the reason is missing'); }
