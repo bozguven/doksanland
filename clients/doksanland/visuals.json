@@ -2174,7 +2174,9 @@
    "Edis",
    "Zeki Arkun",
    "Tarkan",
-   "Yalın"
+   "Yalın",
+   "Gülşen",
+   "M Lisa"
   ]
  },
  {
@@ -2205,7 +2207,24 @@
   "options": [
    "Hileli",
    "Toz Pembe",
+   "İllüzyon",
    "Başka"
   ]
+ },
+ {
+  "id": "n132-1",
+  "format": "post",
+  "look": "cumle",
+  "tone": 2,
+  "text": "manifest’in yeni şarkısı çıktı: *WE STAND ABOVE*",
+  "sub": "Beğendiniz mi?"
+ },
+ {
+  "id": "n132-1",
+  "format": "post",
+  "photo": "arda-odul",
+  "text": "Annem:\n“Arda iki ödül almış.\nSen daha yatağını toplamadın.”",
+  "at": "bottom",
+  "type": "altyazi"
  }
 ]

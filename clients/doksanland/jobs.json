@@ -504,6 +504,14 @@
    "state": "done",
    "last": "2026-12-29 12:02",
    "result": "Shown to her on 29 Dec at 11:02 Paris time, on Bertuğ's order. Her changes are made the same day; no answer by 31 December 18:00: editor, gate, autopilot"
+  },
+  {
+   "id": "manifest-song",
+   "name": "New song of manifest: is it out? Then N132 goes out",
+   "desk": "konuk",
+   "at": "2027-01-01 09:20",
+   "how": "Search for WE STAND ABOVE, open two sources. Out: remove the need on N132, editor in chief, rights gate, autopilot, out the same day. Not out: move N132 to the new date.",
+   "state": "planned"
   }
  ],
  "ran": {
