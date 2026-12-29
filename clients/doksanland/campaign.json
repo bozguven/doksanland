@@ -4632,8 +4632,8 @@
     },
     {
       "id": "N80",
-      "date": "2026-12-29",
-      "time": "17:37",
+      "date": "2027-01-03",
+      "time": "18:57",
       "desk": "magazin",
       "channel": "instagram",
       "format": "post",
@@ -4673,6 +4673,12 @@
           "to": "2026-12-29 17:37",
           "on": "2026-12-27T22:18",
           "why": "A singer with opening hours like an ice cream shop: understood at once, a face everybody knows, and it only works while the song still rings in our ears. It takes a made place, so the evening stays open."
+        },
+        {
+          "from": "2026-12-29 17:37",
+          "to": "2027-01-03 18:57",
+          "on": "2026-12-29T09:15",
+          "why": "Arda Güler's awards are today's news and need the place; the season joke still works right after New Year"
         }
       ],
       "design": {
@@ -6712,7 +6718,7 @@
       "approval": null
     },
     {
-      "id": "N132",
+      "id": "N133",
       "date": "2026-12-29",
       "time": "13:17",
       "desk": "gundem",
@@ -6722,12 +6728,15 @@
       "title": "“Arda iki ödül almış. Sen daha yatağını toplamadın.” (Arda Güler, gerçek yüz)",
       "caption_tr": "anneler haberi bizden önce almış.\n\narda güler dün gece dubai’de maradona ödülü’nü aldı. laliga’da sezonun en güzel golü ödülü de onun.\n\nFotoğraf: @realmadrid",
       "visuals": [
-        "n132-1"
+        "n133-1"
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T12:16:00+03:00"
+      },
       "star": "insan",
       "send_to": "the mother who compares, and the child who still lies in bed",
       "subjects": [
@@ -6740,7 +6749,29 @@
         "https://www.laliga.com/en-EG/news/arda-guler-laliga-ea-sports-goal-of-the-season-2025-26",
         "https://beinsports.com.tr/haber/arda-guler-tarih-yazmaya-devam-ediyor-buyuk-onur"
       ],
-      "notes": "Bertuğ asked for this news in the main chat on 29 Dec 2026. The line is a mother's voice, not a quote of Arda. Some papers call the second award 'rising player of the year'; Real Madrid itself writes Maradona Award, so we do too."
+      "notes": "Bertuğ asked for this news in the main chat on 29 Dec 2026. The line is a mother's voice, not a quote of Arda. Some papers call the second award 'rising player of the year'; Real Madrid itself writes Maradona Award, so we do too.",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T12:16:00+03:00",
+        "note": "Two awards in Dubai on 28 Dec confirmed in Milli Gazete, picture matches the fetched @realmadrid file, owner credited, the line is a mother's voice and not a quote of Arda."
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T09:15Z",
+        "why": "Today's talk: the side glance over the trophy fits the comparing mother, and everybody knows one person to send it to; the joke lands on us, not on Arda",
+        "over": "Mariah Carey, a timeless line that is as good after New Year",
+        "of": "1oz5fui"
+      },
+      "design": {
+        "tried": [
+          "altyazi",
+          "etiket",
+          "manset"
+        ],
+        "why": "The subtitle leaves the trophy free, and picture and trophy are half of the joke"
+      }
     }
   ]
 }
