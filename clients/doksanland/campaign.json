@@ -2537,7 +2537,7 @@
         "n27-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-25T10:34:34+03:00"
@@ -2548,6 +2548,15 @@
         "at": "2026-12-25T10:34:34+03:00",
         "note": "Tuesday 19:08 correct; author read on the Pexels page",
         "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
+      },
+      "attempts": {
+        "instagram_story": 1
+      },
+      "published": {
+        "instagram_story": {
+          "id": "18121248599107653",
+          "at": "2026-12-29T16:08:39.109Z"
+        }
       }
     },
     {
