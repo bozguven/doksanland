@@ -9,7 +9,7 @@ OUT=$ROOT/out/${ZINAI_CLIENT:-doksanland}
 BR=publish-media
 STAGE=$(mktemp -d)
 # The finished images and Reels are made on GitHub (render.yml) and wait on the branch "previews".
-mkdir -p "$OUT"; if git fetch -q origin previews 2>/dev/null; then git archive FETCH_HEAD | tar -x -C "$OUT"; fi
+mkdir -p "$OUT"; if git fetch -q origin previews 2>/dev/null; then git archive FETCH_HEAD | tar -x --keep-newer-files -C "$OUT" 2>/dev/null || true; fi   # a newer render made here is kept (29 Dec 2026: old previews overwrote new pictures)
 mapfile -t files < <(node tools/publish/meta.mjs media)
 [ ${#files[@]} -eq 0 ] && { echo "Nothing approved to upload."; exit 0; }
 for f in "${files[@]}"; do  # Instagram takes JPEG only: make it from the PNG render
