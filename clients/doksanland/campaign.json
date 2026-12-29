@@ -6710,6 +6710,37 @@
       ],
       "status": "draft",
       "approval": null
+    },
+    {
+      "id": "N132",
+      "date": "2026-12-29",
+      "time": "13:17",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "“Arda iki ödül almış. Sen daha yatağını toplamadın.” (Arda Güler, gerçek yüz)",
+      "caption_tr": "anneler haberi bizden önce almış.\n\narda güler dün gece dubai’de maradona ödülü’nü aldı. laliga’da sezonun en güzel golü ödülü de onun.\n\nFotoğraf: @realmadrid",
+      "visuals": [
+        "n132-1"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
+      "send_to": "the mother who compares, and the child who still lies in bed",
+      "subjects": [
+        "arda güler"
+      ],
+      "hook": "Arda Güler received the Maradona Award and the award for the best LaLiga goal of the season at the Globe Soccer Awards in Dubai on 28 December 2026",
+      "sources": [
+        "https://www.instagram.com/p/DhgcVZFzxUg/",
+        "https://www.milligazete.com.tr/arda-guler-hangi-odulleri-aldi-kac-metreden-gol-atti-diego-armando-maradona-odulu-nedir-kimlere-veriliyor",
+        "https://www.laliga.com/en-EG/news/arda-guler-laliga-ea-sports-goal-of-the-season-2025-26",
+        "https://beinsports.com.tr/haber/arda-guler-tarih-yazmaya-devam-ediyor-buyuk-onur"
+      ],
+      "notes": "Bertuğ asked for this news in the main chat on 29 Dec 2026. The line is a mother's voice, not a quote of Arda. Some papers call the second award 'rising player of the year'; Real Madrid itself writes Maradona Award, so we do too."
     }
   ]
 }
