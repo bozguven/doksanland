@@ -1,6 +1,6 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-29T09:43:57.987Z",
+ "at": "2026-12-29T13:33:43.899Z",
  "errors": 0,
  "findings": [
   {
@@ -29,8 +29,8 @@
   }
  ],
  "numbers": {
-  "posts_ready_3_days": 18,
-  "stock": 5,
+  "posts_ready_3_days": 17,
+  "stock": 4,
   "ai_share": 13
  },
  "jobs": {}

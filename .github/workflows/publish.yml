@@ -41,15 +41,19 @@ jobs:
       META_FACEBOOK: ${{ vars.META_FACEBOOK }}
     steps:
       - uses: actions/checkout@v4
+        timeout-minutes: 4
         with:
           ref: main   # the newest calendar when the run STARTS; without this a queued run works from an old one and posts twice (N53, 27 Dec 2026)
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: Get the media of approved items (branch publish-media)
+        timeout-minutes: 8
         run: |
           mkdir -p out/doksanland
-          if git fetch -q --depth 1 origin publish-media; then
+          # A download from GitHub can hang for good (29 Dec 2026: N137 waited half an hour behind one). Two minutes each, three tries.
+          got=; for k in 1 2 3; do timeout 120 git fetch -q --depth 1 origin publish-media && got=1 && break; echo "download of the media failed or hung, try $k"; sleep 5; done
+          if [ -n "$got" ]; then
             git archive FETCH_HEAD | tar -x -C out/doksanland
           fi
           ls -R out/doksanland | head -40
