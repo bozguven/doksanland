@@ -1,10 +1,10 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-29T23:11:14.861Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-29T23:41:06.715Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 17. Followers: 13. "Sends" = shares per 1,000 people reached, the number that decides.
 
-Middle post: 71.4 sends, 71.4 saves, 461.5 likes per 1,000 reached.
+Middle post: 71.4 sends, 71.4 saves, 478.3 likes per 1,000 reached.
 
 ## Desk
 
