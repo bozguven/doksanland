@@ -538,6 +538,22 @@
    "at": "2027-01-02 14:37",
    "how": "One search for his name. A serious injury, a transfer away or bad news: move or retire N143. Something bigger to talk about today takes its place, N143 moves to the next open evening.",
    "state": "planned"
+  },
+  {
+   "id": "arda-gol-gate",
+   "name": "Arda goal Reel (N134) moved to 6 January: short new look by the rights gate",
+   "desk": "haklar",
+   "at": "2027-01-05 09:40",
+   "how": "The pass was given for 30 December. Check news about him, the father joke beside its neighbours, and take the old `today` field out.",
+   "state": "planned"
+  },
+  {
+   "id": "big5-pictures",
+   "name": "N141 has no pictures: share-big5-kiz-1.jpg and share-big5-erkek-1.jpg are not in the private inbox, every render run ends red",
+   "desk": "teknik",
+   "at": "2026-12-29 21:20",
+   "how": "The inbox has clip-big5-kiz and clip-big5-erkek (mp4, jpg). Make the stills from them and save them under the two names, or point photos.json to the right files. Then run render.",
+   "state": "planned"
   }
  ],
  "ran": {
