@@ -1570,8 +1570,8 @@
     },
     {
       "id": "N14",
-      "date": "2027-01-06",
-      "time": "20:38",
+      "date": "2027-01-15",
+      "time": "20:36",
       "desk": "yasam",
       "channel": "instagram",
       "format": "reel",
@@ -1634,6 +1634,12 @@
           "to": "2027-01-06 20:38",
           "on": "2026-12-27T22:19",
           "why": "The Reel with the guest glass gives the first working week some movement in its middle. It no longer stands beside the post about guests who don't leave."
+        },
+        {
+          "from": "2027-01-06 20:38",
+          "to": "2027-01-15 20:36",
+          "on": "2026-12-29T10:35",
+          "why": "the dog under the blanket, a pick, comes twelve hours later"
         }
       ],
       "notes": "New caption on 27 Dec: the old one made the same second joke as N24 (mother saw it).",
@@ -4289,8 +4295,8 @@
     },
     {
       "id": "N65",
-      "date": "2026-12-29",
-      "time": "16:24",
+      "date": "2026-12-31",
+      "time": "16:57",
       "desk": "mizah",
       "channel": "instagram",
       "format": "post",
@@ -4351,7 +4357,9 @@
           "on": "2026-12-29T09:42",
           "why": "Meta's hourly limit closed the door at 12:34; the free hour of the afternoon"
         }
-      ]
+      ],
+      "moves": [],
+      "notes": " Moved from 29 to 31 December: the seal takes today; the fifth post of that day is a pick of a creator (N57)."
     },
     {
       "id": "N66",
@@ -6696,8 +6704,8 @@
     },
     {
       "id": "N128",
-      "date": "2027-01-11",
-      "time": "09:18",
+      "date": "2027-01-13",
+      "time": "09:12",
       "desk": "repost",
       "format": "post",
       "title": "Kahvesini içmiş olan, henüz içmemiş olan. (gülen bardak, kara kedi)",
@@ -6740,7 +6748,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-29T07:37:31Z",
         "note": "Re-check: only the caption changed, 'soru sorulmaz' is right and no longer 'siz'. Rest as checked on 29 Dec: owner named, viral.mjs checks clean, no 'no repost', no watermark, no person."
-      }
+      },
+      "moved": [
+        {
+          "from": "2027-01-11 09:18",
+          "to": "2027-01-13 09:12",
+          "on": "2026-12-29T10:35",
+          "why": "three animals in three days, the cup can wait"
+        }
+      ]
     },
     {
       "id": "N129",
@@ -7078,8 +7094,8 @@
       "time": "16:24",
       "desk": "gundem",
       "format": "post",
-      "title": "“Hoş geldin tombişim.” Kilo aldığımı bana da böyle söyleyin. (yavru fok, çizim)",
-      "caption_tr": "didim’de ağa takılan yavru foku balıkçılar “hoş geldin tombişim” diye karşıladı, sonra denize bıraktı.\n\nÇizim: @satrayn1",
+      "title": "“Hoş geldin tombişim.” Kilo aldığımı bana da böyle söyleyin. (fok)",
+      "caption_tr": "didim’de ağa takılan yavru foku balıkçılar “hoş geldin tombişim” diye karşıladı, sonra denize bıraktı.\n\nFotoğraf temsili: Jaques Jaques / Pexels\nKaynak: haberler.com",
       "visuals": [
         "n137-1"
       ],
@@ -7087,8 +7103,11 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29"
+      },
       "star": "hayvan",
       "send_to": "the friend who has eaten well since New Year's shopping began",
       "subjects": [
@@ -7102,7 +7121,30 @@
         "https://www.haberler.com/yerel/didim-de-aga-takilan-akdeniz-fokunun-kurtarilma-20564044-haberi/",
         "https://www.milliyet.com.tr/gundem/balikcilarin-agindan-yavru-fok-cikti-hadi-tombisim-7827329"
       ],
-      "notes": "The video itself (Turgay Erbaş) could not be had: his account is not found, the pages that show it give no file. A drawing everybody shared instead."
+      "notes": "The video itself (Turgay Erbaş) could not be had: his account is not found, the pages that show it give no file. The drawing everybody shared looks AI-made and its maker could not be confirmed, so a free real photo, marked as temsili.",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29",
+        "note": "Facts match ntv, haberler and milliyet (Didim, released), the quote is word for word in haberler, and the free Pexels photo by Jaques Jaques is marked temsili."
+      },
+      "design": {
+        "tried": [
+          "etiket",
+          "altyazi",
+          "balon",
+          "duz"
+        ],
+        "why": "The words sit on the dark fur and the whole face stays free."
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T10:35Z",
+        "why": "The real seal's smug face is funnier than the drawing, and the quote on the picture explains the news at once.",
+        "over": "N65, just as good on 31 December",
+        "of": "f7zymr"
+      }
     },
     {
       "id": "N138",
@@ -7119,7 +7161,9 @@
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
-      "needs": [],
+      "needs": [
+        "profile check of @1yagmurcnn (list in follow-list.md)"
+      ],
       "status": "draft",
       "approval": null,
       "star": "hayvan",
@@ -7142,19 +7186,21 @@
     {
       "id": "N139",
       "date": "2027-01-10",
-      "time": "21:37",
+      "time": "21:58",
       "desk": "konuk",
       "pick": 55,
       "format": "reel",
-      "title": "Işıklı ayakkabının ilk gecesi (yavru kedi)",
-      "caption_tr": "ertesi gün okulda herkes yere bakıyordu.\n\nVideo: @firavununasasimi",
+      "title": "O gece elektrik kesilse fark etmezdik. (ışıklı ayakkabılı kedi)",
+      "caption_tr": "ertesi gün okulda herkes yere bakıyordu.\n\nVideo: @firavununasasimi sayfasından. İlk çekeni bulamadık, seninse yaz, adını ekleyelim.",
       "visuals": [
         "video:reel-n139"
       ],
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
-      "needs": [],
+      "needs": [
+        "Bertuğ: may a clip go out when nobody knows who filmed it? (asked 29 Dec)"
+      ],
       "status": "draft",
       "approval": null,
       "star": "hayvan",
@@ -7173,6 +7219,63 @@
         "https://www.instagram.com/reel/Dhaz7N_RHC6/"
       ],
       "notes": "Picks 54 and 55, the clip itself as shared, its words stay in the picture."
+    },
+    {
+      "id": "N140",
+      "date": "2027-01-09",
+      "time": "17:41",
+      "channel": "instagram",
+      "desk": "konuk",
+      "pick": 64,
+      "format": "reel",
+      "mode": "auto",
+      "title": "Evde wifi şifresini bilen tek kişi (arabada patron köpek)",
+      "caption_tr": "misafir gelince önce ona selam veriliyor.\n\nFotoğraf: Fran S / Pexels",
+      "visuals": [
+        "video:reel-n140"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29"
+      },
+      "star": "hayvan",
+      "send_to": "the one at home who set up the modem",
+      "subjects": [
+        "=wifi",
+        "şifre"
+      ],
+      "audio": {
+        "id": "1430515457327745",
+        "title": "Mozart Eine Kleine Nachtmusik",
+        "artist": "Instagram library",
+        "alt": "247227693060059",
+        "source": "Instagram Audio API"
+      },
+      "notes": "Picks 63 and 64: the shared Reel (@pawblo.adventures) gives no file, its sound is copyrighted. The same joke, a dog drunk with power because it knows the family's password, with a free photo of a dog in a car.",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29",
+        "note": "Our own line on a free Pexels photo by Fran S, credited in the caption, with no people, plates or readable text."
+      },
+      "design": {
+        "tried": [
+          "manset",
+          "etiket"
+        ],
+        "why": "The face stays free, the dog looks out like the owner of the house."
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T10:35Z",
+        "why": "Every family has that one person with the wifi password; it keeps the joke of the pick.",
+        "over": "N90",
+        "of": "19l7lxu"
+      }
     }
   ]
 }

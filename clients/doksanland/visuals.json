@@ -2326,11 +2326,11 @@
  {
   "id": "n137-1",
   "format": "post",
-  "photo": "tombisim-cizim",
-  "text": "Kilo aldığımı bana da\nböyle söyleyin.",
-  "paper": true,
+  "photo": "fok-bakan",
+  "text": "“Hoş geldin tombişim.”\nKilo aldığımı bana da\nböyle söyleyin.",
   "at": "bottom",
-  "type": "etiket"
+  "type": "duz",
+  "focus": "30% 50%"
  },
  {
   "id": "n138-1-text",
@@ -2345,8 +2345,26 @@
   "id": "n139-1-text",
   "format": "story",
   "clip": "isikli-kedi",
-  "text": "Işıklı ayakkabının\nilk gecesi:",
+  "text": "O gece elektrik kesilse\nfark etmezdik.",
   "at": "top",
+  "type": "etiket",
+  "layer": "text"
+ },
+ {
+  "id": "n140-1-photo",
+  "format": "story",
+  "photo": "kopek-patron",
+  "text": "Evde wifi şifresini\nbilen tek kişi:",
+  "at": "bottom",
+  "type": "etiket",
+  "layer": "photo"
+ },
+ {
+  "id": "n140-1-text",
+  "format": "story",
+  "photo": "kopek-patron",
+  "text": "Evde wifi şifresini\nbilen tek kişi:",
+  "at": "bottom",
   "type": "etiket",
   "layer": "text"
  }

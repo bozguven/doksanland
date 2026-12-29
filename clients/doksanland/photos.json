@@ -1257,14 +1257,25 @@
    "shows": "Tom Hiddleston laughs, hand in hand with Annalise Basso, in the dance scene",
    "people": "Tom Hiddleston, Annalise Basso, extras"
   },
-  "tombisim-cizim": {
-   "source": "shared",
-   "owner": "@satrayn1",
-   "by": "satrayn1",
-   "page": "https://www.instagram.com/p/DhdF8KPHvfV/",
-   "file": "share-fok-tatsiz-1.jpg",
-   "license": "none (share rule)",
-   "shows": "pencil drawing of a baby seal among fish, the word tombişim above it",
+  "fok-bakan": {
+   "source": "pexels",
+   "id": "7003085",
+   "by": "Jaques Jaques",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/close-up-of-seal-head-7003085/",
+   "url": "https://images.pexels.com/photos/7003085/pexels-photo-7003085.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "a seal close up, head up, looks straight at the camera with a small smile",
+   "people": "none",
+   "checked": "2026-12-29"
+  },
+  "kopek-patron": {
+   "source": "pexels",
+   "id": "18864041",
+   "by": "Fran S",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/gray-schnauzer-dog-looking-out-the-side-window-of-the-car-18864041/",
+   "url": "https://images.pexels.com/photos/18864041/pexels-photo-18864041.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "a grey schnauzer sits in a car and looks out of the side window like the boss",
    "people": "none",
    "checked": "2026-12-29"
   }
