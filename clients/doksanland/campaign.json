@@ -4909,14 +4909,14 @@
     },
     {
       "id": "N83",
-      "date": "2027-01-03",
-      "time": "13:46",
+      "date": "2027-01-09",
+      "time": "11:26",
       "desk": "magazin",
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
       "title": "Hava soğuk. Bereni tak. (Timothée Chalamet, dergi kapağı, gerçek yüz)",
-      "caption_tr": "üçüncü Dune vizyonda. çölde bile akşamları serin oluyor.\n\nFotoğraf (2024): “Timothee Chalamet and Saoirse Ronan - 2024 (14 of 65)”, Raph_PH / Wikimedia Commons, CC BY 2.0 (creativecommons.org/licenses/by/2.0), kırpıldı, üzerine yazı eklendi",
+      "caption_tr": "üçüncü Dune 18 aralıkta vizyona girdi. çölde bile akşamları serin oluyor.\n\nFotoğraf (2024): “Timothee Chalamet and Saoirse Ronan - 2024 (14 of 65)”, Raph_PH / Wikimedia Commons, CC BY 2.0 (creativecommons.org/licenses/by/2.0), kırpıldı, üzerine yazı eklendi",
       "visuals": [
         "n83-1"
       ],
@@ -4940,9 +4940,10 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:46Z",
-        "why": "A world star on the cover, and the only news is that he wears his hat: every mother will send this, and the small cover lines make it better.",
-        "of": "1ue9gso"
+        "at": "2026-12-29T13:50Z",
+        "why": "A world star on the cover and the only news is his hat: every mother will send this. The release date stays true on any day, and on 9 January the cover look has rested nine days since the kettle.",
+        "over": "the wording that said the film is still in cinemas, which could be wrong by then",
+        "of": "19w3dwl"
       },
       "design": {
         "tried": [
@@ -4955,9 +4956,17 @@
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-28T01:47:00+03:00",
-        "note": "PASS after the move past 12:34: five days after N65; the rest checked on 28 Dec."
-      }
+        "at": "2026-12-29",
+        "note": "PASS on 9 January 11:26: nine days after the other cover, N127 follows 117 minutes later, the caption states only the confirmed release of 18 December."
+      },
+      "moved": [
+        {
+          "from": "2027-01-03 13:46",
+          "to": "2027-01-09 11:26",
+          "on": "2026-12-29T13:49",
+          "why": "Two magazine covers were three days apart (N65 on 31 December); the editor gives this one its own week"
+        }
+      ]
     },
     {
       "id": "N84",
@@ -7432,7 +7441,7 @@
       "desk": "gundem",
       "format": "post",
       "title": "Salah’ın yaşadığı caddeye adını vermişler. Bizim zilde eski kiracının adı duruyor. (Mohamed Salah, gerçek yüz)",
-      "caption_tr": "trabzon yomra’da selvi sokak artık mohamed salah caddesi.\nzilinde hangi isim yazıyor?\n\nFotoğraf: @mosalah\nKaynak: Diken, A Spor",
+      "caption_tr": "trabzon’da bir cadde artık mohamed salah caddesi.\nbiz üç senedir zile isim yazacağız.\n\nFotoğraf: @mosalah (eylül, Maçka)\nKaynak: Diken, A Spor",
       "visuals": [
         "n143-1"
       ],
@@ -7440,8 +7449,11 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29"
+      },
       "star": "insan",
       "send_to": "the friend who moved in three years ago and still gets letters for the old tenant",
       "subjects": [
@@ -7463,6 +7475,20 @@
           "etiket"
         ],
         "why": "The white labels stay readable on the busy stones and leave the smile and the road free."
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T13:49Z",
+        "why": "Second version: the caption no longer names the district and street, and three years of meaning to write our name on the bell is a second joke of its own, better than the question before. Picture and line unchanged. If something bigger happens on 2 January, this one gives way.",
+        "over": "the first caption, which only asked a question",
+        "of": "uev743"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29",
+        "note": "PASS after a caption repair: the photo names its place and month, his district and old street name are out; facts, credit and Turkish hold. Search his name again on 2 January."
       }
     }
   ]

@@ -499,7 +499,9 @@
    "desk": "yonetmen",
    "at": "2026-12-29 14:37",
    "how": "The editor in chief, as a separate subagent that is not told whose opinions these are. 1) N125, approved for 16 January: keep the caption, or replace its first line with three words in lower case that say the forgetting is 'our' vitamin B12 deficiency (Turkish: bizim + the usual phrase with b12)? The credit stays. Forgetting and low B12 is an everyday joke, no health advice. A new caption needs a new decision and a new rights gate. 2) N74, approved for 7 January: keep, or out? Moving it before New Year does not work, the caption is not true yet. Argument against: a week into January the joke about the old year feels late. Both posts stay approved as they are until the editor says otherwise. The result goes to konuk for the next answer.",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-29 14:48",
+   "result": "Settled in the morning: N125 has the new caption (2 January), N74 goes out on 1 January; she knows both"
   },
   {
    "id": "pop-draft",
@@ -525,12 +527,22 @@
    "desk": "yonetmen",
    "at": "2026-12-30 07:58",
    "how": "The second chooser saw it on 29 December, liked it, and her two changes are in. Editor in chief as a separate subagent, then haklar-guvenlik, autopilot, upload. Planned for 1 January 20:57 Turkish time. Tell her the result.",
+   "state": "done",
+   "last": "2026-12-29 14:48",
+   "result": "N126 approved for 1 January 18:23, after editor and gate"
+  },
+  {
+   "id": "salah-check",
+   "name": "Salah street post (N143): is everything still true and kind this evening?",
+   "desk": "gundem",
+   "at": "2027-01-02 14:37",
+   "how": "One search for his name. A serious injury, a transfer away or bad news: move or retire N143. Something bigger to talk about today takes its place, N143 moves to the next open evening.",
    "state": "planned"
   }
  ],
  "ran": {
   "Morning meeting": "2026-12-29 08:38",
   "Evening shift": "2026-12-28 20:58",
-  "News and comments": "2026-12-28 14:44"
+  "News and comments": "2026-12-29 14:50"
  }
 }
