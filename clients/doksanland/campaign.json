@@ -1125,12 +1125,15 @@
       "visuals": [
         "n74-1"
       ],
-      "status": "draft",
+      "status": "approved",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "approval": null,
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T09:05:00Z"
+      },
       "pick": 53,
       "star": "esya",
       "send_to": "the colleague who still writes 2026 on every form",
@@ -1141,9 +1144,9 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T22:19Z",
-        "why": "Of the four posts that compete for this week it is the plainest, and people still write the old year on a Monday in mid-January. The other three are stronger in the week after the holiday.",
-        "of": "1uxhl5z"
+        "at": "2026-12-29T08:57Z",
+        "why": "On 1 January 2026 is really still close, seen in the mirror; a week later nobody feels it any more",
+        "of": "1d9egur"
       },
       "moved": [
         {
@@ -1165,7 +1168,13 @@
           "why": "The second chooser is right, 7 January is late: 2026 is closest in the mirror on the first day after it"
         }
       ],
-      "fixed": "1 January"
+      "fixed": "1 January",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T09:05:00Z",
+        "note": "caption true on 1 January only"
+      }
     },
     {
       "id": "N73",
@@ -6333,8 +6342,11 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T09:05:00Z"
+      },
       "moved": [
         {
           "from": "2027-01-05 19:36",
@@ -6355,7 +6367,20 @@
           "why": "Two weeks earlier: the second chooser likes it, and forgetting why you went to the kitchen is a Saturday at home"
         }
       ],
-      "cover_ms": 3500
+      "cover_ms": 3500,
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T09:05:00Z",
+        "note": "caption as the second chooser asked, clip and credit unchanged"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T08:57Z",
+        "why": "Everybody has stood in the kitchen with this face, and the B12 caption gives it the word people use themselves",
+        "of": "r9pmy6"
+      }
     },
     {
       "id": "N126",
