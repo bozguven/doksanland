@@ -1,15 +1,16 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-29T07:41:15.338Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-29T08:11:12.570Z. Do not edit by hand: judgement goes into lessons.md.
 
-Posts old enough to count: 13. Followers: 12. "Sends" = shares per 1,000 people reached, the number that decides.
+Posts old enough to count: 14. Followers: 12. "Sends" = shares per 1,000 people reached, the number that decides.
 
-Middle post: 71.4 sends, 0.0 saves, 454.5 likes per 1,000 reached.
+Middle post: 74.2 sends, 0.0 saves, 458.0 likes per 1,000 reached.
 
 ## Desk
 
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
+| konuk | 1 | 1230.8 | 0.0 | 13 | hint only |
 | magazin | 1 | 545.5 | 0.0 | 11 | hint only |
 | mizah | 2 | 237.0 | 0.0 | 65 | hint only |
 | trend | 2 | 230.8 | 0.0 | 13 | hint only |
@@ -22,7 +23,7 @@ Middle post: 71.4 sends, 0.0 saves, 454.5 likes per 1,000 reached.
 
 | Format | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| carousel | 3 | 216.2 | 0.0 | 14 | hint only |
+| carousel | 4 | 338.9 | 0.0 | 14 | hint only |
 | post | 5 | 76.9 | 0.0 | 13 | fair |
 | reel | 5 | 59.3 | 0.0 | 108 | fair |
 
@@ -31,13 +32,14 @@ Middle post: 71.4 sends, 0.0 saves, 454.5 likes per 1,000 reached.
 | Look | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | grafik | 1 | 545.5 | 0.0 | 11 | hint only |
-| foto | 7 | 76.9 | 0.0 | 14 | fair |
+| foto | 8 | 146.6 | 0.0 | 14 | fair |
 | klip | 5 | 59.3 | 0.0 | 108 | fair |
 
 ## Lettering
 
 | Lettering | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
+| film | 1 | 1230.8 | 0.0 | 13 | hint only |
 | duz | 11 | 71.4 | 0.0 | 22 | fair |
 | serif | 1 | 0.0 | 9.8 | 102 | hint only |
 
@@ -46,7 +48,7 @@ Middle post: 71.4 sends, 0.0 saves, 454.5 likes per 1,000 reached.
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | yazi | 1 | 545.5 | 0.0 | 11 | hint only |
-| hayvan | 6 | 237.0 | 0.0 | 18 | fair |
+| hayvan | 7 | 409.1 | 0.0 | 13 | fair |
 | insan | 2 | 146.6 | 0.0 | 25 | hint only |
 | esya | 3 | 19.0 | 0.0 | 113 | hint only |
 | yer | 1 | 0.0 | 9.8 | 102 | hint only |
@@ -55,7 +57,7 @@ Middle post: 71.4 sends, 0.0 saves, 454.5 likes per 1,000 reached.
 
 | Whose work | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| ours | 13 | 71.4 | 0.0 | 22 | good |
+| ours | 14 | 74.2 | 0.0 | 18 | good |
 
 ## Music
 
@@ -71,17 +73,17 @@ Middle post: 71.4 sends, 0.0 saves, 454.5 likes per 1,000 reached.
 
 | Hour in Istanbul | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| 07-11 | 1 | 409.1 | 0.0 | 22 | hint only |
+| 07-11 | 2 | 819.9 | 0.0 | 18 | hint only |
 | 17-21 | 8 | 74.2 | 0.0 | 26 | fair |
 | 11-17 | 4 | 32.4 | 0.0 | 58 | hint only |
 
 ## Best
 
+- N56 "Aralık / ayının / uzunluk. (uzun köpek, yapay zeka)" (konuk, carousel): 1230.8 sends, reach 13
 - N72 "Dünyanın en iyi iki kadın voleybolcusu: %100 Türkiye" (magazin, post): 545.5 sends, reach 11
 - N41 "Hogwarts mektubunuz dağıtıma çıktı (baykuş)" (gundem, reel, Sugar Plum Fairy 15s): 500.0 sends, reach 12
 - N53 "“Sana ne mesajlar geliyordur.” “Gelirken ekmek al.” (Afgan tazısı)" (trend, carousel): 461.5 sends, reach 13
 - N02 "Yetersiz bakiye (kedi)" (mizah, post): 409.1 sends, reach 22
-- N01 "17 yapay zekâ işi bırakıp düğün yaptı" (gundem, carousel): 216.2 sends, reach 37
 
 ## Weakest
 
