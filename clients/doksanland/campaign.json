@@ -1362,7 +1362,7 @@
     },
     {
       "id": "N08",
-      "date": "2027-01-09",
+      "date": "2027-01-11",
       "time": "19:37",
       "desk": "nostalji",
       "channel": "instagram",
@@ -1404,6 +1404,12 @@
           "to": "2027-01-09 19:37",
           "on": "2026-12-27T22:19",
           "why": "The stove changes places with the road sign, so that not three photos and clips follow each other. A cold Saturday evening suits it."
+        },
+        {
+          "from": "2027-01-09 19:37",
+          "to": "2027-01-11 19:37",
+          "on": "2026-12-29T09:32",
+          "why": "timeless; three photos would follow each other around Ata Demirer's post"
         }
       ]
     },
@@ -5681,8 +5687,11 @@
         "n108-1"
       ],
       "needs": [],
-      "status": "ready",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T09:27:00Z"
+      },
       "caption_tr": "meğer film yazıyormuş. pervaneler bugün sinemalarda.\n\nFotoğraf: @atademirerofficial",
       "permissions": [
         "bkm-pervaneler"
