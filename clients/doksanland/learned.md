@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-29T18:41:10.335Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-29T19:11:18.829Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 17. Followers: 13. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -11,7 +11,7 @@ Middle post: 71.4 sends, 71.4 saves, 461.5 likes per 1,000 reached.
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | konuk | 1 | 1230.8 | 76.9 | 13 | hint only |
-| magazin | 2 | 514.3 | 85.7 | 12 | hint only |
+| magazin | 2 | 500.0 | 83.3 | 13 | hint only |
 | trend | 3 | 461.5 | 76.9 | 13 | hint only |
 | gundem | 4 | 134.9 | 23.0 | 70 | hint only |
 | nostalji | 1 | 71.4 | 71.4 | 14 | hint only |
@@ -32,7 +32,7 @@ Middle post: 71.4 sends, 71.4 saves, 461.5 likes per 1,000 reached.
 | Look | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | cumle | 1 | 800.0 | 100.0 | 10 | hint only |
-| grafik | 1 | 428.6 | 71.4 | 14 | hint only |
+| grafik | 1 | 400.0 | 66.7 | 15 | hint only |
 | foto | 9 | 210.5 | 71.4 | 14 | fair |
 | klip | 5 | 59.3 | 9.3 | 108 | fair |
 | cetvel | 1 | 0.0 | 90.9 | 11 | hint only |
@@ -50,7 +50,7 @@ Middle post: 71.4 sends, 71.4 saves, 461.5 likes per 1,000 reached.
 
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| yazi | 3 | 428.6 | 90.9 | 11 | hint only |
+| yazi | 3 | 400.0 | 90.9 | 11 | hint only |
 | hayvan | 7 | 391.3 | 76.9 | 13 | fair |
 | insan | 3 | 210.5 | 71.4 | 14 | hint only |
 | esya | 3 | 18.8 | 8.8 | 114 | hint only |
@@ -84,7 +84,7 @@ Middle post: 71.4 sends, 71.4 saves, 461.5 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | 07-11 | 2 | 811.0 | 60.2 | 18 | hint only |
 | 21-24 | 1 | 800.0 | 100.0 | 10 | hint only |
-| 17-21 | 9 | 71.4 | 71.4 | 14 | fair |
+| 17-21 | 9 | 71.4 | 66.7 | 15 | fair |
 | 11-17 | 5 | 64.8 | 76.9 | 13 | fair |
 
 ## Best
