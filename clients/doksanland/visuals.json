@@ -913,15 +913,6 @@
   "type": "manset"
  },
  {
-  "id": "n57-1-text",
-  "format": "story",
-  "clip": "tavus-donen",
-  "text": "“Ben hiç oynamam.”\nİki şarkı sonra:",
-  "at": "top",
-  "type": "duz",
-  "layer": "text"
- },
- {
   "id": "n60-1",
   "format": "story",
   "photo": "yatak-lamba",
@@ -2271,5 +2262,65 @@
   "text": "Evden çalışan arkadaşın\ntoplantıda açmadığı kamera",
   "at": "bottom",
   "type": "etiket"
+ },
+ {
+  "id": "n57-1-photo",
+  "format": "story",
+  "photo": "chuck-durgun",
+  "focus": "38% 50%",
+  "text": "“Ben hiç oynamam.”",
+  "at": "bottom",
+  "type": "altyazi",
+  "layer": "photo"
+ },
+ {
+  "id": "n57-1-text",
+  "format": "story",
+  "photo": "chuck-durgun",
+  "focus": "38% 50%",
+  "text": "“Ben hiç oynamam.”",
+  "at": "bottom",
+  "type": "altyazi",
+  "layer": "text"
+ },
+ {
+  "id": "n57-2-photo",
+  "format": "story",
+  "photo": "chuck-dans",
+  "focus": "62% 50%",
+  "text": "İki şarkı sonra:",
+  "at": "bottom",
+  "type": "altyazi",
+  "layer": "photo"
+ },
+ {
+  "id": "n57-2-text",
+  "format": "story",
+  "photo": "chuck-dans",
+  "focus": "62% 50%",
+  "text": "İki şarkı sonra:",
+  "at": "bottom",
+  "type": "altyazi",
+  "layer": "text"
+ },
+ {
+  "id": "n57-3-photo",
+  "format": "story",
+  "photo": "chuck-gulen",
+  "focus": "78% 50%",
+  "text": "İki şarkı sonra:",
+  "at": "bottom",
+  "type": "altyazi",
+  "layer": "photo"
+ },
+ {
+  "id": "n57-3-text",
+  "format": "story",
+  "photo": "chuck-gulen",
+  "focus": "78% 50%",
+  "text": "İki şarkı sonra:",
+  "at": "bottom",
+  "type": "altyazi",
+  "layer": "text"
  }
 ]

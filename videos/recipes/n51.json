@@ -9,7 +9,7 @@
   {
    "clip": "balkon-ortakoy",
    "start": 13,
-   "sec": 2.4,
+   "sec": 2.6,
    "blur": [
     900,
     930,
@@ -19,16 +19,16 @@
   },
   {
    "clip": "balkon-ortakoy",
-   "start": 24.1,
-   "sec": 1.8
+   "start": 24.56,
+   "sec": 0.9
   },
   {
    "clip": "balkon-ortakoy",
    "start": 63.1,
-   "sec": 3.2
+   "sec": 3.5
   }
  ],
- "sec": 9.2,
+ "sec": 8.8,
  "lines": [
   {
    "v": "n51-1-text",

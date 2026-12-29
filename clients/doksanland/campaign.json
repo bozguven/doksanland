@@ -3531,7 +3531,7 @@
       "visuals": [
         "video:reel-n51"
       ],
-      "status": "draft",
+      "status": "ready",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
@@ -3580,6 +3580,12 @@
         "why": "Everybody has the balcony with the carpet, and here is one with a guitarist and people standing in the street. A true, warm city story on the day it happens.",
         "over": "Mariah Carey (N80), which works as well a few days later",
         "of": "1tg5rqp"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T09:27:00Z",
+        "note": "Phone numbers are covered in every frame checked of the singing close-up, no other readable number, plate or recognisable child; 'İstanbul' and 'her pazar' are supported, owner @mug3mmel credited, both lines are ours."
       }
     },
     {
@@ -3929,17 +3935,17 @@
       "channel": "instagram",
       "format": "reel",
       "mode": "auto",
-      "title": "“Ben hiç oynamam.” İki şarkı sonra: (tavus kuşu)",
-      "caption_tr": "ceketi sandalyede duruyor. kendisi yok.\n\nVideo: Amol Lokhande / Pexels",
+      "title": "“Ben hiç oynamam.” İki şarkı sonra: (Tom Hiddleston, Chuck'ın Hayatı)",
+      "caption_tr": "ceketi bile çıkarmadı.\n\nFotoğraf: @neonrated (Chuck’ın Hayatı)",
       "visuals": [
         "video:reel-n57"
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "draft",
       "send_to": "the uncle or friend who says he does not dance and is the last one on the floor",
       "subjects": [
-        "=tavus kuşu",
+        "Tom Hiddleston",
         "göbek at"
       ],
       "audio": {
@@ -3949,26 +3955,24 @@
         "alt": "511511280752446",
         "source": "Instagram Audio API"
       },
-      "notes": "Bertuğ's pick: he likes somebody's dance video and leaves the use to the editor. The video itself belongs to its maker and is not used. What is kept is only the joy of dancing: our own clip, our own line. New Year's Eve, before the long night starts.",
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-27T10:41:26+03:00",
-        "note": "16 frames plus 0 / 4.5 / 6.5 / 7.9 s at full size: peacock and grass only, no person, line readable throughout. Pexels page: Amol Lokhande, Free. Nothing of the shared dance video is used. No other peacock or dancing joke within 14 days."
-      },
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-27T10:41:26+03:00"
-      },
-      "star": "hayvan",
-      "decision": {
-        "verdict": "yes",
-        "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T21:59Z",
-        "why": "The movement makes the joke, and New Year's Eve is the best night of the year for the uncle who never dances. Stays exactly as it is.",
-        "of": "1iphmrv"
-      },
-      "fixed": "New Year's Eve"
+      "notes": "Bertuğ's pick 47: the Tom Hiddleston dance. Made as asked with the real scene, as film stills, because Instagram gives no file of the dance video (song under copyright). On 29 Dec 2026 Bertuğ ended the waiting for the five owners. Before that a peacock stood here.",
+      "fixed": "New Year's Eve",
+      "permissions": [
+        "birfilm-chuck"
+      ],
+      "person": "Tom Hiddleston",
+      "sources": [
+        "https://www.marieclaire.com/culture/movies/the-life-of-chuck-dance-choreographer-mandy-moore-interview",
+        "https://filmthreat.com/reviews/the-life-of-chuck/"
+      ],
+      "design": {
+        "tried": [
+          "altyazi",
+          "duz",
+          "manset"
+        ],
+        "why": "It reads like the subtitle of the film the pictures come from"
+      }
     },
     {
       "id": "N60",
@@ -5636,7 +5640,7 @@
         "n108-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "approval": null,
       "caption_tr": "meğer film yazıyormuş. pervaneler bugün sinemalarda.\n\nFotoğraf: @atademirerofficial",
       "permissions": [
@@ -5670,6 +5674,12 @@
         "why": "The colleague with the camera off is really on a boat with flowers: understood in a second and sent to exactly one person.",
         "over": "the fridge note about the baklava (N63), which works on any day",
         "of": "1qg360d"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T09:27:00Z",
+        "note": "Release on 8 January 2027 has two sources, Hürriyet and Posta; picture, line and credit are fine, the line is kind and not about his looks."
       }
     },
     {
@@ -6523,11 +6533,8 @@
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
-      "needs": [
-        "Editor in chief: decide on the finished carousel; the second chooser has seen it, liked it, and her two changes are in",
-        "Rights gate: look at the finished cover and the two changed slides (n126-3, n126-5)"
-      ],
-      "status": "draft",
+      "needs": [],
+      "status": "ready",
       "approval": null,
       "decision": {
         "verdict": "yes",
@@ -6536,6 +6543,12 @@
         "why": "Made exactly as asked: four clear questions with answers to tap through, and the real band opens it.",
         "over": "the concert photo of the same band (N129)",
         "of": "1mm83mw"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T09:27:00Z",
+        "note": "All five finished slides seen at full size: cover clean, n126-3 (Gülşen, M Lisa) and n126-5 (İllüzyon) right, Hileli as number 1 confirmed at Diken, CC0 author in the caption."
       }
     },
     {
@@ -6889,7 +6902,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "approval": null,
       "star": "insan",
       "send_to": "the father who comments on every match from the sofa",
@@ -6925,6 +6938,12 @@
         "why": "The whole country talks about this goal, and every living room has the father who says no while the ball flies and knew it all along when it is in.",
         "over": "leaving the day to four finished posts, none about the award everybody talks about",
         "of": "164vn85"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T09:27:00Z",
+        "note": "Match clip now exactly 10.0 s, facts confirmed at LaLiga and beIN, owner @ardaguler credited, children in the stands not recognisable, the father's voice is ours; both labels readable to the end."
       }
     }
   ]

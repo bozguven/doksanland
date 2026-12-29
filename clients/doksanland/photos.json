@@ -1217,6 +1217,45 @@
    "person": "Ata Demirer",
    "occasion": "his own public post of 6 July 2026: the script of his film is finished",
    "checked": "2026-12-29"
+  },
+  "chuck-durgun": {
+   "source": "shared",
+   "owner": "@neonrated",
+   "by": "NEON",
+   "license": "none (share rule)",
+   "person": "Tom Hiddleston",
+   "occasion": "film still of The Life of Chuck (Chuck'ın Hayatı), NEON 2025",
+   "checked": "2026-12-29",
+   "page": "https://www.marieclaire.com/culture/movies/the-life-of-chuck-dance-choreographer-mandy-moore-interview",
+   "file": "share-chuck-dur-1.jpg",
+   "shows": "Tom Hiddleston as Chuck in a dark suit and glasses in front of a lit cinema sign, serious",
+   "people": "Tom Hiddleston"
+  },
+  "chuck-dans": {
+   "source": "shared",
+   "owner": "@neonrated",
+   "by": "NEON",
+   "license": "none (share rule)",
+   "person": "Tom Hiddleston",
+   "occasion": "film still of The Life of Chuck (Chuck'ın Hayatı), NEON 2025",
+   "checked": "2026-12-29",
+   "page": "https://www.marieclaire.com/culture/movies/the-life-of-chuck-dance-choreographer-mandy-moore-interview",
+   "file": "share-chuck-dans-1.jpg",
+   "shows": "Tom Hiddleston and Annalise Basso dance in a town square, people clap",
+   "people": "Tom Hiddleston, Annalise Basso, extras"
+  },
+  "chuck-gulen": {
+   "source": "shared",
+   "owner": "@neonrated",
+   "by": "NEON",
+   "license": "none (share rule)",
+   "person": "Tom Hiddleston",
+   "occasion": "film still of The Life of Chuck (Chuck'ın Hayatı), NEON 2025",
+   "checked": "2026-12-29",
+   "page": "https://www.marieclaire.com/culture/movies/the-life-of-chuck-dance-choreographer-mandy-moore-interview",
+   "file": "share-chuck-dans-2.jpg",
+   "shows": "Tom Hiddleston laughs, hand in hand with Annalise Basso, in the dance scene",
+   "people": "Tom Hiddleston, Annalise Basso, extras"
   }
  }
 }
