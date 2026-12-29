@@ -2404,5 +2404,15 @@
   "text": "Salah’ın yaşadığı caddeye\nadını vermişler.\nBizim zilde eski kiracının\nadı duruyor.",
   "at": "bottom",
   "focus": "55% 0%"
+ },
+ {
+  "id": "n144-1-text",
+  "format": "story",
+  "clip": "dua-dublin",
+  "text": "“Bir çay içip kalkarız”\ndediğimiz yer:",
+  "at": "bottom",
+  "type": "duz",
+  "layer": "text",
+  "down": 170
  }
 ]
