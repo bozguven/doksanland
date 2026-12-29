@@ -45,8 +45,8 @@ Somebody shares a video of a famous person, or you see one that rises: find the 
    **Filmed by a person or a page and everywhere now?** Then `viral-video.md`: posted first, deleted if the owner objects. **Since 28 Dec 2026 also for TV, series, films and matches** (Bertuğ: "lets share these - everyone does"): from the official account of the channel, producer or club. Not music videos.
 4. **No clean file?** Look for a still or photo of the same moment on the owner's page and share that.
 5. **Official post on Instagram?** First the workflow `viral` (`viral-video.md`, "The file"). It gives no file: the Repost button is the way that needs none (his yes per post).
-   **After a no** the file is closed for us, also a fan's copy and also by Repost of a fan page. What stays: the owner's or the star's own official post by Repost, a sister scene from another owner, our own joke about it without the picture.
-6. Meanwhile our own version of the joy in it, as with the peacock (N57).
+   **After a no of the owner** the file is closed for us, also a fan's copy and also by Repost of a fan page. What stays: the owner's or the star's own official post by Repost, a sister scene from another owner, our own joke about it without the picture.
+6. Never put something else in its place without saying so: the peacock instead of the dance (N57) was wrong, the real film pictures were one search away.
 
 Say after one round what is possible and stop: share, costs money, or no way. Never take the file from a fan page, never cut a watermark, never download "to have it ready".
 

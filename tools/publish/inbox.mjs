@@ -3,6 +3,7 @@
 //   asset comments.json   what people wrote (last 14 days)     body   {"replies":[...]}: what we answered
 // With COMMENTS_WAKE=true (community.yml) a new comment by day wakes Claude (task "Doksanland gündem alarmı") through a release, at most 6 times a day, 25 minutes apart. No text in it.
 // New replies come in as the workflow input "replies": [{"comment_id":"...","message":"..."}]
+import './budget.mjs';
 import fs from 'node:fs';
 import { plain } from './ours.mjs';
 const T = process.env.META_PAGE_TOKEN, R = process.env.GITHUB_REPOSITORY, GH = process.env.GH_TOKEN, G = 'https://graph.facebook.com/v25.0';

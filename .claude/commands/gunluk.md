@@ -17,13 +17,13 @@ Run a Doksanland shift for $ARGUMENTS (default: the next 4 days with 2 or 3 made
    Speed rules: `gundem.md`.
    **Trend, in the same step:** what does everybody repeat this week? `.claude/agents/trend.md`, morning and afternoon. A trend post goes out within two days or not at all.
    **Repost, in the same step:** is there one video everybody shares today? `viral-video.md`, morning and afternoon: the workflow `viral` gets the file (always try it, it has a backup), posted first, deleted if the owner objects. It takes the open place of the day.
-   **Magazin, in the same step:** what did a famous person, a film, a series or a song really do this week? `.claude/agents/magazin.md`, morning and afternoon. Without a yes for a picture the story runs without a face, the same day; the request runs beside it.
+   **Magazin, in the same step:** what did a famous person, a film, a series or a song really do this week? `.claude/agents/magazin.md`, morning and afternoon. With the real face or scene, by the share rule; nobody is asked and nothing waits. Only when no real picture can be found does it run without a face.
    **Sanat, morning only:** an old painting with our line, a true story from the art world, or art in our streets. `.claude/agents/sanat.md`, two a week.
    **No message stays without an answer:** `node tools/suggest.mjs` must end with nothing marked NEW, and with no `ANSWER … waiting` older than an hour. Something waits? Find out why before anything else.
 4. **Open places first** (`status: planned`, `format: open`, kept for news or a trend): turn the place itself into the post, same id, or leave it. 100 minutes before its time it closes by itself,
    and on a day with fewer than 2 posts the next timeless post of the stock (`stock: true`) steps in, free of charge (`campaign.mjs fill`). Never fill a place with something weak. A shift may move its minute.
    **One open place on each of the next 7 days, in the evening** (`node tools/decide.mjs days`; `campaign.mjs open`), at most three made posts beside it, and at least 4 posts in the stock. New timeless posts go into the stock, not into the news places.
-   **Then fill the calendar** to the format shares in the brief and the desk shares of `node tools/campaign.mjs mix`: the desk furthest below its share gets the next slot, a desk above it gets none (its line "Other people's work" has an aim too, across all desks): a Clip Reel every day. Five candidates per slot, keep one, and be hard:
+   **Then fill the calendar** to the format shares in the brief and the desk shares of `node tools/campaign.mjs mix`: the desk furthest below its share gets the next slot, a desk above it gets none (its line "Other people's work" has an aim too, across all desks). **One Reel on every day, without exception** (Reels reach about eight times more people), and while other people's work is under its aim, the next open place goes to a real photo or video of somebody else (`rising` in trends.json first), before anything of our own. Five candidates per slot, keep one, and be hard:
    would a stranger send it to one named kind of person? Look at the calendar as a whole: no two posts a day with the same animal, desk or joke.
    **Look and star:** `node tools/looks.mjs` first (which look is due, are there too many animals?), then the idea, then `look` in visuals.json and `star` on the item (`tasarim.md`, styles.json). Without them autopilot refuses the post.
 5. **No good photo after three searches?** `yapay` makes one (`.claude/agents/yapay.md`), never for news, at most one AI post in four (`campaign.mjs mix` shows the share).
@@ -45,7 +45,5 @@ Never: change `PUBLISH_ENABLED`, touch zinai, launch ads, contact anyone about a
 
 ## Dates to remember
 
-- **25 December 2026, before 20:34 Istanbul:** N23 says it snows only in WhatsApp. If it really snows in Istanbul, take it out.
-- **31 December 2026:** N26 and N29 are New Year's Eve posts and make no sense on another day.
 - **From 10 March 2027:** remind Bertuğ every shift to renew the Meta token. Its data access ends on 24 March 2027 (the token itself
   never expires). Same steps as on 24 December 2026; `token-test` checks the new one.

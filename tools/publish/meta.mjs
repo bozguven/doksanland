@@ -419,6 +419,7 @@ if (cmd === 'plan') {
         failures++;
         i.publish_errors = [...(i.publish_errors || []), { key, at: new Date().toISOString(), error: e.message }].slice(-5);
         log(`ERROR ${i.id} → ${key}: ${e.message}`);
+        if (/\(#4\)|request limit/.test(e.message)) i.attempts[key]--;   // Meta's hourly limit is no fault of the post: try again until it opens (29 Dec 2026, N65)
         if (i.attempts[key] >= MAX_TRIES) i.status = 'failed';
       }
       changed = true; save(c); // record after every target, so a crash never double-posts

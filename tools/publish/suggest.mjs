@@ -2,6 +2,7 @@
 // It opens only their conversations. All other messages of the page are never read. Nothing of the content goes into a log or this public repository:
 //   draft release "inbox" (private)   suggestions.json (the list) · pick-<n>.jpg|mp4 (the picture, deleted after 14 days or when decided)
 //   clients/doksanland/suggestions.json (public)   only our own words: number, idea, decision (tools/suggest.mjs)
+import './budget.mjs';
 import fs from 'node:fs'; import { createHash } from 'node:crypto'; import { marked, goodReply, urgent, plain } from './ours.mjs';
 const T = process.env.META_PAGE_TOKEN, R = process.env.GITHUB_REPOSITORY, GH = process.env.GH_TOKEN, G = 'https://graph.facebook.com/v25.0', DAYS = 14, H = { Authorization: `Bearer ${GH}`, Accept: 'application/vnd.github+json' };
 const meta = async (u, p = {}) => { const x = new URL(u.startsWith('http') ? u : `${G}/${u}`); for (const [k, v] of Object.entries(p)) x.searchParams.set(k, v); const j = await (await fetch(x, { headers: { Authorization: `OAuth ${T}` } })).json(); if (j.error) throw new Error(`${j.error.code} ${String(j.error.message).slice(0, 160)}`); return j; };

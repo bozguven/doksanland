@@ -2,6 +2,7 @@
 // The first message is written in Chrome: Instagram's API may answer a person, never start a conversation. From then on this file reads the answers and sends ours.
 // It opens only conversations with accounts that stand in permissions.json (`to`, a fingerprint: no user name in this public file). Nothing of the content goes into a log or this repository:
 //   draft release "inbox" (private)   permission-talks.json: the messages per request, and our answers (tools/permissions.mjs talk | say)
+import './budget.mjs';
 import fs from 'node:fs'; import { goodReply, plain, print } from './ours.mjs';
 const T = process.env.META_PAGE_TOKEN, R = process.env.GITHUB_REPOSITORY, GH = process.env.GH_TOKEN, G = 'https://graph.facebook.com/v25.0', FILE = 'permission-talks.json';
 const asks = JSON.parse(fs.readFileSync('clients/doksanland/permissions.json', 'utf8')).asks.filter((a) => a.via === 'dm' && a.to && a.sent && a.status !== 'silent');

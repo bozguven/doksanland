@@ -17,6 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     env:
+      BUDGET: '75'   # stops at 75% of Meta's hourly calls, the rest is for our posts
       META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW }}
       PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED || secrets.PUBLISH_ENABLED }}
       COMMENTS_WAKE: 'true'   # a new comment by day wakes the Claude task; 'false' switches it off
