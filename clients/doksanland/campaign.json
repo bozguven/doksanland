@@ -4301,7 +4301,7 @@
         "n65-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "publishing",
       "credit": null,
       "star": "esya",
       "send_to": "the one who puts the kettle on again at 23.40",
@@ -4326,7 +4326,17 @@
         "at": "2026-12-27T21:59Z",
         "why": "The kettle as person of the year is silly, warm and on its day, and the three cover lines are jokes of their own.",
         "of": "16pajna"
-      }
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "publish_errors": [
+        {
+          "key": "instagram_post",
+          "at": "2026-12-29T09:34:34.656Z",
+          "error": "GET /v25.0/18115600763101772: (#4) Application request limit reached"
+        }
+      ]
     },
     {
       "id": "N66",
