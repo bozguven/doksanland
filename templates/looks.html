@@ -12,7 +12,7 @@
   fis        a till receipt without prices: head, sub, rows: [[name, amount]], total: [name, amount], foot
   bolu with head: "a sentence"   a white strip with that sentence above the two photos (meme form); cut, cut2: [top, right, bottom, left] in % takes one part of a picture that holds several
   bolu with side: true   the same two photos beside each other, a white label on each instead of big letters
-  cumle      one sentence on a plain colour, *the everyday phrase* between stars in a second colour: text, sub (small, optional), tone: 1..6
+  cumle      one sentence on a plain colour, *the everyday phrase* between stars in a second colour: text, sub (small, optional), tone: 1..6, options: [answers to choose from, for a question to the followers]
   katalog    real photos in a grid like a shop catalogue: title, italic, note, cells: [{photo, name, t, focus, zoom}] (6 or 9)
   cetvel     a line drawn by hand on paper: title, marks: [{y (0..100), t, pen: "kirmizi"}], foot
   muze       the photo framed on a museum wall with its label: photo, title, year, tech, note, wall: "yesil|bordo|gri"
@@ -114,7 +114,7 @@
 .yan .l{left:20px;right:20px;top:64px;bottom:auto;text-align:center;font:600 42px/1.6 Tel;letter-spacing:0;word-spacing:0;color:#111;text-shadow:none}.yan .l span{background:#fff;border-radius:12px;padding:8px 18px 10px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 /* cumle */
 .cumle .q{position:absolute;left:84px;right:84px;top:0;bottom:90px;display:flex;flex-direction:column;justify-content:center;gap:46px}
-.cumle .q p{font:900 128px/1.06 Kapak;letter-spacing:-.025em}.cumle .q p em{font-style:normal;color:var(--k)}.cumle .q small{font:600 40px/1.35 Tel}
+.cumle .q p{font:900 128px/1.06 Kapak;letter-spacing:-.025em}.cumle .q p em{font-style:normal;color:var(--k)}.cumle .q small{font:600 40px/1.35 Tel}.cumle .q ul{list-style:none;display:flex;flex-direction:column;gap:22px}.cumle .q ul.iki{display:grid;grid-template-columns:1fr 1fr}.cumle .q li{font:600 52px/1.1 Tel;border:5px solid currentColor;border-radius:26px;padding:24px 34px}
 .c1{background:#f4ead9;color:#1c1b19;--k:#d8402a}.c2{background:#d8402a;color:#fff3e2;--k:#ffd23f}.c3{background:#1f4d3a;color:#f5ecd8;--k:#f3a6c8}.c4{background:#f3b8cf;color:#40132c;--k:#c81f45}.c5{background:#bcd7ee;color:#14233d;--k:#1c55d4}.c6{background:#ffd23f;color:#1a1710;--k:#c4321c}
 /* katalog */
 .katalog{background:#fff;color:#141414}
@@ -163,7 +163,7 @@ const L={
  sema:()=>`<h1>${e(c.title)}</h1><div class="rm"><div class="tb">${e(c.table)}</div>${c.seats.map((s,k)=>`<div class="s" style="left:${s.x}%;top:${s.y}%"><i>${k+1}</i><div><b>${e(s.who)}</b><span>${e(s.note)}</span></div></div>`).join('')}<div class="kid"><i>${c.seats.length+1}</i><div><b>${e(c.extra.who)}</b><span>${e(c.extra.note)}</span></div></div><div class="dr"></div><div class="dt">mutfak</div></div>${wm('left:64px;bottom:58px')}`,
  bildirim:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="dy">${e(c.day)}</div><div class="ck">${e(c.clock)}</div><div class="ls">${c.list.map(n=>`<div class="n"><u>${e(n.from[0])}</u><div><b>${e(n.from)}<small>${e(n.at)}</small></b><p>${e(n.t)}</p></div></div>`).join('')}</div>${wm('left:60px;bottom:54px')}`,
  fis:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="dim"></div><div class="rc"><h1>${e(c.head)}</h1><div class="sb">${e(c.sub)}</div><hr>${c.rows.map(r=>`<div class="r"><span>${e(r[0])}</span><span>${e(r[1])}</span></div>`).join('')}<hr><div class="r tt"><span>${e(c.total[0])}</span><span>${e(c.total[1])}</span></div><hr><div class="ft">${e(c.foot)}</div></div>${wm('left:60px;bottom:54px')}`,
- cumle:()=>`<div class="q"><p>${star(c.text)}</p>${c.sub?`<small>${e(c.sub)}</small>`:''}</div>${wm('left:84px;bottom:66px')}`,
+ cumle:()=>`<div class="q"><p>${star(c.text)}</p>${c.sub?`<small>${e(c.sub)}</small>`:''}${c.options?`<ul class="${c.options.length>5?'iki':''}">${c.options.map(o=>`<li>${e(o)}</li>`).join('')}</ul>`:''}</div>${wm('left:84px;bottom:66px')}`,
  katalog:()=>`<div class="gr" style="--h:${c.cells.length>6?336:470}px">${c.cells.map(x=>`<div class="c"><div>${img(x.photo_url,x.focus,x.zoom)}</div><b>${e(x.name)}</b><span>${e(x.t)}</span></div>`).join('')}</div><div class="tt"><h1>${e(c.title)} <em>${e(c.italic)}</em></h1><div class="nt">${e(c.note)}</div></div>${wm('left:60px;bottom:54px')}`,
  cetvel:()=>`<h1>${e(c.title)}</h1><svg class="ln" width="1080" height="1350" fill="none" stroke="#1f2f86" stroke-width="7" stroke-linecap="round"><path d="${hand(Y(0)-14,Y(100)+14)}"/>${c.marks.map((m,k)=>`<path d="M${122+k%3*3} ${Y(m.y)+k%2*3} L${184-k%2*5} ${Y(m.y)-k%3*2}"/>`).join('')}</svg>${c.marks.map((m,k)=>`<div class="mk ${e(m.pen||'')}" style="top:${Y(m.y)}px;rotate:${[-.8,.5,-.3,.9][k%4]}deg">${e(m.t)}</div>`).join('')}${wm('left:84px;bottom:54px;color:#2a2f36')}`,
  muze:()=>`<div class="fr"><div>${img(c.photo_url,c.focus,c.zoom)}</div></div><div class="lb"><b>${e(c.title)}</b><i>${e(c.year)}${c.tech?`\n${e(c.tech)}`:''}</i><p>${e(c.note)}</p></div>${wm('left:60px;bottom:54px')}`,

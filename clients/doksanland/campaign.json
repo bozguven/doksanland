@@ -6283,7 +6283,7 @@
       "pick": 102,
       "format": "reel",
       "title": "Mutfağa niye gelmiştim? (kedi, yükleniyor)",
-      "caption_tr": "bir bardak su içip döndüm. hatırlayınca yine gelirim.\n\nVideo: Ali Alcántara / Pexels",
+      "caption_tr": "bizim b12 eksikliği.\n\nVideo: Ali Alcántara / Pexels",
       "visuals": [
         "video:reel-n125"
       ],
@@ -6308,16 +6308,13 @@
         ],
         "why": "the wheel has to turn, otherwise nobody waits with the cat"
       },
-      "notes": "Pick 102: from her idea we take the empty stare and the B12 joke; situation and line are ours (the first line was a translation of the shared post, the rights gate stopped it on 29 Dec). The clip is a licensed one of a cat that does not move. Music: lift music, because nothing happens.",
+      "notes": "Pick 102: from her idea we take the empty stare and the B12 joke; situation and line are ours (the first line was a translation of the shared post, the rights gate stopped it on 29 Dec). The clip is a licensed one of a cat that does not move. Music: lift music, because nothing happens. 29 Dec 2026: the caption is now the second chooser's own words; the cat itself was liked.",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-29T07:37:31Z"
-      },
+      "status": "draft",
+      "approval": null,
       "moved": [
         {
           "from": "2027-01-05 19:36",
@@ -6332,21 +6329,7 @@
           "why": "The Friday morning belonged to the interview line. Standing in the kitchen and forgetting why is a Saturday morning at home, and that day is still empty."
         }
       ],
-      "decision": {
-        "verdict": "yes",
-        "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-29T07:36Z",
-        "why": "Everybody has stood in the kitchen with exactly this face, and the wheel shows what goes on in the head. It is closer to daily life than the interview line, and the caption adds a second small joke.",
-        "over": "its own first line about the interview",
-        "of": "1new6sb"
-      },
-      "cover_ms": 3500,
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-29T07:37:31Z",
-        "note": "New Reel seen second by second. Against pick 102: line, situation, caption, cat and place of the wheel are ours; only the mechanism (blank stare, loading wheel) is shared, which the brief allows. Clip Ali Alcántara, Pexels, Free. Song and second choice: try-audio OK, 29 Dec."
-      }
+      "cover_ms": 3500
     },
     {
       "id": "N126",
@@ -6355,8 +6338,8 @@
       "desk": "konuk",
       "pick": 101,
       "format": "carousel",
-      "title": "2026’nın enlerini listeler seçti. Sıra bizde. (manifest, gerçek fotoğraflar)",
-      "caption_tr": "sen kimi seçerdin? yorumlara yaz.\n\nHileli, Spotify’a göre Türkiye’de 2026’nın en çok dinlenen şarkısı.\nFotoğraf: ZethRod, Shadow4dark / Wikimedia Commons (CC0)",
+      "title": "TR pop 2026: sizin enleriniz? (dört soru, manifest gerçek fotoğraf)",
+      "caption_tr": "dört soru, dört cevap. yorumlara yazın.\n\nHileli, Spotify’a göre Türkiye’de 2026’nın en çok dinlenen şarkısı.\nFotoğraf: ZethRod / Wikimedia Commons (CC0)",
       "visuals": [
         "n126-1",
         "n126-2",
@@ -6372,6 +6355,7 @@
         "=manifest"
       ],
       "sources": [
+        "https://www.diken.com.tr/spotify-2026-karnesi-turkiyede-en-cok-dinlenen-sarkilar-ve-sanatcilar/",
         "https://serbestiyet.com/haberler/kultur-sanat/turkiyenin-2026da-en-cok-dinledigi-sarki-manifestin-ajda-pekkanla-soyledigi-hileli-254898/",
         "https://tr.euronews.com/kultur/2026/09/08/spotify-turkiyede-2026-yazinin-en-cok-dinlenen-sarkisi-hileli"
       ],
@@ -6381,23 +6365,17 @@
           "tabela",
           "katalog"
         ],
-        "why": "questions need big words; the real band opens and closes it"
+        "why": "four questions with answers to choose from, exactly as asked; big words, the real band opens it"
       },
-      "notes": "Pick 101: her wish is a carousel with questions about pop music. She wants to talk about a draft first. The place is the open one of N49; if yes, N49 is retired.",
+      "notes": "Pick 101, made as the second chooser asked: a carousel, four questions, the answers from the message, added from the most played of 2026: Daha İyi, Yalın, and the song Hayran as a clip. Bertuğ, 29 Dec 2026: ideas of the two creators are made as asked. The first version turned the questions into jokes; that was not the wish. A draft to talk about first, then out.",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
-      "needs": [],
-      "status": "retired",
-      "approval": null,
-      "decision": {
-        "verdict": "no",
-        "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-29T07:18Z",
-        "why": "Two slides are funny, the shower concert and the person filming in front of me, but the other three only ask for votes, and with our few followers nobody answers. On the evening of 1 January the place stays open for the talk of the day. The filming person can come back as one single photo with the real band.",
-        "over": "the open place of that evening is worth more",
-        "of": "p1zppt"
-      }
+      "needs": [
+        "Editor in chief: only the day"
+      ],
+      "status": "draft",
+      "approval": null
     },
     {
       "id": "N127",

@@ -2054,44 +2054,6 @@
   "layer": "text"
  },
  {
-  "id": "n126-1",
-  "format": "post",
-  "photo": "manifest-bursa",
-  "text": "2026’nın enlerini\nlisteler seçti.\nSıra bizde.",
-  "at": "bottom",
-  "type": "manset"
- },
- {
-  "id": "n126-2",
-  "format": "post",
-  "look": "cumle",
-  "tone": 2,
-  "text": "Yılın şarkısı: Hileli mi, Toz Pembe mi? *Yoksa hala 2008’den bir şey mi?*",
-  "sub": "yorumlara yaz"
- },
- {
-  "id": "n126-3",
-  "format": "post",
-  "look": "cumle",
-  "tone": 4,
-  "text": "Yılın kız grubu: manifest mi, Crush mı, Aura mı? *Yoksa arabada annemle teyzem mi?*"
- },
- {
-  "id": "n126-4",
-  "format": "post",
-  "look": "cumle",
-  "tone": 5,
-  "text": "Yılın konseri: *duşta verdiğim.*"
- },
- {
-  "id": "n126-5",
-  "format": "post",
-  "photo": "manifest-telefon",
-  "text": "Yılın kameramanı:\nönümdeki kişi.",
-  "at": "top",
-  "type": "duz"
- },
- {
   "id": "n127-1",
   "format": "post",
   "photo": "balon-adam",
@@ -2179,6 +2141,72 @@
    2.85,
    7.96,
    45.62
+  ]
+ },
+ {
+  "id": "n126-1",
+  "format": "post",
+  "photo": "manifest-bursa",
+  "text": "2026’da Türk popu\nyükselişe geçti.\nSizin enleriniz?",
+  "at": "bottom",
+  "type": "manset"
+ },
+ {
+  "id": "n126-2",
+  "format": "post",
+  "look": "cumle",
+  "tone": 2,
+  "text": "En sevdiğiniz *grup?*",
+  "options": [
+   "manifest",
+   "Crush",
+   "Radikal",
+   "Aura"
+  ]
+ },
+ {
+  "id": "n126-3",
+  "format": "post",
+  "look": "cumle",
+  "tone": 4,
+  "text": "En sevdiğiniz *solo şarkıcı?*",
+  "options": [
+   "Edis",
+   "Zeki Arkun",
+   "Tarkan",
+   "Yalın"
+  ]
+ },
+ {
+  "id": "n126-4",
+  "format": "post",
+  "look": "cumle",
+  "tone": 5,
+  "text": "En sevdiğiniz *TR pop şarkısı?*",
+  "options": [
+   "Hileli",
+   "Toz Pembe",
+   "Daha İyi",
+   "Crush",
+   "İllüzyon",
+   "2036",
+   "Hayran",
+   "Ayrılıyoruz",
+   "Kıskanç",
+   "Başka"
+  ]
+ },
+ {
+  "id": "n126-5",
+  "format": "post",
+  "look": "cumle",
+  "tone": 3,
+  "text": "En sevdiğiniz *klip?*",
+  "options": [
+   "Hileli",
+   "Toz Pembe",
+   "Hayran",
+   "Başka"
   ]
  }
 ]
