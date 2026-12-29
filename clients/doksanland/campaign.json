@@ -6071,7 +6071,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "approval": null,
       "star": "yer",
       "send_to": "the friend who talks about the summer holiday in January",
@@ -6099,11 +6099,12 @@
         }
       ],
       "decision": {
-        "verdict": "later",
+        "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-29T07:18Z",
-        "why": "The better of the two summer ideas: a bench in the snow and somebody who has already taken a seat need no explanation. New day 22 January, so the line must say 150 instead of 161, then it is a yes.",
-        "of": "s4p1pz"
+        "at": "2026-12-29T07:36Z",
+        "why": "The round number no longer stops the reader, and a taken seat in the snow is a quiet joke for everybody who already talks about the summer. A place without people or animals is what that week lacks.",
+        "over": "the summer clips with the late punchline",
+        "of": "a5c4id"
       }
     },
     {
@@ -6261,8 +6262,8 @@
     },
     {
       "id": "N125",
-      "date": "2027-01-15",
-      "time": "10:47",
+      "date": "2027-01-16",
+      "time": "11:23",
       "desk": "konuk",
       "pick": 102,
       "format": "reel",
@@ -6297,7 +6298,7 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "approval": null,
       "moved": [
         {
@@ -6305,15 +6306,21 @@
           "to": "2027-01-15 10:47",
           "on": "2026-12-29T07:18",
           "why": "The evening of 5 January stays open for the talk of that day, and another pick already stands there. A Friday morning in the office is the right hour for a job interview joke."
+        },
+        {
+          "from": "2027-01-15 10:47",
+          "to": "2027-01-16 11:23",
+          "on": "2026-12-29T07:36",
+          "why": "The Friday morning belonged to the interview line. Standing in the kitchen and forgetting why is a Saturday morning at home, and that day is still empty."
         }
       ],
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-29T07:18Z",
-        "why": "The empty stare and the turning wheel are exactly the second after that interview question. It works without sound and without the caption, and everybody has been that cat.",
-        "over": "the same idea as a still photo, where nobody waits with the cat",
-        "of": "4hokxd"
+        "at": "2026-12-29T07:36Z",
+        "why": "Everybody has stood in the kitchen with exactly this face, and the wheel shows what goes on in the head. It is closer to daily life than the interview line, and the caption adds a second small joke.",
+        "over": "its own first line about the interview",
+        "of": "1new6sb"
       },
       "cover_ms": 3500,
       "gate": {
@@ -6457,10 +6464,10 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-29T07:18Z",
-        "why": "The smile on the cup against the stare of the cat is understood in one second, and Monday morning is its hour. Two halves are a look we rarely use.",
-        "over": "the two summer posts of the same day",
-        "of": "1sbrkwg"
+        "at": "2026-12-29T07:36Z",
+        "why": "Still understood in one second on a Monday morning. The new caption sounds like a house rule on the office wall, which is drier than an order to the reader.",
+        "over": "the caption that gave an order",
+        "of": "m1mhqt"
       },
       "gate": {
         "pass": true,
@@ -6471,8 +6478,8 @@
     },
     {
       "id": "N129",
-      "date": "2027-01-08",
-      "time": "13:17",
+      "date": "2027-01-09",
+      "time": "13:23",
       "desk": "magazin",
       "channel": "instagram",
       "format": "post",
@@ -6484,7 +6491,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "approval": null,
       "star": "insan",
       "hook": "manifest had the most played song of 2026 in Türkiye (Hileli, with Ajda Pekkan)",
@@ -6505,7 +6512,23 @@
         ],
         "why": "the phones at the bottom are the joke, so the line stands above, big and plain"
       },
-      "notes": "Made from the last picture of the carousel N126, the editor's wish of 29 Dec 2026."
+      "notes": "Made from the last picture of the carousel N126, the editor's wish of 29 Dec 2026.",
+      "moved": [
+        {
+          "from": "2027-01-08 13:17",
+          "to": "2027-01-09 13:23",
+          "on": "2026-12-29T07:36",
+          "why": "On Friday it would be the third plain photo in a row. Saturday is the day for concert talk and has only one other made post."
+        }
+      ],
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T07:36Z",
+        "why": "Everybody who goes to concerts knows the phone in front of them, and in the picture it is really there, filming. A real famous band, one plain line, no votes asked.",
+        "over": "the five slide carousel it comes from",
+        "of": "9x8xol"
+      }
     }
   ]
 }
