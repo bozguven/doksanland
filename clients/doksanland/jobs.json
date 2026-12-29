@@ -512,6 +512,14 @@
    "at": "2027-01-01 09:20",
    "how": "Search for WE STAND ABOVE, open two sources. Out: remove the need on N132, editor in chief, rights gate, autopilot, out the same day. Not out: move N132 to the new date.",
    "state": "planned"
+  },
+  {
+   "id": "pop-finish",
+   "name": "Pop music carousel (N126): editor, rights gate, autopilot",
+   "desk": "yonetmen",
+   "at": "2026-12-30 07:58",
+   "how": "The second chooser saw it on 29 December, liked it, and her two changes are in. Editor in chief as a separate subagent, then haklar-guvenlik, autopilot, upload. Planned for 1 January 20:57 Turkish time. Tell her the result.",
+   "state": "planned"
   }
  ],
  "ran": {
