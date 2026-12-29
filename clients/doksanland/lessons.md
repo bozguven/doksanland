@@ -11,6 +11,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 29 Dec 2026, on the concert post with manifest (N129), stopped because of the arrest of the band's managers: "manifest i overrrule this decision share it". News about somebody around a famous person is no stop by itself when the joke is not about it. Sad or legal news about the person: still ask him.
 - 28 Dec 2026, on drafts named in a message: "where are these drafts cant find them… one section on artifact just for drafts with a comment section". Drafts now have their own page in the control room. When you name a draft to him, link that page, and put its picture there first.
 - 28 Dec 2026, on a video Instagram's API would not give us: "find a way to get the video without needing me". Look for a way before asking him to do it by hand. Now a backup inside the workflow `viral`; its limits stand in `viral-video.md`, "The backup".
 - 28 Dec 2026, on tonight's dialogue N111, two minutes before it went out: "first and third must be same to understand its the same person". In a dialogue a colour stands for a speaker, never for the punchline: same person, same colour.

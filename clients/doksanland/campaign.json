@@ -3500,7 +3500,7 @@
       "title": "Kept open for today's talk",
       "caption_tr": "",
       "visuals": [],
-      "status": "planned",
+      "status": "retired",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
@@ -6493,26 +6493,25 @@
     },
     {
       "id": "N129",
-      "date": "2027-01-09",
-      "time": "13:23",
-      "desk": "yasam",
+      "date": "2027-01-02",
+      "time": "19:26",
+      "desk": "magazin",
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "Konserin kameramanı: önümdeki kişi. (konser, telefon)",
-      "caption_tr": "şarkıyı duydum, sahneyi onun ekranından izledim.",
+      "title": "Konserin kameramanı: önümdeki kişi. (manifest, gerçek fotoğraf)",
+      "caption_tr": "şarkıyı duydum, sahneyi onun ekranından izledim.\n\nmanifest konseri, haziran 2026.\nFotoğraf: Shadow4dark / Wikimedia Commons (CC0)",
       "visuals": [
         "n129-1"
       ],
       "credit": null,
-      "needs": [
-        "Another concert photo without a famous band (the band's managers were arrested and the news is still told; checked 29 Dec 2026): the phone of the person in front must be big in the picture. To look at on Pexels: 2883051, 17964711, 23856859, 22857359. Then render, editor, rights gate"
-      ],
-      "status": "draft",
+      "needs": [],
+      "status": "ready",
       "approval": null,
       "star": "insan",
       "send_to": "the friend you went to the concert with",
       "subjects": [
+        "=manifest",
         "konser"
       ],
       "design": {
@@ -6523,13 +6522,19 @@
         ],
         "why": "the phones at the bottom are the joke, so the line stands above, big and plain"
       },
-      "notes": "Made from the last picture of the carousel N126, the editor's wish of 29 Dec 2026.",
+      "notes": "Made from the last picture of the carousel N126, the editor's wish of 29 Dec 2026. 29 Dec 2026, Bertuğ in the chat: 'manifest i overrrule this decision share it'. He knew that the managers were arrested; the line stays about the person in front, never about the case.",
       "moved": [
         {
           "from": "2027-01-08 13:17",
           "to": "2027-01-09 13:23",
           "on": "2026-12-29T07:36",
           "why": "On Friday it would be the third plain photo in a row. Saturday is the day for concert talk and has only one other made post."
+        },
+        {
+          "from": "2027-01-09 13:23",
+          "to": "2027-01-02 19:26",
+          "on": "2026-12-29T07:48",
+          "why": "Bertuğ wants it out: Saturday evening, the first good place; the open place of N50 goes to it"
         }
       ],
       "decision": {
@@ -6545,7 +6550,13 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-29T07:37:31Z",
         "note": "Photo (CC0, Shadow4dark, 13 June 2026), date in the caption, hook and both sources are fine. Stopped because of legal news about the band."
-      }
+      },
+      "hook": "manifest had the most played song of 2026 in Türkiye (Hileli, with Ajda Pekkan)",
+      "sources": [
+        "https://serbestiyet.com/haberler/kultur-sanat/turkiyenin-2026da-en-cok-dinledigi-sarki-manifestin-ajda-pekkanla-soyledigi-hileli-254898/",
+        "https://tr.euronews.com/kultur/2026/09/08/spotify-turkiyede-2026-yazinin-en-cok-dinlenen-sarkisi-hileli"
+      ],
+      "owner_ok": "Bertuğ, 29 Dec 2026, in the chat: share it, although the gate had stopped it because of news about the band"
     }
   ]
 }
