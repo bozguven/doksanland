@@ -6919,8 +6919,9 @@
       "title": "Kept open for today's talk",
       "visuals": [],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "retired",
+      "approval": null,
+      "notes": "Place taken by N143, the street named after Salah"
     },
     {
       "id": "N132",
@@ -7423,6 +7424,46 @@
         "Rights gate"
       ],
       "notes": "Wish of pick 107, second post: ask for name ideas for the two new groups. Date is only a proposal, a few days after N141."
+    },
+    {
+      "id": "N143",
+      "date": "2027-01-02",
+      "time": "21:38",
+      "desk": "gundem",
+      "format": "post",
+      "title": "Salah’ın yaşadığı caddeye adını vermişler. Bizim zilde eski kiracının adı duruyor. (Mohamed Salah, gerçek yüz)",
+      "caption_tr": "trabzon yomra’da selvi sokak artık mohamed salah caddesi.\nzilinde hangi isim yazıyor?\n\nFotoğraf: @mosalah\nKaynak: Diken, A Spor",
+      "visuals": [
+        "n143-1"
+      ],
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
+      "send_to": "the friend who moved in three years ago and still gets letters for the old tenant",
+      "subjects": [
+        "=mohamed salah",
+        "=zil",
+        "eski kiracı"
+      ],
+      "hook": "Yomra (Trabzon) named the street where Mohamed Salah lives after him: Selvi Sokak is now Mohamed Salah Caddesi, signs up, news of 29 December 2026",
+      "sources": [
+        "https://www.diken.com.tr/salahin-adi-yasadigi-sokaga-verildi/",
+        "https://www.aspor.com.tr/trabzonspor/2026/12/29/muhammed-salahin-ismi-trabzonda-yasadigi-sokaga-verildi",
+        "https://www.aa.com.tr/tr/spor/trabzonsporun-yildizi-muhammed-salahin-ismi-yasadigi-sokaga-verildi/4174641"
+      ],
+      "trend": "alone",
+      "design": {
+        "tried": [
+          "duz",
+          "altyazi",
+          "etiket"
+        ],
+        "why": "The white labels stay readable on the busy stones and leave the smile and the road free."
+      }
     }
   ]
 }

@@ -2395,5 +2395,14 @@
    "Kız grubu: ...",
    "Erkek grubu: ..."
   ]
+ },
+ {
+  "id": "n143-1",
+  "format": "post",
+  "photo": "salah-yol",
+  "type": "etiket",
+  "text": "Salah’ın yaşadığı caddeye\nadını vermişler.\nBizim zilde eski kiracının\nadı duruyor.",
+  "at": "bottom",
+  "focus": "55% 0%"
  }
 ]

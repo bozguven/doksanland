@@ -1306,6 +1306,19 @@
    "occasion": "stage performance, Big5 Türkiye, December 2026",
    "checked": "2026-12-29",
    "still": "ffmpeg -ss 28.0 -i clip-big5-erkek.mp4 -frames:v 1 -vf crop=720:900:0:0 -q:v 1 out/share/share-big5-erkek-1.jpg"
+  },
+  "salah-yol": {
+   "source": "shared",
+   "owner": "@mosalah",
+   "license": "none (share rule)",
+   "person": "Mohamed Salah",
+   "occasion": "day off on the path to Sümela, Maçka, Trabzon; he published the pictures himself",
+   "checked": "2026-12-29",
+   "page": "https://www.sporx.com/salah-in-trabzon-keyfi-SXHBQ1176120SXQ",
+   "found": "https://www.fanatik.com.tr/en/mohamed-salahs-tour-of-trabzon-2637813",
+   "file": "share-salah-tas-1.jpg",
+   "shows": "Mohamed Salah smiles on a stone path in the forest, light blue T-shirt and cap",
+   "people": "Mohamed Salah; one passer-by from behind"
   }
  }
 }
