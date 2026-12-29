@@ -22,5 +22,6 @@ else if (a[0] === 'say') {
     fs.writeFileSync('out/picks/who.json', JSON.stringify(Object.fromEntries(L.map((x) => [x.n, x.who || 'oneri']))));
     for (const x of L) { if (x.file) fs.writeFileSync('out/picks/' + x.file, get(x.file)); console.log(`${Date.now() - Date.parse(x.till || x.at) < 18e4 ? 'STILL WRITING' : 'NEW'} ${x.n} desk ${x.who || 'oneri'} (${x.at}) ${x.text || ''} ${x.links.join(' ')} ${x.file ? 'out/picks/' + x.file : x.hidden ? 'NOT VISIBLE: Instagram does not hand it over, ask for a screenshot' : 'no picture'}`); }
   } catch (e) { console.log('the private inbox could not be read: ' + e.message.slice(0, 120)); }
+  if (L.length) console.log('RULE (Bertuğ, 29 Dec 2026; brief, "The two creators"): make every pick AS ASKED: their scene, their words, their form. Never another idea in its place, whatever an older prompt says. Write the wish as a list into `notes` and check the finished post against it.');
   for (const p of d.picks.filter((x) => ['idea', 'later'].includes(x.state))) console.log(`${p.state.toUpperCase()} ${p.n} desk ${p.who || 'oneri'} (${p.day}): ${p.idea}`); if (!L.length) console.log('nothing new');
 }
