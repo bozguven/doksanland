@@ -1080,6 +1080,66 @@
    "shows": "an empty red bench deep in snow, looking at the water and a white forest",
    "people": "none",
    "checked": "2026-12-28"
+  },
+  "eski-telefonlar": {
+   "source": "pexels",
+   "id": 16388464,
+   "by": "Gylfi Gylfason",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/stack-of-obsolete-phones-16388464/",
+   "url": "https://images.pexels.com/photos/16388464/pexels-photo-16388464.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "many old button phones on a wooden surface",
+   "people": "none",
+   "checked": "2026-12-29"
+  },
+  "eski-telefon-yigin": {
+   "source": "pexels",
+   "id": 5744290,
+   "by": "Skyler Ewing",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/heap-of-old-smartphones-and-media-players-on-grunge-surface-5744290/",
+   "url": "https://images.pexels.com/photos/5744290/pexels-photo-5744290.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "a heap of old smartphones and music players",
+   "people": "none",
+   "checked": "2026-12-29"
+  },
+  "tablo-caillebotte-koltuk": {
+   "source": "museum",
+   "id": 167142,
+   "title": "Portrait of a Man",
+   "by": "Gustave Caillebotte",
+   "died": 1894,
+   "license": "CC0",
+   "museum": "The Cleveland Museum of Art",
+   "page": "https://clevelandart.org/art/2009.157",
+   "url": "https://openaccess-cdn.clevelandart.org/2009.157/2009.157_print.jpg",
+   "shows": "a man in a dark suit sits by a window, hands clasped, looking away, painted 1880",
+   "people": "painted portrait, 1880",
+   "checked": "2026-12-29"
+  },
+  "manifest-bursa": {
+   "source": "commons",
+   "id": 193434176,
+   "by": "ZethRod",
+   "license": "CC0",
+   "person": "Manifest",
+   "page": "https://commons.wikimedia.org/wiki/File:Manifest_Bursa_050626.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Manifest_Bursa_050626.jpg",
+   "shows": "the six members of Manifest side by side on stage in Bursa",
+   "people": "the band Manifest on stage",
+   "checked": "2026-12-29"
+  },
+  "manifest-telefon": {
+   "source": "commons",
+   "id": 193900290,
+   "by": "Shadow4dark",
+   "license": "CC0",
+   "person": "Manifest",
+   "page": "https://commons.wikimedia.org/wiki/File:Manifest_at_concert.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Manifest_at_concert.jpg",
+   "shows": "Manifest on stage, in front the crowd with phones held up, one phone films everything",
+   "people": "the band Manifest on stage, people in the crowd from behind",
+   "checked": "2026-12-29"
   }
  }
 }

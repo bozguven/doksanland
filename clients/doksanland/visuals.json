@@ -2027,5 +2027,84 @@
   "at": "top",
   "type": "dar",
   "layer": "text"
+ },
+ {
+  "id": "n92-1",
+  "format": "post",
+  "photo": "eski-telefonlar",
+  "text": "Bir yıl kullanılmayan\ntelefon kapatılıyormuş.\nÇekmecedekilere\nnasıl söyleyeceğiz?",
+  "at": "bottom",
+  "type": "dar"
+ },
+ {
+  "id": "n92-2",
+  "format": "post",
+  "photo": "eski-telefon-yigin",
+  "text": "Bir yıl kullanılmayan\ntelefon kapatılıyormuş.\nÇekmecedekilere\nnasıl söyleyeceğiz?",
+  "at": "bottom",
+  "type": "etiket"
+ },
+ {
+  "id": "n124-1",
+  "format": "post",
+  "photo": "tablo-caillebotte-koltuk",
+  "text": "“Neyin var?”\n“Yok bir şeyim.”",
+  "at": "bottom",
+  "type": "altyazi"
+ },
+ {
+  "id": "n124-2",
+  "format": "post",
+  "photo": "tablo-caillebotte-koltuk",
+  "text": "“Neyin var?”\n“Yok bir şeyim.”",
+  "at": "top",
+  "type": "serif"
+ },
+ {
+  "id": "n125-1-text",
+  "format": "story",
+  "clip": "kedi-bakis",
+  "text": "“Bana biraz\nkendinden bahset.”",
+  "at": "bottom",
+  "type": "etiket",
+  "layer": "text"
+ },
+ {
+  "id": "n126-1",
+  "format": "post",
+  "photo": "manifest-bursa",
+  "text": "2026’nın enlerini\nlisteler seçti.\nSıra bizde.",
+  "at": "top",
+  "type": "manset"
+ },
+ {
+  "id": "n126-2",
+  "format": "post",
+  "look": "cumle",
+  "tone": 2,
+  "text": "Yılın şarkısı: Hileli mi, Toz Pembe mi? *Yoksa hala 2008’den bir şey mi?*",
+  "sub": "yorumlara yaz"
+ },
+ {
+  "id": "n126-3",
+  "format": "post",
+  "look": "cumle",
+  "tone": 4,
+  "text": "Yılın kız grubu: manifest mi, Crush mı, Aura mı? *Yoksa arabada annemle teyzem mi?*"
+ },
+ {
+  "id": "n126-4",
+  "format": "post",
+  "look": "cumle",
+  "tone": 5,
+  "text": "Yılın konseri: *duşta verdiğim.*"
+ },
+ {
+  "id": "n126-5",
+  "format": "post",
+  "photo": "manifest-telefon",
+  "text": "Yılın kameramanı:\nönümdeki kişi.",
+  "at": "top",
+  "type": "duz"
  }
 ]

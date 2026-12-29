@@ -55,7 +55,23 @@ z = r.get('zoom', 1); W, H = round(1080 * z / 2) * 2, round(1920 * z / 2) * 2
 fc = [f"[0:v]setpts=PTS/{r.get('speed', 1)},fps=30,scale={W}:{H}:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{r.get('focus', .5)}:(ih-1920)*{r.get('focus_y', .5)},setsar=1{',tpad=stop_mode=clone:stop_duration=' + str(r['hold']) if r.get('hold') else ''}{',eq=gamma=' + str(r['gamma']) if r.get('gamma') else ''}[b0]"]; n = 1
 for k, l in enumerate(r['lines']):
     a += ['-i', str(out / f"{l['v']}.png")]; fc.append(f"[b{k}][{n}]overlay=enable='gte(t,{l['from']})*lt(t,{l['to']})'[b{k+1}]"); n += 1
-fc.append(f"[b{len(r['lines'])}]format=yuv420p[v]"); mix = []
+last = f"[b{len(r['lines'])}]"
+if r.get('spin'):   # the turning wheel of a page that is still loading: spin {x, y (centre, 0..1), size (px), from, to}
+    import numpy as np
+    q = r['spin']; S = q.get('size', 200) // 2 * 2; yy, xx = np.mgrid[0:S, 0:S] - (S - 1) / 2; fr = []
+    for f in range(30):   # 12 bars, one jump every 0.083 s, one turn a second
+        A = np.zeros((S, S)); D = np.zeros((S, S))
+        for b in range(12):
+            t = np.deg2rad(b * 30); u = xx * np.sin(t) - yy * np.cos(t); w = xx * np.cos(t) + yy * np.sin(t)
+            d = np.hypot(np.maximum(np.abs(u - S * .33) - S * .10, 0), w)
+            on = 1 - ((f * 12 // 30 - b) % 12) / 12 * .85
+            A = np.maximum(A, np.clip(S * .036 - d + .5, 0, 1) * on); D = np.maximum(D, np.clip(1 - (d - S * .036) / (S * .05), 0, 1) * .35 * on)
+        al = np.maximum(A, D); c = np.where(al > 0, A / np.maximum(al, 1e-6), 0) * 255
+        fr.append(np.dstack([c, c, c, al * 255]).astype('uint8').tobytes())
+    w = pathlib.Path(tempfile.gettempdir()) / f"spin-{r['id']}.rgba"; w.write_bytes(b''.join(fr))
+    a += ['-stream_loop', '-1', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{S}x{S}', '-r', '30', '-t', str(sec), '-i', str(w)]
+    fc.append(f"{last}[{n}:v]overlay=x={round(1080 * q['x'] - S / 2)}:y={round(1920 * q['y'] - S / 2)}:enable='gte(t,{q['from']})*lt(t,{q['to']})'[sp]"); last = '[sp]'; n += 1
+fc.append(f"{last}format=yuv420p[v]"); mix = []
 if has_audio and r.get('clip_audio', 0) > 0: fc.append(f"[0:a]aresample=48000,volume={r['clip_audio']}[c]"); mix.append('[c]')
 if not mix: a += ['-f', 'lavfi', '-t', str(sec), '-i', 'anullsrc=r=48000:cl=stereo']; mix = [f'[{n}:a]']
 fc.append(''.join(mix) + f"amix={len(mix)}:normalize=0:duration=longest,afade=out:st={sec-0.4}:d=0.4,loudnorm=I=-17:TP=-1.5,aformat=sample_rates=48000:channel_layouts=stereo[a]")
