@@ -85,9 +85,9 @@ if (cmd === 'today') {
     if (!/^\d{4}-\d\d-\d\d$/.test(date || '') || !/^\d\d:\d\d$/.test(time || '') || !t) no.push('date and time as 2026-12-27 14:36'); else {
       if (t - Date.now() < 20 * 6e4) no.push('at least 20 minutes from now, so Bertuğ can still stop it');
       if (+time.slice(3) % 15 === 0) no.push('no round minute');
-      if (day.length >= 4) no.push('the day already has four posts: move one of them away first');
+      if (day.length >= (PICK.includes(i.desk) ? 5 : 4)) no.push('the day is full: move one of them away first');   // posts of the two creators may be the fifth (Bertuğ, 29 Dec 2026)
       const near = day.find((x) => Math.abs(at(x) - t) < 60 * 6e4); if (near) no.push(`${near.id} goes out at ${near.time}, less than an hour away`);
-      if (PICK.includes(i.desk) && day.some((x) => PICK.includes(x.desk))) no.push('there is already a pick on this day'); }
+      }
     if (why.length < 10) no.push('the reason is missing'); }
   if (no.length) { console.error(`${id} NOT moved: ${no.join(' · ')}`); process.exit(1); }
   const d = t - at(i); (i.moved ||= []).push({ from: `${i.date} ${i.time}`, to: `${date} ${time}`, on: new Date().toISOString().slice(0, 16), why });
@@ -159,13 +159,11 @@ if (cmd === 'today') {
     if (PICK.includes(i.desk)) { const on = c.items.filter((x) => x !== i && x.format !== 'story' && ['approved', 'published', 'publishing'].includes(x.status));
       if (!/^haklar/.test(i.gate?.by || '')) no.push('a pick needs the pass of haklar-guvenlik itself');
       if (!i.pick) no.push('"pick" is missing: which pick is it?');
-      if (on.some((x) => PICK.includes(x.desk) && x.date === i.date)) no.push('there is already a pick on this day');
-      if (on.filter((x) => x.desk === i.desk && week(x.date) === week(i.date)).length >= 3) no.push('three picks of this chooser in this week already');
-      if (on.filter((x) => x.date === i.date).length >= 4) no.push('the day already has four posts'); }
+      if (on.filter((x) => x.date === i.date).length >= 5) no.push('the day already has five posts, move one of ours'); }
     if (i.mode !== 'auto') no.push(`mode ${i.mode}`);
     // A day has 3 made posts at most, the fourth place belongs to what people talk about on that day
     const same = c.items.filter((x) => x !== i && x.format !== 'story' && x.date === i.date && ['approved', 'published', 'publishing'].includes(x.status));
-    if (i.format !== 'story' && !i.today && !i.fixed && i.desk !== 'gundem' && same.length >= 3) no.push('the day already has three posts, the fourth place is for news or a trend of that day (`today`)');
+    if (i.format !== 'story' && !PICK.includes(i.desk) && !i.today && !i.fixed && i.desk !== 'gundem' && same.length >= 3) no.push('the day already has three posts, the fourth place is for news or a trend of that day (`today`)');
     if (i.format !== 'story' && !(await import('./decide.mjs')).decided(i)) console.log(`WARNING ${id}: no decision of the editor in chief for this version (node tools/decide.mjs)`);   // a warning, not a lock: Bertuğ, 26 Dec 2026
     no.push(...(await import('./looks.mjs')).check(c.items, i));   // variety: animals, looks (styles.json)
     const h = (new Date(`${i.date}T${i.time}:00+03:00`) - Date.now()) / 36e5, min = i.desk === 'gundem' ? 1 / 3 : i.today && (i.sources || []).length ? 1 : 6; // `today`: why it only works today. Türkiye is UTC+3 all year

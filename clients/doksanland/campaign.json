@@ -1116,24 +1116,21 @@
     },
     {
       "id": "N74",
-      "date": "2027-01-07",
-      "time": "09:42",
+      "date": "2027-01-01",
+      "time": "18:23",
       "desk": "konuk",
       "format": "post",
       "title": "Aynadaki 2026 göründüğünden daha yakındır.",
-      "caption_tr": "bugün bir evraka yine 2026 yazdık.\n\nFotoğraf: Arlind D / Pexels",
+      "caption_tr": "daha dün oradaydık.\n\nFotoğraf: Arlind D / Pexels",
       "visuals": [
         "n74-1"
       ],
-      "status": "approved",
+      "status": "draft",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-28T13:44:13Z"
-      },
+      "approval": null,
       "pick": 53,
       "star": "esya",
       "send_to": "the colleague who still writes 2026 on every form",
@@ -1141,12 +1138,6 @@
       "subjects": [
         "yeni yıl"
       ],
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-28T13:44:13Z",
-        "note": "Rechecked for the move to Thu 7 Jan 2027, 09:42 (weekday computed): still writing 2026 fits the first working week, and line and caption name no day. Compared line and caption with all posts and stories from 24 Dec to 21 Jan: no same joke (N75, same photo, is retired); 4 h 41 min before N81; control room picture opened, no readable plate; photo page and mirror wording not reopened, unchanged since the pass of 27 Dec."
-      },
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
@@ -1166,9 +1157,15 @@
           "to": "2027-01-07 09:42",
           "on": "2026-12-28T13:44",
           "why": "A joke about 2026 being close behind is strongest in the first working week of 2027; before New Year the caption would not be true yet, on the 11th people already joke about 2027."
+        },
+        {
+          "from": "2027-01-07 09:42",
+          "to": "2027-01-01 18:23",
+          "on": "2026-12-29T09:00",
+          "why": "The second chooser is right, 7 January is late: 2026 is closest in the mirror on the first day after it"
         }
       ],
-      "fixed": "first working days of January"
+      "fixed": "1 January"
     },
     {
       "id": "N73",
@@ -2825,8 +2822,8 @@
     },
     {
       "id": "N35",
-      "date": "2027-01-01",
-      "time": "18:58",
+      "date": "2027-01-13",
+      "time": "12:43",
       "desk": "yapay",
       "channel": "instagram",
       "format": "post",
@@ -2868,6 +2865,12 @@
           "to": "2027-01-01 18:58",
           "on": "2026-12-27T21:59",
           "why": "The box that holds ice cream for once is a strong absurd picture, but it is not a 29 December post. On 1 January everybody is putting leftovers into exactly these boxes."
+        },
+        {
+          "from": "2027-01-01 18:58",
+          "to": "2027-01-13 12:43",
+          "on": "2026-12-29T09:00",
+          "why": "Timeless; makes room for the car mirror"
         }
       ]
     },
@@ -3484,12 +3487,13 @@
       "title": "Kept open for a trend",
       "caption_tr": "",
       "visuals": [],
-      "status": "planned",
+      "status": "retired",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "approval": null
+      "approval": null,
+      "notes": "The place went to N126"
     },
     {
       "id": "N50",
@@ -3992,7 +3996,7 @@
     {
       "id": "N62",
       "date": "2026-12-29",
-      "time": "15:08",
+      "time": "21:26",
       "desk": "magazin",
       "channel": "instagram",
       "format": "post",
@@ -4041,7 +4045,15 @@
           "not"
         ],
         "why": "the joke is what the family answers, and father's late last message"
-      }
+      },
+      "moved": [
+        {
+          "from": "2026-12-29 15:08",
+          "to": "2026-12-29 21:26",
+          "on": "2026-12-29T09:00",
+          "why": "The Harry Potter post goes first today, as Bertuğ wants it. A chat about television suits the evening."
+        }
+      ]
     },
     {
       "id": "N63",
@@ -5900,8 +5912,8 @@
     },
     {
       "id": "N118",
-      "date": "2027-01-02",
-      "time": "16:19",
+      "date": "2027-01-08",
+      "time": "12:37",
       "desk": "sanat",
       "channel": "instagram",
       "format": "post",
@@ -5949,7 +5961,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-28",
         "note": "Lorenzo Lotto (died 1556), 1533–34, Cleveland Museum of Art 1950.250, public domain, only cropped. Artist and museum in the caption, saying confirmed word for word."
-      }
+      },
+      "moved": [
+        {
+          "from": "2027-01-02 16:19",
+          "to": "2027-01-08 12:37",
+          "on": "2026-12-29T09:00",
+          "why": "A timeless painting; its Saturday place goes to the cat of the second chooser"
+        }
+      ]
     },
     {
       "id": "N119",
@@ -6277,8 +6297,8 @@
     },
     {
       "id": "N125",
-      "date": "2027-01-16",
-      "time": "11:23",
+      "date": "2027-01-02",
+      "time": "13:49",
       "desk": "konuk",
       "pick": 102,
       "format": "reel",
@@ -6327,6 +6347,12 @@
           "to": "2027-01-16 11:23",
           "on": "2026-12-29T07:36",
           "why": "The Friday morning belonged to the interview line. Standing in the kitchen and forgetting why is a Saturday morning at home, and that day is still empty."
+        },
+        {
+          "from": "2027-01-16 11:23",
+          "to": "2027-01-02 13:49",
+          "on": "2026-12-29T09:00",
+          "why": "Two weeks earlier: the second chooser likes it, and forgetting why you went to the kitchen is a Saturday at home"
         }
       ],
       "cover_ms": 3500
@@ -6357,7 +6383,8 @@
       "sources": [
         "https://www.diken.com.tr/spotify-2026-karnesi-turkiyede-en-cok-dinlenen-sarkilar-ve-sanatcilar/",
         "https://serbestiyet.com/haberler/kultur-sanat/turkiyenin-2026da-en-cok-dinledigi-sarki-manifestin-ajda-pekkanla-soyledigi-hileli-254898/",
-        "https://tr.euronews.com/kultur/2026/09/08/spotify-turkiyede-2026-yazinin-en-cok-dinlenen-sarkisi-hileli"
+        "https://tr.euronews.com/kultur/2026/09/08/spotify-turkiyede-2026-yazinin-en-cok-dinlenen-sarkisi-hileli",
+        "https://www.milliyet.com.tr/pazar/muzikte-z-raporu-7827137"
       ],
       "design": {
         "tried": [
@@ -6372,7 +6399,8 @@
       "mode": "auto",
       "credit": null,
       "needs": [
-        "Editor in chief: only the day"
+        "Show the draft to the second chooser on 30 December (job pop-draft), who wants to talk about it first. No answer by 31 December, 18:00: it goes out as it is",
+        "Rights gate: look at the finished cover"
       ],
       "status": "draft",
       "approval": null
@@ -6557,7 +6585,7 @@
     {
       "id": "N130",
       "date": "2026-12-29",
-      "time": "21:26",
+      "time": "14:07",
       "desk": "oneri",
       "pick": 103,
       "channel": "instagram",
@@ -6570,8 +6598,11 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T08:55:00Z"
+      },
       "star": "insan",
       "hook": "The new Harry Potter series is on: John Lithgow plays Dumbledore, and everybody remembers him as Barney's father",
       "send_to": "the friend who has watched How I Met Your Mother four times",
@@ -6592,7 +6623,21 @@
         "why": "the bar scene and the headmaster under each other are the joke; Bertuğ asked for exactly this"
       },
       "notes": "Bertuğ's pick 103, made as he asked: both scenes, with a Turkish 'once you have seen it' line. The chat version (n130-2) of this morning was not what he asked for and is out. He was told that the bar still is also sold by an agency and decided: 'You will use this scene'. HBO was asked for press pictures on 27 Dec and has not answered; his order wins.",
-      "today": "Bertuğ, 29 Dec 2026: publish this as soon as possible, the new Harry Potter is just out"
+      "today": "Bertuğ, 29 Dec 2026: publish this as soon as possible, the new Harry Potter is just out",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T08:55:00Z",
+        "note": "facts, names and credits checked; the two stills are Bertuğ's decision, he knows that the bar still is also sold by an agency"
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T08:54Z",
+        "why": "Bertuğ wants exactly this scene, today. The two faces under each other are the joke, everybody who knows one of the two series sees it at once",
+        "over": "the chat version of this morning",
+        "of": "h8lx96"
+      }
     },
     {
       "id": "N131",
