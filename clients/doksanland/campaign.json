@@ -6395,8 +6395,8 @@
     },
     {
       "id": "N127",
-      "date": "2027-01-03",
-      "time": "16:04",
+      "date": "2027-01-09",
+      "time": "13:23",
       "desk": "repost",
       "format": "post",
       "title": "“Yok ya, sürpriz falan yok. Normal gel.” (doğum günü balonu)",
@@ -6440,7 +6440,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-29T07:26:02Z",
         "note": "Share rule: owner named, viral.mjs checks clean, bio from Instagram's API without 'no repost', post text came back empty. Compared with the original: only cropped and darkened, no watermark. One man from behind, not recognisable, line is kind and general."
-      }
+      },
+      "moved": [
+        {
+          "from": "2027-01-03 16:04",
+          "to": "2027-01-09 13:23",
+          "on": "2026-12-29T07:51",
+          "why": "makes room on 3 January for Bertuğ's Harry Potter pick; three plain photos in a row otherwise"
+        }
+      ]
     },
     {
       "id": "N128",
@@ -6557,6 +6565,46 @@
         "https://tr.euronews.com/kultur/2026/09/08/spotify-turkiyede-2026-yazinin-en-cok-dinlenen-sarkisi-hileli"
       ],
       "owner_ok": "Bertuğ, 29 Dec 2026, in the chat: share it, although the gate had stopped it because of news about the band"
+    },
+    {
+      "id": "N130",
+      "date": "2027-01-03",
+      "time": "19:38",
+      "desk": "oneri",
+      "pick": 103,
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Barney, babasını Hogwarts’ta müdür görünce: “Hani ehliyet hocasıydın?”",
+      "caption_tr": "arkadaşlarına turne menajeri diye anlatmıştı.\n\nJohn Lithgow yeni Harry Potter dizisinde Dumbledore’u oynuyor. How I Met Your Mother’da Barney’nin babasıydı.\nGörüntü: CBS, How I Met Your Mother",
+      "visuals": [
+        "n130-1"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
+      "hook": "The new Harry Potter series is on: John Lithgow plays Dumbledore, and everybody remembers him as Barney's father",
+      "send_to": "the friend who has watched How I Met Your Mother four times",
+      "subjects": [
+        "=Dumbledore",
+        "=Lithgow",
+        "Harry Potter"
+      ],
+      "sources": [
+        "https://www.yahoo.com/entertainment/tv/articles/john-lithgow-calls-role-dumbledore-004100602.html",
+        "https://en.wikipedia.org/wiki/Legendaddy_(How_I_Met_Your_Mother)"
+      ],
+      "design": {
+        "tried": [
+          "altyazi",
+          "bolu",
+          "etiket"
+        ],
+        "why": "it is a scene from a series, so the line reads like its subtitle"
+      },
+      "notes": "Bertuğ's pick 103, screenshot of 29 Dec 2026. The shared post puts two stills side by side with another line. Ours: another picture (CBS promo), another joke (the career jump). No still of the new series: HBO was asked on 27 Dec and we wait for its yes."
     }
   ]
 }

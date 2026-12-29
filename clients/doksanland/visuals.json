@@ -2121,5 +2121,14 @@
   "type": "manset",
   "focus": "100% 100%",
   "zoom": 1.05
+ },
+ {
+  "id": "n130-1",
+  "format": "post",
+  "photo": "barney-baba",
+  "text": "Barney, babasını\nHogwarts’ta müdür görünce:\n“Hani ehliyet hocasıydın?”",
+  "at": "bottom",
+  "type": "altyazi",
+  "focus": "82% 50%"
  }
 ]
