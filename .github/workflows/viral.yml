@@ -13,6 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
+      BUDGET: '75'
       META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_NEW }}
       GH_TOKEN: ${{ github.token }}
       KEY: ${{ github.event.inputs.key }}
