@@ -26,7 +26,8 @@ He was told the risk for videos on 27 December: reports can come before we delet
 **Still never** (few, and each for a reason):
 - news and stock agencies (AA, DHA, İHA, Reuters, AP, AFP, Getty) and paparazzi: they send bills for every use. The tool refuses them. The same event nearly always has a photo by the place, the person or a visitor.
   **Not meant: a scene of a series or film.** The channel owns it, we name the channel, also when an agency sells the same still (Bertuğ, 29 Dec 2026: "You will use this scene. Everyone does so you will use it")
-- music videos and other clips whose point is a song (Instagram mutes or removes them) · ad clips
+- music videos and concert films of a label or a television channel (Instagram mutes or removes them) · ad clips.
+  **Not meant: somebody singing or playing live, filmed by themselves, the place or a guest.** Those go out with the real sound (Bertuğ, 29 Dec 2026)
 - private accounts and what a friend sent · recognisable children · accidents, violence, somebody humiliated · off-limits topics
 - an owner who said no before, or whose bio says "no repost" · a cut or covered watermark
 
@@ -53,8 +54,8 @@ He was told the risk for videos on 27 December: reports can come before we delet
    **The backup (Bertuğ, 28 Dec 2026: "find a way to get the video without needing me", then "Yes"):** only when the API can't see the account ("Invalid user id": not a professional one), the same workflow fetches that one public video with yt-dlp (open source, public domain licence). One video that a desk or a chooser picked, never in bulk, never with a login, cookies or a password, and only when the uploader is the owner we named.
    He was told that Instagram's terms do not allow automatic downloads. The API sees the account but gives no file (sound copyrighted or downloads off)? Then the backup is not used: Repost button or our own version.
    **Bio and post text:** the workflow saves them as `clip-<name>.txt` in the inbox. No bio in it (a personal account)? Put the post on the list at the top of `follow-list.md` the same minute: the daily follow round (09:26 Paris, needs his Mac) looks at the profile. So pick such a video at least two days before its date.
-3. **Register** in `clips.json`: `"source": "viral"`, `"owner": "@…"`, `"page"`, `"file": "clip-<name>.mp4"`, `"why"` (where it is everywhere), `"license": "none (viral rule)"`, `"shows"`, `"people"`, `"checked"`; a famous person: `"person"`, and on the item `hook` and two `sources`.
-4. **Reel** as always (desk Video), 7 to 12 seconds, not the whole video. Sound: Instagram's library, or `own_sound` when the sound is the joke and holds no song. Caption: `Video: @owner`.
+3. **Register** in `clips.json`: `"source": "viral"`, `"owner": "@…"`, `"page"`, `"file": "clip-<name>.mp4"`, `"why"` (where it is everywhere), `"license": "none (viral rule)"`, `"shows"`, `"people"`, `"checked"`, `"sound"` and `"sound_what"`; a famous person: `"person"`, and on the item `hook` and two `sources`.
+4. **Reel** as always (desk Video), 7 to 12 seconds, not the whole video. **Sound: listen first. People came for the sound (somebody sings, plays, speaks, a crowd)? The real sound stays, also when it is a song** (Bertuğ, 29 Dec 2026; `.claude/skills/ses`, "Real sound first"): `"sound": "real"` in clips.json, `own_sound`, no library music. Library music only on clips with an added song or nothing to hear. Caption: `Video: @owner`.
 5. **Rights gate, editor, autopilot** as for every post. No extra yes from Bertuğ.
 
 `tools/viral.mjs` checks this in autopilot and again in the publisher: owner named, no agency, owner never said no, and at most two posts in three of two weeks (Bertuğ, 28 Dec 2026; Instagram stops recommending pages that mostly show other people's work).

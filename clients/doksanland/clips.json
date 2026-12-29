@@ -250,7 +250,9 @@
    "license": "none (viral rule)",
    "shows": "a pigeon sits on a turning metal chimney cap and goes round and round, other pigeons on the roof",
    "people": "none",
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "sound": "added",
+   "sound_what": "people talk French behind the camera; Bertuğ asked for music about turning and liked it"
   },
   "kedi-bakis": {
    "source": "pexels",
@@ -274,7 +276,9 @@
    "people": "Arda Güler and other players, crowd far away",
    "person": "Arda Güler",
    "occasion": "LaLiga match Real Madrid against Elche, 14 March 2026",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "sound": "added",
+   "sound_what": "a rock song laid over the goal, no stadium sound"
   },
   "balkon-ortakoy": {
    "source": "viral",
@@ -285,7 +289,9 @@
    "license": "none (viral rule)",
    "shows": "a singer and a guitarist play on a first floor balcony over a shop in Ortaköy, people stop in the street",
    "people": "the musician herself, a guitarist, listeners from behind",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "sound": "real",
+   "sound_what": "the singer and her guitarist live"
   },
   "yorgan-kopek": {
    "source": "viral",
@@ -296,7 +302,9 @@
    "license": "none (viral rule)",
    "shows": "a small brown dog sits on a bed wrapped in a blue blanket and thinks; small words of the owner in the picture: Sabah overthinkingi",
    "people": "none",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "sound": "real",
+   "sound_what": "a Turkish voice thinks out loud about life, that is the joke of the clip"
   },
   "isikli-kedi": {
    "source": "viral",
@@ -308,7 +316,9 @@
    "shows": "a kitten walks in duck shaped lights that flash, words in the picture about the first light-up shoes",
    "people": "none",
    "checked": "2026-12-29",
-   "maker_searched": "2026-12-29: two web searches, TikTok and X pages; copies everywhere since summer 2026, first maker not found"
+   "maker_searched": "2026-12-29: two web searches, TikTok and X pages; copies everywhere since summer 2026, first maker not found",
+   "sound": "added",
+   "sound_what": "a song laid over the clip"
   },
   "dua-dublin": {
    "source": "viral",
@@ -321,7 +331,9 @@
    "people": "Dua Lipa, Callum Turner from behind, musicians and guests",
    "person": "Dua Lipa",
    "occasion": "music session open to the public in Dublin, 22 December 2026, filmed and posted by the house itself",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "sound": "real",
+   "sound_what": "she and the whole room sing"
   }
  }
 }

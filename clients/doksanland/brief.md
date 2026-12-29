@@ -132,7 +132,7 @@ In the looks without a photo (note, numbers, plan) the paper is the picture: tha
 Every post starts with a real photo or real footage. Two exceptions: chart jokes, and AI pictures from the desk **Yapay**, which always say so: its own two ideas a week, and help for the other desks when three photo searches found nothing good. Never for news. Together at most one post in four (Bertuğ, 25 Dec 2026).
 Every photo is a line in `photos.json`, every clip a line in `clips.json`, with source, licence and author. No line, no render.
 Clips: Pexels videos need no key. Find the page with a web search, put the id in `clips.json`, push, and look at the contact sheet on the branch `clip-look`.
-Sound: small life, grand music, from Instagram's own cleared library through its Audio API (`.claude/skills/ses`). Never a song from anywhere else, never a synthesised tune.
+Sound: **the real sound stays wherever people came for it** (singing, playing, speaking, a crowd; Bertuğ, 29 Dec 2026). Everything else: small life, grand music, from Instagram's own cleared library through its Audio API (`.claude/skills/ses`). Never a song from anywhere else, never a synthesised tune.
 
 1. **Free licence:** Pexels, Unsplash, Pixabay; Wikimedia Commons and Openverse with CC0, public domain or CC BY.
    Not CC BY-SA (we would have to share our post under it), not NC, not ND.

@@ -13,7 +13,9 @@ Recipe: {"id":"n13","clip":"penguen-ekip","start":0,"sec":9,"focus":0.5,"zoom":1
   hold        2 = the last picture stands still for 2 more seconds (the clip is shorter than the joke); sec counts them too
   fit         "blur" = keep a square or wide clip whole over a blurred copy; fit_y 0..1 where it stands
   gamma       1.3 = a dark clip gets lighter, without washing out the bright parts
-  clip_audio  volume of the clip's own sound, only when that sound is the joke. Music is NOT put in here: Instagram adds it when the Reel goes out
+  clip_audio  volume of the clip's own sound (1 = as it is): whenever people came for that sound: somebody sings, plays, speaks, a crowd (rule: .claude/skills/ses, "Real sound first").
+  sound       {start: 84.3}  the same for `shots`: one unbroken piece of the clip's sound under all shots. Shots whose start fits the sound stay in time with the lips
+              Library music is NOT put in here: Instagram adds it when the Reel goes out
               (campaign.json "audio", see .claude/skills/ses). Without clip_audio the file is silent.
 The clip is fetched from its source every time and never committed: we only publish our edit.
 """
@@ -43,7 +45,9 @@ if r.get('shots'):   # several clips: cut them together first, then go on as wit
         a += ['-ss', str(x.get('start', 0)), '-t', str(x['sec']), '-i', str(fetch(x['clip']))]
         f.append(f"[{k}:v]fps=30,scale={round(540 * x.get('zoom', 1)) * 2}:{round(960 * x.get('zoom', 1)) * 2}:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{x.get('focus', .5)}:(ih-1920)*{x.get('focus_y', .5)},setsar=1,format=yuv420p" + (f"[a{k}];[a{k}]split[b{k}][c{k}];[c{k}]crop={x['blur'][2]}:{x['blur'][3]}:{x['blur'][0]}:{x['blur'][1]},gblur=sigma=14[d{k}];[b{k}][d{k}]overlay={x['blur'][0]}:{x['blur'][1]}" if x.get('blur') else '') + f"[s{k}]")
     f.append(''.join(f'[s{k}]' for k in range(len(f))) + f'concat=n={len(f)}:v=1[v]')
-    subprocess.run(a + ['-an', '-filter_complex', ';'.join(f), '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', str(tmp)], check=True)
+    snd = r.get('sound')   # the real sound of the shared clip, one unbroken piece under all the shots
+    if snd: a += ['-ss', str(snd.get('start', 0)), '-t', str(r['sec']), '-i', str(fetch(r['shots'][0]['clip']))]; r['clip_audio'] = snd.get('volume', 1)
+    subprocess.run(a + ['-filter_complex', ';'.join(f), '-map', '[v]', *(['-map', f"{len(r['shots'])}:a", '-c:a', 'aac', '-b:a', '256k'] if snd else ['-an']), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', str(tmp)], check=True)
 else: tmp = fetch(r['clip'])
 sec = r['sec']; has_audio = 'audio' in subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type', '-of', 'csv=p=0', str(tmp)], capture_output=True, text=True).stdout
 if r.get('boomerang'):

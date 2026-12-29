@@ -29,6 +29,9 @@ export function viralProblems(i, { V, C, P = {}, blocked = [], items = [], go = 
     if (m.removed) b.push(`${k}: the owner does not want it`);
     if (!/^@[\w.]+$/.test(m.owner || '')) b.push(`${k}: who filmed it? owner must be an @handle`);
     if (!/^https:\/\//.test(m.page || '')) b.push(`${k}: the link to the owner's own post is missing`);
+    // Real sound first (Bertuğ, 29 Dec 2026): a clip people watch for its sound never goes out with library music over it
+    if (!['real', 'added', 'none'].includes(m.sound)) b.push(`${k}: listen first, then "sound" in clips.json: real (somebody sings, plays, speaks, a crowd, an animal), added (a song laid over it) or none`);
+    if (m.sound === 'real' && (!i.own_sound || i.audio?.id)) b.push(`${k}: the real sound matters here (${m.sound_what || 'real'}): own_sound true, no audio, clip_audio or sound in the recipe`);
     if (!m.why || !m.checked) b.push(`${k}: why is it everywhere, and when was it checked?`);
     if (m.owner && !low(i.caption_tr).split(/[^\w.]+/).map((w) => w.replace(/\.+$/, '')).includes(low(m.owner))) b.push(`${k}: ${m.owner} is not named in the caption`);
     if (blocked.some((x) => low(x.handle || x) === low(m.owner)) || Object.values(C).some((x) => x.removed && low(x.owner) === low(m.owner))) b.push(`${k}: ${m.owner} said no before`); }

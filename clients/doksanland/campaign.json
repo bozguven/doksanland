@@ -3568,15 +3568,12 @@
       "visuals": [
         "video:reel-n51"
       ],
-      "status": "approved",
+      "status": "draft",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-29T09:27:00Z"
-      },
+      "approval": null,
       "pick": 68,
       "permissions": [
         "balkon-clip"
@@ -3589,14 +3586,7 @@
       "sources": [
         "https://www.instagram.com/reel/DhdT4pQu3c5/"
       ],
-      "audio": {
-        "id": "3570420086580709",
-        "title": "Ode To Joy",
-        "artist": "Instagram library",
-        "alt": "247227693060059",
-        "source": "Instagram Audio API"
-      },
-      "notes": "Bertuğ's pick 68, on a Sunday, the day of her concerts. Asked on 28 Dec; Bertuğ decided on 29 Dec 2026: use it, delete on a no.",
+      "notes": "Bertuğ's pick 68, on a Sunday, the day of her concerts. Asked on 28 Dec; Bertuğ decided on 29 Dec 2026: use it, delete on a no. 29 Dec 2026, Bertuğ: the real sound stays where the sound matters. New cut with the real sound, no library music.",
       "design": {
         "tried": [
           "etiket",
@@ -3626,7 +3616,8 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-29T09:27:00Z",
         "note": "Phone numbers are covered in every frame checked of the singing close-up, no other readable number, plate or recognisable child; 'İstanbul' and 'her pazar' are supported, owner @mug3mmel credited, both lines are ours."
-      }
+      },
+      "own_sound": true
     },
     {
       "id": "N52",
@@ -7241,27 +7232,17 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-29T10:39:00Z"
-      },
+      "status": "draft",
+      "approval": null,
       "star": "hayvan",
       "send_to": "the friend who answers yesterday's argument in bed",
       "subjects": [
         "=overthinking"
       ],
-      "audio": {
-        "id": "1214305965663814",
-        "title": "Clair de Lune",
-        "artist": "Instagram library",
-        "alt": "599254820508511",
-        "source": "Instagram Audio API"
-      },
       "sources": [
         "https://www.instagram.com/reel/DhFTrMbtvSe/"
       ],
-      "notes": "Picks 61 and 62, the clip itself as shared, its own small words stay in the picture. Profile and post opened on 29 Dec 2026: clean.",
+      "notes": "Picks 61 and 62, the clip itself as shared, its own small words stay in the picture. Profile and post opened on 29 Dec 2026: clean. 29 Dec 2026, Bertuğ: the real sound stays where the sound matters. New cut with the real sound, no library music.",
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
@@ -7283,7 +7264,8 @@
         "why": "Everybody has won an argument in bed; the dog plays it straight and the owner's small words stay.",
         "over": "N90",
         "of": "xfhnw9"
-      }
+      },
+      "own_sound": true
     },
     {
       "id": "N139",
@@ -7545,11 +7527,8 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-29T14:17:00Z"
-      },
+      "status": "draft",
+      "approval": null,
       "star": "insan",
       "send_to": "the friend with whom one quick tea always ends at midnight",
       "subjects": [
@@ -7563,13 +7542,6 @@
         "https://www.irishcentral.com/culture/entertainment/dua-lipa-dublin",
         "https://www.instagram.com/reel/DhiMD34JVKS/"
       ],
-      "audio": {
-        "id": "676669449620906",
-        "title": "Sheepskin and Beeswax",
-        "artist": "Genticorum",
-        "alt": "681623745611917",
-        "source": "Instagram Audio API"
-      },
       "design": {
         "tried": [
           "altyazi",
@@ -7578,7 +7550,7 @@
         ],
         "why": "The big plain letters stay readable on the dark coats, and the lettering was not used on a clip for a while"
       },
-      "notes": "Bertuğ's pick 108. His wish as a list: this Dua Lipa video; not the French copy but the original; without the words on it. Done: the original of the house itself. He left the line open, so it is ours: a 'we' line, not a quote of hers. Fourth cut after the rights gate: only moments without a glass (off-limits), each cropped on its own, the young man beside her kept out as far as possible. Music from Instagram's library: the original sound is people singing a song, viral-video.md allows no own_sound with a song.",
+      "notes": "Bertuğ's pick 108. His wish as a list: this Dua Lipa video; not the French copy but the original; without the words on it. Done: the original of the house itself. He left the line open, so it is ours: a 'we' line, not a quote of hers. Fourth cut after the rights gate: only moments without a glass (off-limits), each cropped on its own, the young man beside her kept out as far as possible. 29 Dec 2026, Bertuğ: the real sound stays where the sound matters. New cut with the real sound, no library music.",
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
@@ -7600,7 +7572,8 @@
           "on": "2026-12-29T14:17",
           "why": "Today already has five posts and none of them can honestly move: the O Ses post must go out before the 31st. Tomorrow at 17:27 is the earliest good place, at the hour of the tea after work."
         }
-      ]
+      ],
+      "own_sound": true
     }
   ]
 }

@@ -33,7 +33,7 @@ and writes your reasons into `needs`. You never approve anything yourself: autop
 ## Autopilot
 
 Your PASS is what publishes a post now, nobody looks after you. So: never pass an item you made or helped to write, open every file yourself,
-and when you hesitate, FAIL with the reason. Write `gate: {"pass": true, "by": "haklar-guvenlik", "at": "<ISO time>", "note": "<one line>"}`.
+and when you hesitate, FAIL with the reason. A Reel from a shared clip: does somebody sing, play or speak in it? Then the real sound is in the file and no library music over it (`.claude/skills/ses`, "Real sound first"), otherwise FAIL. That the sound is a song is no reason for a FAIL (Bertuğ, 29 Dec 2026). Write `gate: {"pass": true, "by": "haklar-guvenlik", "at": "<ISO time>", "note": "<one line>"}`.
 
 
 ## Asking for permission (your second job, from 25 December 2026)

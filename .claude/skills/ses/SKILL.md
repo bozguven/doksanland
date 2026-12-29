@@ -8,6 +8,17 @@ description: Doksanland's sound. Which music goes under which kind of Reel, how 
 Our sound is a real orchestra playing something famous and serious under something tiny and silly. The music never winks. The joke is that it takes the
 tea, the penguins and the cat completely seriously. People should know it is us with their eyes closed.
 
+## Real sound first (Bertuğ, 29 Dec 2026)
+
+"we must've used the real music cause that's what people wanna hear when Dua Lipa is singing there… you must change this habit, where the sound is important you have to leave the sound."
+
+**Ask before anything else: did people come for the sound?** Somebody sings, plays, speaks or laughs, a crowd shouts, an animal makes its noise, the line is spoken: then the clip's own sound stays, also when it is a song. No library music over it, not even quietly.
+- `clips.json`: `"sound": "real"` and `"sound_what"` in a few words. `added` = somebody laid a song over the clip; `none` = nothing worth hearing. Only for those two we choose music from the table below. The approval and the publisher refuse a shared clip without this field, and a `real` one with library music.
+- `campaign.json`: `"own_sound": true`, no `audio`. Recipe: `clip_audio: 1`; with `shots`: `"sound": {"start": …}`, one unbroken piece of the sound under all shots, and the main shot in time with the lips. Never chop a song into bits.
+- Cut for the ear: start just before the voice comes in, end on the end of a phrase. No text over the mouth.
+- Instagram may mute a known song in somebody's video. Then the post stays or goes by Bertuğ's word; it is no reason to put other music over it beforehand.
+- The table below is for silent clips, photos and clips with an added song. A music video or a concert film of a label stays off the page (viral-video.md).
+
 ## What the numbers say (Dec 2026)
 
 - Comedy videos against the same account's usual views (Blossom, 4,060 videos on TikTok and Instagram, medians, a link and not a proof):
@@ -16,7 +27,7 @@ tea, the penguins and the cat completely seriously. People should know it is us 
 
 ## Where it comes from
 
-Only **Instagram's Audio API** (Meta's own, songs cleared for apps like ours). The song is attached when the Reel goes out; it is never inside our file.
+For music that we add: only **Instagram's Audio API** (Meta's own, songs cleared for apps like ours). The song is attached when the Reel goes out; it is never inside our file.
 `gh api -X POST repos/bozguven/doksanland/actions/workflows/audio.yml/dispatches -f ref=main -f 'inputs[queries]=mozart|swan lake'`, then read the run's log.
 Empty query = what is trending in that library. `id:<audio id>` = loudness every 0.2 s.
 It is Instagram's cleared library, not the chart. Chart songs are not in it.
@@ -35,7 +46,7 @@ Spotify, YouTube.
 | Rain, snow, longing, Sunday evening | slow | Vivaldi Winter 2 (599254820508511), Satie Gymnopédie (271420880465004, very quiet), Clair de Lune (1214305965663814, very quiet) |
 | A plan, a crime, sneaking to the fridge | sneaking | Mountain King (647628397410806, starts after 3.4 s), Barber of Seville (671461094197409, quiet) |
 | A big entrance, a victory over nothing | ballroom | Blue Danube (4650417888346814), Vivaldi Allegro (247227693060059) |
-| Animals' own noise is the joke | none | `own_sound: true` in campaign.json, `clip_audio` in the recipe |
+| Real sound matters: singing, playing, speaking, a crowd, an animal | none | `own_sound: true` in campaign.json, `clip_audio` in the recipe |
 
 When a trending song in the library fits the joke by itself, take it: that is the only thing that beats this table.
 
@@ -55,6 +66,7 @@ When a trending song in the library fits the joke by itself, take it: that is th
 
 ## His ear so far
 
+- 29 Dec 2026, about the Dua Lipa pub Reel (N144) and the balcony singer (N51), both with library music: wrong, the real singing belongs there.
 - 28 Dec 2026, about "Le Moulin De Bristol" (Yann Falquet, N123, a pigeon that goes round and round): "Checked the music it is good".
 - 25 Dec 2026, about the morning shift: "the music is good for 3 reels". He did not name them; most likely the three new pieces: Sugar Plum Fairy (N22), Dance of the Reed Flutes (N25), The Swan (N26).
 - Plucked, synthesised tune: "really bad". Gone for good.

@@ -31,7 +31,7 @@ Run a Doksanland shift for $ARGUMENTS (default: the next 4 days with 2 or 3 made
    contact sheet (`clip-look`), then recipe + `visuals.json`, push. `render` puts everything on `previews`. Open **every** image and several frames of
    every Reel at a readable size. Text on a face or on the joke, a broken line, a child, a phone number, a plate: fix it.
    **Hikaye:** one "Şu an" story for each of the next days (`.claude/agents/hikaye.md`).
-   **Reels:** music from `.claude/skills/ses`, then `try-audio` must say OK.
+   **Reels:** real sound first, else music from `.claude/skills/ses` (its first section decides), then for library music `try-audio` must say OK.
 6. **Times:** its own minute, from what it is about (brief, "Times"). Never a round one.
    **The editor decides, before the rights gate:** a separate subagent (`genel-yayin-yonetmeni`, section "The decision") that made none of the posts goes through `node tools/decide.mjs`: yes, later or no, each with its reason. Tell it nothing about who had the idea. Only a yes goes on. On Mondays it looks at the whole plan (`decide.mjs all`).
 7. `node tools/campaign.mjs status ready <ids>` → push. Then **Haklar ve Güvenlik**, posts and stories: a separate subagent (`haklar-guvenlik`) that did not make the item. Write its verdict into `gate`. No PASS → `draft` with `needs`,

@@ -3,13 +3,13 @@
  "shots": [
   {
    "clip": "balkon-ortakoy",
-   "start": 10.1,
-   "sec": 1.8
+   "start": 11.0,
+   "sec": 1.4
   },
   {
    "clip": "balkon-ortakoy",
-   "start": 13,
-   "sec": 2.6,
+   "start": 12.4,
+   "sec": 7.8,
    "blur": [
     900,
     930,
@@ -19,26 +19,24 @@
   },
   {
    "clip": "balkon-ortakoy",
-   "start": 24.56,
-   "sec": 0.9
-  },
-  {
-   "clip": "balkon-ortakoy",
-   "start": 63.1,
-   "sec": 3.5
+   "start": 20.2,
+   "sec": 1.7
   }
  ],
- "sec": 8.8,
+ "sec": 10.9,
  "lines": [
   {
    "v": "n51-1-text",
    "from": 0,
-   "to": 4.2
+   "to": 5
   },
   {
    "v": "n51-2-text",
-   "from": 4.2,
-   "to": 10
+   "from": 5,
+   "to": 12
   }
- ]
+ ],
+ "sound": {
+  "start": 11.0
+ }
 }
