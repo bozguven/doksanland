@@ -4135,7 +4135,7 @@
         "n62-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "credit": null,
       "star": "yazi",
       "sources": [
@@ -4181,7 +4181,16 @@
           "on": "2026-12-29T09:00",
           "why": "The Harry Potter post goes first today, as Bertuğ wants it. A chat about television suits the evening."
         }
-      ]
+      ],
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "17972397438248757",
+          "at": "2026-12-29T18:26:10.507Z"
+        }
+      }
     },
     {
       "id": "N63",
