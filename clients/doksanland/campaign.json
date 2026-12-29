@@ -4301,7 +4301,7 @@
         "n65-1"
       ],
       "needs": [],
-      "status": "publishing",
+      "status": "failed",
       "credit": null,
       "star": "esya",
       "send_to": "the one who puts the kettle on again at 23.40",
@@ -4328,7 +4328,7 @@
         "of": "16pajna"
       },
       "attempts": {
-        "instagram_post": 2
+        "instagram_post": 3
       },
       "publish_errors": [
         {
@@ -4340,6 +4340,11 @@
           "key": "instagram_post",
           "at": "2026-12-29T09:35:34.175Z",
           "error": "GET /v25.0/18115600871101772: (#4) Application request limit reached"
+        },
+        {
+          "key": "instagram_post",
+          "at": "2026-12-29T09:40:52.848Z",
+          "error": "GET /v25.0/18115601816101772: (#4) Application request limit reached"
         }
       ]
     },
