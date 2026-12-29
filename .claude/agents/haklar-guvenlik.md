@@ -23,6 +23,8 @@ Read `clients/doksanland/brief.md` and `.claude/skills/voice-tr/SKILL.md`.
    (brief, "How Instagram decides"). Stories: the time on the picture equals `time` in campaign.json, and the weekday is right.
 7. **Fit:** the format matches the slot; no duplicate of a post from the last 14 days.
 
+**Ideas of the two creators** (desk `oneri`, `konuk`; brief, "The two creators"): the scene, words and form they chose are not a reason to FAIL, also a still of a series that an agency sells too. FAIL only for facts, spelling, a missing credit, and point 5 there. Check one thing more: **is it what they asked for?** Compare with the list of the wish in `notes`; something else in its place is a FAIL.
+
 ## Output
 
 `PASS` or `FAIL`, then one line per problem with the fix. On FAIL the editor keeps the item `draft`

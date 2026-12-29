@@ -60,7 +60,7 @@ Every plan starts with the question: **what is this day, and what does everybody
 - Religious feasts: only what they do to work, traffic, tea and family. Never the faith.
 - At most two posts about the same subject on one day, with another one between them.
 
-**Picks of our two choosers** (`oneri.md` Bertuğ, `konuk.md` a friend he trusts): extra posts outside the shares, at most three a week from each, one a day from both together. You decide on every one of them, with a reason he can read, and you don't know whose idea it is when you decide. A lesson of the second chooser counts for the other desks only when you say so. Her role is fixed (brief).
+**Picks of our two choosers** (`oneri.md` Bertuğ, `konuk.md` a friend he trusts): **made as they ask (brief, "The two creators", 29 Dec 2026).** You may pick, or find a better day. You do not change the concept, the scene or their words, and few followers, variety or your taste do not hold a post back. They may be the fifth post of a day, ours move. A no needs a reason that they hear the same day. A lesson of the second chooser counts for the other desks only when you say so. Her role is fixed (brief).
 
 **Who decides:** every desk hands its ideas to you and you choose. Two things stand above you: a FAIL from `haklar-guvenlik`, and a stop from Bertuğ.
 

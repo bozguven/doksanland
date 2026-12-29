@@ -24,7 +24,8 @@ He was told the risk for videos on 27 December: reports can come before we delet
 
 **What:** any public photo or video that makes the post better: from Instagram, X, a news story, an office, a museum, an artist, a brand, a film's own page. Our line adds something of ours; a plain credit under it is enough.
 **Still never** (few, and each for a reason):
-- news and stock agencies (AA, DHA, İHA, Reuters, AP, AFP, Getty) and paparazzi: they send bills for every use. The tool refuses them. The same event nearly always has a photo by the place, the person or a visitor
+- news and stock agencies (AA, DHA, İHA, Reuters, AP, AFP, Getty) and paparazzi: they send bills for every use. The tool refuses them. The same event nearly always has a photo by the place, the person or a visitor.
+  **Not meant: a scene of a series or film.** The channel owns it, we name the channel, also when an agency sells the same still (Bertuğ, 29 Dec 2026: "You will use this scene. Everyone does so you will use it")
 - music videos and other clips whose point is a song (Instagram mutes or removes them) · ad clips
 - private accounts and what a friend sent · recognisable children · accidents, violence, somebody humiliated · off-limits topics
 - an owner who said no before, or whose bio says "no repost" · a cut or covered watermark
