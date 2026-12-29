@@ -2065,7 +2065,7 @@
   "format": "story",
   "clip": "kedi-bakis",
   "text": "“Bana biraz\nkendinden bahset.”",
-  "at": "bottom",
+  "at": "top",
   "type": "etiket",
   "layer": "text"
  },
@@ -2106,5 +2106,26 @@
   "text": "Yılın kameramanı:\nönümdeki kişi.",
   "at": "top",
   "type": "duz"
+ },
+ {
+  "id": "n127-1",
+  "format": "post",
+  "photo": "balon-adam",
+  "text": "“Yok ya,\nsürpriz falan yok.\nNormal gel.”",
+  "at": "bottom",
+  "type": "altyazi"
+ },
+ {
+  "id": "n128-1",
+  "format": "post",
+  "look": "bolu",
+  "photo": "bardak-kedi",
+  "text": "Kahvesini\niçmiş olan",
+  "focus": "2% 84%",
+  "zoom": 1.8,
+  "photo2": "bardak-kedi",
+  "text2": "Henüz\niçmemiş olan",
+  "focus2": "100% 62%",
+  "zoom2": 2.0
  }
 ]

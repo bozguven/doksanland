@@ -5007,13 +5007,35 @@
       "time": "21:08",
       "desk": "gundem",
       "channel": "instagram",
-      "format": "open",
+      "format": "post",
       "mode": "auto",
-      "title": "Kept open for today's talk",
-      "visuals": [],
+      "title": "Bir yıl kullanılmayan telefon kapatılıyormuş. Çekmecedekilere nasıl söyleyeceğiz? (eski telefonlar)",
+      "visuals": [
+        "n92-1"
+      ],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "draft",
+      "approval": null,
+      "caption_tr": "bir tanesinin şarj aleti bile duruyor.\n\nKural 2024’ten beri var: her telefonun bir yılı kendi son sinyalinden sayılıyor, 1 Ocak’ta toplu kapanma yok. Kapanan telefon yeniden açtırılabiliyor.\nFotoğraf: Gylfi Gylfason / Pexels",
+      "credit": null,
+      "star": "esya",
+      "send_to": "the father who has kept every phone since 2003, with its box",
+      "subjects": [
+        "eski telefon",
+        "çekmece"
+      ],
+      "sources": [
+        "https://shiftdelete.net/kullanilmayan-telefonlar-1-ocak-btk-imei-kurali",
+        "https://haberton.com/1-ocakta-cep-telefonlari-kapanacak-mi-btknin-imei-duzenlemesi-kimleri-etkileyecek/"
+      ],
+      "design": {
+        "tried": [
+          "dar",
+          "etiket",
+          "altyazi"
+        ],
+        "why": "the pile of phones carries the joke, the line stays below them"
+      }
     },
     {
       "id": "N93",
@@ -6119,6 +6141,186 @@
         "at": "2026-12-28T20:57:43Z",
         "note": "Same file as first check; owner named, no people or watermark, silent track, song accepted, viral.mjs OK; bio and post read in the app by Bertuğ on 28 Dec 2026: no 'no repost', no other filmer"
       }
+    },
+    {
+      "id": "N124",
+      "date": "2027-01-06",
+      "time": "14:27",
+      "desk": "sanat",
+      "format": "post",
+      "title": "“Neyin var?” “Yok bir şeyim.” (Caillebotte, tablo)",
+      "caption_tr": "üç saattir aynı koltukta.\n\nEser: Gustave Caillebotte, Bir Erkek Portresi, 1880 / The Cleveland Museum of Art",
+      "visuals": [
+        "n124-1"
+      ],
+      "star": "insan",
+      "send_to": "the partner who says nothing is wrong and looks out of the window",
+      "subjects": [
+        "=tablo",
+        "yok bir şeyim"
+      ],
+      "design": {
+        "tried": [
+          "altyazi",
+          "serif",
+          "muze"
+        ],
+        "why": "the two short lines are heard like a film dialogue"
+      },
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null
+    },
+    {
+      "id": "N125",
+      "date": "2027-01-05",
+      "time": "19:36",
+      "desk": "konuk",
+      "pick": 102,
+      "format": "reel",
+      "title": "“Bana biraz kendinden bahset.” (kedi, yükleniyor)",
+      "caption_tr": "bağlantı var, bilgi yok.\n\nVideo: Ali Alcántara / Pexels",
+      "visuals": [
+        "video:reel-n125"
+      ],
+      "star": "hayvan",
+      "send_to": "the friend who has a job interview this week",
+      "subjects": [
+        "mülakat",
+        "yükleniyor"
+      ],
+      "audio": {
+        "id": "375766756358507",
+        "title": "Muzak",
+        "artist": "Underskore Productions",
+        "alt": "2351293848433768",
+        "source": "Instagram Audio API"
+      },
+      "design": {
+        "tried": [
+          "etiket",
+          "ufak",
+          "photo with a standing wheel"
+        ],
+        "why": "the wheel has to turn, otherwise nobody waits with the cat"
+      },
+      "notes": "Pick 102: her idea is the empty stare with a loading wheel. The shared picture belongs to somebody else and has another line, so ours is a licensed clip of a cat that does not move. Music: lift music, because nothing happens. The place is the open one of N94; if yes, N94 is retired.",
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null
+    },
+    {
+      "id": "N126",
+      "date": "2027-01-01",
+      "time": "20:57",
+      "desk": "konuk",
+      "pick": 101,
+      "format": "carousel",
+      "title": "2026’nın enlerini listeler seçti. Sıra bizde. (manifest, gerçek fotoğraflar)",
+      "caption_tr": "sen kimi seçerdin? yorumlara yaz.\n\nHileli, Spotify’a göre Türkiye’de 2026’nın en çok dinlenen şarkısı.\nFotoğraf: ZethRod, Shadow4dark / Wikimedia Commons (CC0)",
+      "visuals": [
+        "n126-1",
+        "n126-2",
+        "n126-3",
+        "n126-4",
+        "n126-5"
+      ],
+      "star": "insan",
+      "hook": "Year-end lists are out: Hileli by manifest and Ajda Pekkan is the most played song of 2026 in Türkiye on Spotify",
+      "send_to": "the friend you went to the concert with",
+      "subjects": [
+        "yılın enleri",
+        "=manifest"
+      ],
+      "sources": [
+        "https://serbestiyet.com/haberler/kultur-sanat/turkiyenin-2026da-en-cok-dinledigi-sarki-manifestin-ajda-pekkanla-soyledigi-hileli-254898/",
+        "https://tr.euronews.com/kultur/2026/09/08/spotify-turkiyede-2026-yazinin-en-cok-dinlenen-sarkisi-hileli"
+      ],
+      "design": {
+        "tried": [
+          "cumle",
+          "tabela",
+          "katalog"
+        ],
+        "why": "questions need big words; the real band opens and closes it"
+      },
+      "notes": "Pick 101: her wish is a carousel with questions about pop music. She wants to talk about a draft first. The place is the open one of N49; if yes, N49 is retired.",
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null
+    },
+    {
+      "id": "N127",
+      "date": "2027-01-03",
+      "time": "16:04",
+      "desk": "repost",
+      "format": "post",
+      "title": "“Yok ya, sürpriz falan yok. Normal gel.” (doğum günü balonu)",
+      "caption_tr": "pastayı da ben taşıyacakmışım.\n\nFotoğraf: @denizsabuncu",
+      "visuals": [
+        "n127-1"
+      ],
+      "star": "insan",
+      "send_to": "the friend who organises every surprise party and gives it away",
+      "subjects": [
+        "doğum günü",
+        "sürpriz"
+      ],
+      "design": {
+        "tried": [
+          "altyazi",
+          "etiket",
+          "balon"
+        ],
+        "why": "it is a sentence said on the phone, so it reads like a subtitle; the balloons stay free"
+      },
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null
+    },
+    {
+      "id": "N128",
+      "date": "2027-01-11",
+      "time": "09:18",
+      "desk": "repost",
+      "format": "post",
+      "title": "Kahvesini içmiş olan, henüz içmemiş olan. (gülen bardak, kara kedi)",
+      "caption_tr": "ikincisine on ikiden önce soru sormayın.\n\nFotoğraf: @sami_ucan",
+      "visuals": [
+        "n128-1"
+      ],
+      "star": "hayvan",
+      "send_to": "the colleague nobody talks to before the first coffee",
+      "subjects": [
+        "kahve",
+        "pazartesi"
+      ],
+      "design": {
+        "tried": [
+          "bolu",
+          "serif",
+          "duz"
+        ],
+        "why": "the cup and the cat answer each other, one half each"
+      },
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null
     }
   ]
 }
