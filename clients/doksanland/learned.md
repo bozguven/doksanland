@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-29T10:11:10.030Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-29T10:39:06.545Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 14. Followers: 13. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -11,7 +11,7 @@ Middle post: 74.2 sends, 0.0 saves, 448.2 likes per 1,000 reached.
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | konuk | 1 | 1230.8 | 0.0 | 13 | hint only |
-| magazin | 1 | 545.5 | 0.0 | 11 | hint only |
+| magazin | 1 | 500.0 | 0.0 | 12 | hint only |
 | trend | 2 | 230.8 | 0.0 | 13 | hint only |
 | mizah | 2 | 228.1 | 0.0 | 66 | hint only |
 | gundem | 4 | 134.9 | 0.0 | 70 | hint only |
@@ -31,7 +31,7 @@ Middle post: 74.2 sends, 0.0 saves, 448.2 likes per 1,000 reached.
 
 | Look | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| grafik | 1 | 545.5 | 0.0 | 11 | hint only |
+| grafik | 1 | 500.0 | 0.0 | 12 | hint only |
 | foto | 8 | 143.7 | 0.0 | 14 | fair |
 | klip | 5 | 59.3 | 0.0 | 108 | fair |
 
@@ -47,7 +47,7 @@ Middle post: 74.2 sends, 0.0 saves, 448.2 likes per 1,000 reached.
 
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| yazi | 1 | 545.5 | 0.0 | 11 | hint only |
+| yazi | 1 | 500.0 | 0.0 | 12 | hint only |
 | hayvan | 7 | 391.3 | 0.0 | 13 | fair |
 | insan | 2 | 143.7 | 0.0 | 26 | hint only |
 | esya | 3 | 18.9 | 0.0 | 114 | hint only |
@@ -80,7 +80,7 @@ Middle post: 74.2 sends, 0.0 saves, 448.2 likes per 1,000 reached.
 ## Best
 
 - N56 "Aralık / ayının / uzunluk. (uzun köpek, yapay zeka)" (konuk, carousel): 1230.8 sends, reach 13
-- N72 "Dünyanın en iyi iki kadın voleybolcusu: %100 Türkiye" (magazin, post): 545.5 sends, reach 11
+- N72 "Dünyanın en iyi iki kadın voleybolcusu: %100 Türkiye" (magazin, post): 500.0 sends, reach 12
 - N41 "Hogwarts mektubunuz dağıtıma çıktı (baykuş)" (gundem, reel, Sugar Plum Fairy 15s): 500.0 sends, reach 12
 - N53 "“Sana ne mesajlar geliyordur.” “Gelirken ekmek al.” (Afgan tazısı)" (trend, carousel): 461.5 sends, reach 13
 - N02 "Yetersiz bakiye (kedi)" (mizah, post): 391.3 sends, reach 23
