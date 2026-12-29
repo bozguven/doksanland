@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T22:41:00.224Z",
+ "at": "2026-12-29T23:11:14.861Z",
  "followers": 13,
  "posts_count": 22,
  "account": {
   "d7": {
-   "views": 3388,
-   "reach": 1018,
+   "views": 3397,
+   "reach": 1024,
    "accounts_engaged": 24,
    "total_interactions": 394,
    "profile_views": 264,
@@ -13,8 +13,8 @@
    "saves": 22
   },
   "d30": {
-   "views": 3388,
-   "reach": 1018,
+   "views": 3397,
+   "reach": 1024,
    "accounts_engaged": 24,
    "total_interactions": 394,
    "profile_views": 264,
@@ -23,11 +23,11 @@
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 1712,
-    "FOLLOWER": 1676
+    "FOLLOWER": 1676,
+    "NON_FOLLOWER": 1721
    },
    "reach": {
-    "NON_FOLLOWER": 1014,
+    "NON_FOLLOWER": 1021,
     "FOLLOWER": 11
    }
   }
@@ -82,8 +82,8 @@
    "day": "2026-12-29",
    "followers": 13,
    "posts": 22,
-   "views": 996,
-   "reach": 455,
+   "views": 1005,
+   "reach": 460,
    "interactions": 103,
    "visits": 42
   },
@@ -105,7 +105,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 6,
-   "views": 16,
+   "views": 17,
    "shares": 0,
    "saves": 1
   },
@@ -114,10 +114,10 @@
    "permalink": "https://www.instagram.com/p/DhiiC1pHiXB/",
    "type": "CAROUSEL_ALBUM",
    "at": "2026-12-29T16:42:26+0000",
-   "likes": 5,
+   "likes": 6,
    "comments": 0,
    "reach": 8,
-   "views": 31,
+   "views": 32,
    "shares": 6,
    "saves": 0
   },
@@ -140,8 +140,8 @@
    "at": "2026-12-29T11:07:24+0000",
    "likes": 4,
    "comments": 2,
-   "reach": 449,
-   "views": 646,
+   "reach": 456,
+   "views": 656,
    "shares": 23,
    "saves": 1
   },
