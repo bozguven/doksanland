@@ -2034,14 +2034,6 @@
   "photo": "eski-telefonlar",
   "text": "Bir yıl kullanılmayan\ntelefon kapatılıyormuş.\nÇekmecedekilere\nnasıl söyleyeceğiz?",
   "at": "bottom",
-  "type": "dar"
- },
- {
-  "id": "n92-2",
-  "format": "post",
-  "photo": "eski-telefon-yigin",
-  "text": "Bir yıl kullanılmayan\ntelefon kapatılıyormuş.\nÇekmecedekilere\nnasıl söyleyeceğiz?",
-  "at": "bottom",
   "type": "etiket"
  },
  {
@@ -2051,14 +2043,6 @@
   "text": "“Neyin var?”\n“Yok bir şeyim.”",
   "at": "bottom",
   "type": "altyazi"
- },
- {
-  "id": "n124-2",
-  "format": "post",
-  "photo": "tablo-caillebotte-koltuk",
-  "text": "“Neyin var?”\n“Yok bir şeyim.”",
-  "at": "top",
-  "type": "serif"
  },
  {
   "id": "n125-1-text",
@@ -2074,7 +2058,7 @@
   "format": "post",
   "photo": "manifest-bursa",
   "text": "2026’nın enlerini\nlisteler seçti.\nSıra bizde.",
-  "at": "top",
+  "at": "bottom",
   "type": "manset"
  },
  {

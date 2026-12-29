@@ -5030,11 +5030,11 @@
       ],
       "design": {
         "tried": [
-          "dar",
           "etiket",
+          "dar",
           "altyazi"
         ],
-        "why": "the pile of phones carries the joke, the line stays below them"
+        "why": "white labels stay readable over so many small phones; big capitals covered them"
       }
     },
     {
