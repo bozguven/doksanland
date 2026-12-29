@@ -564,6 +564,14 @@
    "at": "2026-12-30 09:20",
    "how": "Look at new picks and the main chat for the video of the one-man band. File there: register it in clips.json (owner and page as on pick 110 and in the private inbox), real sound, his line 'Müdürümün benden beklediği performans.', then editor, gate, autopilot. No answer: keep pick 109 open. A Reel with a free clip of another one-man band is only made when he chooses it.",
    "state": "planned"
+  },
+  {
+   "id": "old-phones-check",
+   "name": "Old phones post (N92): anything new about the rule since 1 January?",
+   "desk": "haklar",
+   "at": "2027-01-03 07:52",
+   "how": "Open one source, look at the caption, write the gate, clear needs, autopilot. Goes out 11:38 Paris time.",
+   "state": "planned"
   }
  ],
  "ran": {
