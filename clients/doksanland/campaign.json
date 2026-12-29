@@ -6495,31 +6495,25 @@
       "id": "N129",
       "date": "2027-01-09",
       "time": "13:23",
-      "desk": "magazin",
+      "desk": "yasam",
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "Konserin kameramanı: önümdeki kişi. (manifest, gerçek fotoğraf)",
-      "caption_tr": "şarkıyı duydum, sahneyi onun ekranından izledim.\n\nmanifest konseri, haziran 2026.\nFotoğraf: Shadow4dark / Wikimedia Commons (CC0)",
+      "title": "Konserin kameramanı: önümdeki kişi. (konser, telefon)",
+      "caption_tr": "şarkıyı duydum, sahneyi onun ekranından izledim.",
       "visuals": [
         "n129-1"
       ],
       "credit": null,
       "needs": [
-        "Rights gate: legal news about the band. A headline (elipshaber.com, date not seen) says its managers were arrested and the band cried on stage; the six members got a deferred sentence in December 2025 for their dance on stage, which is what this picture shows. Open that story, read its date and what became of it. If it is recent or still open: no post, use the line with a concert photo without a famous band. If it is long settled: back to the gate with two sources."
+        "Another concert photo without a famous band (the band's managers were arrested and the news is still told; checked 29 Dec 2026): the phone of the person in front must be big in the picture. To look at on Pexels: 2883051, 17964711, 23856859, 22857359. Then render, editor, rights gate"
       ],
       "status": "draft",
       "approval": null,
       "star": "insan",
-      "hook": "manifest had the most played song of 2026 in Türkiye (Hileli, with Ajda Pekkan)",
       "send_to": "the friend you went to the concert with",
       "subjects": [
-        "=manifest",
         "konser"
-      ],
-      "sources": [
-        "https://serbestiyet.com/haberler/kultur-sanat/turkiyenin-2026da-en-cok-dinledigi-sarki-manifestin-ajda-pekkanla-soyledigi-hileli-254898/",
-        "https://tr.euronews.com/kultur/2026/09/08/spotify-turkiyede-2026-yazinin-en-cok-dinlenen-sarkisi-hileli"
       ],
       "design": {
         "tried": [
