@@ -6580,18 +6580,16 @@
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "Barney, babasını Hogwarts’ta müdür görünce: “Hani ehliyet hocasıydın?”",
-      "caption_tr": "arkadaşlarına turne menajeri diye anlatmıştı.\n\nJohn Lithgow yeni Harry Potter dizisinde Dumbledore’u oynuyor. How I Met Your Mother’da Barney’nin babasıydı.\nGörüntü: CBS, How I Met Your Mother",
+      "title": "Barney’nin babası iş bulmuş: “Hogwarts” (mesajlar)",
+      "caption_tr": "emekliliğine iki yıl vardı.\n\nJohn Lithgow, How I Met Your Mother’da Barney’nin babasıydı, ehliyet hocasıydı. Yeni Harry Potter dizisinde Dumbledore’u oynuyor.",
       "visuals": [
-        "n130-1"
+        "n130-2"
       ],
       "credit": null,
-      "needs": [
-        "Editor: The line about the driving teacher is good, but the father, the person the joke is about, is not in the picture. Whoever does not remember the episode sees a man in a dark kitchen. One change: a brighter still of the same episode with son and father together."
-      ],
+      "needs": [],
       "status": "draft",
       "approval": null,
-      "star": "insan",
+      "star": "yazi",
       "hook": "The new Harry Potter series is on: John Lithgow plays Dumbledore, and everybody remembers him as Barney's father",
       "send_to": "the friend who has watched How I Met Your Mother four times",
       "subjects": [
@@ -6605,13 +6603,13 @@
       ],
       "design": {
         "tried": [
+          "sohbet",
           "altyazi",
-          "bolu",
-          "etiket"
+          "bolu"
         ],
-        "why": "it is a scene from a series, so the line reads like its subtitle"
+        "why": "told as messages it is clear for people who know only one of the two series, and it needs no still"
       },
-      "notes": "Bertuğ's pick 103, screenshot of 29 Dec 2026. The shared post puts two stills side by side with another line. Ours: another picture (CBS promo), another joke (the career jump). No still of the new series: HBO was asked on 27 Dec and we wait for its yes.",
+      "notes": "Bertuğ's pick 103, screenshot of 29 Dec 2026. The shared post puts two stills side by side. Ours: another form and another joke (the career jump). The still from the bar is sold by Getty, HBO was asked on 27 Dec and we wait for its yes, John Lithgow's free photos are CC BY-SA only: so messages, no picture of anybody.",
       "decision": {
         "verdict": "later",
         "by": "genel-yayin-yonetmeni",

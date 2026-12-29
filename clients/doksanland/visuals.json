@@ -2123,12 +2123,38 @@
   "zoom": 1.05
  },
  {
-  "id": "n130-1",
+  "id": "n130-2",
   "format": "post",
-  "photo": "barney-baba",
-  "text": "Barney, babasını\nHogwarts’ta müdür\ngörünce: “Hani\nehliyet hocasıydın?”",
-  "at": "bottom",
-  "type": "altyazi",
-  "focus": "82% 50%"
+  "text": "Barney’nin babası\niş bulmuş.",
+  "screen": {
+   "name": "Babam",
+   "who": "çevrimiçi",
+   "solo": true
+  },
+  "chat": [
+   {
+    "day": "3 Ocak Pazar"
+   },
+   {
+    "say": "Oğlum iş buldum. Okul müdürlüğü",
+    "at": "19:21"
+   },
+   {
+    "me": "baba sen ehliyet hocasısın",
+    "at": "19:22"
+   },
+   {
+    "me": "hangi okul",
+    "at": "19:22"
+   },
+   {
+    "say": "Hogwarts",
+    "at": "19:24"
+   },
+   {
+    "say": "Servisi yokmuş, trenle gidip geleceğim",
+    "at": "19:26"
+   }
+  ]
  }
 ]
