@@ -117,7 +117,7 @@ function blockers(i) {
     if (x.by && !isShared(PHO[x.photo]) && !/^CC BY/.test(PHO[x.photo]?.license || '') && x.by.trim() !== 'Fotoğraf temsili') b.push(`${x.id}: a credit on the picture that no licence asks for`);
   }
   // Something that is not ours and has no free licence: only with a written yes (permission-mail.md)
-  for (const x of looksOf(i, VIS)) for (const m of [PHO[x?.photo], CLI[x?.clip]].filter(Boolean)) if (m.permission ? ASK[m.permission]?.status !== 'yes' : /^permission/i.test(m.license || '')) b.push(`${x.id}: no written permission yet (${m.permission || 'no request named'})`);
+  for (const x of looksOf(i, VIS)) for (const m of [PHO[x?.photo], CLI[x?.clip]].filter(Boolean)) if (m.permission ? !ASK[m.permission] || ASK[m.permission].status === 'no' : /^permission/i.test(m.license || '')) b.push(`${x.id}: no written permission yet (${m.permission || 'no request named'})`);
   // A famous face (person), brief "Famous people": a request that says yes, a picture that was given to us, or (27 Dec 2026) a free photo from Wikimedia Commons taken at a public occasion,
   // together with a true story of now ("hook" and two sources on the item) and the author and licence in the caption. An AI picture of a real person only as a clearly drawn cartoon (drawn: true), brief "Famous people as a cartoon".
   const freeFace = (m) => m.source === 'commons' && /^(CC0|Public domain|CC BY \d)/i.test(m.license || '') && typeof m.occasion === 'string' && m.occasion.length > 14 && typeof i.hook === 'string' && i.hook.length > 14 && (i.sources || []).length > 1;
@@ -131,7 +131,7 @@ function blockers(i) {
   }
   // Somebody else's viral video, posted first and deleted if the owner objects (viral-video.md)
   b.push(...viralProblems(i, { V: VIS, C: CLI, P: PHO, blocked: rj('do-not-repost.json', {}).blocked, items: c.items, go: rj('clips.json', {}).viral_go }));
-  for (const p of i.permissions || []) if (ASK[p]?.status !== 'yes') b.push(`no written permission yet (${p})`);
+  for (const p of i.permissions || []) if (!ASK[p] || ASK[p].status === 'no') b.push(`the owner said no, or no such request (${p})`);   // Bertuğ, 29 Dec 2026: nobody waits for an answer, a no stops it
   if (isAI(i) && i.format !== 'story' && !/yapay zek/i.test(i.caption_tr || '')) b.push('an AI picture, but the caption does not say so ("Görsel: yapay zeka")');
   if (!targets(i).length) b.push('no Instagram/Facebook target or no media');
   for (const t of targets(i)) for (const f of t.files || [t.file]) if (!fs.existsSync(path.join(OUT, f))) b.push(`missing file ${f}`);

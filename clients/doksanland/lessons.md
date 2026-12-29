@@ -11,6 +11,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 29 Dec 2026: "do this for everyone everypost even tho we asked overrule and start using if we receive a no then you delete it." Nobody waits for an answer, also not for the five asked before 28 December. A no deletes at once.
 - 29 Dec 2026, after a chat was made instead of the bar scene he wanted, and jokes instead of the second chooser's questions: "you do as we say… You will use this scene. Everyone does so you will use it." Creators' ideas are made as asked (brief, "The two creators"). Write the wish down as a list and hold the finished post against it.
 - 29 Dec 2026, on the concert post with manifest (N129), stopped because of the arrest of the band's managers: "manifest i overrrule this decision share it". News about somebody around a famous person is no stop by itself when the joke is not about it. Sad or legal news about the person: still ask him.
 - 28 Dec 2026, on drafts named in a message: "where are these drafts cant find them… one section on artifact just for drafts with a comment section". Drafts now have their own page in the control room. When you name a draft to him, link that page, and put its picture there first.

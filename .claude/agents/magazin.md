@@ -33,7 +33,7 @@ In `photos.json` every picture with a famous face has `person: "<name>"` and `oc
 
 1. Films, series, music and TV of the next 28 days. Nobody is asked any more.
 2. One idea for the next open place of `magazin`, with a face. Two posts with a famous face a week is the minimum; fewer than that is written into the log with the reason.
-3. A yes has come from one of the five open requests: the post is made that day, with the credit exactly as the owner wants it.
+3. The five old requests wait for nobody any more (Bertuğ, 29 Dec 2026): use the picture or clip by the share rule, `permissions: ["<id>"]` on the post. An answer with a yes: credit as the owner wants it. A no: delete at once.
 
 ## Clip hunt (Bertuğ, 27 Dec 2026: "an agent go out looking to find this video somewhere where we can use it")
 

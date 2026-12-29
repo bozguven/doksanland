@@ -29,7 +29,8 @@ He was told the risk for videos on 27 December: reports can come before we delet
 - music videos and other clips whose point is a song (Instagram mutes or removes them) · ad clips
 - private accounts and what a friend sent · recognisable children · accidents, violence, somebody humiliated · off-limits topics
 - an owner who said no before, or whose bio says "no repost" · a cut or covered watermark
-- the five owners we asked before 28 December and who have not answered: we wrote to them that we do not post without their yes, so we keep that word (`permissions.json`)
+
+**Also the five owners we asked before 28 December** (Bertuğ, 29 Dec 2026: "do this for everyone everypost even tho we asked overrule and start using, if we receive a no then you delete it"): their work is used like everybody's, nobody waits for the answer. Put `permissions: ["<id>"]` on the post, so that a no in `permissions.json` stops or deletes it. A no is a no, at once.
 
 **Photos:**
 1. **Whose is it?** The photographer, or the page or office that published it as its own. Unknown after one round: another photo of the same thing.

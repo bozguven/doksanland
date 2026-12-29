@@ -2,6 +2,7 @@
 
 > **Off since 28 December 2026.** Bertuğ: "stop worrying about… getting permissions and start sharing everything". No new requests, no reminders, by mail or message: other people's work goes by the share rule (`viral-video.md`).
 > What stays from this file: read the answers in the five open conversations, act on every yes and no, and delete at once when an owner objects ("Deleting"). The rest is history.
+> **29 Dec 2026:** the five owners' work is used without waiting for the answer (Bertuğ, 29 Dec 2026: "do this for everyone everypost even tho we asked overrule and start using, if we receive a no then you delete it"). Where the text below says "not before a written yes", this newer rule counts.
 
 His words: "if it's not a parody we must ask for the right", "a coordination between rights and safety and the editor in chief" and "every time it sends the email to ask and checks it and tells the editor in chief so it posts".
 Desk: **Haklar ve Güvenlik**. The list of all requests: `permissions.json` (`node tools/permissions.mjs`).

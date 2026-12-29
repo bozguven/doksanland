@@ -69,7 +69,7 @@ if (a1 === 'add') {
   if (a2 === 'yes' && !(a3 || a.scope)) throw new Error('a yes needs its scope: what exactly, where, until when');
   a.status = a2; if (a2 === 'sent') a.sent ||= today; else a.answered = today; if (a3) a.scope = a3; wr('permissions.json', j);
   if (a2 === 'yes') job(`place-${a.id}`, `${a.owner} said yes: post it`, 'yonetmen', `Allowed: ${a.scope}. Next open place, today if the subject is of today. Photo entry with permission: "${a.id}", then the gate as always.`);
-  if (a2 === 'no' || a2 === 'silent') {
+  if (a2 === 'no') {   // silence is no reason to stop a post any more (Bertuğ, 29 Dec 2026)
     const P = rd('photos.json').photos || {}, C = rd('clips.json').clips || {}, V = Object.fromEntries(rd('visuals.json').map((v) => [v.id, v]));
     const uses = (i) => (i.permissions || []).includes(a.id) || (i.visuals || []).some((q) => { const v = V[String(q).replace(/^video:/, '')] || V[q]; return P[v?.photo]?.permission === a.id || C[v?.clip]?.permission === a.id; });
     const h = pull(uses, `${a.owner} did not allow it`); if (h.length) job(`refill-${a.id}`, `Fill the place of ${h.join(', ')}: ${a.owner} said no`, 'yonetmen', 'Our own version, or the next post of the stock.');
@@ -77,6 +77,6 @@ if (a1 === 'add') {
 }
 for (const a of j.asks) {
   const days = a.sent ? age(a.sent) : 0;
-  const step = a.status === 'draft' ? (a.via === 'dm' ? 'send the first message in his Chrome (permission-mail.md, "No address")' : 'send the mail now') : a.status === 'sent' ? (days >= 21 ? 'no answer in 21 days: set silent' : days >= 7 && !a.reminded && a.via !== 'dm' ? 'no reminder any more, only read' : a.via === 'dm' ? `read the answers: node tools/permissions.mjs talk ${a.id}` : 'check the thread for an answer') : a.status === 'yes' ? `allowed: ${a.scope}. Look for a change of mind in the thread` : 'not used';
+  const step = a.status === 'silent' ? 'no answer: used by the share rule, a later no deletes it' : a.status === 'draft' ? (a.via === 'dm' ? 'send the first message in his Chrome (permission-mail.md, "No address")' : 'send the mail now') : a.status === 'sent' ? (days >= 21 ? 'no answer in 21 days: set silent' : days >= 7 && !a.reminded && a.via !== 'dm' ? 'no reminder any more, only read' : a.via === 'dm' ? `read the answers: node tools/permissions.mjs talk ${a.id}` : 'use it by the share rule (permissions: ["' + a.id + '"] on the post); check the thread for a no') : a.status === 'yes' ? `allowed: ${a.scope}. Look for a change of mind in the thread` : 'not used';
   console.log(`${a.status.padEnd(6)} ${a.id}: ${a.work} (${a.owner}) → ${step}`);
 }
