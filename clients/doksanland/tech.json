@@ -1,7 +1,7 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-29T13:33:43.899Z",
- "errors": 0,
+ "at": "2026-12-29T18:26:03.682Z",
+ "errors": 1,
  "findings": [
   {
    "level": "note",
@@ -10,7 +10,7 @@
   },
   {
    "level": "note",
-   "what": "lessons.md is long (24 KB)",
+   "what": "lessons.md is long (25 KB)",
    "fix": "Merge old lines, keep the meaning"
   },
   {
@@ -25,13 +25,121 @@
   },
   {
    "level": "note",
-   "what": "the branches could not be read: Bad credentials"
+   "what": "the job photo-search failed 5 times in 24 hours, but works again"
+  },
+  {
+   "level": "note",
+   "what": "the job publish failed 3 times in 24 hours, but works again"
+  },
+  {
+   "level": "error",
+   "what": "the job render failed the last time (2026-12-29T14:36)",
+   "fix": "https://github.com/bozguven/doksanland/actions/runs/52542982884"
+  },
+  {
+   "level": "note",
+   "what": "the job trends failed 23 times in 24 hours, but works again"
+  },
+  {
+   "level": "note",
+   "what": "the job viral failed 11 times in 24 hours, but works again"
   }
  ],
  "numbers": {
-  "posts_ready_3_days": 17,
+  "posts_ready_3_days": 15,
   "stock": 4,
   "ai_share": 13
  },
- "jobs": {}
+ "jobs": {
+  "ai-image-pro": {
+   "runs": 0,
+   "failed": 0,
+   "last": "success"
+  },
+  "ai-image": {
+   "runs": 0,
+   "failed": 0,
+   "last": "success"
+  },
+  "art-search": {
+   "runs": 0,
+   "failed": 0,
+   "last": "success"
+  },
+  "audio": {
+   "runs": 2,
+   "failed": 0,
+   "last": "success"
+  },
+  "clip-look": {
+   "runs": 7,
+   "failed": 0,
+   "last": "success"
+  },
+  "community": {
+   "runs": 298,
+   "failed": 0,
+   "last": "success"
+  },
+  "face-search": {
+   "runs": 4,
+   "failed": 0,
+   "last": "success"
+  },
+  "peers": {
+   "runs": 6,
+   "failed": 0,
+   "last": "success"
+  },
+  "photo-search": {
+   "runs": 15,
+   "failed": 5,
+   "last": "success"
+  },
+  "publish": {
+   "runs": 291,
+   "failed": 3,
+   "last": "success"
+  },
+  "radar": {
+   "runs": 291,
+   "failed": 0,
+   "last": "success"
+  },
+  "render": {
+   "runs": 34,
+   "failed": 7,
+   "last": "failure"
+  },
+  "stats": {
+   "runs": 54,
+   "failed": 1,
+   "last": "success"
+  },
+  "tech": {
+   "runs": 2,
+   "failed": 0,
+   "last": "success"
+  },
+  "token-test": {
+   "runs": 0,
+   "failed": 0,
+   "last": "success"
+  },
+  "trends": {
+   "runs": 44,
+   "failed": 23,
+   "last": "success"
+  },
+  "try-audio": {
+   "runs": 13,
+   "failed": 2,
+   "last": "success"
+  },
+  "viral": {
+   "runs": 49,
+   "failed": 11,
+   "last": "success"
+  }
+ }
 }
