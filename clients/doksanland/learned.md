@@ -1,81 +1,81 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-29T10:40:58.518Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-29T11:11:27.269Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 14. Followers: 13. "Sends" = shares per 1,000 people reached, the number that decides.
 
-Middle post: 74.2 sends, 0.0 saves, 448.2 likes per 1,000 reached.
+Middle post: 74.2 sends, 57.5 saves, 448.2 likes per 1,000 reached.
 
 ## Desk
 
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| konuk | 1 | 1230.8 | 0.0 | 13 | hint only |
-| magazin | 1 | 500.0 | 0.0 | 12 | hint only |
-| trend | 2 | 230.8 | 0.0 | 13 | hint only |
-| mizah | 2 | 228.1 | 0.0 | 66 | hint only |
-| gundem | 4 | 134.9 | 0.0 | 70 | hint only |
-| nostalji | 1 | 71.4 | 0.0 | 14 | hint only |
-| yapay | 2 | 47.9 | 0.0 | 113 | hint only |
-| yasam | 1 | 17.5 | 0.0 | 114 | hint only |
+| konuk | 1 | 1230.8 | 76.9 | 13 | hint only |
+| magazin | 1 | 500.0 | 83.3 | 12 | hint only |
+| trend | 2 | 230.8 | 76.9 | 13 | hint only |
+| mizah | 2 | 228.1 | 26.4 | 66 | hint only |
+| gundem | 4 | 134.9 | 23.0 | 70 | hint only |
+| nostalji | 1 | 71.4 | 71.4 | 14 | hint only |
+| yapay | 2 | 47.9 | 40.8 | 113 | hint only |
+| yasam | 1 | 17.5 | 8.8 | 114 | hint only |
 
 ## Format
 
 | Format | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| carousel | 4 | 336.0 | 0.0 | 14 | hint only |
-| post | 5 | 76.9 | 0.0 | 13 | fair |
-| reel | 5 | 59.3 | 0.0 | 108 | fair |
+| carousel | 4 | 336.0 | 74.2 | 14 | hint only |
+| post | 5 | 76.9 | 76.9 | 13 | fair |
+| reel | 5 | 59.3 | 9.3 | 108 | fair |
 
 ## Look
 
 | Look | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| grafik | 1 | 500.0 | 0.0 | 12 | hint only |
-| foto | 8 | 143.7 | 0.0 | 14 | fair |
-| klip | 5 | 59.3 | 0.0 | 108 | fair |
+| grafik | 1 | 500.0 | 83.3 | 12 | hint only |
+| foto | 8 | 143.7 | 74.2 | 14 | fair |
+| klip | 5 | 59.3 | 9.3 | 108 | fair |
 
 ## Lettering
 
 | Lettering | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| film | 1 | 1230.8 | 0.0 | 13 | hint only |
-| duz | 11 | 71.4 | 0.0 | 23 | fair |
-| serif | 1 | 0.0 | 9.8 | 102 | hint only |
+| film | 1 | 1230.8 | 76.9 | 13 | hint only |
+| duz | 11 | 71.4 | 43.5 | 23 | fair |
+| serif | 1 | 0.0 | 19.6 | 102 | hint only |
 
 ## Who plays in it
 
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| yazi | 1 | 500.0 | 0.0 | 12 | hint only |
-| hayvan | 7 | 391.3 | 0.0 | 13 | fair |
-| insan | 2 | 143.7 | 0.0 | 26 | hint only |
-| esya | 3 | 18.9 | 0.0 | 114 | hint only |
-| yer | 1 | 0.0 | 9.8 | 102 | hint only |
+| yazi | 1 | 500.0 | 83.3 | 12 | hint only |
+| hayvan | 7 | 391.3 | 76.9 | 13 | fair |
+| insan | 2 | 143.7 | 51.6 | 26 | hint only |
+| esya | 3 | 18.9 | 8.8 | 114 | hint only |
+| yer | 1 | 0.0 | 19.6 | 102 | hint only |
 
 ## Whose work
 
 | Whose work | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| ours | 14 | 74.2 | 0.0 | 19 | good |
+| ours | 14 | 74.2 | 57.5 | 19 | good |
 
 ## Music
 
 | Music | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| Sugar Plum Fairy 15s | 1 | 500.0 | 0.0 | 12 | hint only |
-| March of the Toy Soldiers | 1 | 64.8 | 0.0 | 108 | hint only |
-| Pomp And Circumstance | 1 | 59.3 | 0.0 | 118 | hint only |
-| Beethoven Symphony No. 5 10s | 1 | 17.5 | 0.0 | 114 | hint only |
-| Vivaldi's Winter, second movement | 1 | 0.0 | 9.8 | 102 | hint only |
+| Sugar Plum Fairy 15s | 1 | 500.0 | 83.3 | 12 | hint only |
+| March of the Toy Soldiers | 1 | 64.8 | 9.3 | 108 | hint only |
+| Pomp And Circumstance | 1 | 59.3 | 8.5 | 118 | hint only |
+| Beethoven Symphony No. 5 10s | 1 | 17.5 | 8.8 | 114 | hint only |
+| Vivaldi's Winter, second movement | 1 | 0.0 | 19.6 | 102 | hint only |
 
 ## Hour in Istanbul
 
 | Hour in Istanbul | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| 07-11 | 2 | 811.0 | 0.0 | 18 | hint only |
-| 17-21 | 8 | 74.2 | 0.0 | 26 | fair |
-| 11-17 | 4 | 32.4 | 0.0 | 58 | hint only |
+| 07-11 | 2 | 811.0 | 60.2 | 18 | hint only |
+| 17-21 | 8 | 74.2 | 48.9 | 26 | fair |
+| 11-17 | 4 | 32.4 | 48.3 | 58 | hint only |
 
 ## Best
 
