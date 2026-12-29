@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T08:11:12.570Z",
+ "at": "2026-12-29T08:41:21.939Z",
  "followers": 12,
  "posts_count": 17,
  "account": {
@@ -23,8 +23,8 @@
   },
   "who": {
    "views": {
-    "FOLLOWER": 1289,
-    "NON_FOLLOWER": 1103
+    "NON_FOLLOWER": 1103,
+    "FOLLOWER": 1289
    },
    "reach": {
     "NON_FOLLOWER": 595,
@@ -100,7 +100,7 @@
    "likes": 6,
    "comments": 0,
    "reach": 9,
-   "views": 35,
+   "views": 36,
    "shares": 7,
    "saves": 0
   },
@@ -112,7 +112,7 @@
    "likes": 5,
    "comments": 2,
    "reach": 10,
-   "views": 65,
+   "views": 66,
    "shares": 0,
    "saves": 0
   },
@@ -124,7 +124,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 9,
-   "views": 100,
+   "views": 101,
    "shares": 6,
    "saves": 0
   },
@@ -136,7 +136,7 @@
    "likes": 7,
    "comments": 2,
    "reach": 13,
-   "views": 122,
+   "views": 123,
    "shares": 16,
    "saves": 0
   },
@@ -329,7 +329,7 @@
   "N21": {
    "at": "2026-12-28T09:19:34+0000",
    "reach": 9,
-   "views": 28,
+   "views": 30,
    "shares": 0,
    "replies": 0
   }
