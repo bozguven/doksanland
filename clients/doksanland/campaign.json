@@ -6519,11 +6519,12 @@
         "n129-1"
       ],
       "credit": null,
-      "needs": [
-        "Rights gate: one look at the finished picture in the lettering karisik (render was still running on 29 Dec). Words and photo have passed; clear this when the line covers no face or phone and every letter is right."
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T08:32:59Z"
+      },
       "star": "insan",
       "send_to": "the friend you went to the concert with",
       "subjects": [
@@ -6565,8 +6566,8 @@
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-29T08:17:56Z",
-        "note": "Bertuğ overruled the stop himself, project chat 29 Dec 2026, 07:46 UTC, after reading that the managers were arrested: 'Phones are ok but manifest i overrrule this decision share it.' The rest is fine: line and caption are about the person in front, no hint of the case; concert 13 June 2026; author and CC0 read from Commons by face-search. Seen with white labels only, the lettering karisik not yet."
+        "at": "2026-12-29T08:32:59Z",
+        "note": "Bertuğ overruled the stop himself, project chat 29 Dec 2026, 07:46 UTC, after reading that the managers were arrested: 'Phones are ok but manifest i overrrule this decision share it.' The rest is fine: line and caption are about the person in front, no hint of the case; concert 13 June 2026; author and CC0 read from Commons by face-search. Finished picture in the lettering karisik seen at full size: every letter right, no face or phone covered. Licence log of photo-search: manifest-telefon OK, Shadow4dark, CC0."
       },
       "hook": "manifest had the most played song of 2026 in Türkiye (Hileli, with Ajda Pekkan)",
       "sources": [
