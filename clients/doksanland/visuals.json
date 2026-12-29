@@ -913,6 +913,16 @@
   "type": "manset"
  },
  {
+  "id": "n57-1-text",
+  "format": "story",
+  "text": "Dayım:\n“Ben hiç oynamam.”",
+  "at": "bottom",
+  "type": "altyazi",
+  "layer": "text",
+  "photo": "chuck-durgun",
+  "focus": "38% 50%"
+ },
+ {
   "id": "n60-1",
   "format": "story",
   "photo": "yatak-lamba",
@@ -2268,20 +2278,10 @@
   "format": "story",
   "photo": "chuck-durgun",
   "focus": "38% 50%",
-  "text": "“Ben hiç oynamam.”",
+  "text": "Dayım:\n“Ben hiç oynamam.”",
   "at": "bottom",
   "type": "altyazi",
   "layer": "photo"
- },
- {
-  "id": "n57-1-text",
-  "format": "story",
-  "photo": "chuck-durgun",
-  "focus": "38% 50%",
-  "text": "“Ben hiç oynamam.”",
-  "at": "bottom",
-  "type": "altyazi",
-  "layer": "text"
  },
  {
   "id": "n57-2-photo",
