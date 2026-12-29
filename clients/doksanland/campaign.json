@@ -5029,7 +5029,7 @@
         "n92-1"
       ],
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "approval": null,
       "caption_tr": "bir tanesinin şarj aleti bile duruyor.\n\nKural 2024’ten beri var: her telefonun bir yılı kendi son sinyalinden sayılıyor, 1 Ocak’ta toplu kapanma yok. Kapanan telefon yeniden açtırılabiliyor.\nFotoğraf: Gylfi Gylfason / Pexels",
       "credit": null,
@@ -6009,7 +6009,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "approval": null,
       "star": "hayvan",
       "send_to": "the cousin who took a third plate on New Year's Eve",
@@ -6220,7 +6220,7 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "approval": null,
       "decision": {
         "verdict": "yes",
@@ -6269,7 +6269,7 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "approval": null,
       "moved": [
         {
@@ -6286,7 +6286,8 @@
         "why": "The empty stare and the turning wheel are exactly the second after that interview question. It works without sound and without the caption, and everybody has been that cat.",
         "over": "the same idea as a still photo, where nobody waits with the cat",
         "of": "4hokxd"
-      }
+      },
+      "cover_ms": 3500
     },
     {
       "id": "N126",
@@ -6368,7 +6369,7 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "approval": null,
       "decision": {
         "verdict": "yes",
@@ -6408,7 +6409,7 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "approval": null,
       "decision": {
         "verdict": "yes",

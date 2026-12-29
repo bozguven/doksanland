@@ -191,7 +191,7 @@ async function publishInstagram(i, t) {
   } else if (isVideo) {
     // A song only arrives when Instagram fetches the video itself (video_url): with a direct upload it is checked, accepted and then silently lost (N13 and N22, 25 Dec 2026)
     const song = t.kind === 'reel' && i.audio?.id;
-    const params = { media_type: t.kind === 'reel' ? 'REELS' : 'STORIES', ...(song ? { video_url: `${RAW}/${t.file}` } : { upload_type: 'resumable' }), ...aiLabel(i) };
+    const params = { media_type: t.kind === 'reel' ? 'REELS' : 'STORIES', ...(song ? { video_url: `${RAW}/${t.file}` } : { upload_type: 'resumable' }), ...(t.kind === 'reel' && i.cover_ms ? { thumb_offset: i.cover_ms } : {}), ...aiLabel(i) };
     if (t.kind === 'reel') { params.caption = caption(i); params.share_to_feed = true;
       if (i.audio?.id) params.audio_configuration = { audio_id: String(i.audio.id), audio_volume: i.audio.volume || 100, video_volume: i.audio.video_volume || 1 };
       const collab = (i.collaborators || []).filter((x) => /^@?[\w.]+$/.test(x)).map((x) => x.replace('@', ''));
@@ -324,7 +324,7 @@ if (cmd === 'plan') {
   const { ig } = await ids(), soon = args.includes('--soon'), want = args.filter((x) => !x.startsWith('--')), res = [];
   for (const i of c.items.filter((x) => x.format === 'reel' && x.audio?.id && (want.length ? want.includes(x.id) : x.status === 'approved') && (!soon || Date.parse(x.date) < Date.now() + 3 * 864e5))) {
     for (const [name, song] of [['song', i.audio.id], ['second choice', i.audio.alt]].filter((x) => x[1])) try {
-      const k = (await api('POST', `${ig}/media`, { media_type: 'REELS', video_url: `${i.status === 'approved' ? RAW : RAW.replace('publish-media', 'previews')}/${targets(i)[0].file}`, caption: 'test', audio_configuration: { audio_id: String(song), audio_volume: i.audio.volume || 100, video_volume: i.audio.video_volume || 1 } })).id;
+      const k = (await api('POST', `${ig}/media`, { media_type: 'REELS', video_url: `${i.status === 'approved' ? RAW : RAW.replace('publish-media', 'previews')}/${targets(i)[0].file}`, caption: 'test', ...(i.cover_ms ? { thumb_offset: i.cover_ms } : {}), audio_configuration: { audio_id: String(song), audio_volume: i.audio.volume || 100, video_volume: i.audio.video_volume || 1 } })).id;
       await igWait(k); log(`OK   ${i.id} ${name}${name === 'song' ? ` "${i.audio.title}"` : ''} accepted (not published)`); res.push({ id: i.id, name, ok: true });
     } catch (e) { log(`FAIL ${i.id} ${name}: ${e.message}`); res.push({ id: i.id, name, ok: false, why: e.message.slice(0, 120) }); if (!soon) process.exitCode = 1; }
   }

@@ -2119,7 +2119,7 @@
   "text": "Konserin kameramanı:\nönümdeki kişi.",
   "at": "top",
   "type": "duz",
-  "focus": "50% 100%",
-  "zoom": 1.15
+  "focus": "100% 100%",
+  "zoom": 1.05
  }
 ]
