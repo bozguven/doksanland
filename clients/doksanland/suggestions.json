@@ -783,6 +783,13 @@
    "idea": "Talent show for two new bands: a carousel, one picture for the women and one for the men, asking who will get into each group; and a second post asking for name ideas (N142). Made as asked, drafts, the editor decides and picks the days",
    "decided": "2026-12-29",
    "post": "N141"
+  },
+  {
+   "n": 108,
+   "day": "2026-12-29",
+   "state": "idea",
+   "idea": "A trend about a world famous singer, seen in a French copy; he wants the original video. The link alone names no account, so our fetcher cannot open it, and it is not among the singer's own last 24 posts. Waiting for a screenshot that shows the account name; then the original is searched and used as asked",
+   "decided": "2026-12-29"
   }
  ]
 }
