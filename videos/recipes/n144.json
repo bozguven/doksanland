@@ -1,0 +1,38 @@
+{
+ "id": "n144",
+ "clip": "dua-dublin",
+ "shots": [
+  {
+   "clip": "dua-dublin",
+   "start": 0,
+   "sec": 1.8
+  },
+  {
+   "clip": "dua-dublin",
+   "start": 31.7,
+   "sec": 2.3
+  },
+  {
+   "clip": "dua-dublin",
+   "start": 37.0,
+   "sec": 1.7
+  },
+  {
+   "clip": "dua-dublin",
+   "start": 85.8,
+   "sec": 1.4
+  }
+ ],
+ "sec": 7.2,
+ "zoom": 1.45,
+ "focus": 0.8,
+ "focus_y": 0.62,
+ "gamma": 1.15,
+ "lines": [
+  {
+   "v": "n144-1-text",
+   "from": 0,
+   "to": 9
+  }
+ ]
+}

@@ -7490,6 +7490,54 @@
         "at": "2026-12-29",
         "note": "PASS after a caption repair: the photo names its place and month, his district and old street name are out; facts, credit and Turkish hold. Search his name again on 2 January."
       }
+    },
+    {
+      "id": "N144",
+      "date": "2026-12-29",
+      "time": "22:57",
+      "desk": "oneri",
+      "pick": 108,
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "“Bir çay içip kalkarız” dediğimiz yer: (Dua Lipa, gerçek video)",
+      "caption_tr": "kalkan olmadı.\n\ndua lipa ve eşi callum turner dublin’de müzisyenlerin arasına oturmuş, şarkılara eşlik etmiş.\n\nVideo: @cobblestonepubdublin",
+      "visuals": [
+        "video:reel-n144"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
+      "send_to": "the friend with whom one quick tea always ends at midnight",
+      "subjects": [
+        "dua lipa"
+      ],
+      "person": "Dua Lipa",
+      "hook": "Dua Lipa and her husband Callum Turner joined a music session in Dublin on 22 December 2026 and sang along; the house's own video is spreading, the French channel M6 told it on 29 December",
+      "today": "the video is being shared now, M6 posted it this afternoon",
+      "sources": [
+        "https://www.instagram.com/reel/DhQpd8fxp8q/",
+        "https://www.irishcentral.com/culture/entertainment/dua-lipa-dublin",
+        "https://www.instagram.com/reel/DhiMD34JVKS/"
+      ],
+      "audio": {
+        "id": "676669449620906",
+        "title": "Sheepskin and Beeswax",
+        "artist": "Genticorum",
+        "alt": "681623745611917",
+        "source": "Instagram Audio API"
+      },
+      "design": {
+        "tried": [
+          "altyazi",
+          "etiket",
+          "duz"
+        ],
+        "why": "The big plain letters stay readable on the dark coats, and the lettering was not used on a clip for a while"
+      },
+      "notes": "Bertuğ's pick 108. His wish as a list: this Dua Lipa video; not the French copy but the original; without the words on it. Done: the original of the house itself. He left the line open, so it is ours: a 'we' line, not a quote of hers. Moments with a raised glass are left out (off-limits). Music from Instagram's library: the original sound is people singing a song, viral-video.md allows no own_sound with a song."
     }
   ]
 }
