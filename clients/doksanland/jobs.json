@@ -36,13 +36,13 @@
    "id": "follow-daily",
    "name": "Follow 10 to 15 small creators, until we follow 124",
    "desk": "topluluk",
-   "at": "2026-12-29 09:26",
+   "at": "2026-12-30 09:26",
    "needs": "Mac on, Chrome open",
    "how": "scheduled task 'Doksanland: daily follows until 124', Claude in Chrome. Ends itself at 124 First the profiles on the list at the top of follow-list.md (rights gate, Bertuğ's yes of 29 Dec 2026). When 124 is reached and this round ends, ask Bertuğ who looks at those profiles from then on.",
    "repeat": "1 day",
    "state": "planned",
-   "last": "2026-12-28 09:40",
-   "result": "50 of 124"
+   "last": "2026-12-29 09:42",
+   "result": "66 of 124"
   },
   {
    "id": "story-link",
