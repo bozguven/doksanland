@@ -34,7 +34,7 @@ function words(text, bio) {
   console.log(`clip-${key}.txt: ${bio == null ? 'text of the post, no bio' : 'text of the post and bio'}`);
 }
 let after = '', m, n = 0, bio = '';
-for (let k = 0; k < 6 && !m; k++) {
+for (let k = 0; k < (FIND ? 6 : 40) && !m; k++) {   // with a link also an old post: up to 2,000 posts back
   const a = (await get(ig, { fields: `business_discovery.username(${h}){biography,media.limit(50)${after ? `.after(${after})` : ''}{id,caption,timestamp,media_type,media_product_type,permalink,media_url,children{media_type,media_url}}}` }).catch((e) => { if (!/invalid user id/i.test(e.message)) throw e; console.log(`@${h} is not a professional account, trying the backup`); if (FIND) process.exit(1); publicVideo(); })).business_discovery;
   bio = a.biography || ''; const l = a.media?.data || []; n += l.length; m = l.find(fits); after = a.media?.paging?.cursors?.after; if (!after || !l.length) break;
 }
