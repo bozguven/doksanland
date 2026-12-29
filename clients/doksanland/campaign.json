@@ -1,7 +1,7 @@
 {
   "client": "doksanland",
   "timezone": "Europe/Istanbul",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "Restart 24 Dec 2026 with real photos. D-items are retired. N-items are the launch set; nothing publishes unless status is 'approved'.",
   "items": [
     {
@@ -3807,7 +3807,7 @@
     },
     {
       "id": "N58",
-      "date": "2027-01-03",
+      "date": "2027-01-31",
       "time": "18:22",
       "desk": "konuk",
       "pick": 29,
@@ -3822,11 +3822,10 @@
       "credit": null,
       "needs": [],
       "status": "approved",
-      "send_to": "the colleague who has been off since 31 December",
+      "send_to": "the colleague who gets quiet every Sunday evening",
       "subjects": [
         "yarın pazartesi"
       ],
-      "fixed": "Sunday evening, the last one before work starts again",
       "notes": "Idea of the second chooser: a fact everybody knows, announced like urgent news. Our own fact and picture. Sources: only for the wording of real headlines and notices.",
       "sources": [
         "https://www.iscihaber.net/gundem/beklenen-aciklama-geldi-eski-uzman-cavuslar-icin-memuriyet-adimi/194870",
@@ -3851,7 +3850,15 @@
         "why": "The official announcement of a Monday is a good line for the evening before work starts again. The sad dog is the expected picture, so it stays only because the day is right and no other animal stands near it.",
         "over": "N07 on the same day",
         "of": "dn1628"
-      }
+      },
+      "moved": [
+        {
+          "from": "2027-01-03 18:22",
+          "to": "2027-01-31 18:22",
+          "on": "2026-12-29T07:19",
+          "why": "editor, 29 Dec: 4 January already has two posts about going back to work; this line is true every Sunday, and it makes room for N120 and N127"
+        }
+      ]
     },
     {
       "id": "N57",
@@ -4957,7 +4964,8 @@
         "n90-1"
       ],
       "needs": [
-        "Tasarım: a third look or a stronger picture (brighter plate, or a living room with a television, no show frame), then the editor's decision and the rights gate"
+        "Tasarım: a third look or a stronger picture (brighter plate, or a living room with a television, no show frame), then the editor's decision and the rights gate",
+        "Editor: Nothing has changed since the last look: line and caption are good, but the plate is dark and there is no television in the picture, so the joke has to be worked out. It also comes three days after another plate with two spoken lines. A living room with a television, then again."
       ],
       "status": "draft",
       "approval": null,
@@ -4984,7 +4992,14 @@
           "on": "2026-12-28T06:16",
           "why": "Same day as another plate of food with two spoken lines, and it names nothing that belongs to today. The MasterChef final evening would be better once its date is confirmed."
         }
-      ]
+      ],
+      "decision": {
+        "verdict": "later",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T07:18Z",
+        "why": "Nothing has changed since the last look: line and caption are good, but the plate is dark and there is no television in the picture, so the joke has to be worked out. It also comes three days after another plate with two spoken lines. A living room with a television, then again.",
+        "of": "1wdx4fo"
+      }
     },
     {
       "id": "N91",
@@ -5035,7 +5050,16 @@
           "altyazi"
         ],
         "why": "white labels stay readable over so many small phones; big capitals covered them"
-      }
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T07:18Z",
+        "why": "Everybody has that drawer, and the question treats old phones like relatives who must be told gently. The talk is about 1 January, so this evening is its day, and the caption says honestly that nothing closes in one go.",
+        "over": "keeping the evening empty, because this is the talk of the day itself",
+        "of": "1fjc7ks"
+      },
+      "today": "the old phone rule is in the news these days, before 1 January"
     },
     {
       "id": "N93",
@@ -5978,16 +6002,13 @@
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "POV: yılbaşı gecesinden sonra ben (yatan fok)",
+      "title": "Yılbaşı sofrasından ancak bu kadar kalkabildim. (yatan fok)",
       "caption_tr": "“bir tabak daha?” dediler. hayır demek ayıp olurdu.\n\nFotoğraf: Francisco Feliciani / Pexels",
       "visuals": [
-        "n120-1"
+        "n120-2"
       ],
       "credit": null,
-      "needs": [
-        "Photographer's name read on the Pexels page itself (so far only from a search result)",
-        "Editor's decision (also n120-1 or n120-2, see notes), then the rights gate"
-      ],
+      "needs": [],
       "status": "draft",
       "approval": null,
       "star": "hayvan",
@@ -6005,27 +6026,32 @@
         ],
         "why": "white labels look like a line somebody writes on their own video and leave the round body and the face free; the big capitals covered an eye"
       },
-      "notes": "28 Dec, 14:00 UTC: the shared post is visible now. Same feeling, another animal, but its line is nearly our line of n120-1 (a translation of their line is their line). n120-2 has a line of our own: Yılbaşı sofrasından ancak bu kadar kalkabildim. The desk recommends n120-2; the editor chooses, then visuals and title follow. 28 Dec, 14:25 UTC: a wish for the editor: the same morning in a cosy home, a dog asleep on its bag of food, feels more like 1 January than a shore. Two rounds are done, so no third version was made; the editor may order it instead of the seal. 28 Dec, 14:50 UTC: her example shows it exactly: a dog asleep at home with its face still in the food bowl. The bowl tells the whole evening without a line. If the editor orders it: our own licensed photo, not the shared one (its owner is unknown). First version made from the words of the idea only. Good on 1 January only, otherwise it goes. Fourth item of that day beside the open place N49: the editor weighs it against N69 and N35."
+      "notes": "28 Dec, 14:00 UTC: the shared post is visible now. Same feeling, another animal, but its line is nearly our line of n120-1 (a translation of their line is their line). n120-2 has a line of our own: Yılbaşı sofrasından ancak bu kadar kalkabildim. The desk recommends n120-2; the editor chooses, then visuals and title follow. 28 Dec, 14:25 UTC: a wish for the editor: the same morning in a cosy home, a dog asleep on its bag of food, feels more like 1 January than a shore. Two rounds are done, so no third version was made; the editor may order it instead of the seal. 28 Dec, 14:50 UTC: her example shows it exactly: a dog asleep at home with its face still in the food bowl. The bowl tells the whole evening without a line. If the editor orders it: our own licensed photo, not the shared one (its owner is unknown). First version made from the words of the idea only. Good on 1 January only, otherwise it goes. Fourth item of that day beside the open place N49: the editor weighs it against N69 and N35.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T07:19Z",
+        "why": "The roundest possible morning after: a line of our own that says exactly what the picture feels like, for 1 January only.",
+        "over": "the first version with POV",
+        "of": "6um2h6"
+      }
     },
     {
       "id": "N121",
-      "date": "2027-01-11",
-      "time": "17:47",
+      "date": "2027-01-22",
+      "time": "12:38",
       "desk": "konuk",
       "pick": 91,
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "Yaza 161 gün kaldı. Yerimi tuttum. (karlı bank)",
+      "title": "Yaza 150 gün kaldı. Yerimi tuttum. (karlı bank)",
       "caption_tr": "havluyu da serdim. şu an karın altında.\n\nFotoğraf: Ahmet Yüksek / Pexels",
       "visuals": [
         "n121-1"
       ],
       "credit": null,
-      "needs": [
-        "Photographer's name read on the Pexels page itself (so far only from a search result)",
-        "Editor's decision, then the rights gate"
-      ],
+      "needs": [],
       "status": "draft",
       "approval": null,
       "star": "yer",
@@ -6044,7 +6070,22 @@
         ],
         "why": "handwriting reads like a note somebody left on the bench; the big capitals shout a quiet joke, the small quote gets lost, the film title loses the second sentence"
       },
-      "notes": "The number is true on 11 January only: 161 days until 21 June 2027. When the post moves, count again and render again (4 January: 168). Before it goes out, look for snow disasters in the news of that week."
+      "notes": "The number is true on 22 January only: 150 days until 21 June 2027. When the post moves, count again and render again. Before it goes out, look for snow disasters in the news of that week.",
+      "moved": [
+        {
+          "from": "2027-01-11 17:47",
+          "to": "2027-01-22 12:38",
+          "on": "2026-12-29T07:18",
+          "why": "Its week in January was full. On 22 January it is exactly 150 days until 21 June, a number nobody stumbles over, and snow is more likely."
+        }
+      ],
+      "decision": {
+        "verdict": "later",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T07:18Z",
+        "why": "The better of the two summer ideas: a bench in the snow and somebody who has already taken a seat need no explanation. New day 22 January, so the line must say 150 instead of 161, then it is a yes.",
+        "of": "s4p1pz"
+      }
     },
     {
       "id": "N122",
@@ -6067,7 +6108,7 @@
         "Editor's decision: this Reel or the snowy bench N121, never both; then the rights gate",
         "try-audio: does Instagram accept the song"
       ],
-      "status": "draft",
+      "status": "retired",
       "approval": null,
       "star": "yer",
       "send_to": "the friend who starts talking about the summer holiday in January",
@@ -6090,7 +6131,15 @@
         ],
         "why": "a small quiet sentence somebody says to themselves; handwriting is already on the bench, a subtitle would look like somebody in the picture speaks"
       },
-      "notes": "Second way of the same idea as N121: longing instead of snow. Four small free clips, our own cut. The number is true on 11 January only: 161 days until 21 June 2027; another day needs a new count and a new render. Second chooser, 28 Dec: wants real southern places and two or three versions to compare; two rounds are done, the editor decides whether a new cut is worth it."
+      "notes": "Second way of the same idea as N121: longing instead of snow. Four small free clips, our own cut. The number is true on 11 January only: 161 days until 21 June 2027; another day needs a new count and a new render. Second chooser, 28 Dec: wants real southern places and two or three versions to compare; two rounds are done, the editor decides whether a new cut is worth it.",
+      "decision": {
+        "verdict": "no",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T07:18Z",
+        "why": "The same idea as the bench, but weaker: small letters on four holiday pictures, a watermelon that looks staged, and the joke comes only after five seconds. One summer post in January is enough.",
+        "over": "the snowy bench tells it in one look",
+        "of": "1rfvtog"
+      }
     },
     {
       "id": "N123",
@@ -6172,12 +6221,20 @@
       "credit": null,
       "needs": [],
       "status": "draft",
-      "approval": null
+      "approval": null,
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T07:18Z",
+        "why": "The turned head and the folded hands say the opposite of the answer, and every couple knows this talk word for word. The painting plays our life, nobody needs to know the painter.",
+        "over": "the photo of the plate from the same week, whose picture does not carry its line",
+        "of": "yojdug"
+      }
     },
     {
       "id": "N125",
-      "date": "2027-01-05",
-      "time": "19:36",
+      "date": "2027-01-15",
+      "time": "10:47",
       "desk": "konuk",
       "pick": 102,
       "format": "reel",
@@ -6213,7 +6270,23 @@
       "credit": null,
       "needs": [],
       "status": "draft",
-      "approval": null
+      "approval": null,
+      "moved": [
+        {
+          "from": "2027-01-05 19:36",
+          "to": "2027-01-15 10:47",
+          "on": "2026-12-29T07:18",
+          "why": "The evening of 5 January stays open for the talk of that day, and another pick already stands there. A Friday morning in the office is the right hour for a job interview joke."
+        }
+      ],
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T07:18Z",
+        "why": "The empty stare and the turning wheel are exactly the second after that interview question. It works without sound and without the caption, and everybody has been that cat.",
+        "over": "the same idea as a still photo, where nobody waits with the cat",
+        "of": "4hokxd"
+      }
     },
     {
       "id": "N126",
@@ -6255,8 +6328,16 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null
+      "status": "retired",
+      "approval": null,
+      "decision": {
+        "verdict": "no",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T07:18Z",
+        "why": "Two slides are funny, the shower concert and the person filming in front of me, but the other three only ask for votes, and with our few followers nobody answers. On the evening of 1 January the place stays open for the talk of the day. The filming person can come back as one single photo with the real band.",
+        "over": "the open place of that evening is worth more",
+        "of": "p1zppt"
+      }
     },
     {
       "id": "N127",
@@ -6288,7 +6369,15 @@
       "credit": null,
       "needs": [],
       "status": "draft",
-      "approval": null
+      "approval": null,
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T07:18Z",
+        "why": "A man with a giant pink sign over his head says there is no surprise: picture and line meet at first sight and say opposite things. Everybody has the friend who gives every party away. Istanbul, a person and a real photo by somebody else are what the week lacks.",
+        "over": "another photo with an animal on that Sunday",
+        "of": "1t9tk77"
+      }
     },
     {
       "id": "N128",
@@ -6320,7 +6409,53 @@
       "credit": null,
       "needs": [],
       "status": "draft",
-      "approval": null
+      "approval": null,
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T07:18Z",
+        "why": "The smile on the cup against the stare of the cat is understood in one second, and Monday morning is its hour. Two halves are a look we rarely use.",
+        "over": "the two summer posts of the same day",
+        "of": "1sbrkwg"
+      }
+    },
+    {
+      "id": "N129",
+      "date": "2027-01-08",
+      "time": "13:17",
+      "desk": "magazin",
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "title": "Konserin kameramanı: önümdeki kişi. (manifest, gerçek fotoğraf)",
+      "caption_tr": "şarkıyı duydum, sahneyi onun ekranından izledim.\n\nmanifest konseri, haziran 2026.\nFotoğraf: Shadow4dark / Wikimedia Commons (CC0)",
+      "visuals": [
+        "n129-1"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
+      "hook": "manifest had the most played song of 2026 in Türkiye (Hileli, with Ajda Pekkan)",
+      "send_to": "the friend you went to the concert with",
+      "subjects": [
+        "=manifest",
+        "konser"
+      ],
+      "sources": [
+        "https://serbestiyet.com/haberler/kultur-sanat/turkiyenin-2026da-en-cok-dinledigi-sarki-manifestin-ajda-pekkanla-soyledigi-hileli-254898/",
+        "https://tr.euronews.com/kultur/2026/09/08/spotify-turkiyede-2026-yazinin-en-cok-dinlenen-sarkisi-hileli"
+      ],
+      "design": {
+        "tried": [
+          "duz",
+          "karisik",
+          "ufak"
+        ],
+        "why": "the phones at the bottom are the joke, so the line stands above, big and plain"
+      },
+      "notes": "Made from the last picture of the carousel N126, the editor's wish of 29 Dec 2026."
     }
   ]
 }

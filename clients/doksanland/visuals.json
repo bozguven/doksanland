@@ -1996,7 +1996,7 @@
   "id": "n121-1",
   "format": "post",
   "photo": "karli-bank",
-  "text": "Yaza 161 gün kaldı.\nYerimi tuttum.",
+  "text": "Yaza 150 gün kaldı.\nYerimi tuttum.",
   "at": "top",
   "focus": "50% 80%",
   "type": "el"
@@ -2111,5 +2111,15 @@
   "text2": "Henüz\niçmemiş olan",
   "focus2": "100% 62%",
   "zoom2": 2.0
+ },
+ {
+  "id": "n129-1",
+  "format": "post",
+  "photo": "manifest-telefon",
+  "text": "Konserin kameramanı:\nönümdeki kişi.",
+  "at": "top",
+  "type": "duz",
+  "focus": "50% 100%",
+  "zoom": 1.15
  }
 ]
