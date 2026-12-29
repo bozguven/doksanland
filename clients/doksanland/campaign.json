@@ -7507,7 +7507,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "ready",
       "approval": null,
       "star": "insan",
       "send_to": "the friend with whom one quick tea always ends at midnight",
@@ -7537,14 +7537,20 @@
         ],
         "why": "The big plain letters stay readable on the dark coats, and the lettering was not used on a clip for a while"
       },
-      "notes": "Bertuğ's pick 108. His wish as a list: this Dua Lipa video; not the French copy but the original; without the words on it. Done: the original of the house itself. He left the line open, so it is ours: a 'we' line, not a quote of hers. Third cut after the rights gate: only moments without a glass (off-limits), each cropped on its own, the young man beside her kept out as far as possible. Music from Instagram's library: the original sound is people singing a song, viral-video.md allows no own_sound with a song.",
+      "notes": "Bertuğ's pick 108. His wish as a list: this Dua Lipa video; not the French copy but the original; without the words on it. Done: the original of the house itself. He left the line open, so it is ours: a 'we' line, not a quote of hers. Fourth cut after the rights gate: only moments without a glass (off-limits), each cropped on its own, the young man beside her kept out as far as possible. Music from Instagram's library: the original sound is people singing a song, viral-video.md allows no own_sound with a song.",
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
         "at": "2026-12-29T14:14Z",
-        "why": "Third cut, seen by the editor: opens and closes on her singing face, everybody knows the quick tea that never ends; shot 2 only cropped tighter afterwards, as the editor asked",
-        "over": "the first two cuts, which showed glasses",
+        "why": "Final cut (md5 eafb0d49) seen by me: the glass in the second shot is gone, and it still opens and closes on her singing face, like an evening that will not end. The second shot is now mostly her coat, but it is short and the joke does not need it.",
+        "over": "the third cut, which had a glass at the left edge",
         "of": "1u5d8i8"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T14:17:00Z",
+        "note": "Fourth cut, md5 eafb0d492e07887a85cb14534403841b: nobody drinks or toasts, no recognisable drink, no beer brand, no recognisable child. Owner @cobblestonepubdublin named, facts from IrishCentral and Irish Times, no sad news found. try-audio: OK for both songs."
       }
     }
   ]
