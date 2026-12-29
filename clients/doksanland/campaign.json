@@ -4098,8 +4098,8 @@
     },
     {
       "id": "N64",
-      "date": "2027-01-02",
-      "time": "13:08",
+      "date": "2027-01-03",
+      "time": "16:04",
       "desk": "yasam",
       "channel": "instagram",
       "format": "post",
@@ -4152,6 +4152,12 @@
           "to": "2027-01-02 13:08",
           "on": "2026-12-28T07:13",
           "why": "Timeless and just as true after the New Year table; takes the place of the volleyball post."
+        },
+        {
+          "from": "2027-01-02 13:08",
+          "to": "2027-01-03 16:04",
+          "on": "2026-12-29T08:01",
+          "why": "2 January had four made posts. The plate joke is timeless and fits a Sunday lunch at the parents just as well."
         }
       ],
       "design": {
@@ -6514,7 +6520,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "ready",
+      "status": "draft",
       "approval": null,
       "star": "insan",
       "send_to": "the friend you went to the concert with",
@@ -6524,11 +6530,11 @@
       ],
       "design": {
         "tried": [
-          "duz",
-          "karisik",
-          "ufak"
+          "etiket",
+          "manset",
+          "duz"
         ],
-        "why": "the phones at the bottom are the joke, so the line stands above, big and plain"
+        "why": "white labels look like somebody's own concert video; the headline bar looked like news about the band"
       },
       "notes": "Made from the last picture of the carousel N126, the editor's wish of 29 Dec 2026. 29 Dec 2026, Bertuğ in the chat: 'manifest i overrrule this decision share it'. He knew that the managers were arrested; the line stays about the person in front, never about the case.",
       "moved": [
@@ -6546,12 +6552,11 @@
         }
       ],
       "decision": {
-        "verdict": "yes",
+        "verdict": "later",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-29T07:36Z",
-        "why": "Everybody who goes to concerts knows the phone in front of them, and in the picture it is really there, filming. A real famous band, one plain line, no votes asked.",
-        "over": "the five slide carousel it comes from",
-        "of": "9x8xol"
+        "at": "2026-12-29T08:01Z",
+        "why": "Line, picture and Saturday evening are right, but the big capitals with the yellow bar look like breaking news over a band that is in the news. The joke is about the phone in front of us, so it needs the white labels people write on their own concert videos (etiket). With that lettering it is a yes.",
+        "of": "1btfuow"
       },
       "gate": {
         "pass": false,
@@ -6581,7 +6586,9 @@
         "n130-1"
       ],
       "credit": null,
-      "needs": [],
+      "needs": [
+        "Editor: The line about the driving teacher is good, but the father, the person the joke is about, is not in the picture. Whoever does not remember the episode sees a man in a dark kitchen. One change: a brighter still of the same episode with son and father together."
+      ],
       "status": "draft",
       "approval": null,
       "star": "insan",
@@ -6604,7 +6611,28 @@
         ],
         "why": "it is a scene from a series, so the line reads like its subtitle"
       },
-      "notes": "Bertuğ's pick 103, screenshot of 29 Dec 2026. The shared post puts two stills side by side with another line. Ours: another picture (CBS promo), another joke (the career jump). No still of the new series: HBO was asked on 27 Dec and we wait for its yes."
+      "notes": "Bertuğ's pick 103, screenshot of 29 Dec 2026. The shared post puts two stills side by side with another line. Ours: another picture (CBS promo), another joke (the career jump). No still of the new series: HBO was asked on 27 Dec and we wait for its yes.",
+      "decision": {
+        "verdict": "later",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T08:01Z",
+        "why": "The line about the driving teacher is good, but the father, the person the joke is about, is not in the picture. Whoever does not remember the episode sees a man in a dark kitchen. One change: a brighter still of the same episode with son and father together.",
+        "of": "om9xfk"
+      }
+    },
+    {
+      "id": "N131",
+      "date": "2027-01-02",
+      "time": "21:38",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
     }
   ]
 }

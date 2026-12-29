@@ -2116,9 +2116,9 @@
   "id": "n129-1",
   "format": "post",
   "photo": "manifest-telefon",
-  "text": "Konserin kameramanı:\n*önümdeki kişi*",
+  "text": "Konserin kameramanı:\nönümdeki kişi.",
   "at": "top",
-  "type": "manset",
+  "type": "etiket",
   "focus": "100% 100%",
   "zoom": 1.05
  },
