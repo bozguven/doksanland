@@ -554,6 +554,14 @@
    "at": "2026-12-29 21:20",
    "how": "The inbox has clip-big5-kiz and clip-big5-erkek (mp4, jpg). Make the stills from them and save them under the two names, or point photos.json to the right files. Then run render.",
    "state": "planned"
+  },
+  {
+   "id": "one-man-band",
+   "name": "Office Reel (pick 109): is the video file there, or did Bertuğ choose another way?",
+   "desk": "oneri",
+   "at": "2026-12-30 09:20",
+   "how": "Look at new picks and the main chat for the video of the one-man band. File there: register it in clips.json (owner and page as on pick 110 and in the private inbox), real sound, his line 'Müdürümün benden beklediği performans.', then editor, gate, autopilot. No answer: keep pick 109 open. A Reel with a free clip of another one-man band is only made when he chooses it.",
+   "state": "planned"
   }
  ],
  "ran": {
