@@ -5216,8 +5216,8 @@
     },
     {
       "id": "N92",
-      "date": "2026-12-30",
-      "time": "21:23",
+      "date": "2027-01-03",
+      "time": "13:38",
       "desk": "gundem",
       "channel": "instagram",
       "format": "post",
@@ -5226,13 +5226,15 @@
       "visuals": [
         "n92-1"
       ],
-      "needs": [],
+      "needs": [
+        "3 January, morning shift: open one source, nothing new about the rule since 1 January? Then the rights gate looks at the caption (new: \"değildi\") and this line goes"
+      ],
       "status": "approved",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-29T07:26:02Z"
       },
-      "caption_tr": "bir tanesinin şarj aleti bile duruyor.\n\nKural 2024’ten beri var: her telefonun bir yılı kendi son sinyalinden sayılıyor, 1 Ocak’ta toplu kapanma yok. Kapanan telefon yeniden açtırılabiliyor.\nFotoğraf: Gylfi Gylfason / Pexels",
+      "caption_tr": "bir tanesinin şarj aleti bile duruyor.\n\nKural 2024’ten beri var: her telefonun bir yılı kendi son sinyalinden sayılıyor, 1 Ocak toplu kapanma günü değildi. Kapanan telefon yeniden açtırılabiliyor.\nFotoğraf: Gylfi Gylfason / Pexels",
       "credit": null,
       "star": "esya",
       "send_to": "the father who has kept every phone since 2003, with its box",
@@ -5260,7 +5262,7 @@
         "over": "keeping the evening empty, because this is the talk of the day itself",
         "of": "1fjc7ks"
       },
-      "today": "the old phone rule is in the news these days, before 1 January",
+      "today": "people ask after 1 January whether their old phone was closed",
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
@@ -5273,6 +5275,12 @@
           "to": "2026-12-30 21:23",
           "on": "2026-12-29T09:24",
           "why": "82 minutes after another post was tight; more air before the last one of the day"
+        },
+        {
+          "from": "2026-12-30 21:23",
+          "to": "2027-01-03 13:38",
+          "on": "2026-12-29T14:39",
+          "why": "makes room for the Arda goal; 2 January was full, and people still ask after 1 January"
         }
       ]
     },
@@ -7038,8 +7046,8 @@
     },
     {
       "id": "N134",
-      "date": "2027-01-06",
-      "time": "20:07",
+      "date": "2026-12-30",
+      "time": "12:54",
       "desk": "gundem",
       "channel": "instagram",
       "format": "reel",
@@ -7094,8 +7102,8 @@
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-29T09:27:00Z",
-        "note": "Match clip now exactly 10.0 s, facts confirmed at LaLiga and beIN, owner @ardaguler credited, children in the stands not recognisable, the father's voice is ours; both labels readable to the end."
+        "at": "2026-12-29T14:42:00Z",
+        "note": "Still true and timely on 30 Dec, two days after the award; both labels readable, owner @ardaguler credited, the clip only has an added song, so library music is allowed."
       },
       "moved": [
         {
@@ -7121,6 +7129,12 @@
           "to": "2027-01-06 20:07",
           "on": "2026-12-29T14:18",
           "why": "On 3 January it stood beside a post with the same lettering at every hour. The father on the sofa is timeless, and the award itself was told on 29 December."
+        },
+        {
+          "from": "2027-01-06 20:07",
+          "to": "2026-12-30 12:54",
+          "on": "2026-12-29T14:39",
+          "why": "Bertuğ was told this morning that the goal goes out on 30 December, and it is news of these days, not of next week. The fifth post of the day is a pick of a creator (N144)."
         }
       ]
     },
