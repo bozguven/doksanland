@@ -1,11 +1,11 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-28T18:24:56.304Z",
- "errors": 0,
+ "at": "2026-12-29T02:01:30.790Z",
+ "errors": 1,
  "findings": [
   {
    "level": "note",
-   "what": "no place for the talk of the day on 12-28, 12-29",
+   "what": "no place for the talk of the day on 12-29",
    "fix": "Move a timeless post, then campaign.mjs open"
   },
   {
@@ -14,23 +14,24 @@
    "fix": "Merge old lines, keep the meaning"
   },
   {
-   "level": "note",
-   "what": "the job viral failed 7 times in 24 hours, but works again"
+   "level": "error",
+   "what": "the job trends failed the last time (2026-12-29T01:50)",
+   "fix": "https://github.com/bozguven/doksanland/actions/runs/52428372168"
   }
  ],
  "numbers": {
-  "posts_ready_3_days": 11,
+  "posts_ready_3_days": 13,
   "stock": 5,
-  "ai_share": 16
+  "ai_share": 18
  },
  "jobs": {
   "ai-image-pro": {
-   "runs": 7,
+   "runs": 2,
    "failed": 0,
    "last": "success"
   },
   "ai-image": {
-   "runs": 7,
+   "runs": 2,
    "failed": 0,
    "last": "success"
   },
@@ -45,17 +46,17 @@
    "last": "success"
   },
   "clip-look": {
-   "runs": 12,
+   "runs": 10,
    "failed": 0,
    "last": "success"
   },
   "community": {
-   "runs": 307,
+   "runs": 300,
    "failed": 0,
    "last": "success"
   },
   "face-search": {
-   "runs": 3,
+   "runs": 1,
    "failed": 0,
    "last": "success"
   },
@@ -65,32 +66,32 @@
    "last": "success"
   },
   "photo-search": {
-   "runs": 21,
+   "runs": 12,
    "failed": 0,
    "last": "success"
   },
   "publish": {
-   "runs": 292,
+   "runs": 291,
    "failed": 0,
    "last": "success"
   },
   "radar": {
-   "runs": 290,
+   "runs": 289,
    "failed": 0,
    "last": "success"
   },
   "render": {
-   "runs": 48,
-   "failed": 2,
+   "runs": 23,
+   "failed": 0,
    "last": "success"
   },
   "stats": {
    "runs": 53,
-   "failed": 1,
+   "failed": 0,
    "last": "success"
   },
   "tech": {
-   "runs": 10,
+   "runs": 4,
    "failed": 0,
    "last": "success"
   },
@@ -100,18 +101,18 @@
    "last": "success"
   },
   "trends": {
-   "runs": 49,
-   "failed": 1,
-   "last": "success"
+   "runs": 48,
+   "failed": 8,
+   "last": "failure"
   },
   "try-audio": {
-   "runs": 2,
+   "runs": 3,
    "failed": 0,
    "last": "success"
   },
   "viral": {
-   "runs": 11,
-   "failed": 7,
+   "runs": 5,
+   "failed": 1,
    "last": "success"
   }
  }
