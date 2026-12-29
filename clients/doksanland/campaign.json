@@ -3523,18 +3523,48 @@
     {
       "id": "N51",
       "date": "2027-01-03",
-      "time": "22:19",
-      "desk": "gundem",
-      "format": "open",
-      "title": "Kept open for today's talk",
-      "caption_tr": "",
-      "visuals": [],
-      "status": "planned",
+      "time": "20:08",
+      "desk": "oneri",
+      "format": "reel",
+      "title": "Bizim balkonda halı silkilir. Ortaköy’de bu balkonda her pazar konser var.",
+      "caption_tr": "bilet yok. aşağıda duruyorsun.\n\nVideo: @mug3mmel",
+      "visuals": [
+        "video:reel-n51"
+      ],
+      "status": "draft",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "approval": null
+      "approval": null,
+      "pick": 68,
+      "permissions": [
+        "balkon-clip"
+      ],
+      "star": "insan",
+      "send_to": "the neighbour or flatmate you share a balcony with",
+      "subjects": [
+        "balkon konser"
+      ],
+      "sources": [
+        "https://www.instagram.com/reel/DhdT4pQu3c5/"
+      ],
+      "audio": {
+        "id": "3570420086580709",
+        "title": "Ode To Joy",
+        "artist": "Instagram library",
+        "alt": "247227693060059",
+        "source": "Instagram Audio API"
+      },
+      "notes": "Bertuğ's pick 68, on a Sunday, the day of her concerts. Asked on 28 Dec; Bertuğ decided on 29 Dec 2026: use it, delete on a no.",
+      "design": {
+        "tried": [
+          "etiket",
+          "altyazi",
+          "manset"
+        ],
+        "why": "The headline tells it like news, and it stands best on the shop front"
+      }
     },
     {
       "id": "N52",
@@ -5567,15 +5597,40 @@
       "id": "N108",
       "date": "2027-01-08",
       "time": "19:14",
-      "desk": "gundem",
+      "desk": "magazin",
       "channel": "instagram",
-      "format": "open",
+      "format": "post",
       "mode": "auto",
-      "title": "Kept open for today's talk",
-      "visuals": [],
+      "title": "Evden çalışan arkadaşın toplantıda açmadığı kamera (Ata Demirer, gerçek yüz)",
+      "visuals": [
+        "n108-1"
+      ],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "draft",
+      "approval": null,
+      "caption_tr": "meğer film yazıyormuş. pervaneler bugün sinemalarda.\n\nFotoğraf: @atademirerofficial",
+      "permissions": [
+        "bkm-pervaneler"
+      ],
+      "star": "insan",
+      "send_to": "the colleague who never turns the camera on",
+      "subjects": [
+        "Ata Demirer",
+        "=Pervaneler"
+      ],
+      "hook": "Ata Demirer's film Pervaneler opens in cinemas on 8 January 2027",
+      "sources": [
+        "https://www.hurriyet.com.tr/kelebek/stil/pervaneler-icin-geri-sayim-basladi-43426992",
+        "https://www.internethaber.com/yeni-projenin-mujdesini-verdi-ata-demirer-cok-yakinda-bulusturuyor-foto-galerisi-2449996.htm"
+      ],
+      "design": {
+        "tried": [
+          "etiket",
+          "altyazi",
+          "manset"
+        ],
+        "why": "Small labels leave the face, the flowers and the title on the laptop free"
+      }
     },
     {
       "id": "N109",
@@ -6770,6 +6825,50 @@
         ],
         "why": "The subtitle leaves the trophy free, and picture and trophy are half of the joke"
       }
+    },
+    {
+      "id": "N134",
+      "date": "2026-12-30",
+      "time": "17:27",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "title": "Babam: “Oradan vurulmaz.” Gol. “Ben size demiştim.” (Arda Güler, yılın golü)",
+      "caption_tr": "laliga’da sezonun golü seçildi. babam baştan beri inanıyormuş.\n\nVideo: @ardaguler",
+      "visuals": [
+        "video:reel-n134"
+      ],
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
+      "send_to": "the father who comments on every match from the sofa",
+      "subjects": [
+        "arda güler"
+      ],
+      "hook": "Arda Güler's goal from his own half against Elche got the award for the LaLiga goal of the season in Dubai on 28 December 2026",
+      "sources": [
+        "https://www.laliga.com/en-EG/news/arda-guler-laliga-ea-sports-goal-of-the-season-2025-26",
+        "https://beinsports.com.tr/haber/arda-guler-tarih-yazmaya-devam-ediyor-buyuk-onur"
+      ],
+      "audio": {
+        "id": "4650417888346814",
+        "title": "Blue Danube",
+        "artist": "Instagram library",
+        "alt": "247227693060059",
+        "source": "Instagram Audio API"
+      },
+      "design": {
+        "tried": [
+          "etiket",
+          "altyazi",
+          "manset"
+        ],
+        "why": "White labels are how people write on their own videos: babam / babam"
+      },
+      "notes": "Second half of the Arda story after N133: yesterday the mother, today the father. The voice is a father on the sofa, not a quote of a player."
     }
   ]
 }

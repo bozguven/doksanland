@@ -261,6 +261,31 @@
    "shows": "a tortoiseshell cat over the edge of a cushion stares straight into the camera without moving, another cat blurred behind it",
    "people": "none",
    "checked": "2026-12-29"
+  },
+  "arda-gol": {
+   "source": "viral",
+   "kind": "screen",
+   "owner": "@ardaguler",
+   "page": "https://www.instagram.com/reel/DV4lT9pjOEj/",
+   "file": "clip-arda-gol.mp4",
+   "why": "79 million views on his own page; voted LaLiga goal of the season, award handed over on 28 December 2026",
+   "license": "none (viral rule)",
+   "shows": "Arda Güler scores from his own half against Elche, 14 March 2026, filmed from the stands: the ball flies over the pitch, the keeper runs back, goal",
+   "people": "Arda Güler and other players, crowd far away",
+   "person": "Arda Güler",
+   "occasion": "LaLiga match Real Madrid against Elche, 14 March 2026",
+   "checked": "2026-12-29"
+  },
+  "balkon-ortakoy": {
+   "source": "viral",
+   "owner": "@mug3mmel",
+   "page": "https://www.instagram.com/reel/DhdT4pQu3c5/",
+   "file": "clip-balkon-ortakoy.mp4",
+   "why": "Bertuğ's pick 68: a musician gives a concert from her balcony in Ortaköy every Sunday, part 4 of her series",
+   "license": "none (viral rule)",
+   "shows": "a singer and a guitarist play on a first floor balcony over a shop in Ortaköy, people stop in the street",
+   "people": "the musician herself, a guitarist, listeners from behind",
+   "checked": "2026-12-29"
   }
  }
 }

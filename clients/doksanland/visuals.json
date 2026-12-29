@@ -2226,5 +2226,49 @@
   "text": "Annem:\n“Arda iki ödül almış.\nSen daha yatağını toplamadın.”",
   "at": "bottom",
   "type": "altyazi"
+ },
+ {
+  "id": "n134-1-text",
+  "format": "story",
+  "clip": "arda-gol",
+  "text": "Babam:\n“Oradan vurulmaz.”",
+  "at": "bottom",
+  "type": "etiket",
+  "layer": "text"
+ },
+ {
+  "id": "n134-2-text",
+  "format": "story",
+  "clip": "arda-gol",
+  "text": "Babam:\n“Ben size demiştim.”",
+  "at": "bottom",
+  "type": "etiket",
+  "layer": "text"
+ },
+ {
+  "id": "n51-1-text",
+  "format": "story",
+  "clip": "balkon-ortakoy",
+  "text": "Bizim balkonda\nhalı silkilir.",
+  "at": "bottom",
+  "type": "manset",
+  "layer": "text"
+ },
+ {
+  "id": "n51-2-text",
+  "format": "story",
+  "clip": "balkon-ortakoy",
+  "text": "Ortaköy’de bu balkonda\nher pazar konser var.",
+  "at": "bottom",
+  "type": "manset",
+  "layer": "text"
+ },
+ {
+  "id": "n108-1",
+  "format": "post",
+  "photo": "ata-laptop",
+  "text": "Evden çalışan arkadaşın\ntoplantıda açmadığı kamera",
+  "at": "bottom",
+  "type": "etiket"
  }
 ]

@@ -1,0 +1,38 @@
+{
+ "id": "n51",
+ "shots": [
+  {
+   "clip": "balkon-ortakoy",
+   "start": 10.1,
+   "sec": 1.8
+  },
+  {
+   "clip": "balkon-ortakoy",
+   "start": 13,
+   "sec": 2.4
+  },
+  {
+   "clip": "balkon-ortakoy",
+   "start": 24.1,
+   "sec": 1.8
+  },
+  {
+   "clip": "balkon-ortakoy",
+   "start": 63.1,
+   "sec": 3.2
+  }
+ ],
+ "sec": 9.2,
+ "lines": [
+  {
+   "v": "n51-1-text",
+   "from": 0,
+   "to": 4.2
+  },
+  {
+   "v": "n51-2-text",
+   "from": 4.2,
+   "to": 10
+  }
+ ]
+}

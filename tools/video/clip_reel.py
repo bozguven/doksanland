@@ -6,7 +6,7 @@
 Recipe: {"id":"n13","clip":"penguen-ekip","start":0,"sec":9,"focus":0.5,"zoom":1,
          "lines":[{"v":"n13-1-text","from":0,"to":9}]}
   clip        key in clients/doksanland/clips.json (no licence there = no Reel); focus 0..1 = which part of a wide clip
-  shots       instead of clip and start: [{"clip":"begonvil","start":0,"sec":2.4,"focus":0.5}, ...] several clips cut one after the other. Only free Pexels clips;
+  shots       instead of clip and start: [{"clip":"begonvil","start":0,"sec":2.4,"focus":0.5}, ...] several clips cut one after the other. Only free Pexels clips, or a few moments of one shared clip;
               sec of the recipe = the sum of the shots. For a feeling made of small moments, the line still carries the joke
   boomerang   true: plays start..start+src_sec forwards, then backwards, until sec is full (for a short good moment)
   speed       2.6 = the clip runs 2.6 times faster (slow clouds, a slow walk); not together with boomerang or clip_audio
@@ -35,7 +35,7 @@ def fetch(key):
     return tmp
 if r.get('shots'):   # several clips: cut them together first, then go on as with one clip
     assert not any(r.get(k) for k in ('boomerang', 'speed', 'start', 'clip_audio')), 'shots: no boomerang, speed, start or clip_audio'
-    assert all(ALL[x['clip']].get('source') == 'pexels' for x in r['shots']), 'shots: only free Pexels clips'
+    assert all(ALL[x['clip']].get('source') == 'pexels' for x in r['shots']) or len({x['clip'] for x in r['shots']}) == 1, 'shots: only free Pexels clips, or moments of one shared clip'
     assert abs(sum(x['sec'] for x in r['shots']) - r['sec']) < 0.05, 'sec must be the sum of the shots'
     tmp = pathlib.Path(tempfile.gettempdir()) / f"shots-{r['id']}.mp4"; a = ['ffmpeg', '-y', '-loglevel', 'error']; f = []
     for k, x in enumerate(r['shots']):
