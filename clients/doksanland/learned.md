@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-29T11:11:27.269Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-29T11:41:09.099Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 14. Followers: 13. "Sends" = shares per 1,000 people reached, the number that decides.
 
