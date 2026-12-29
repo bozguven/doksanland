@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T04:10:59.966Z",
+ "at": "2026-12-29T04:41:03.393Z",
  "followers": 12,
  "posts_count": 17,
  "account": {
@@ -27,8 +27,8 @@
     "FOLLOWER": 1285
    },
    "reach": {
-    "NON_FOLLOWER": 595,
-    "FOLLOWER": 10
+    "FOLLOWER": 10,
+    "NON_FOLLOWER": 595
    }
   }
  },
