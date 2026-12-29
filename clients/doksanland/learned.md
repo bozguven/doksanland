@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-29T18:11:17.426Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-29T18:41:10.335Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 17. Followers: 13. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -11,7 +11,7 @@ Middle post: 71.4 sends, 71.4 saves, 461.5 likes per 1,000 reached.
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | konuk | 1 | 1230.8 | 76.9 | 13 | hint only |
-| magazin | 2 | 530.8 | 88.5 | 12 | hint only |
+| magazin | 2 | 514.3 | 85.7 | 12 | hint only |
 | trend | 3 | 461.5 | 76.9 | 13 | hint only |
 | gundem | 4 | 134.9 | 23.0 | 70 | hint only |
 | nostalji | 1 | 71.4 | 71.4 | 14 | hint only |
@@ -24,7 +24,7 @@ Middle post: 71.4 sends, 71.4 saves, 461.5 likes per 1,000 reached.
 | Format | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | carousel | 4 | 336.0 | 74.2 | 14 | hint only |
-| post | 8 | 231.4 | 76.9 | 13 | fair |
+| post | 8 | 231.4 | 74.2 | 14 | fair |
 | reel | 5 | 59.3 | 9.3 | 108 | fair |
 
 ## Look
@@ -32,7 +32,7 @@ Middle post: 71.4 sends, 71.4 saves, 461.5 likes per 1,000 reached.
 | Look | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | cumle | 1 | 800.0 | 100.0 | 10 | hint only |
-| grafik | 1 | 461.5 | 76.9 | 13 | hint only |
+| grafik | 1 | 428.6 | 71.4 | 14 | hint only |
 | foto | 9 | 210.5 | 71.4 | 14 | fair |
 | klip | 5 | 59.3 | 9.3 | 108 | fair |
 | cetvel | 1 | 0.0 | 90.9 | 11 | hint only |
@@ -50,7 +50,7 @@ Middle post: 71.4 sends, 71.4 saves, 461.5 likes per 1,000 reached.
 
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| yazi | 3 | 461.5 | 90.9 | 11 | hint only |
+| yazi | 3 | 428.6 | 90.9 | 11 | hint only |
 | hayvan | 7 | 391.3 | 76.9 | 13 | fair |
 | insan | 3 | 210.5 | 71.4 | 14 | hint only |
 | esya | 3 | 18.8 | 8.8 | 114 | hint only |
@@ -93,7 +93,7 @@ Middle post: 71.4 sends, 71.4 saves, 461.5 likes per 1,000 reached.
 - N111 "“Perşembe yarım gün mü?” “Tam gün.” “Tamam da, öğlen mi çıkıyoruz?”" (trend, post): 800.0 sends, reach 10
 - N87 "Taşmak üzere olan sütü görünce ben. (Melissa Vargas, gerçek yüz)" (magazin, post): 600.0 sends, reach 10
 - N41 "Hogwarts mektubunuz dağıtıma çıktı (baykuş)" (gundem, reel, Sugar Plum Fairy 15s): 500.0 sends, reach 12
-- N72 "Dünyanın en iyi iki kadın voleybolcusu: %100 Türkiye" (magazin, post): 461.5 sends, reach 13
+- N53 "“Sana ne mesajlar geliyordur.” “Gelirken ekmek al.” (Afgan tazısı)" (trend, carousel): 461.5 sends, reach 13
 
 ## Weakest
 
