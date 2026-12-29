@@ -9,3 +9,5 @@ globalThis.fetch = async (u, o) => {
   if (meta) try { const h = JSON.parse(r.headers.get('x-app-usage') || '{}'); used = Math.max(0, h.call_count || 0, h.total_time || 0, h.total_cputime || 0); } catch { /* no header: go on */ }
   return r;
 };
+// Meta's hourly limit is no fault of the tool: wait for the next run, no red run and no mail from GitHub
+export const limited = (e) => /^budget:|\(#4\)|request limit/.test(String(e?.message || e));

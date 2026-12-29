@@ -24,11 +24,16 @@ jobs:
         with: { node-version: 22 }
       - run: node tools/publish/meta.mjs stats
       - run: node tools/learn.mjs   # stats.json -> learned.md, what every desk reads
-      - run: node tools/mix.mjs --weekly   # Mondays: the desk shares move towards what people like
-      - run: |
+      - name: Save it, and on Mondays move the desk shares towards what people like (tools/mix.mjs)
+        run: |
           git config user.name doksanland-stats; git config user.email stats@users.noreply.github.com   # the rebase needs a name too
-          git add clients/doksanland/stats.json clients/doksanland/learned.md clients/doksanland/room.json
-          git diff --cached --quiet && exit 0
-          git -c user.name=doksanland-stats -c user.email=stats@users.noreply.github.com commit -qm "stats [skip ci]"
-          for n in 1 2 3 4; do git pull --rebase -q && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep 4; done
+          # no rebase: our count is put on top of the newest main as it is, so a push in the same minute cannot stop it
+          cp clients/doksanland/stats.json clients/doksanland/learned.md "$RUNNER_TEMP/"
+          for n in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard FETCH_HEAD && cp "$RUNNER_TEMP/stats.json" "$RUNNER_TEMP/learned.md" clients/doksanland/ && node tools/mix.mjs --weekly
+            git add clients/doksanland/stats.json clients/doksanland/learned.md clients/doksanland/room.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "stats [skip ci]" && git push -q origin HEAD:main && exit 0
+            sleep 4
+          done
           echo 'could not save'; exit 1

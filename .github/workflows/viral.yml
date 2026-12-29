@@ -30,14 +30,14 @@ jobs:
         run: pipx install yt-dlp==2026.12.12
       - run: node tools/publish/viral.mjs "$KEY" "$HANDLE" "$LINK"
       - name: Contact sheet
-        if: env.KEY != 'probe'
+        if: env.KEY != 'probe' && hashFiles('clip-*.mp4', 'share-*.jpg') != ''   # no file is an answer, not a failure
         run: |
           [ -f "clip-$KEY.mp4" ] || { ffmpeg -y -v error -pattern_type glob -i "share-$KEY-*.jpg" -vf 'scale=360:450:force_original_aspect_ratio=decrease,pad=360:450:(ow-iw)/2:(oh-ih)/2,tile=5x2' -frames:v 1 "clip-$KEY.jpg"; exit; }
           ffprobe -v error -show_entries stream=codec_type,width,height,duration -of csv=p=0 "clip-$KEY.mp4"
           D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "clip-$KEY.mp4")
           ffmpeg -y -v error -i "clip-$KEY.mp4" -vf "fps=12/$D,scale=270:-2,tile=6x2" -frames:v 1 "clip-$KEY.jpg"
       - name: Keep it in the draft release
-        if: env.KEY != 'probe'
+        if: env.KEY != 'probe' && hashFiles('clip-*.mp4', 'share-*.jpg') != ''   # no file is an answer, not a failure
         run: |
           ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" --jq '[.[]|select(.draft and .name=="inbox")][0].id // empty')
           [ -n "$ID" ] || { echo "no private inbox"; exit 1; }
