@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-29T16:43:05.685Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-29T17:11:14.023Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 16. Followers: 13. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -16,7 +16,7 @@ Middle post: 71.4 sends, 71.4 saves, 458.0 likes per 1,000 reached.
 | gundem | 4 | 134.9 | 23.0 | 70 | hint only |
 | nostalji | 1 | 71.4 | 71.4 | 14 | hint only |
 | mizah | 3 | 64.8 | 43.5 | 23 | hint only |
-| yapay | 2 | 45.1 | 38.1 | 113 | hint only |
+| yapay | 2 | 45.1 | 38.1 | 114 | hint only |
 | yasam | 1 | 17.5 | 8.8 | 114 | hint only |
 
 ## Format
@@ -52,7 +52,7 @@ Middle post: 71.4 sends, 71.4 saves, 458.0 likes per 1,000 reached.
 | hayvan | 7 | 391.3 | 76.9 | 13 | fair |
 | yazi | 2 | 230.8 | 83.9 | 12 | hint only |
 | insan | 3 | 210.5 | 71.4 | 14 | hint only |
-| esya | 3 | 18.9 | 8.8 | 114 | hint only |
+| esya | 3 | 18.8 | 8.8 | 114 | hint only |
 | yer | 1 | 0.0 | 19.6 | 102 | hint only |
 
 ## Whose work
@@ -89,7 +89,7 @@ Middle post: 71.4 sends, 71.4 saves, 458.0 likes per 1,000 reached.
 
 ## Weakest
 
-- N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 18.9 sends, reach 212
+- N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 18.8 sends, reach 213
 - N16 "“Biz yavaştan kalkalım.” “Çayı yeni demledim.”" (yasam, reel, Beethoven Symphony No. 5 10s): 17.5 sends, reach 114
 - N116 "“Beş dakika uzanacağım”: 19.00 uzandı, 23.20 uyandı, 03.10 gözler açık" (mizah, post): 0.0 sends, reach 11
 - N30 "“Gruba yazmıştık.” (kırmızı atkı akımı, martılar, yapay zekâ)" (trend, post): 0.0 sends, reach 13
