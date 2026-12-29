@@ -3836,7 +3836,8 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-27T10:41:26+03:00",
         "note": "Opened at full size and brightened: beagle and table only, no person, text or plate. Pexels page: Dina Nasyrova, Free. Headline wording checked against a real one. Only true on a Sunday.",
-        "restyled": "28 Dec 2026, haklar-guvenlik: PASS for the new lettering or chat colours, every word unchanged"
+        "restyled": "28 Dec 2026, haklar-guvenlik: PASS for the new lettering or chat colours, every word unchanged",
+        "rechecked": "2026-12-29T07:26:02Z, haklar-guvenlik: PASS for 31 January 2027, a Sunday, so line and caption stay true; no neighbour with the same joke or animal"
       },
       "approval": {
         "standing": "2026-12-24",
@@ -5029,8 +5030,11 @@
         "n92-1"
       ],
       "needs": [],
-      "status": "ready",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T07:26:02Z"
+      },
       "caption_tr": "bir tanesinin şarj aleti bile duruyor.\n\nKural 2024’ten beri var: her telefonun bir yılı kendi son sinyalinden sayılıyor, 1 Ocak’ta toplu kapanma yok. Kapanan telefon yeniden açtırılabiliyor.\nFotoğraf: Gylfi Gylfason / Pexels",
       "credit": null,
       "star": "esya",
@@ -5059,7 +5063,13 @@
         "over": "keeping the evening empty, because this is the talk of the day itself",
         "of": "1fjc7ks"
       },
-      "today": "the old phone rule is in the news these days, before 1 January"
+      "today": "the old phone rule is in the news these days, before 1 January",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T07:26:02Z",
+        "note": "Both sources opened 29 Dec 2026 (ShiftDelete 29 Dec, Haberton 28 Dec): one year since 2024, per device from its last signal, no mass shutdown on 1 January, can be registered again, all as in the caption. Pexels page: Gylfi Gylfason, Free. Full size: phones only, no number, name or person."
+      }
     },
     {
       "id": "N93",
@@ -6009,8 +6019,11 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "ready",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T07:26:02Z"
+      },
       "star": "hayvan",
       "send_to": "the cousin who took a third plate on New Year's Eve",
       "subjects": [
@@ -6034,6 +6047,12 @@
         "why": "The roundest possible morning after: a line of our own that says exactly what the picture feels like, for 1 January only.",
         "over": "the first version with POV",
         "of": "6um2h6"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T07:26:02Z",
+        "note": "Full size: seal and shore only. Pexels page: Francisco Feliciani, Free. Line is our own, not the POV line of the shared post. Only true on 1 January. Seal also in N31 (27 Dec), other joke."
       }
     },
     {
@@ -6220,8 +6239,11 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "ready",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T07:26:02Z"
+      },
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
@@ -6229,6 +6251,12 @@
         "why": "The turned head and the folded hands say the opposite of the answer, and every couple knows this talk word for word. The painting plays our life, nobody needs to know the painter.",
         "over": "the photo of the plate from the same week, whose picture does not carry its line",
         "of": "yojdug"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T07:26:02Z",
+        "note": "Museum page opened: Gustave Caillebotte (died 1894), Portrait of a Man, 1880, public domain, open access. Cropped only, no text in the picture, artist and museum in the caption. The line is a general home talk, no claim about the sitter."
       }
     },
     {
@@ -6238,15 +6266,15 @@
       "desk": "konuk",
       "pick": 102,
       "format": "reel",
-      "title": "“Bana biraz kendinden bahset.” (kedi, yükleniyor)",
-      "caption_tr": "bağlantı var, bilgi yok.\n\nVideo: Ali Alcántara / Pexels",
+      "title": "Mutfağa niye gelmiştim? (kedi, yükleniyor)",
+      "caption_tr": "bir bardak su içip döndüm. hatırlayınca yine gelirim.\n\nVideo: Ali Alcántara / Pexels",
       "visuals": [
         "video:reel-n125"
       ],
       "star": "hayvan",
-      "send_to": "the friend who has a job interview this week",
+      "send_to": "the friend who stands in the kitchen and has forgotten why",
       "subjects": [
-        "mülakat",
+        "unutkanlık",
         "yükleniyor"
       ],
       "audio": {
@@ -6264,12 +6292,12 @@
         ],
         "why": "the wheel has to turn, otherwise nobody waits with the cat"
       },
-      "notes": "Pick 102: her idea is the empty stare with a loading wheel. The shared picture belongs to somebody else and has another line, so ours is a licensed clip of a cat that does not move. Music: lift music, because nothing happens. The place is the open one of N94; if yes, N94 is retired.",
+      "notes": "Pick 102: from her idea we take the empty stare and the B12 joke; situation and line are ours (the first line was a translation of the shared post, the rights gate stopped it on 29 Dec). The clip is a licensed one of a cat that does not move. Music: lift music, because nothing happens.",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "ready",
+      "status": "draft",
       "approval": null,
       "moved": [
         {
@@ -6287,7 +6315,13 @@
         "over": "the same idea as a still photo, where nobody waits with the cat",
         "of": "4hokxd"
       },
-      "cover_ms": 3500
+      "cover_ms": 3500,
+      "gate": {
+        "pass": false,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T07:26:02Z",
+        "note": "Line, cat and wheel together repeat the shared post of pick 102. Clip (Ali Alcántara, Pexels, Free) and song (try-audio OK, both choices, 29 Dec) are fine."
+      }
     },
     {
       "id": "N126",
@@ -6369,8 +6403,11 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "ready",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T07:26:02Z"
+      },
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
@@ -6378,6 +6415,12 @@
         "why": "A man with a giant pink sign over his head says there is no surprise: picture and line meet at first sight and say opposite things. Everybody has the friend who gives every party away. Istanbul, a person and a real photo by somebody else are what the week lacks.",
         "over": "another photo with an animal on that Sunday",
         "of": "1t9tk77"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T07:26:02Z",
+        "note": "Share rule: owner named, viral.mjs checks clean, bio from Instagram's API without 'no repost', post text came back empty. Compared with the original: only cropped and darkened, no watermark. One man from behind, not recognisable, line is kind and general."
       }
     },
     {
@@ -6387,7 +6430,7 @@
       "desk": "repost",
       "format": "post",
       "title": "Kahvesini içmiş olan, henüz içmemiş olan. (gülen bardak, kara kedi)",
-      "caption_tr": "ikincisine on ikiden önce soru sormayın.\n\nFotoğraf: @sami_ucan",
+      "caption_tr": "ikincisine on ikiden önce soru sorulmaz.\n\nFotoğraf: @sami_ucan",
       "visuals": [
         "n128-1"
       ],
@@ -6418,6 +6461,12 @@
         "why": "The smile on the cup against the stare of the cat is understood in one second, and Monday morning is its hour. Two halves are a look we rarely use.",
         "over": "the two summer posts of the same day",
         "of": "1sbrkwg"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T07:26:02Z",
+        "note": "Share rule: owner named, viral.mjs checks clean, bio and post text from Instagram's API without 'no repost'. Compared with the original: two crops of one photo, no watermark, no person; cup without a brand name. 11 January is a Monday."
       }
     },
     {
