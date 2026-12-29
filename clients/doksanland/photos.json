@@ -1164,6 +1164,33 @@
    "shows": "a red paper cup with a smiling face on a stone, beside it a black cat stares with yellow eyes and claws on the stone, sea behind",
    "people": "none",
    "checked": "2026-12-29"
+  },
+  "barney-dumbledore": {
+   "source": "shared",
+   "kind": "screen",
+   "page": "https://www.instagram.com/p/DhegaN9pS97/",
+   "license": "none (share rule)",
+   "checked": "2026-12-29",
+   "person": "John Lithgow",
+   "owner": "HBO",
+   "by": "HBO, Harry Potter",
+   "file": "share-barney-baba-1.jpg",
+   "shows": "still of the series Harry Potter: John Lithgow as Dumbledore, hat, glasses, long beard",
+   "people": "John Lithgow"
+  },
+  "barney-bar": {
+   "source": "shared",
+   "kind": "screen",
+   "page": "https://www.instagram.com/p/DhegaN9pS97/",
+   "license": "none (share rule)",
+   "checked": "2026-12-29",
+   "person": "John Lithgow",
+   "owner": "CBS",
+   "by": "CBS, How I Met Your Mother",
+   "file": "share-barney-baba-1.jpg",
+   "shows": "scene in the bar of How I Met Your Mother: Neil Patrick Harris as Barney, John Lithgow as his father",
+   "people": "John Lithgow, Neil Patrick Harris; behind them a few unrecognisable extras",
+   "note": "Also sold by an agency. Bertuğ was told and decided on 29 Dec 2026: 'You will use this scene'"
   }
  }
 }

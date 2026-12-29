@@ -2156,5 +2156,29 @@
     "at": "19:26"
    }
   ]
+ },
+ {
+  "id": "n130-3",
+  "format": "post",
+  "look": "bolu",
+  "head": "Bunu gördükten sonra\ngeri dönüşü yok:",
+  "photo": "barney-dumbledore",
+  "text": "Siz: Dumbledore",
+  "focus": "50% 22%",
+  "photo2": "barney-bar",
+  "text2": "Ben: Barney’nin babası",
+  "focus2": "50% 8%",
+  "cut": [
+   30.92,
+   56.32,
+   7.96,
+   2.64
+  ],
+  "cut2": [
+   30.92,
+   2.85,
+   7.96,
+   45.62
+  ]
  }
 ]

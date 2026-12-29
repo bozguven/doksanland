@@ -10,6 +10,7 @@
   sema       seating plan: title, seats: [{n, who, note, x, y}] (x, y in % of the room), extra: {who, note}
   bildirim   a locked phone: clock, day, list: [{from, t, at}]
   fis        a till receipt without prices: head, sub, rows: [[name, amount]], total: [name, amount], foot
+  bolu with head: "a sentence"   a white strip with that sentence above the two photos (meme form); cut, cut2: [top, right, bottom, left] in % takes one part of a picture that holds several
   bolu with side: true   the same two photos beside each other, a white label on each instead of big letters
   cumle      one sentence on a plain colour, *the everyday phrase* between stars in a second colour: text, sub (small, optional), tone: 1..6
   katalog    real photos in a grid like a shop catalogue: title, italic, note, cells: [{photo, name, t, focus, zoom}] (6 or 9)
@@ -106,6 +107,8 @@
 .fis .rc::after{content:"";position:absolute;left:0;right:0;bottom:-15px;height:16px;background:#fdfdfa;clip-path:polygon(0 0,100% 0,97.5% 100%,95% 0,92.5% 100%,90% 0,87.5% 100%,85% 0,82.5% 100%,80% 0,77.5% 100%,75% 0,72.5% 100%,70% 0,67.5% 100%,65% 0,62.5% 100%,60% 0,57.5% 100%,55% 0,52.5% 100%,50% 0,47.5% 100%,45% 0,42.5% 100%,40% 0,37.5% 100%,35% 0,32.5% 100%,30% 0,27.5% 100%,25% 0,22.5% 100%,20% 0,17.5% 100%,15% 0,12.5% 100%,10% 0,7.5% 100%,5% 0,2.5% 100%)}
 .fis h1{font:600 60px/1.1 Kasa;text-align:center;letter-spacing:.02em}.fis .sb{text-align:center;font-size:29px;margin:10px 0 20px}.fis hr{border:0;border-top:4px dashed #26262a;margin:20px 0}
 .fis .r{display:flex;justify-content:space-between;gap:20px;margin:9px 0}.fis .r span:last-child{flex:none}.fis .tt{font-size:47px}.fis .ft{text-align:center;margin-top:22px;font-size:33px}
+/* bolu with head: a white strip with a sentence above the two photos */
+.mit>.hd{position:absolute;left:0;right:0;top:0;height:230px;background:#fff;color:#111;display:flex;align-items:center;padding:0 56px;font:600 58px/1.14 Tel;letter-spacing:-.02em}.mit>.h{top:230px;height:560px}.mit>.b{top:790px}.mit .l{font-size:70px}.mit>.hd{white-space:pre-line}.mit>.wm{bottom:auto!important;top:722px}
 /* bolu, side by side */
 .yan .h{top:0;height:100%;width:50%;left:0;right:auto}.yan .b{left:50%;top:0;border-top:0;border-left:8px solid #fff}.yan .g{display:none}
 .yan .l{left:20px;right:20px;top:64px;bottom:auto;text-align:center;font:600 42px/1.6 Tel;letter-spacing:0;word-spacing:0;color:#111;text-shadow:none}.yan .l span{background:#fff;border-radius:12px;padding:8px 18px 10px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -143,7 +146,7 @@
 const c=window.CARD,e=(s='')=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 // kapak: blur [[x,y,w,h], ...] in % of the card, as in photo.html: softens a stranger's face or words in the photo
 const soft=()=>(c.blur||[]).map(([x,y,w,h])=>`<div style="position:absolute;left:${+x-w*.2}%;top:${+y-h*.2}%;width:${w*1.4}%;height:${h*1.4}%;backdrop-filter:blur(16px);-webkit-mask:radial-gradient(ellipse closest-side,#000 71%,#0000)"></div>`).join('');
-const img=(u,f,z)=>`<img class="ph" src="${e(u)}" style="object-position:${e(f||'50% 50%')};transform:scale(${+z||1});transform-origin:${e(f||'50% 50%')}">`;
+const img=(u,f,z,v)=>`<img class="ph" src="${e(u)}" style="${v?`object-view-box:inset(${v.map(n=>+n+'%').join(' ')});`:''}object-position:${e(f||'50% 50%')};transform:scale(${+z||1});transform-origin:${e(f||'50% 50%')}">`;
 const wm=(st)=>`<div class="wm" style="${st}"><i></i>DOKSANLAND</div>`;
 const lb=t=>c.side?`<span>${e(t)}</span>`:e(t), star=t=>e(t).replace(/\*([^*]+)\*/g,'<em>$1</em>');
 // a line drawn by hand: small bends that are the same every time (no random, a render must repeat itself)
@@ -152,7 +155,7 @@ const Y=y=>262+(+y)*9.1;
 const ar={up:'M35 66V14M12 36 35 12 58 36',right:'M6 38H62M40 14 64 38 40 62',left:'M66 38H10M32 14 8 38 32 62'};
 const L={
  kapak:()=>`${img(c.photo_url,c.focus,c.zoom)}${soft()}<div class="sh"></div><div class="mast">Doksanland</div><div class="no"><span>${e(c.no)}</span><span>${e(c.no2)}</span></div><div class="bt"><div class="top">${e(c.top)}</div><h1>${e(c.title)}<em>${e(c.italic)}</em></h1><div class="ls">${c.lines.map(x=>`<p>${e(x)}</p>`).join('')}</div></div>`,
- bolu:()=>`<div class="h">${img(c.photo_url,c.focus,c.zoom)}<div class="g"></div><div class="l">${lb(c.text)}</div></div><div class="h b">${img(c.photo2_url,c.focus2,c.zoom2)}<div class="g"></div><div class="l">${lb(c.text2)}</div></div>${wm('right:52px;bottom:48px')}`,
+ bolu:()=>`${c.head?`<div class="hd">${lb(c.head)}</div>`:''}<div class="h">${img(c.photo_url,c.focus,c.zoom,c.cut)}<div class="g"></div><div class="l">${lb(c.text)}</div></div><div class="h b">${img(c.photo2_url,c.focus2,c.zoom2,c.cut2)}<div class="g"></div><div class="l">${lb(c.text2)}</div></div>${wm('right:52px;bottom:48px')}`,
  duyuru:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="dim"></div><div class="pg"><div class="tape" style="left:-60px;top:-14px;transform:rotate(-38deg)"></div><div class="tape" style="right:-60px;top:-14px;transform:rotate(38deg)"></div><h1>${e(c.head)}</h1>${c.body.map(x=>`<p>${e(x)}</p>`).join('')}<div class="sg">${e(c.sign)}</div>${c.pen?`<div class="pen">${e(c.pen)}</div>`:''}</div>${wm('left:60px;bottom:54px;'+(c.wm_dark?'color:#1d2433':'text-shadow:0 1px 8px #000a'))}`,
  tabela:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="post" style="left:250px"></div><div class="post" style="right:250px"></div>${c.say?`<div class="say">${e(c.say)}</div>`:''}<div class="sg"${c.say?' style="top:290px"':''}><div class="in">${c.rows.map(r=>`<div class="r"><svg width="76" height="76" fill="none" stroke="#fff" stroke-width="13"><path d="${ar[r.arrow||'up']}"/></svg><b>${e(r.to)}</b>${r.km!=null?`<u>${e(r.km)}</u>`:''}</div>`).join('')}</div></div>${wm(c.say?'left:330px;bottom:54px':'left:60px;bottom:54px')}`,
  not:()=>`<div class="pp">${c.notes.map(n=>`<p class="${e(n.pen||'siyah')}" style="font-size:${+n.size||84}px;transform:rotate(${+n.tilt||0}deg);margin-left:${+n.x||0}px">${e(n.t)}</p>`).join('')}</div><div class="mg"></div>${wm('left:60px;bottom:54px;color:#2a2f36')}`,
@@ -165,7 +168,7 @@ const L={
  cetvel:()=>`<h1>${e(c.title)}</h1><svg class="ln" width="1080" height="1350" fill="none" stroke="#1f2f86" stroke-width="7" stroke-linecap="round"><path d="${hand(Y(0)-14,Y(100)+14)}"/>${c.marks.map((m,k)=>`<path d="M${122+k%3*3} ${Y(m.y)+k%2*3} L${184-k%2*5} ${Y(m.y)-k%3*2}"/>`).join('')}</svg>${c.marks.map((m,k)=>`<div class="mk ${e(m.pen||'')}" style="top:${Y(m.y)}px;rotate:${[-.8,.5,-.3,.9][k%4]}deg">${e(m.t)}</div>`).join('')}${wm('left:84px;bottom:54px;color:#2a2f36')}`,
  muze:()=>`<div class="fr"><div>${img(c.photo_url,c.focus,c.zoom)}</div></div><div class="lb"><b>${e(c.title)}</b><i>${e(c.year)}${c.tech?`\n${e(c.tech)}`:''}</i><p>${e(c.note)}</p></div>${wm('left:60px;bottom:54px')}`,
  kutlama:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="r r1">${e(c.top)}</div><div class="r r2"><span>${e(c.big)}</span></div><div class="r r3">${e(c.foot)}</div><div class="r r4">${e(c.sign)}</div>${wm('left:60px;bottom:40px;text-shadow:0 1px 8px #000a')}`};
-document.body.innerHTML=`<div class="card ${c.look} ${c.look==='ozet'&&!c.big?'bos':''} ${c.ground||'mavi'} ${c.look==='ozet'?'z'+(c.tone||1):c.look==='cumle'?'c'+(c.tone||1):''} ${c.side?'yan':''} ${c.look==='muze'?c.wall||'yesil':''}">${L[c.look]()}</div>`;
+document.body.innerHTML=`<div class="card ${c.look} ${c.look==='ozet'&&!c.big?'bos':''} ${c.ground||'mavi'} ${c.look==='ozet'?'z'+(c.tone||1):c.look==='cumle'?'c'+(c.tone||1):''} ${c.side?'yan':''} ${c.head?'mit':''} ${c.look==='muze'?c.wall||'yesil':''}">${L[c.look]()}</div>`;
 Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode())]).then(()=>{
   const b=document.querySelector('.ozet .big');if(b){let s=330;while(s>90&&(b.scrollWidth>b.clientWidth+1||b.offsetHeight>620)){s-=6;b.style.fontSize=s+'px'}}
   for(const h of document.querySelectorAll('.kapak h1 em,.tabela .r b')){let s=parseFloat(getComputedStyle(h).fontSize);while(s>44&&h.scrollWidth>h.clientWidth+1){s-=3;h.style.fontSize=s+'px'}}

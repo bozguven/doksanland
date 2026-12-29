@@ -6578,26 +6578,23 @@
     },
     {
       "id": "N130",
-      "date": "2027-01-03",
-      "time": "19:38",
+      "date": "2026-12-29",
+      "time": "21:26",
       "desk": "oneri",
       "pick": 103,
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "title": "Barney’nin babası iş bulmuş: “Hogwarts” (mesajlar)",
-      "caption_tr": "emekliliğine iki yıl vardı.\n\nJohn Lithgow, How I Met Your Mother’da Barney’nin babasıydı, ehliyet hocasıydı. Yeni Harry Potter dizisinde Dumbledore’u oynuyor.",
+      "title": "Siz: Dumbledore. Ben: Barney’nin babası. (iki sahne)",
+      "caption_tr": "artık her bölümde aynı şeyi göreceksiniz. kusura bakmayın.\n\nJohn Lithgow: How I Met Your Mother’da Barney’nin babası, yeni Harry Potter’da Dumbledore.\nGörüntüler: HBO, CBS",
       "visuals": [
-        "n130-2"
+        "n130-3"
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-29T08:17:56Z"
-      },
-      "star": "yazi",
+      "status": "draft",
+      "approval": null,
+      "star": "insan",
       "hook": "The new Harry Potter series is on: John Lithgow plays Dumbledore, and everybody remembers him as Barney's father",
       "send_to": "the friend who has watched How I Met Your Mother four times",
       "subjects": [
@@ -6611,27 +6608,13 @@
       ],
       "design": {
         "tried": [
-          "sohbet",
-          "altyazi",
-          "bolu"
+          "bolu",
+          "sohbet"
         ],
-        "why": "told as messages it is clear for people who know only one of the two series, and it needs no still"
+        "why": "the bar scene and the headmaster under each other are the joke; Bertuğ asked for exactly this"
       },
-      "notes": "Bertuğ's pick 103, screenshot of 29 Dec 2026. The shared post puts two stills side by side. Ours: another form and another joke (the career jump). The still from the bar is sold by Getty, HBO was asked on 27 Dec and we wait for its yes, John Lithgow's free photos are CC BY-SA only: so messages, no picture of anybody.",
-      "decision": {
-        "verdict": "yes",
-        "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-29T08:06Z",
-        "why": "The messages carry the whole joke: a father, a new job, and a school without a school bus. Whoever knows only one of the two series still gets it, and everybody has a father who writes like this. The last line about the train is the best one.",
-        "over": "both the dark still and the idea of father and son in one picture",
-        "of": "1p7qwnk"
-      },
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2026-12-29T08:17:56Z",
-        "note": "Parody within the brief: own joke and form, no still, face, costume, logo or music; the words belong to the fictional father, not to the actor. Messenger without name or logo. Opened: Wikipedia Legendaddy (John Lithgow is Barney's father, a driving instructor), Yahoo 21 Dec 2026 (Lithgow is Dumbledore, series from Christmas Day). The date in the chat is true on 3 January only: when it moves, render again."
-      }
+      "notes": "Bertuğ's pick 103, made as he asked: both scenes, with a Turkish 'once you have seen it' line. The chat version (n130-2) of this morning was not what he asked for and is out. He was told that the bar still is also sold by an agency and decided: 'You will use this scene'. HBO was asked for press pictures on 27 Dec and has not answered; his order wins.",
+      "today": "Bertuğ, 29 Dec 2026: publish this as soon as possible, the new Harry Potter is just out"
     },
     {
       "id": "N131",
