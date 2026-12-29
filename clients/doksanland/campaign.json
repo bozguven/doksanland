@@ -4120,8 +4120,8 @@
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-28T10:17:10+03:00",
-        "note": "Move checked: 101 minutes after N70, 164 before story N59. No same joke within 14 days; N67 is a seating plan. Picture has no date, brand or face."
+        "at": "2026-12-29T08:17:56Z",
+        "note": "Move to 3 January checked: 138 minutes after N83, 214 before N130, no same joke that day; N120 (third plate) is two days earlier, other joke. Picture opened again: two plates and a forearm, no date, brand or face."
       },
       "approval": {
         "standing": "2026-12-24",
@@ -6519,7 +6519,9 @@
         "n129-1"
       ],
       "credit": null,
-      "needs": [],
+      "needs": [
+        "Rights gate: one look at the finished picture in the lettering karisik (render was still running on 29 Dec). Words and photo have passed; clear this when the line covers no face or phone and every letter is right."
+      ],
       "status": "draft",
       "approval": null,
       "star": "insan",
@@ -6561,10 +6563,10 @@
         "of": "b3gm7g"
       },
       "gate": {
-        "pass": false,
+        "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-29T07:37:31Z",
-        "note": "Photo (CC0, Shadow4dark, 13 June 2026), date in the caption, hook and both sources are fine. Stopped because of legal news about the band."
+        "at": "2026-12-29T08:17:56Z",
+        "note": "Bertuğ overruled the stop himself, project chat 29 Dec 2026, 07:46 UTC, after reading that the managers were arrested: 'Phones are ok but manifest i overrrule this decision share it.' The rest is fine: line and caption are about the person in front, no hint of the case; concert 13 June 2026; author and CC0 read from Commons by face-search. Seen with white labels only, the lettering karisik not yet."
       },
       "hook": "manifest had the most played song of 2026 in Türkiye (Hileli, with Ajda Pekkan)",
       "sources": [
@@ -6589,8 +6591,11 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "draft",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T08:17:56Z"
+      },
       "star": "yazi",
       "hook": "The new Harry Potter series is on: John Lithgow plays Dumbledore, and everybody remembers him as Barney's father",
       "send_to": "the friend who has watched How I Met Your Mother four times",
@@ -6619,6 +6624,12 @@
         "why": "The messages carry the whole joke: a father, a new job, and a school without a school bus. Whoever knows only one of the two series still gets it, and everybody has a father who writes like this. The last line about the train is the best one.",
         "over": "both the dark still and the idea of father and son in one picture",
         "of": "1p7qwnk"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T08:17:56Z",
+        "note": "Parody within the brief: own joke and form, no still, face, costume, logo or music; the words belong to the fictional father, not to the actor. Messenger without name or logo. Opened: Wikipedia Legendaddy (John Lithgow is Barney's father, a driving instructor), Yahoo 21 Dec 2026 (Lithgow is Dumbledore, series from Christmas Day). The date in the chat is true on 3 January only: when it moves, render again."
       }
     },
     {
