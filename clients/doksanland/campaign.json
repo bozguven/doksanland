@@ -6071,8 +6071,11 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "ready",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T07:37:31Z"
+      },
       "star": "yer",
       "send_to": "the friend who talks about the summer holiday in January",
       "subjects": [
@@ -6105,6 +6108,12 @@
         "why": "The round number no longer stops the reader, and a taken seat in the snow is a quiet joke for everybody who already talks about the summer. A place without people or animals is what that week lacks.",
         "over": "the summer clips with the late punchline",
         "of": "a5c4id"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T07:37:31Z",
+        "note": "22 January to 21 June 2027 is exactly 150 days; true on this day only. Full size: bench, snow, a hut, no person or text. Pexels name Ahmet Yüksek as read on the page by the desk, not opened again by the gate. Snow disasters in the news of that week: look again on the day."
       }
     },
     {
@@ -6298,8 +6307,11 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "ready",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T07:37:31Z"
+      },
       "moved": [
         {
           "from": "2027-01-05 19:36",
@@ -6324,10 +6336,10 @@
       },
       "cover_ms": 3500,
       "gate": {
-        "pass": false,
+        "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-29T07:26:02Z",
-        "note": "Line, cat and wheel together repeat the shared post of pick 102. Clip (Ali Alcántara, Pexels, Free) and song (try-audio OK, both choices, 29 Dec) are fine."
+        "at": "2026-12-29T07:37:31Z",
+        "note": "New Reel seen second by second. Against pick 102: line, situation, caption, cat and place of the wheel are ours; only the mechanism (blank stare, loading wheel) is shared, which the brief allows. Clip Ali Alcántara, Pexels, Free. Song and second choice: try-audio OK, 29 Dec."
       }
     },
     {
@@ -6459,8 +6471,11 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "ready",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T07:37:31Z"
+      },
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
@@ -6472,8 +6487,8 @@
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-29T07:26:02Z",
-        "note": "Share rule: owner named, viral.mjs checks clean, bio and post text from Instagram's API without 'no repost'. Compared with the original: two crops of one photo, no watermark, no person; cup without a brand name. 11 January is a Monday."
+        "at": "2026-12-29T07:37:31Z",
+        "note": "Re-check: only the caption changed, 'soru sorulmaz' is right and no longer 'siz'. Rest as checked on 29 Dec: owner named, viral.mjs checks clean, no 'no repost', no watermark, no person."
       }
     },
     {
@@ -6490,8 +6505,10 @@
         "n129-1"
       ],
       "credit": null,
-      "needs": [],
-      "status": "ready",
+      "needs": [
+        "Rights gate: legal news about the band. A headline (elipshaber.com, date not seen) says its managers were arrested and the band cried on stage; the six members got a deferred sentence in December 2025 for their dance on stage, which is what this picture shows. Open that story, read its date and what became of it. If it is recent or still open: no post, use the line with a concert photo without a famous band. If it is long settled: back to the gate with two sources."
+      ],
+      "status": "draft",
       "approval": null,
       "star": "insan",
       "hook": "manifest had the most played song of 2026 in Türkiye (Hileli, with Ajda Pekkan)",
@@ -6528,6 +6545,12 @@
         "why": "Everybody who goes to concerts knows the phone in front of them, and in the picture it is really there, filming. A real famous band, one plain line, no votes asked.",
         "over": "the five slide carousel it comes from",
         "of": "9x8xol"
+      },
+      "gate": {
+        "pass": false,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T07:37:31Z",
+        "note": "Photo (CC0, Shadow4dark, 13 June 2026), date in the caption, hook and both sources are fine. Stopped because of legal news about the band."
       }
     }
   ]
