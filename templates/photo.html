@@ -20,6 +20,7 @@ render.mjs injects one entry of visuals.json as window.CARD and screenshots .car
           with photo2 (a second key in photos.json): shape [[x,y], ...] in % of the card cuts it out (a storm in a car mirror); focus2 and zoom2 choose the part of it
   by_dark true when the photo is bright at the bottom left: the tiny line turns dark
   by      stories only, one tiny line at the bottom: when the licence asks for a name (CC BY), or "Fotoğraf temsili" when a news photo could be taken for the real event. Never a Pexels name
+  paper   true for a drawing on light paper: no shade at the bottom, a dark wordmark
   down    pixels: moves the line and the wordmark lower (Reels: up to 140), when they would lie on a face
   layer   "photo" | "text": used by the Reel tool to get the two layers apart
 -->
@@ -86,6 +87,7 @@ render.mjs injects one entry of visuals.json as window.CARD and screenshots .car
 .story .by.dk{color:#161311;opacity:.85;text-shadow:none}
 .clip.at-bottom .tx{bottom:745px}.clip.at-bottom .ft{bottom:672px}.clip.at-bottom .sh{background:linear-gradient(180deg,#0000 34%,#0008 62%,#0009)}
 .clip.at-top .tx{top:334px}.clip.at-top .ft{top:282px}
+.paper .sh{display:none}.paper .ft{color:#222;text-shadow:none}.paper .ft *{text-shadow:none}
 .L-text{background:none}.L-text .ph,.L-text .bl,.L-text .in,.L-text .p2,.L-photo .sh,.L-photo .tx,.L-photo .ft,.L-photo .st{display:none}
 </style></head><body><script>
 const c=window.CARD||{text:'Deneme',stamp:"24 12 '26"};
@@ -100,7 +102,7 @@ const words=()=>{const t=e(c.text),L=t.split('\n');
     return `${t}<svg viewBox="0 0 104 92" style="${r?'right':'left'}:17%;${up?'top':'bottom'}:-74px;transform:scale(${r?-1:1},${up?-1:1})"><path d="M42 0C40 40 26 70 2 88 44 82 80 50 96 0z" fill="#fff"/><path d="M42 12C38 44 26 70 2 88 44 82 78 54 94 12" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>`}
   return t};
 document.documentElement.style.background=document.body.style.background='transparent';
-document.body.innerHTML=`<div class="card ${c.format||'post'} at-${c.at||'bottom'} ${c.type||'duz'} L-${c.layer||'all'}${c.clip?' clip':''}">
+document.body.innerHTML=`<div class="card ${c.format||'post'} at-${c.at||'bottom'} ${c.type||'duz'} L-${c.layer||'all'}${c.clip?' clip':''}${c.paper?' paper':''}">
 <img class="ph" src="${e(c.photo_url)}" style="object-position:${e(c.focus||'50% 50%')};transform:scale(${+c.zoom||1});transform-origin:${e(c.focus||'50% 50%')}">
 ${(c.blur||[]).map(([x,y,w,h])=>`<div class="bl" style="left:${+x-w*.2}%;top:${+y-h*.2}%;width:${w*1.4}%;height:${h*1.4}%"></div>`).join('')}<div class="sh"></div>${second()}${c.inside?`<div class="in" style="left:${+c.inside.x}%;top:${+c.inside.y}%;font-size:${+c.inside.size||100}px;transform:translate(-50%,-50%) rotate(${+c.inside.turn||0}deg)">${e(c.inside.text)}</div>`:''}${c.text?`<div class="tx"${c.bubble?` style="left:${+c.bubble.x}%;top:${+c.bubble.y}%;width:${+c.bubble.w||46}%"`:c.down?` style="transform:translateY(${+c.down}px)"`:''}><div class="t">${words()}</div>${c.sub?`<div class="sub">${e(c.sub)}</div>`:''}</div>`:''}
 <div class="ft"${c.down?` style="transform:translateY(${+c.down}px)"`:''}><i></i>DOKSANLAND${c.credit?`<span class="r">Kaynak: ${e(c.credit)}</span>`:c.count&&!c.stamp?`<span class="r">${e(c.count)}</span>`:''}</div>

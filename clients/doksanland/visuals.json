@@ -2322,5 +2322,32 @@
   "at": "bottom",
   "type": "altyazi",
   "layer": "text"
+ },
+ {
+  "id": "n137-1",
+  "format": "post",
+  "photo": "tombisim-cizim",
+  "text": "Kilo aldığımı bana da\nböyle söyleyin.",
+  "paper": true,
+  "at": "bottom",
+  "type": "etiket"
+ },
+ {
+  "id": "n138-1-text",
+  "format": "story",
+  "clip": "yorgan-kopek",
+  "text": "Daha kalkmadım.\nÜç tartışma kazandım.",
+  "at": "top",
+  "type": "altyazi",
+  "layer": "text"
+ },
+ {
+  "id": "n139-1-text",
+  "format": "story",
+  "clip": "isikli-kedi",
+  "text": "Işıklı ayakkabının\nilk gecesi:",
+  "at": "top",
+  "type": "etiket",
+  "layer": "text"
  }
 ]

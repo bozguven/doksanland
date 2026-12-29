@@ -11,6 +11,7 @@ Recipe: {"id":"n13","clip":"penguen-ekip","start":0,"sec":9,"focus":0.5,"zoom":1
   boomerang   true: plays start..start+src_sec forwards, then backwards, until sec is full (for a short good moment)
   speed       2.6 = the clip runs 2.6 times faster (slow clouds, a slow walk); not together with boomerang or clip_audio
   hold        2 = the last picture stands still for 2 more seconds (the clip is shorter than the joke); sec counts them too
+  fit         "blur" = keep a square or wide clip whole over a blurred copy; fit_y 0..1 where it stands
   gamma       1.3 = a dark clip gets lighter, without washing out the bright parts
   clip_audio  volume of the clip's own sound, only when that sound is the joke. Music is NOT put in here: Instagram adds it when the Reel goes out
               (campaign.json "audio", see .claude/skills/ses). Without clip_audio the file is silent.
@@ -51,6 +52,10 @@ if r.get('boomerang'):
         '[0:v]fps=30,scale=1620:-2,split[a][b];[b]reverse[c];[a][c]concat=n=2:v=1,setpts=N/30/TB[v]', '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', str(part)], check=True)
     a = ['ffmpeg', '-y', '-loglevel', 'error', '-stream_loop', '-1', '-t', str(sec), '-i', str(part)]; has_audio = False
 else: a = ['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(r.get('start', 0)), '-t', str(sec * r.get('speed', 1)), '-i', str(tmp)]
+if r.get('fit') == 'blur':   # a square or wide clip that must stay whole (its own words run to the edge): full width in the middle, over a blurred copy
+    part = pathlib.Path(tempfile.gettempdir()) / f"fit-{r['id']}.mp4"
+    subprocess.run(a + ['-filter_complex', f"[0:v]fps=30,split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=45,eq=brightness=-0.12[bg];[b]scale=1080:-2:flags=lanczos[fg];[bg][fg]overlay=0:(H-h)*{r.get('fit_y', .5)}[v]", '-map', '[v]', '-map', '0:a?', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', str(part)], check=True)
+    a = ['ffmpeg', '-y', '-loglevel', 'error', '-i', str(part)]; r['start'] = 0
 z = r.get('zoom', 1); W, H = round(1080 * z / 2) * 2, round(1920 * z / 2) * 2
 fc = [f"[0:v]setpts=PTS/{r.get('speed', 1)},fps=30,scale={W}:{H}:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{r.get('focus', .5)}:(ih-1920)*{r.get('focus_y', .5)},setsar=1{',tpad=stop_mode=clone:stop_duration=' + str(r['hold']) if r.get('hold') else ''}{',eq=gamma=' + str(r['gamma']) if r.get('gamma') else ''}[b0]"]; n = 1
 for k, l in enumerate(r['lines']):

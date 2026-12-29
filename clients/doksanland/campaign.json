@@ -7071,6 +7071,108 @@
       "needs": [],
       "status": "planned",
       "approval": null
+    },
+    {
+      "id": "N137",
+      "date": "2026-12-29",
+      "time": "16:24",
+      "desk": "gundem",
+      "format": "post",
+      "title": "“Hoş geldin tombişim.” Kilo aldığımı bana da böyle söyleyin. (yavru fok, çizim)",
+      "caption_tr": "didim’de ağa takılan yavru foku balıkçılar “hoş geldin tombişim” diye karşıladı, sonra denize bıraktı.\n\nÇizim: @satrayn1",
+      "visuals": [
+        "n137-1"
+      ],
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "star": "hayvan",
+      "send_to": "the friend who has eaten well since New Year's shopping began",
+      "subjects": [
+        "=tombişim",
+        "fok"
+      ],
+      "today": "the video of the seal is watched millions of times since 26 December",
+      "hook": "A baby Mediterranean monk seal in the net off Didim, greeted with 'hoş geldin tombişim' and let go; news of 26 December 2026",
+      "sources": [
+        "https://www.ntv.com.tr/turkiye/galeri-yavru-akdeniz-foku-aglara-takildi-1757390",
+        "https://www.haberler.com/yerel/didim-de-aga-takilan-akdeniz-fokunun-kurtarilma-20564044-haberi/",
+        "https://www.milliyet.com.tr/gundem/balikcilarin-agindan-yavru-fok-cikti-hadi-tombisim-7827329"
+      ],
+      "notes": "The video itself (Turgay Erbaş) could not be had: his account is not found, the pages that show it give no file. A drawing everybody shared instead."
+    },
+    {
+      "id": "N138",
+      "date": "2027-01-07",
+      "time": "08:43",
+      "desk": "konuk",
+      "pick": 62,
+      "format": "reel",
+      "title": "Daha kalkmadım. Üç tartışma kazandım. (yorganlı köpek)",
+      "caption_tr": "sabah 7, kafamda herkes haksız.\n\nVideo: @1yagmurcnn",
+      "visuals": [
+        "video:reel-n138"
+      ],
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "star": "hayvan",
+      "send_to": "the friend who answers yesterday's argument in bed",
+      "subjects": [
+        "=overthinking"
+      ],
+      "audio": {
+        "id": "1214305965663814",
+        "title": "Clair de Lune",
+        "artist": "Instagram library",
+        "alt": "599254820508511",
+        "source": "Instagram Audio API"
+      },
+      "sources": [
+        "https://www.instagram.com/reel/DhFTrMbtvSe/"
+      ],
+      "notes": "Picks 61 and 62, the clip itself as shared, its own small words stay in the picture."
+    },
+    {
+      "id": "N139",
+      "date": "2027-01-10",
+      "time": "21:37",
+      "desk": "konuk",
+      "pick": 55,
+      "format": "reel",
+      "title": "Işıklı ayakkabının ilk gecesi (yavru kedi)",
+      "caption_tr": "ertesi gün okulda herkes yere bakıyordu.\n\nVideo: @firavununasasimi",
+      "visuals": [
+        "video:reel-n139"
+      ],
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "approval": null,
+      "star": "hayvan",
+      "send_to": "the brother or sister who had them first",
+      "subjects": [
+        "ışıklı ayakkabı"
+      ],
+      "audio": {
+        "id": "2360424210925601",
+        "title": "La Habanera",
+        "artist": "Ecklectic Music",
+        "alt": "247227693060059",
+        "source": "Instagram Audio API"
+      },
+      "sources": [
+        "https://www.instagram.com/reel/Dhaz7N_RHC6/"
+      ],
+      "notes": "Picks 54 and 55, the clip itself as shared, its words stay in the picture."
     }
   ]
 }

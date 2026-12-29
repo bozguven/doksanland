@@ -1,0 +1,15 @@
+{
+ "id": "n139",
+ "clip": "isikli-kedi",
+ "start": 0,
+ "sec": 11.9,
+ "fit": "blur",
+ "lines": [
+  {
+   "v": "n139-1-text",
+   "from": 0,
+   "to": 13
+  }
+ ],
+ "fit_y": 0.66
+}
