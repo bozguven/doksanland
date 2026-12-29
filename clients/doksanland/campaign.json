@@ -7125,7 +7125,7 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-29"
@@ -7166,6 +7166,15 @@
         "why": "The real seal's smug face is funnier than the drawing, and the quote on the picture explains the news at once.",
         "over": "N65, just as good on 31 December",
         "of": "f7zymr"
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18119562953144727",
+          "at": "2026-12-29T13:39:56.317Z"
+        }
       }
     },
     {
