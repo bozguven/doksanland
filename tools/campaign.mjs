@@ -81,7 +81,7 @@ if (cmd === 'today') {
   if (!i) no.push('unknown id'); else {
     if (!['approved', 'ready', 'draft'].includes(i.status)) no.push(`status is ${i.status}`);
     if (i.format === 'story') no.push('a story shows its own time on the picture: make a new one');
-    if (i.fixed) no.push(`it belongs to its day (${i.fixed})`);
+    if (i.fixed && i.date !== date) no.push(`it belongs to its day (${i.fixed})`);
     if (!/^\d{4}-\d\d-\d\d$/.test(date || '') || !/^\d\d:\d\d$/.test(time || '') || !t) no.push('date and time as 2026-12-27 14:36'); else {
       if (t - Date.now() < 20 * 6e4) no.push('at least 20 minutes from now, so Bertuğ can still stop it');
       if (+time.slice(3) % 15 === 0) no.push('no round minute');

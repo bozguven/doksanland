@@ -1117,7 +1117,7 @@
     {
       "id": "N74",
       "date": "2027-01-01",
-      "time": "18:23",
+      "time": "20:57",
       "desk": "konuk",
       "format": "post",
       "title": "Aynadaki 2026 göründüğünden daha yakındır.",
@@ -1166,6 +1166,18 @@
           "to": "2027-01-01 18:23",
           "on": "2026-12-29T09:00",
           "why": "The second chooser is right, 7 January is late: 2026 is closest in the mirror on the first day after it"
+        },
+        {
+          "from": "2027-01-01 18:23",
+          "to": "2027-01-01 19:38",
+          "on": "2026-12-29T09:31",
+          "why": "makes room for the pop questions"
+        },
+        {
+          "from": "2027-01-01 19:38",
+          "to": "2027-01-01 20:57",
+          "on": "2026-12-29T09:31",
+          "why": "stands between the pop questions and the new song of the same band"
         }
       ],
       "fixed": "1 January",
@@ -3694,7 +3706,7 @@
       "mode": "auto",
       "id": "N54",
       "date": "2027-01-08",
-      "time": "20:52",
+      "time": "17:26",
       "desk": "konuk",
       "pick": 37,
       "title": "“Benim her grupta sticker olma işi.” (dört grup, sonuncusunda ben yokum, yapay zeka)",
@@ -3726,6 +3738,12 @@
           "to": "2027-01-08 20:52",
           "on": "2026-12-27T07:34",
           "why": "the two timely ideas of the same chooser go first (three a week); at 20:52 every time in the chats is already over"
+        },
+        {
+          "from": "2027-01-08 20:52",
+          "to": "2027-01-08 17:26",
+          "on": "2026-12-29T09:31",
+          "why": "a carousel between two photo posts, so three photos do not follow each other"
         }
       ],
       "gate": {
@@ -6518,7 +6536,7 @@
     {
       "id": "N126",
       "date": "2027-01-01",
-      "time": "20:57",
+      "time": "18:23",
       "desk": "konuk",
       "pick": 101,
       "format": "carousel",
@@ -6575,7 +6593,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-29T09:30:00Z",
         "note": "New caption read: a plain question in the second chooser's own form, Hileli as number 1 on Spotify Türkiye 2026 confirmed at Diken, author and CC0 named; the five slides are identical to the ones seen at full size."
-      }
+      },
+      "moved": [
+        {
+          "from": "2027-01-01 20:57",
+          "to": "2027-01-01 18:23",
+          "on": "2026-12-29T09:31",
+          "why": "two posts about the same band should not follow each other in the evening"
+        }
+      ]
     },
     {
       "id": "N127",
@@ -6974,6 +7000,34 @@
         "at": "2026-12-29T09:27:00Z",
         "note": "Match clip now exactly 10.0 s, facts confirmed at LaLiga and beIN, owner @ardaguler credited, children in the stands not recognisable, the father's voice is ours; both labels readable to the end."
       }
+    },
+    {
+      "id": "N135",
+      "date": "2027-01-03",
+      "time": "20:23",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N136",
+      "date": "2027-01-08",
+      "time": "21:04",
+      "desk": "magazin",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
     }
   ]
 }
