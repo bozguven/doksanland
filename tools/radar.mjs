@@ -16,9 +16,18 @@ const FEEDS = [
   ['webrazzi', 'https://webrazzi.com/feed/'],
   ['upi-odd', 'https://rss.upi.com/news/odd_news.rss'],
   ['goodnews', 'https://www.goodnewsnetwork.org/feed/'],
+  // What the big Turkish news and sport desks put on top (29 Dec 2026: until then not one of them was here, so Arda Güler's two awards were invisible to us)
+  ['gnews', 'https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr'], ['gnews-spor', 'https://news.google.com/rss/headlines/section/topic/SPORTS?hl=tr&gl=TR&ceid=TR:tr'], ['gnews-magazin', 'https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=tr&gl=TR&ceid=TR:tr'],
+  ['ntv', 'https://www.ntv.com.tr/son-dakika.rss'], ['ntv-spor', 'https://www.ntv.com.tr/sporskor.rss'], ['trt', 'https://www.trthaber.com/manset_articles.rss'], ['trt-spor', 'https://www.trthaber.com/spor_articles.rss'],
+  ['hurriyet', 'https://www.hurriyet.com.tr/rss/anasayfa'], ['hurriyet-spor', 'https://www.hurriyet.com.tr/rss/spor'], ['hurriyet-magazin', 'https://www.hurriyet.com.tr/rss/magazin'],
+  ['sabah', 'https://www.sabah.com.tr/rss/anasayfa.xml'], ['sabah-spor', 'https://www.sabah.com.tr/rss/spor.xml'], ['sabah-magazin', 'https://www.sabah.com.tr/rss/magazin.xml'],
+  ['aspor', 'https://www.aspor.com.tr/rss/anasayfa.xml'], ['fotomac', 'https://www.fotomac.com.tr/rss/anasayfa.xml'], ['haberturk', 'https://www.haberturk.com/rss'], ['haberturk-spor', 'https://www.haberturk.com/rss/spor.xml'],
+  ['cnnturk', 'https://www.cnnturk.com/feed/rss/all/news'], ['cnnturk-spor', 'https://www.cnnturk.com/feed/rss/spor/news'], ['milliyet', 'https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml'], ['milliyet-spor', 'https://www.milliyet.com.tr/rss/rssnew/skorerrss.xml'],
 ];
+// Good news the whole country shares: somebody or something from Türkiye wins, breaks a record, is the first. These words make a headline one we must decide on, and "maç" or "altın" in it is no reason to drop it.
+const PRIDE = /ödül|şampiyon|rekor|madalya|dünya (birinci|ikinci|üçüncü|liste)|dünyanın en|(yılın|sezonun|ayın|haftanın) (\S+ )?(gol|oyuncu|futbolcu|sporcu|genç|film|isim|takım|antrenör)|ilk türk|tarihe geç|tarih yaz|oscar|grammy|emmy|eurovision|a milli|filenin sultan|final(e|ist|de)|büyük gurur|gururumuz/iu;
 const TECH = new Set(['webtekno', 'shiftdelete', 'webrazzi']); // three tech sites with the same phone rumour are one voice
-const HOT_SEARCHES = 5000, HUGE_SEARCHES = 50000, MAX_WAKES = 6, GAP_MIN = 60;
+const HOT_SEARCHES = 20000, HUGE_SEARCHES = 50000, MAX_WAKES = 6, GAP_MIN = 60;
 const share = (min) => (min < 13 * 60 ? 2 : min < 18 * 60 ? 4 : MAX_WAKES); // wakes allowed until this minute of the day in Türkiye
 // Searches that are only a service (weather, results, shops, what day is it) or not in our alphabet: no story, never a reason to wake anybody.
 const DULL = /[^\u0000-\u024F\u1E00-\u1EFF\u2000-\u206F\s]|hava durumu|\bhava\b|weather|namaz|ezan|ne günü|hangi gün|saat kaç|okullar tatil|sonuç|sorgula|giriş|puan durumu|canlı|izle\b|\bkaç\b|bilet|\bstore\b|\bburcu|nöbetçi|eczane|kargo|e-?devlet|\bvs\b|kurtuluşu/iu;
@@ -30,7 +39,8 @@ const OFF = ('siyas seçim parti =chp =akp =mhp =dem erdoğan imamoğlu bakan cu
   'piyango =loto çekiliş burç =maç maçı şifresiz ' +
   'election president minister =war killed dead death murder shooting arrest lawsuit rape abuse nsfw porn =sex church =pope').split(' ');
 const words = (s) => s.toLocaleLowerCase('tr').replace(/['’]\S*/g, '').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
-const off = (s) => words(s).some((w) => OFF.some((o) => o[0] === '=' ? w === o.slice(1) : w.startsWith(o)));
+const SOFT = /^(maç|maçı|altın|=maç)/; // a match or a gold medal inside good news is fine
+const off = (s) => words(s).some((w) => !(SOFT.test(w) && PRIDE.test(s) && !/gram|ons|çeyrek|fiyat/iu.test(s)) && OFF.some((o) => o[0] === '=' ? w === o.slice(1) : w.startsWith(o)));
 const STOP = new Set('bir için çok daha gibi kadar olan oldu neden nasıl yeni with from this that what your have'.split(' '));
 const keys = (s) => new Set(words(s).filter((w) => w.length > 3 && !STOP.has(w)).map((w) => w.slice(0, 6)));
 const un = (s = '') => s.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, ' ').replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
@@ -64,6 +74,8 @@ if (now - x.at > 29 * 6e4) try {
   health.x = r.ok ? `${all.length} topics` : `HTTP ${r.status}`; if (all.length) x = { at: now, topics: all.filter((t) => !off(t.replace(/#/g, ''))) };
 } catch (e) { health.x = `failed: ${e.cause?.code || e.name}`; } else health.x = `${x.topics.length} topics, ${Math.round((now - x.at) / 6e4)} min old`;
 const flat = (s) => words(s.replace(/#/g, '')).join('');
+// A name that X talks about and that stands in a headline: X is a second voice for that headline
+for (const i of [...items]) if (i.src !== 'trends' && x.topics.some((t) => flat(t).length > 6 && flat(i.title).includes(flat(t)))) items.push({ ...i, src: 'x' });
 for (const i of [...items]) if (i.src === 'trends' && x.topics.some((t) => flat(t) === flat(i.title))) items.push({ ...i, src: 'x' });
 const groups = [];
 for (const i of items) {
@@ -73,11 +85,13 @@ for (const i of items) {
 }
 // Already ours: what stands in the calendar of the last three days or later wakes nobody again.
 const ours = (() => { try { return JSON.parse(readFileSync('clients/doksanland/campaign.json', 'utf8')).items.filter((i) => Date.parse(i.date) > now - 3 * 864e5).map((i) => keys(`${i.title} ${i.caption_tr || ''}`)); } catch { return []; } })();
-const known = (s) => { const k = [...keys(s)]; return ours.some((o) => k.filter((w) => o.has(w)).length >= 2); };
+const known = (s, n = 2) => { const k = [...keys(s)]; return ours.some((o) => k.filter((w) => o.has(w)).length >= n); };
 const leads = groups.map((g) => {
   const { k, ...top } = g[0], sources = [...new Set(g.map((i) => i.src))], searches = Math.max(...g.map((i) => i.searches || 0));
-  return { ...top, sources, searches, hot: !DULL.test(top.title) && !known(`${top.title} ${top.about || ''}`) && (searches >= HOT_SEARCHES || new Set(sources.map((x) => TECH.has(x) ? 'tech' : x.split('-')[0])).size >= 2 && !(searches && searches < 1000)), huge: searches >= HUGE_SEARCHES, also: g.slice(1, 4).map((i) => `${i.src}: ${i.title}`) };
-}).sort((a, b) => b.hot - a.hot || b.sources.length - a.sources.length || b.searches - a.searches || b.at.localeCompare(a.at)).slice(0, 60);
+  const v = new Set(sources.map((x) => TECH.has(x) ? 'tech' : x.split('-')[0])).size, text = `${top.title} ${top.about || ''}`, pride = v >= 3 && PRIDE.test(g.map((i) => i.title).join(' '));
+  if (pride || v >= 4) return { ...top, sources, searches, voices: v, pride, big: true, hot: !known(text, 3) && (pride || v >= 5), huge: pride, also: g.slice(1, 4).map((i) => `${i.src}: ${i.title}`) };
+  return { ...top, sources, searches, voices: v, hot: !DULL.test(top.title) && !known(`${top.title} ${top.about || ''}`) && (searches >= HOT_SEARCHES || v >= 3 && !(searches && searches < 1000)), huge: searches >= HUGE_SEARCHES, also: g.slice(1, 4).map((i) => `${i.src}: ${i.title}`) };
+}).sort((a, b) => !!b.pride - !!a.pride || b.hot - a.hot || b.sources.length - a.sources.length || b.searches - a.searches || b.at.localeCompare(a.at)).slice(0, 60);
 
 // A post of a page like ours that explodes today is a lead too (tools/trends.mjs; only the page and the link are written here, never its text).
 if (existsSync('trends-in.json')) try {
@@ -89,7 +103,7 @@ if (existsSync('trends-in.json')) try {
 // And the other way round: a sad or off-limits headline about the subject of a post of the next two days. Then the editor looks whether it still fits. `clashes`
 const cal = (() => { try { return JSON.parse(readFileSync('clients/doksanland/campaign.json', 'utf8')).items.filter((i) => i.subjects?.length && i.format !== 'story' && ['approved', 'ready', 'draft'].includes(i.status)); } catch { return []; } })();
 const voices = (l) => new Set(l.map((i) => TECH.has(i.src) ? 'tech' : i.src.split('-')[0])).size, trDay = (n = 0) => new Date(now + 3 * 36e5 + n * 864e5).toISOString().slice(0, 10);
-const against = (list, i) => { const m = list.filter((l) => about(i.subjects, `${l.title} ${l.about || ''}`)); return m.length ? { id: i.id, date: i.date, post: i.title, strong: voices(m) >= 2 || Math.max(...m.map((l) => l.searches || 0)) >= 1000, why: [...new Set(m.map((l) => l.title))].slice(0, 3) } : null; };
+const against = (list, i) => { const m = list.filter((l) => about(i.subjects, `${l.title} ${l.about || ''}`)); return m.length ? { id: i.id, date: i.date, post: i.title, strong: Math.max(...m.map((l) => l.searches || 0)) >= 1000 || voices(m) >= 4, why: [...new Set(m.map((l) => l.title))].slice(0, 3) } : null; };
 const talk = [...items, ...x.topics.map((t) => ({ src: 'x', title: t.replace(/#/g, '') }))];
 const fits = cal.filter((i) => !i.fixed && i.date > trDay()).map((i) => against(talk, i)).filter(Boolean), clashes = cal.filter((i) => i.date >= trDay() && i.date <= trDay(2)).map((i) => against(dropped, i)).filter(Boolean);
 for (const [k, L] of [['fit', fits], ['clash', clashes]]) for (const f of L.filter((f) => f.strong)) leads.unshift({ src: k, title: k === 'fit' ? `Our post ${f.id} (${f.date}) fits today: ${f.why[0]}` : `Look at our post ${f.id} (${f.date}) again: ${f.why[0]}`, mark: `${k}:${f.id}:${trDay()}`, at: new Date(now).toISOString(), sources: [k], searches: 0, hot: true, also: f.why.slice(1) });
@@ -99,12 +113,17 @@ const told = new Set(old.told || []), ist = new Date(now + 3 * 36e5), day = ist.
 let wake_log = (old.wake_log || []).slice(-20), wakes = (old.wakes || []).filter((w) => now - Date.parse(w) < 48 * 36e5);
 const mark = (l) => l.mark || (l.src === 'instagram' ? l.link : l.title), fresh = leads.filter((l) => l.hot && !told.has(mark(l))), huge = fresh.some((l) => l.huge);
 const today = wakes.filter((w) => new Date(Date.parse(w) + 3 * 36e5).toISOString().slice(0, 10) === day).length;
-const why = !fresh.length ? 'nothing new and hot' : min < 450 || min > 1410 ? 'night in Türkiye' : today >= MAX_WAKES ? `${MAX_WAKES} wakes today already` : today >= share(min) && !huge ? 'the wakes until now are used, the rest is kept for later today'
+const why = !fresh.length ? 'nothing new and hot' : min < 450 || min > 1410 ? 'night in Türkiye' : today >= MAX_WAKES + (huge ? 2 : 0) ? `${today} wakes today already` : today >= share(min) && !huge ? 'the wakes until now are used, the rest is kept for later today'
   : wakes.length && now - Date.parse(wakes.at(-1)) < GAP_MIN * 6e4 && !huge ? 'woken a short while ago' : '';
 if (!why) {
   // radar.yml turns this into a release "news-..." and that release starts the Claude task "Doksanland gündem alarmı". No key anywhere.
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, 'wake=true\n');
   console.log(`Waking the news desk for: ${fresh.map((l) => l.title).join(' | ')}`); wakes.push(new Date(now).toISOString()); for (const l of fresh) told.add(mark(l)); wake_log.push({ at: wakes.at(-1), why: fresh.slice(0, 3).map((l) => l.title.slice(0, 90)) });
 } else console.log(`News desk not woken: ${why}`);
-writeFileSync('radar.json', JSON.stringify({ at: new Date(now).toISOString(), health, wakes, wake_log, told: [...told].slice(-200), x, fits, clashes, leads }, null, 1));
+// The big stories of the last 36 hours stay on a list until the news desk has said yes or no to each (tools/news.mjs, clients/doksanland/news-log.json). None of them passes unseen again.
+const big = (old.big || []).filter((b) => now - Date.parse(b.first) < 36 * 36e5);
+for (const l of leads.filter((l) => l.big)) { const k = keys(`${l.title} ${l.also.join(' ')}`), was = big.find((b) => [...keys(`${b.title} ${b.also || ''}`)].filter((w) => k.has(w)).length >= 3);
+  if (was) { was.last = new Date(now).toISOString(); was.voices = Math.max(was.voices, l.voices); was.pride ||= l.pride; } else big.push({ title: l.title, also: l.also[0] || '', link: l.link, voices: l.voices, pride: l.pride, first: new Date(now).toISOString(), last: new Date(now).toISOString() }); }
+big.sort((a, b) => !!b.pride - !!a.pride || b.voices - a.voices); big.length = Math.min(big.length, 40);
+writeFileSync('radar.json', JSON.stringify({ at: new Date(now).toISOString(), health, big, wakes, wake_log, told: [...told].slice(-200), x, fits, clashes, leads }, null, 1));
 console.log(JSON.stringify(health)); for (const l of leads.slice(0, 30)) console.log(l.hot ? 'HOT' : '   ', l.searches || '', l.sources.join('+'), '|', l.title, l.about ? `(${l.about})` : '');
