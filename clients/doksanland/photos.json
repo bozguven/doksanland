@@ -1278,6 +1278,34 @@
    "shows": "a grey schnauzer sits in a car and looks out of the side window like the boss",
    "people": "none",
    "checked": "2026-12-29"
+  },
+  "big5-kiz": {
+   "source": "shared",
+   "owner": "@big5.turkiye",
+   "by": "Big5 Türkiye",
+   "license": "none (share rule)",
+   "kind": "screen",
+   "page": "https://www.instagram.com/reel/DhaMfNuBlq4/",
+   "file": "share-big5-kiz-1.jpg",
+   "shows": "five of the women on the Big5 stage, performance of task 5; still from the show's own Reel",
+   "people": "contestants of the show, not named by us",
+   "occasion": "stage performance, Big5 Türkiye, December 2026",
+   "checked": "2026-12-29",
+   "still": "ffmpeg -ss 25.33 -i clip-big5-kiz.mp4 -frames:v 1 -vf crop=720:900:0:120 -q:v 1 out/share/share-big5-kiz-1.jpg"
+  },
+  "big5-erkek": {
+   "source": "shared",
+   "owner": "@big5.turkiye",
+   "by": "Big5 Türkiye",
+   "license": "none (share rule)",
+   "kind": "screen",
+   "page": "https://www.instagram.com/reel/DhDc0yuhWJo/",
+   "file": "share-big5-erkek-1.jpg",
+   "shows": "four of the men sit together on the Big5 stage, group 1 of performance night 4 (Sorry); still from the show's own Reel",
+   "people": "contestants of the show, not named by us",
+   "occasion": "stage performance, Big5 Türkiye, December 2026",
+   "checked": "2026-12-29",
+   "still": "ffmpeg -ss 28.0 -i clip-big5-erkek.mp4 -frames:v 1 -vf crop=720:900:0:0 -q:v 1 out/share/share-big5-erkek-1.jpg"
   }
  }
 }

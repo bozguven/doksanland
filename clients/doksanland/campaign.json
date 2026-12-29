@@ -7335,6 +7335,76 @@
         "over": "N90",
         "of": "19l7lxu"
       }
+    },
+    {
+      "id": "N141",
+      "date": "2027-01-05",
+      "time": "20:14",
+      "desk": "konuk",
+      "pick": 107,
+      "channel": "instagram",
+      "mode": "auto",
+      "status": "draft",
+      "star": "insan",
+      "hook": "Big5 Türkiye season 2 is on: one girl group and one boy group will come out of it; next elimination 2 January",
+      "send_to": "the friend you watch Big5 with",
+      "subjects": [
+        "Big5",
+        "girlband",
+        "boyband"
+      ],
+      "sources": [
+        "https://www.vodafone.com.tr/freezone/blog/big5-turkiye-sezonlar-ve-yarismacilar",
+        "https://www.trpophub.com/big5"
+      ],
+      "credit": null,
+      "format": "carousel",
+      "title": "Big5: sizce gruplara kimler girecek? (kızlar, erkekler)",
+      "caption_tr": "tahminleri yorumlara yazın, final gelince geri dönüp bakacağız.\n\nFotoğraf: @big5.turkiye",
+      "visuals": [
+        "n141-1",
+        "n141-2"
+      ],
+      "needs": [
+        "Before rendering again: the two stills are not in the inbox (upload refused in the session of 29 Dec), only their clips clip-big5-kiz.mp4 and clip-big5-erkek.mp4. Cut them with the line `still` in photos.json into out/share/",
+        "Editor in chief: decision and day",
+        "Rights gate"
+      ],
+      "notes": "Wish of pick 107, as a list: carousel · one picture for the women, one for the men · the question who will get into the group · researched · shown to the second chooser as a draft first. No names on the slides: 13 women and 13 men are left, and an elimination on 2 January changes the list. The founder of the show was arrested in August 2026; the show goes on (episode 21 on 28 December). Date is only a proposal. The boys' still shows group 1 on purpose: one contestant, given as 17 in several news reports of summer 2026, danced in group 2 (denim costumes), so no still of that group; checked with the group list of trpophub.com and the official video titles."
+    },
+    {
+      "id": "N142",
+      "date": "2027-01-07",
+      "time": "18:36",
+      "desk": "konuk",
+      "pick": 107,
+      "channel": "instagram",
+      "mode": "auto",
+      "status": "draft",
+      "star": "yazi",
+      "hook": "Big5 Türkiye season 2 is on: one girl group and one boy group will come out of it; next elimination 2 January",
+      "send_to": "the friend you watch Big5 with",
+      "subjects": [
+        "Big5",
+        "girlband",
+        "boyband"
+      ],
+      "sources": [
+        "https://www.vodafone.com.tr/freezone/blog/big5-turkiye-sezonlar-ve-yarismacilar",
+        "https://www.trpophub.com/big5"
+      ],
+      "credit": null,
+      "format": "post",
+      "title": "Big5: yeni gruplara ne isim verirdiniz?",
+      "caption_tr": "bir kız grubu, bir erkek grubu. isim önerilerini yorumlara bırakın.",
+      "visuals": [
+        "n142-1"
+      ],
+      "needs": [
+        "Editor in chief: decision and day",
+        "Rights gate"
+      ],
+      "notes": "Wish of pick 107, second post: ask for name ideas for the two new groups. Date is only a proposal, a few days after N141."
     }
   ]
 }

@@ -2367,5 +2367,33 @@
   "at": "bottom",
   "type": "etiket",
   "layer": "text"
+ },
+ {
+  "id": "n141-1",
+  "format": "post",
+  "photo": "big5-kiz",
+  "text": "Sizce kız grubuna\nkimler girecek?",
+  "at": "bottom",
+  "type": "manset"
+ },
+ {
+  "id": "n141-2",
+  "format": "post",
+  "photo": "big5-erkek",
+  "text": "Sizce erkek grubuna\nkimler girecek?",
+  "at": "bottom",
+  "type": "manset"
+ },
+ {
+  "id": "n142-1",
+  "format": "post",
+  "look": "cumle",
+  "tone": 3,
+  "text": "Yeni gruplara siz *ne isim verirdiniz?*",
+  "sub": "Big5’ten bir kız, bir de erkek grubu çıkacak.",
+  "options": [
+   "Kız grubu: ...",
+   "Erkek grubu: ..."
+  ]
  }
 ]
