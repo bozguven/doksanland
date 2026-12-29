@@ -15,7 +15,7 @@ for k, s in enumerate(r['shots']):
     args += ['-i', str(out / f"{s['v']}-photo.png"), '-loop', '1', '-t', str(n / FPS), '-r', str(FPS), '-i', str(out / f"{s['v']}-text.png")]
     z = f"1+0.09*on/{n}" if s.get('move') != 'out' else f"1.09-0.09*on/{n}"
     fc.append(f"[{2*k}]scale=2160:3840,zoompan=z='{z}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d={n}:s=1080x1920:fps={FPS}[p{k}]")
-    fc.append(f"[{2*k+1}]format=rgba,fade=in:st=0:d={0.01 if k == 0 else 0.18}:alpha=1[t{k}];[p{k}][t{k}]overlay=shortest=1,setsar=1[s{k}]")
+    fc.append(f"[{2*k+1}]format=rgba{'' if k == 0 else ',fade=in:st=0:d=0.18:alpha=1'}[t{k}];[p{k}][t{k}]overlay=shortest=1,setsar=1[s{k}]")
 fc.append(''.join(f'[s{k}]' for k in range(len(r['shots']))) + f"concat=n={len(r['shots'])}:v=1:a=0,format=yuv420p[v]")
 i = 2 * len(r['shots'])
 if r.get('sound') == 'deniz':

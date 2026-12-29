@@ -3531,12 +3531,15 @@
       "visuals": [
         "video:reel-n51"
       ],
-      "status": "ready",
+      "status": "approved",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "approval": null,
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T09:27:00Z"
+      },
       "pick": 68,
       "permissions": [
         "balkon-clip"
@@ -3941,10 +3944,8 @@
         "video:reel-n57"
       ],
       "credit": null,
-      "needs": [
-        "Rights gate: look at the version with Dayım"
-      ],
-      "status": "draft",
+      "needs": [],
+      "status": "approved",
       "send_to": "the uncle or friend who says he does not dance and is the last one on the floor",
       "subjects": [
         "Tom Hiddleston",
@@ -3976,7 +3977,25 @@
         "why": "It reads like the subtitle of the film the pictures come from"
       },
       "star": "insan",
-      "hook": "Tom Hiddleston's dance scene in The Life of Chuck (NEON, 2025), for New Year's Eve, when everybody ends up dancing"
+      "hook": "Tom Hiddleston's dance scene in The Life of Chuck (NEON, 2025), for New Year's Eve, when everybody ends up dancing",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T09:30:00Z",
+        "note": "The sentence now belongs to an uncle (Dayım:) and can't be read as Tom Hiddleston's quote; three real film stills, credited to NEON at Marie Claire, owner in the caption, hook and two sources written, no readable number or recognisable child, spelling right."
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T09:31Z",
+        "why": "With Dayım in front it is the uncle everybody has at the table tonight, and the serious man in the suit plays him before the square starts clapping.",
+        "over": "the version without the uncle, where the words could be read as the actor's own",
+        "of": "1ikbjmh"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T09:30:00Z"
+      }
     },
     {
       "id": "N60",
@@ -6538,21 +6557,24 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "ready",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T09:30:00Z"
+      },
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-29T09:24Z",
-        "why": "Made exactly as asked: four clear questions with answers to tap through, and the real band opens it.",
-        "over": "the concert photo of the same band (N129)",
-        "of": "1mm83mw"
+        "at": "2026-12-29T09:31Z",
+        "why": "The caption now asks the question itself, so people know at once that they should answer; the four slides are unchanged.",
+        "over": "the concert photo of the same band (N129), which can wait",
+        "of": "dyahc3"
       },
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-29T09:27:00Z",
-        "note": "All five finished slides seen at full size: cover clean, n126-3 (Gülşen, M Lisa) and n126-5 (İllüzyon) right, Hileli as number 1 confirmed at Diken, CC0 author in the caption."
+        "at": "2026-12-29T09:30:00Z",
+        "note": "New caption read: a plain question in the second chooser's own form, Hileli as number 1 on Spotify Türkiye 2026 confirmed at Diken, author and CC0 named; the five slides are identical to the ones seen at full size."
       }
     },
     {
@@ -6906,8 +6928,11 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "ready",
-      "approval": null,
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T09:27:00Z"
+      },
       "star": "insan",
       "send_to": "the father who comments on every match from the sofa",
       "subjects": [
