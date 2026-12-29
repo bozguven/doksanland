@@ -270,7 +270,9 @@
    "desk": "haklar",
    "at": "2026-12-29 07:52",
    "how": "Search both names and TV8, news of the last days. Clean: nothing to do. Hadise and the rumours stay out of the caption and out of the answers to comments",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-29 08:34",
+   "result": "Clean on 29 December: only programme news, nothing sad or legal. N62 stays"
   },
   {
    "id": "dance-clip",
@@ -342,7 +344,9 @@
    "desk": "repost",
    "at": "2026-12-29 07:52",
    "how": "Steps in viral-video.md. One candidate, owner found, file through the workflow viral, Reel with our line, rights gate, editor, open place N90 (28 December, evening). Nothing fits: try again in the afternoon, then Tuesday. Write down whether the workflow gave the file. 28 Dec morning: looked, nothing fits. The video everybody shares (wizards dancing to a darbuka) comes from a film and its maker is not known; the big Turkish Reels of the week are finished jokes of their makers, our line would add nothing. 28 Dec afternoon: one lead, a record breaker who burst 747 balloons with boxing gloves in a minute (UPI, 28 Dec, page not readable for us; earlier records on his own site, account @recordbreakerrush). Needs his own post with the link and one more source; without them drop it.",
-   "state": "planned"
+   "state": "done",
+   "last": "2026-12-29 08:34",
+   "result": "First shared work under the new rule: N117 (Prague), N123 (pigeon video, file through the workflow), today two street photos by Istanbul photographers (N127, N128). The squirrel with the pizza was dropped: its maker's own post was not found"
   },
   {
    "id": "catalogue",
@@ -356,9 +360,11 @@
    "id": "faces-day-check",
    "name": "Search the news before a famous face or a sensitive scene goes out",
    "desk": "haklar-guvenlik",
-   "at": "2026-12-29 08:30",
+   "at": "2026-12-31 08:30",
    "how": "Morning of the day, web search: N80 Mariah Carey 29 Dec, N82 Macaulay Culkin 31 Dec, N87 Melissa Vargas 2 Jan, N83 Timothée Chalamet 3 Jan, N81 Robert Downey Jr. 7 Jan, N85 gas and carbon monoxide 14 Jan, N86 earthquake 30 Jan. Sad or legal news: hold the post. After each one set `at` to the morning of the next one.",
-   "state": "planned"
+   "state": "planned",
+   "last": "2026-12-29 08:34",
+   "result": "29 December: nothing sad about Mariah Carey herself, only fan talk about an interview. N80 stays"
   },
   {
    "id": "jan5-post",
@@ -367,8 +373,8 @@
    "at": "2026-12-29 07:52",
    "how": "Not an office joke (N84 and N33 on 4 January, N81 on 7 January) and not a plain photo with a line if another look fits. Editor, rights gate, autopilot, upload as always",
    "state": "done",
-   "last": "2026-12-28 08:07",
-   "result": "N113: resolutions of 1 January as a robot vacuum that drives away, 12:47"
+   "last": "2026-12-29 08:34",
+   "result": "5 January has N113 (robot vacuum) and N119 (the building manager)"
   },
   {
    "id": "dizi-check",
