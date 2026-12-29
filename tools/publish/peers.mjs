@@ -1,6 +1,7 @@
 // How do other public business accounts post? Official Business Discovery API, reads only.
 // The full table goes to a DRAFT release, which only people with write access can see. Logs get counts only.
 //   node tools/publish/peers.mjs handle1 handle2 ...
+import './budget.mjs';
 import fs from 'node:fs';
 const T = process.env.META_PAGE_TOKEN, G = 'https://graph.facebook.com/v25.0';
 const get = async (u, p) => { const x = new URL(`${G}/${u}`); for (const [k, v] of Object.entries(p)) x.searchParams.set(k, v);

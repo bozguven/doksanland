@@ -4,6 +4,7 @@
 //   3. the songs and sounds Instagram itself lists as trending (official Audio API)
 // The result has other people's captions: it goes to the DRAFT release "inbox" as trends.json (people with write access only). The log shows counts.
 // X and Google topics are in radar.json (tools/radar.mjs).
+import './publish/budget.mjs';
 import fs from 'node:fs';
 const T = process.env.META_PAGE_TOKEN, G = 'https://graph.facebook.com/v25.0', now = Date.now(), DAY = 864e5;
 const get = async (u, p) => { const x = new URL(`${G}/${u}`); for (const [k, v] of Object.entries(p)) x.searchParams.set(k, v);

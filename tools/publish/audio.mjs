@@ -4,6 +4,7 @@
 //   node tools/publish/audio.mjs "hüzünlü piyano" "klarnet"     searches
 // A song always starts at its first second (the API has no start time), so what counts is how the FIRST 10 seconds sound: measured here with ffmpeg.
 // Preview files are only measured in a temporary folder and thrown away; the song itself is attached by Instagram, never put into our file.
+import './budget.mjs';
 import { execFileSync } from 'node:child_process';
 import { writeFileSync, mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';

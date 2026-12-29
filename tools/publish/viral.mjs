@@ -4,6 +4,7 @@
 //   node tools/publish/viral.mjs <key> <handle> "find:<words from the caption>"   when a screenshot shows the account and the first words, but there is no link
 // Instagram gives no file when the sound is copyrighted or the owner switched downloads off: then we do not take it from anywhere else.
 // The account is not a professional one ("Invalid user id")? Then, for ONE video a desk or a chooser picked, yt-dlp fetches the public post without any login (Bertuğ's yes, 28 Dec 2026). Never in bulk, never with cookies or a password.
+import './budget.mjs';
 import fs from 'node:fs'; import { execFileSync } from 'node:child_process';
 const T = process.env.META_PAGE_TOKEN, G = 'https://graph.facebook.com/v25.0', [key, who, link] = process.argv.slice(2), h = String(who || '').replace(/^@/, ''), code = (u) => String(u || '').match(/instagram\.com\/(?:[\w.]+\/)?(?:p|reel|reels|tv)\/([\w-]+)/)?.[1];
 const FIND = String(link || '').match(/^find:(.+)/s)?.[1].trim().toLowerCase() || '', fits = (x) => FIND ? String(x.caption || '').toLowerCase().includes(FIND) : code(x.permalink) === code(link);

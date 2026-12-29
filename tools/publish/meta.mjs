@@ -146,13 +146,16 @@ const songs = () => c.items.filter((x) => x.audio?.id && x.published?.instagram_
 const done = (i, t) => i.published?.[`${t.net}_${t.kind}`];
 
 // ---------- Graph API ----------
+let USED = 0;   // per cent of Meta's hourly calls; numbers (stats) stop at half, so posts always get through
 async function api(method, url, params = {}, headers = {}, body) {
+  if (cmd === 'stats' && USED >= 50) throw new Error(`budget: ${USED}% of Meta's hour is used, kept for our posts`);
   const u = new URL(url.startsWith('http') ? url : `${G}/${url}`);
   const h = { Authorization: `OAuth ${TOKEN}`, ...headers };
   let b = body;
   if (method === 'GET') for (const [k, v] of Object.entries(params)) u.searchParams.set(k, v);
   else if (!b && Object.keys(params).length) { b = JSON.stringify(params); h['Content-Type'] = 'application/json'; }
   const r = await fetch(u, { method, headers: h, body: b });
+  try { const a = JSON.parse(r.headers.get('x-app-usage') || '{}'); USED = Math.max(0, a.call_count || 0, a.total_time || 0, a.total_cputime || 0); } catch { /* no header */ }
   const txt = await r.text();
   let j; try { j = JSON.parse(txt); } catch { j = { raw: txt }; }
   if (!r.ok || j.error) throw new Error(`${method} ${u.pathname}: ${j.error?.message || txt.slice(0, 300)}`);
@@ -172,7 +175,7 @@ async function ids() {
 
 async function igWait(container) {
   for (let k = 0; k < 60; k++) {
-    const s = await api('GET', container, { fields: 'status_code,status' });
+    let s; try { s = await api('GET', container, { fields: 'status_code,status' }); } catch (e) { if (!/\(#4\)|request limit/.test(e.message) || k > 12) throw e; log('Meta asks us to wait (request limit), next look in a minute'); await sleep(60e3); continue; }
     if (s.status_code === 'FINISHED') return;
     if (s.status_code === 'ERROR' || s.status_code === 'EXPIRED') throw new Error(`Instagram processing ${s.status_code}: ${s.status || ''}`);
     await sleep(10e3);
