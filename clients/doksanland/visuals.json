@@ -2347,7 +2347,7 @@
   "clip": "isikli-kedi",
   "text": "O gece elektrik kesilse\nfark etmezdik.",
   "at": "top",
-  "type": "etiket",
+  "type": "altyazi",
   "layer": "text"
  },
  {

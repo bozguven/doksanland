@@ -14,7 +14,7 @@ The old version (24 Dec) told this desk to write to every owner, wait for the an
 
 ## From find to post
 
-1. **The maker, not the page that shared it.** Unknown after one round: take another find, there are plenty.
+1. **The maker, not the page that shared it.** Unknown after one round: a photo, take another find; a video may go out all the same, named openly after the page where we found it (viral-video.md, Videos, step 1).
 2. **The list "Still never"** in `viral-video.md`, nothing else. Not in doubt because "we have no permission": we never have one.
 3. **The file** by the workflow `viral`. Link known: use it once. Do not search a page again and again: Meta gives us a limited number of calls an hour (`tools/publish/budget.mjs`), and on 29 Dec such a search made our own posts late.
 4. **One line of ours** that makes it our joke, or the plain true story in one sentence. Our own music from Instagram's library, or the clip's own sound when it is the joke and holds no song.

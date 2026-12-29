@@ -7234,11 +7234,12 @@
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
-      "needs": [
-        "Bertuğ: may a clip go out when nobody knows who filmed it? (asked 29 Dec)"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T10:43:00Z"
+      },
       "star": "hayvan",
       "send_to": "the brother or sister who had them first",
       "subjects": [
@@ -7254,7 +7255,29 @@
       "sources": [
         "https://www.instagram.com/reel/Dhaz7N_RHC6/"
       ],
-      "notes": "Picks 54 and 55, the clip itself as shared, its words stay in the picture."
+      "notes": "Picks 54 and 55, the clip itself as shared, its words stay in the picture.",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T10:43:00Z",
+        "note": "Maker not found after one round and the caption says so openly, allowed by Bertuğ's decision of 29 Dec 2026 (viral-video.md, Videos, step 1); our own line in all frames checked, no people, children or names."
+      },
+      "design": {
+        "tried": [
+          "etiket",
+          "altyazi",
+          "manset"
+        ],
+        "why": "Quiet subtitle letters above the clip, whose own words stay the loud ones."
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T10:43Z",
+        "why": "The line is a joke of its own on top of the clip's words, and everybody who had those shoes knows who to send it to.",
+        "over": "N105",
+        "of": "1xu6ibj"
+      }
     },
     {
       "id": "N140",
