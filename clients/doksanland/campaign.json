@@ -1570,8 +1570,8 @@
     },
     {
       "id": "N14",
-      "date": "2027-01-15",
-      "time": "20:36",
+      "date": "2027-01-06",
+      "time": "11:43",
       "desk": "yasam",
       "channel": "instagram",
       "format": "reel",
@@ -1640,6 +1640,12 @@
           "to": "2027-01-15 20:36",
           "on": "2026-12-29T10:35",
           "why": "the dog under the blanket, a pick, comes twelve hours later"
+        },
+        {
+          "from": "2027-01-15 20:36",
+          "to": "2027-01-06 11:43",
+          "on": "2026-12-29T10:39",
+          "why": "every day needs a Reel, and nearly a day before the dog under the blanket"
         }
       ],
       "notes": "New caption on 27 Dec: the old one made the same second joke as N24 (mother saw it).",
@@ -2427,8 +2433,8 @@
     },
     {
       "id": "N25",
-      "date": "2027-01-18",
-      "time": "19:22",
+      "date": "2027-01-08",
+      "time": "15:38",
       "desk": "yasam",
       "channel": "instagram",
       "format": "reel",
@@ -2471,7 +2477,14 @@
         "why": "The whole family freezing when the doorbell rings is acted perfectly by the clip, and the caption makes it better. Really good, so the old format is no problem.",
         "of": "5ajfoz"
       },
-      "stock": true
+      "moved": [
+        {
+          "from": "2027-01-18 19:22",
+          "to": "2027-01-08 15:38",
+          "on": "2026-12-29T10:39",
+          "why": "8 January had no Reel, this one is timeless"
+        }
+      ]
     },
     {
       "id": "N26",
@@ -7161,11 +7174,12 @@
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
-      "needs": [
-        "profile check of @1yagmurcnn (list in follow-list.md)"
-      ],
-      "status": "draft",
-      "approval": null,
+      "needs": [],
+      "status": "approved",
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2026-12-29T10:39:00Z"
+      },
       "star": "hayvan",
       "send_to": "the friend who answers yesterday's argument in bed",
       "subjects": [
@@ -7181,7 +7195,29 @@
       "sources": [
         "https://www.instagram.com/reel/DhFTrMbtvSe/"
       ],
-      "notes": "Picks 61 and 62, the clip itself as shared, its own small words stay in the picture."
+      "notes": "Picks 61 and 62, the clip itself as shared, its own small words stay in the picture. Profile and post opened on 29 Dec 2026: clean.",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2026-12-29T10:39:00Z",
+        "note": "Clip from the owner's own public post: no 'no repost', no other filmer named, the only tag is the dog's own page; no people or children, our own line, credit in the caption."
+      },
+      "design": {
+        "tried": [
+          "altyazi",
+          "etiket",
+          "serif"
+        ],
+        "why": "Subtitle letters stay quiet beside the owner's own small words."
+      },
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T10:38Z",
+        "why": "Everybody has won an argument in bed; the dog plays it straight and the owner's small words stay.",
+        "over": "N90",
+        "of": "xfhnw9"
+      }
     },
     {
       "id": "N139",
@@ -7248,10 +7284,10 @@
         "şifre"
       ],
       "audio": {
-        "id": "1430515457327745",
-        "title": "Mozart Eine Kleine Nachtmusik",
+        "id": "2124222354497919",
+        "title": "Waltz of the Flowers",
         "artist": "Instagram library",
-        "alt": "247227693060059",
+        "alt": "1430515457327745",
         "source": "Instagram Audio API"
       },
       "notes": "Picks 63 and 64: the shared Reel (@pawblo.adventures) gives no file, its sound is copyrighted. The same joke, a dog drunk with power because it knows the family's password, with a free photo of a dog in a car.",

@@ -10,7 +10,7 @@ Gündem is what happened **today**. You are what everybody **repeats this week**
 
 0. `git fetch -q origin radar && node tools/news.mjs`: every big story needs a yes or a no (`gundem.md`). And look at `at` in trends.json: older than two hours means the reader is broken, repair it before you write "nothing found" (it was dead from 28 to 29 Dec 2026 and nobody noticed).
 
-1. **Our trend reader** (free, every half hour): `ID=$(gh api repos/bozguven/doksanland/releases --jq '[.[]|select(.draft and .name=="inbox")][0].id'); A=$(gh api repos/bozguven/doksanland/releases/$ID/assets?per_page=100 --jq '.[]|select(.name=="trends.json").id'); gh api -H "Accept: application/octet-stream" repos/bozguven/doksanland/releases/assets/$A`
+1. **Our trend reader** (free, once an hour): `ID=$(gh api repos/bozguven/doksanland/releases --jq '[.[]|select(.draft and .name=="inbox")][0].id'); A=$(gh api repos/bozguven/doksanland/releases/$ID/assets?per_page=100 --jq '.[]|select(.name=="trends.json").id'); gh api -H "Accept: application/octet-stream" repos/bozguven/doksanland/releases/assets/$A`
    `rising` = posts far above normal on pages like ours, `phrases` = words several pages share, `sounds` = what Instagram lists as trending. Its captions never go into the repository.
 2. **X and Google:** `git fetch origin radar && git show FETCH_HEAD:radar.json`: `x` (topics on X in Türkiye) and `leads` with `searches`.
 3. **Web search:** "akım", "viral replik", "sosyal medyada gündem olan video", "Reels akımı" with the month and year; Onedio, Know Your Meme. Series, films, games and music of the week are yours too.
