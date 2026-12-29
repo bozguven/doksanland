@@ -4328,13 +4328,18 @@
         "of": "16pajna"
       },
       "attempts": {
-        "instagram_post": 1
+        "instagram_post": 2
       },
       "publish_errors": [
         {
           "key": "instagram_post",
           "at": "2026-12-29T09:34:34.656Z",
           "error": "GET /v25.0/18115600763101772: (#4) Application request limit reached"
+        },
+        {
+          "key": "instagram_post",
+          "at": "2026-12-29T09:35:34.175Z",
+          "error": "GET /v25.0/18115600871101772: (#4) Application request limit reached"
         }
       ]
     },
