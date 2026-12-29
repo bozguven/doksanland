@@ -24,7 +24,7 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" --jq '[.[]|select(.draft and .name=="inbox")][0].id // empty')
-          A=$(gh api "repos/$GITHUB_REPOSITORY/releases/$ID/assets?per_page=100" --jq '.[]|select(.name=="trends.json").id' | head -1)
+          A=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases/$ID/assets?per_page=100" --jq '.[]|select(.name=="trends.json").id' | head -1)
           [ -n "$A" ] && gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$A" > trends-in.json || true
       - id: radar
         run: node tools/radar.mjs

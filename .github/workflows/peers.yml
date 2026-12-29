@@ -41,6 +41,6 @@ jobs:
           [ -n "$ID" ] || ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" -f tag_name=inbox -f name=inbox -F draft=true --jq .id)
           for F in peers.json look-links.json look-*.jpg; do
             [ -f "$F" ] || continue
-            for A in $(gh api "repos/$GITHUB_REPOSITORY/releases/$ID/assets?per_page=100" --jq ".[]|select(.name==\"$F\").id"); do gh api -X DELETE "repos/$GITHUB_REPOSITORY/releases/assets/$A"; done
+            for A in $(gh api --paginate "repos/$GITHUB_REPOSITORY/releases/$ID/assets?per_page=100" --jq ".[]|select(.name==\"$F\").id"); do gh api -X DELETE "repos/$GITHUB_REPOSITORY/releases/assets/$A"; done
             curl -sf -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @"$F" "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/$ID/assets?name=$F" >/dev/null && echo "saved $F"
           done
