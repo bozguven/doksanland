@@ -76,7 +76,7 @@ The live one is `/trending/rss?geo=TR`.
 `/basliklar/gundem`, `/debe`, `/basliklar/populer` and `/stats/debemobile` all returned client errors;
 the home page loaded but carries no RSS or Atom reference anywhere. A search for an official feed or
 API found nothing. **Do not build an hourly workflow on Ekşi.** It stays a source Bertuğ reads himself —
-and since entries are written by users, quoting one is curated content that needs his explicit yes.
+and since entries are written by users, quoting one is curated content that goes by the share rule (`viral-video.md`): owner named, nobody asked.
 
 ## `[DOĞRULANACAK]` — verify from the Mac, not from here
 

@@ -42,7 +42,7 @@ Following is low-risk — it is not a repost. Each line says why, so the list st
 
 **Rights status for every creator below is `unknown`:** handles come from named published sources
 (Hürriyet Kelebek's cartoonist feature, Humanz, infludata, Yemek.com, Listelist), but no bio was
-opened. Bertuğ opens the bio before any repost.
+opened.
 
 ## Peers and reference — study the house style, never the rights model
 
@@ -55,7 +55,7 @@ opened. Bertuğ opens the bio before any repost.
 | @listelistcom | listicle engine, a free daily idea feed |
 | @komik.paylasimlar.tr | mass-humour barometer — what spreads, never a credit source |
 
-## Creators we may repost (with an explicit yes each time)
+## Creators we may repost (share rule, `viral-video.md`: nobody is asked)
 
 | Handle | Why | Watch out |
 | --- | --- | --- |
@@ -87,4 +87,4 @@ opened. Bertuğ opens the bio before any repost.
 ## Unresolved
 
 A well-known comedian appears in one source under two different handles for the same person.
-Neither goes on the list until Bertuğ opens both and sees which is hers.
+Not used until the daily round has seen which is hers.
