@@ -6,7 +6,7 @@
 Recipe: {"id":"n13","clip":"penguen-ekip","start":0,"sec":9,"focus":0.5,"zoom":1,
          "lines":[{"v":"n13-1-text","from":0,"to":9}]}
   clip        key in clients/doksanland/clips.json (no licence there = no Reel); focus 0..1 = which part of a wide clip
-  shots       instead of clip and start: [{"clip":"begonvil","start":0,"sec":2.4,"focus":0.5}, ...] several clips cut one after the other. Only free Pexels clips, or a few moments of one shared clip;
+  shots       instead of clip and start: [{"clip":"begonvil","start":0,"sec":2.4,"focus":0.5}, ...] several clips cut one after the other. "blur": [x,y,w,h] of 1080x1920 hides a phone number or a plate, never a watermark. Only free Pexels clips, or a few moments of one shared clip;
               sec of the recipe = the sum of the shots. For a feeling made of small moments, the line still carries the joke
   boomerang   true: plays start..start+src_sec forwards, then backwards, until sec is full (for a short good moment)
   speed       2.6 = the clip runs 2.6 times faster (slow clouds, a slow walk); not together with boomerang or clip_audio
@@ -40,7 +40,7 @@ if r.get('shots'):   # several clips: cut them together first, then go on as wit
     tmp = pathlib.Path(tempfile.gettempdir()) / f"shots-{r['id']}.mp4"; a = ['ffmpeg', '-y', '-loglevel', 'error']; f = []
     for k, x in enumerate(r['shots']):
         a += ['-ss', str(x.get('start', 0)), '-t', str(x['sec']), '-i', str(fetch(x['clip']))]
-        f.append(f"[{k}:v]fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{x.get('focus', .5)}:(ih-1920)*{x.get('focus_y', .5)},setsar=1,format=yuv420p[s{k}]")
+        f.append(f"[{k}:v]fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{x.get('focus', .5)}:(ih-1920)*{x.get('focus_y', .5)},setsar=1,format=yuv420p" + (f"[a{k}];[a{k}]split[b{k}][c{k}];[c{k}]crop={x['blur'][2]}:{x['blur'][3]}:{x['blur'][0]}:{x['blur'][1]},gblur=sigma=14[d{k}];[b{k}][d{k}]overlay={x['blur'][0]}:{x['blur'][1]}" if x.get('blur') else '') + f"[s{k}]")
     f.append(''.join(f'[s{k}]' for k in range(len(f))) + f'concat=n={len(f)}:v=1[v]')
     subprocess.run(a + ['-an', '-filter_complex', ';'.join(f), '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', str(tmp)], check=True)
 else: tmp = fetch(r['clip'])

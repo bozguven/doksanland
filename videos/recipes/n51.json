@@ -9,7 +9,13 @@
   {
    "clip": "balkon-ortakoy",
    "start": 13,
-   "sec": 2.4
+   "sec": 2.4,
+   "blur": [
+    900,
+    930,
+    180,
+    90
+   ]
   },
   {
    "clip": "balkon-ortakoy",

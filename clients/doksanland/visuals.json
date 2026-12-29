@@ -2243,7 +2243,8 @@
   "text": "Babam:\n“Ben size demiştim.”",
   "at": "bottom",
   "type": "etiket",
-  "layer": "text"
+  "layer": "text",
+  "down": 130
  },
  {
   "id": "n51-1-text",
@@ -2258,7 +2259,7 @@
   "id": "n51-2-text",
   "format": "story",
   "clip": "balkon-ortakoy",
-  "text": "Ortaköy’de bu balkonda\nher pazar konser var.",
+  "text": "İstanbul’da bu balkonda\nher pazar konser var.",
   "at": "bottom",
   "type": "manset",
   "layer": "text"

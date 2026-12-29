@@ -3523,10 +3523,10 @@
     {
       "id": "N51",
       "date": "2027-01-03",
-      "time": "20:08",
+      "time": "18:12",
       "desk": "oneri",
       "format": "reel",
-      "title": "Bizim balkonda halı silkilir. Ortaköy’de bu balkonda her pazar konser var.",
+      "title": "Bizim balkonda halı silkilir. İstanbul’da bu balkonda her pazar konser var.",
       "caption_tr": "bilet yok. aşağıda duruyorsun.\n\nVideo: @mug3mmel",
       "visuals": [
         "video:reel-n51"
@@ -3564,6 +3564,22 @@
           "manset"
         ],
         "why": "The headline tells it like news, and it stands best on the shop front"
+      },
+      "moved": [
+        {
+          "from": "2027-01-03 20:08",
+          "to": "2027-01-03 18:12",
+          "on": "2026-12-29T09:24",
+          "why": "the concert is on Sunday, early evening"
+        }
+      ],
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T09:24Z",
+        "why": "Everybody has the balcony with the carpet, and here is one with a guitarist and people standing in the street. A true, warm city story on the day it happens.",
+        "over": "Mariah Carey (N80), which works as well a few days later",
+        "of": "1tg5rqp"
       }
     },
     {
@@ -4662,8 +4678,8 @@
     },
     {
       "id": "N80",
-      "date": "2027-01-03",
-      "time": "18:57",
+      "date": "2027-01-06",
+      "time": "17:53",
       "desk": "magazin",
       "channel": "instagram",
       "format": "post",
@@ -4709,6 +4725,12 @@
           "to": "2027-01-03 18:57",
           "on": "2026-12-29T09:15",
           "why": "Arda Güler's awards are today's news and need the place; the season joke still works right after New Year"
+        },
+        {
+          "from": "2027-01-03 18:57",
+          "to": "2027-01-06 17:53",
+          "on": "2026-12-29T09:24",
+          "why": "works as well a few days later, Sunday belongs to the balcony concert"
         }
       ],
       "design": {
@@ -5083,7 +5105,7 @@
     {
       "id": "N92",
       "date": "2026-12-30",
-      "time": "21:08",
+      "time": "21:23",
       "desk": "gundem",
       "channel": "instagram",
       "format": "post",
@@ -5132,7 +5154,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-29T07:26:02Z",
         "note": "Both sources opened 29 Dec 2026 (ShiftDelete 29 Dec, Haberton 28 Dec): one year since 2024, per device from its last signal, no mass shutdown on 1 January, can be registered again, all as in the caption. Pexels page: Gylfi Gylfason, Free. Full size: phones only, no number, name or person."
-      }
+      },
+      "moved": [
+        {
+          "from": "2026-12-30 21:08",
+          "to": "2026-12-30 21:23",
+          "on": "2026-12-29T09:24",
+          "why": "82 minutes after another post was tight; more air before the last one of the day"
+        }
+      ]
     },
     {
       "id": "N93",
@@ -5621,7 +5651,8 @@
       "hook": "Ata Demirer's film Pervaneler opens in cinemas on 8 January 2027",
       "sources": [
         "https://www.hurriyet.com.tr/kelebek/stil/pervaneler-icin-geri-sayim-basladi-43426992",
-        "https://www.internethaber.com/yeni-projenin-mujdesini-verdi-ata-demirer-cok-yakinda-bulusturuyor-foto-galerisi-2449996.htm"
+        "https://www.internethaber.com/yeni-projenin-mujdesini-verdi-ata-demirer-cok-yakinda-bulusturuyor-foto-galerisi-2449996.htm",
+        "https://www.posta.com.tr/magazin/ata-demirerin-yeni-filmi-pervaneler-8-ocakta-sinemalarda-3041325"
       ],
       "design": {
         "tried": [
@@ -5630,6 +5661,15 @@
           "manset"
         ],
         "why": "Small labels leave the face, the flowers and the title on the laptop free"
+      },
+      "fixed": "film opens 8 January",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T09:24Z",
+        "why": "The colleague with the camera off is really on a boat with flowers: understood in a second and sent to exactly one person.",
+        "over": "the fridge note about the baklava (N63), which works on any day",
+        "of": "1qg360d"
       }
     },
     {
@@ -6488,7 +6528,15 @@
         "Rights gate: look at the finished cover and the two changed slides (n126-3, n126-5)"
       ],
       "status": "draft",
-      "approval": null
+      "approval": null,
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T09:24Z",
+        "why": "Made exactly as asked: four clear questions with answers to tap through, and the real band opens it.",
+        "over": "the concert photo of the same band (N129)",
+        "of": "1mm83mw"
+      }
     },
     {
       "id": "N127",
@@ -6848,7 +6896,7 @@
       "subjects": [
         "arda güler"
       ],
-      "hook": "Arda Güler's goal from his own half against Elche got the award for the LaLiga goal of the season in Dubai on 28 December 2026",
+      "hook": "LaLiga named Arda Güler's goal from the halfway line against Elche its goal of the season 2025/26 (June 2026); on 28 December 2026 he got an award for the goal of the year at the Globe Soccer Awards in Dubai",
       "sources": [
         "https://www.laliga.com/en-EG/news/arda-guler-laliga-ea-sports-goal-of-the-season-2025-26",
         "https://beinsports.com.tr/haber/arda-guler-tarih-yazmaya-devam-ediyor-buyuk-onur"
@@ -6868,7 +6916,16 @@
         ],
         "why": "White labels are how people write on their own videos: babam / babam"
       },
-      "notes": "Second half of the Arda story after N133: yesterday the mother, today the father. The voice is a father on the sofa, not a quote of a player."
+      "notes": "Second half of the Arda story after N133: yesterday the mother, today the father. The voice is a father on the sofa, not a quote of a player.",
+      "today": "the award everybody talks about since 28 December",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2026-12-29T09:24Z",
+        "why": "The whole country talks about this goal, and every living room has the father who says no while the ball flies and knew it all along when it is in.",
+        "over": "leaving the day to four finished posts, none about the award everybody talks about",
+        "of": "164vn85"
+      }
     }
   ]
 }
