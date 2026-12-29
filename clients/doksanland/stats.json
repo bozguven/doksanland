@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T01:11:05.808Z",
+ "at": "2026-12-29T01:40:57.232Z",
  "followers": 12,
  "posts_count": 17,
  "account": {
@@ -27,8 +27,8 @@
     "NON_FOLLOWER": 1103
    },
    "reach": {
-    "FOLLOWER": 10,
-    "NON_FOLLOWER": 595
+    "NON_FOLLOWER": 595,
+    "FOLLOWER": 10
    }
   }
  },
@@ -325,7 +325,7 @@
   "N21": {
    "at": "2026-12-28T09:19:34+0000",
    "reach": 9,
-   "views": 26,
+   "views": 28,
    "shares": 0,
    "replies": 0
   }
