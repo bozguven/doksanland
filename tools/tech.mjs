@@ -50,6 +50,12 @@ if (U.instagram?.used > 60) add('note', `Instagram counts ${U.instagram.used} pu
 if (U.github?.size_mb > 3000) add('note', `the repository is ${U.github.size_mb} MB`, 'Start the branch publish-media fresh: FRESH=1 bash tools/publish/upload-media.sh');
 for (const [k, v] of Object.entries(U)) if (v.problem) add('note', `usage of ${k} could not be read: ${v.problem}`);
 for (const s of rd('services.json').list) if (s.renew && (Date.parse(s.renew) - now) / 864e5 < 21) add('error', `${s.name} ends on ${s.renew}`, 'See jobs.json');
+// The news desk: a big story without a yes or no, and a page that is silent about the day (Bertuğ, 29 Dec 2026)
+try { const { bigNews } = await import('./news.mjs'), open = bigNews().filter((b) => b.pride && !b.said && now - Date.parse(b.first) > 4 * 36e5);
+  if (open.length) add('error', `${open.length} big story without a decision: ${open.slice(0, 3).map((b) => b.title).join(' | ')}`, 'node tools/news.mjs, then make it or write the reason'); } catch (e) { add('note', 'the big stories could not be read: ' + e.message.slice(0, 80)); }
+if (!c.some((i) => ['gundem', 'trend', 'magazin'].includes(i.desk) && i.format !== 'story' && i.status === 'published' && now - Date.parse(`${i.date}T${i.time}:00+03:00`) < 36 * 36e5)) add('error', 'no news, trend or famous person on the page for 36 hours', 'node tools/news.mjs: what does the country talk about?');
+{ const ids = c.map((i) => i.id), two = ids.filter((x, k) => ids.indexOf(x) !== k); if (two.length) add('error', `two posts have the same id: ${two.join(', ')}`, 'Give the newer one a free id, also in visuals.json'); }
+for (const n of [0, 1, 2]) { const L = c.filter((i) => i.date === day(n) && i.format !== 'story' && ['approved', 'published'].includes(i.status)); if (L.length > 2 && !L.some((i) => i.format === 'reel')) add('note', `no Reel on ${day(n)}`, 'Reels reach about eight times more people than photos on our page (learned.md): turn one idea into a Reel'); }
 // 6. GitHub: did every free job run and succeed in the last 24 hours?
 const T = process.env.GITHUB_TOKEN || process.env.GH_TOKEN, R = process.env.GITHUB_REPOSITORY || 'bozguven/doksanland', jobs = {};
 if (T) try {

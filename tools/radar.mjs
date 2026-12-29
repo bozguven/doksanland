@@ -18,11 +18,11 @@ const FEEDS = [
   ['goodnews', 'https://www.goodnewsnetwork.org/feed/'],
   // What the big Turkish news and sport desks put on top (29 Dec 2026: until then not one of them was here, so Arda Güler's two awards were invisible to us)
   ['gnews', 'https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr'], ['gnews-spor', 'https://news.google.com/rss/headlines/section/topic/SPORTS?hl=tr&gl=TR&ceid=TR:tr'], ['gnews-magazin', 'https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=tr&gl=TR&ceid=TR:tr'],
-  ['ntv', 'https://www.ntv.com.tr/son-dakika.rss'], ['ntv-spor', 'https://www.ntv.com.tr/sporskor.rss'], ['trt', 'https://www.trthaber.com/manset_articles.rss'], ['trt-spor', 'https://www.trthaber.com/spor_articles.rss'],
+  ['trt', 'https://www.trthaber.com/manset_articles.rss'], ['trt-spor', 'https://www.trthaber.com/spor_articles.rss'],
   ['hurriyet', 'https://www.hurriyet.com.tr/rss/anasayfa'], ['hurriyet-spor', 'https://www.hurriyet.com.tr/rss/spor'], ['hurriyet-magazin', 'https://www.hurriyet.com.tr/rss/magazin'],
   ['sabah', 'https://www.sabah.com.tr/rss/anasayfa.xml'], ['sabah-spor', 'https://www.sabah.com.tr/rss/spor.xml'], ['sabah-magazin', 'https://www.sabah.com.tr/rss/magazin.xml'],
   ['aspor', 'https://www.aspor.com.tr/rss/anasayfa.xml'], ['fotomac', 'https://www.fotomac.com.tr/rss/anasayfa.xml'], ['haberturk', 'https://www.haberturk.com/rss'], ['haberturk-spor', 'https://www.haberturk.com/rss/spor.xml'],
-  ['cnnturk', 'https://www.cnnturk.com/feed/rss/all/news'], ['cnnturk-spor', 'https://www.cnnturk.com/feed/rss/spor/news'], ['milliyet', 'https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml'], ['milliyet-spor', 'https://www.milliyet.com.tr/rss/rssnew/skorerrss.xml'],
+  ['cnnturk', 'https://www.cnnturk.com/feed/rss/all/news'], ['cnnturk-spor', 'https://www.cnnturk.com/feed/rss/spor/news'], ['milliyet', 'https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml'],
 ];
 // Good news the whole country shares: somebody or something from Türkiye wins, breaks a record, is the first. These words make a headline one we must decide on, and "maç" or "altın" in it is no reason to drop it.
 const PRIDE = /ödül|şampiyon|rekor|madalya|dünya (birinci|ikinci|üçüncü|liste)|dünyanın en|(yılın|sezonun|ayın|haftanın) (\S+ )?(gol|oyuncu|futbolcu|sporcu|genç|film|isim|takım|antrenör)|ilk türk|tarihe geç|tarih yaz|oscar|grammy|emmy|eurovision|a milli|filenin sultan|final(e|ist|de)|büyük gurur|gururumuz/iu;
@@ -39,6 +39,8 @@ const OFF = ('siyas seçim parti =chp =akp =mhp =dem erdoğan imamoğlu bakan cu
   'piyango =loto çekiliş burç =maç maçı şifresiz ' +
   'election president minister =war killed dead death murder shooting arrest lawsuit rape abuse nsfw porn =sex church =pope').split(' ');
 const words = (s) => s.toLocaleLowerCase('tr').replace(/['’]\S*/g, '').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+// Transfer talk, match schedules and quarrels fill the sport pages every day: no story for us
+const GOSSIP = /transfer|ultimatom|ayrıldı|imza|sözleşme|konuk olacak|konuk edecek|muhtemel|iddia|yanıt|teklif|kadro|hakem|pfdk|sakatl|ligden çek|deplasman/iu;
 const SOFT = /^(maç|maçı|altın|=maç)/; // a match or a gold medal inside good news is fine
 const off = (s) => words(s).some((w) => !(SOFT.test(w) && PRIDE.test(s) && !/gram|ons|çeyrek|fiyat/iu.test(s)) && OFF.some((o) => o[0] === '=' ? w === o.slice(1) : w.startsWith(o)));
 const STOP = new Set('bir için çok daha gibi kadar olan oldu neden nasıl yeni with from this that what your have'.split(' '));
@@ -89,7 +91,7 @@ const known = (s, n = 2) => { const k = [...keys(s)]; return ours.some((o) => k.
 const leads = groups.map((g) => {
   const { k, ...top } = g[0], sources = [...new Set(g.map((i) => i.src))], searches = Math.max(...g.map((i) => i.searches || 0));
   const v = new Set(sources.map((x) => TECH.has(x) ? 'tech' : x.split('-')[0])).size, text = `${top.title} ${top.about || ''}`, pride = v >= 3 && PRIDE.test(g.map((i) => i.title).join(' '));
-  if (pride || v >= 4) return { ...top, sources, searches, voices: v, pride, big: true, hot: !known(text, 3) && (pride || v >= 5), huge: pride, also: g.slice(1, 4).map((i) => `${i.src}: ${i.title}`) };
+  if (pride || (v >= 4 && !GOSSIP.test(text))) return { ...top, sources, searches, voices: v, pride, big: true, hot: !known(text, 3) && (pride || v >= 5), huge: pride, also: g.slice(1, 4).map((i) => `${i.src}: ${i.title}`) };
   return { ...top, sources, searches, voices: v, hot: !DULL.test(top.title) && !known(`${top.title} ${top.about || ''}`) && (searches >= HOT_SEARCHES || v >= 3 && !(searches && searches < 1000)), huge: searches >= HUGE_SEARCHES, also: g.slice(1, 4).map((i) => `${i.src}: ${i.title}`) };
 }).sort((a, b) => !!b.pride - !!a.pride || b.hot - a.hot || b.sources.length - a.sources.length || b.searches - a.searches || b.at.localeCompare(a.at)).slice(0, 60);
 
@@ -98,6 +100,9 @@ if (existsSync('trends-in.json')) try {
   for (const r of JSON.parse(readFileSync('trends-in.json', 'utf8')).rising.filter((r) => r.days < 0.5 && r.times_normal >= 6 && (r.likes || 0) >= 5000).slice(0, 3))
     leads.unshift({ src: 'instagram', title: `A post of @${r.page} runs ${Math.round(r.times_normal)} times above normal`, link: r.link, at: new Date(now - r.days * 864e5).toISOString(), sources: ['instagram'], searches: 0, hot: true, also: [] });
 } catch {}
+
+// The trend reader stood still from 28 to 29 Dec 2026 and nobody noticed: older than three hours wakes the desk
+if (existsSync('trends-in.json')) try { const t = JSON.parse(readFileSync('trends-in.json', 'utf8')).at; health['trend reader'] = `${Math.round((now - Date.parse(t)) / 6e4)} min old`; if (now - Date.parse(t) > 3 * 36e5) leads.unshift({ src: 'broken', title: `Our trend reader stands still since ${t.slice(0, 16)}: repair trends.yml`, mark: `broken:trends:${t.slice(0, 10)}`, at: new Date(now).toISOString(), sources: ['broken'], searches: 0, hot: true, also: [] }); } catch {}
 
 // Today first: does today's talk fit a post that waits for a later day? Then the editor may pull it forward (campaign.mjs move). `fits`
 // And the other way round: a sad or off-limits headline about the subject of a post of the next two days. Then the editor looks whether it still fits. `clashes`

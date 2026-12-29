@@ -11,6 +11,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 29 Dec 2026, Arda Güler won two awards and we had nothing: "you think it is a good news or trend department working?" Cause: the radar read no big news or sport site, and the trend reader had been failing for 12 hours. Now every big story gets a written yes or no (`tools/news.mjs`), good news from Türkiye goes out the same day.
 - 29 Dec 2026: "do this for everyone everypost even tho we asked overrule and start using if we receive a no then you delete it." Nobody waits for an answer, also not for the five asked before 28 December. A no deletes at once.
 - 29 Dec 2026, after a chat was made instead of the bar scene he wanted, and jokes instead of the second chooser's questions: "you do as we say… You will use this scene. Everyone does so you will use it." Creators' ideas are made as asked (brief, "The two creators"). Write the wish down as a list and hold the finished post against it.
 - 29 Dec 2026, on the concert post with manifest (N129), stopped because of the arrest of the band's managers: "manifest i overrrule this decision share it". News about somebody around a famous person is no stop by itself when the joke is not about it. Sad or legal news about the person: still ask him.

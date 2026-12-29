@@ -4832,7 +4832,7 @@
       },
       "star": "insan",
       "subjects": [
-        "=dosya"
+        "yılbaşından sonra"
       ],
       "send_to": "the colleague who postponed everything in December",
       "decision": {
@@ -6120,9 +6120,8 @@
       "star": "yer",
       "send_to": "the friend who talks about the summer holiday in January",
       "subjects": [
-        "yaz",
-        "tatil",
-        "kar"
+        "yaza kaç gün",
+        "=yaz tatili"
       ],
       "design": {
         "tried": [
@@ -6507,8 +6506,7 @@
       "star": "hayvan",
       "send_to": "the colleague nobody talks to before the first coffee",
       "subjects": [
-        "kahve",
-        "pazartesi"
+        "=kahve pazartesi"
       ],
       "design": {
         "tried": [

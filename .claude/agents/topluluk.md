@@ -12,7 +12,7 @@ The `community` workflow reads them every 5 minutes into the **draft release `in
 
 ```
 ID=$(gh api repos/bozguven/doksanland/releases --jq '[.[]|select(.draft and .name=="inbox")][0].id')
-A=$(gh api repos/bozguven/doksanland/releases/$ID/assets --jq '.[]|select(.name=="comments.json").id')
+A=$(gh api repos/bozguven/doksanland/releases/$ID/assets?per_page=100 --jq '.[]|select(.name=="comments.json").id')
 gh api -H "Accept: application/octet-stream" repos/bozguven/doksanland/releases/assets/$A > /tmp/comments.json      # never into the repository
 gh api repos/bozguven/doksanland/releases/$ID --jq .body                                                          # what we already answered
 ```

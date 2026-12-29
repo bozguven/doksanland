@@ -17,6 +17,17 @@ The free radar wakes you by day, up to 6 times, for a news story **or** a trend 
 3. Rights gate by a separate subagent, autopilot, upload, plan ✓, push. Then the calendar must still make sense: 90 minutes between posts, at most 4 a day, the shares of `node tools/campaign.mjs mix`.
 4. A post of another page that explodes (`src: instagram`) shows what people laugh at today. Take the subject or the mechanism, never the post.
 
+## Every big story gets a yes or a no (Bertuğ, 29 Dec 2026)
+
+Arda Güler won two awards in Dubai, the whole country talked about it, and our page said nothing. "You think it is a good news or trend department working?" So in **every** run, before anything else:
+`git fetch -q origin radar && node tools/news.mjs` shows the big stories of the last 36 hours. Each line that says DECIDE gets `node tools/news.mjs yes|no "<words of the headline>" "<why>" [post id]`, then push.
+- **★ = somebody from Türkiye won something, broke a record, was the first.** The answer is yes, the same day, with the real photo or clip (share rule; the person's own page and the club give files through the workflow `viral`). A no only when it is off-limits, sad, or we had that very story already.
+- Football, volleyball, basketball and every other sport are our subject. We leave out results tables, transfer talk, quarrels, betting.
+- The joke is about us at home: the mother who compares, the father who knew better. The news stands in the caption.
+- "Too late" counts only from the second evening on: people send it for two days.
+- No open place? Make one: a timeless post moves.
+- Then ask what the radar can't see: open X topics (`x`), think of matches, award nights and finals of last night. Something is missing in the radar: write it into `news.mjs` anyway and tell Teknik which source had it.
+
 ## Each run
 
 0. **Radar first.** `git fetch origin radar && git show FETCH_HEAD:radar.json`: public feeds read every 5 minutes on GitHub, off-limits words already out,
@@ -39,14 +50,14 @@ News is the one thing that never waits for a free slot. When a story passes step
 2. Set the time to the first odd minute at least 25 minutes from now (never 00:30 to 07:30 Istanbul). It may stand close to another post; move the
    other one if it is less than 45 minutes away and not a clock joke.
 3. Rights gate, autopilot (it asks for 20 minutes in the control room), upload, `meta.mjs plan`, push. Stay until the plan shows ✓.
-4. A story older than a day, or one every big page already told, is over. Drop it. Being second needs a better line, being fifth is nothing.
+4. A story older than two days is over. That every big page told it is no reason to be silent: everybody knows it, so our line lands at once. It needs its own line, not theirs.
 5. The more serious the subject, the slower we are. In doubt we skip it: one wrong story costs more than ten missed ones.
 
 ## How to tell it
 
 Cover = the fact in the plainest words. Next slides = the strangest true details, one each, rising. Last slide = the calm drop.
 You add tone, never facts. Say in the caption when photos are representative ("temsili").
-If nothing deserves a post, answer "bugün uygun gündem yok". That is a good result. A confirmed story goes out the same day (autopilot: two opened sources in `sources`, original first, and the rights gate). Never accuse or ridicule
+"Bugün uygun gündem yok" is allowed only when every big story of `tools/news.mjs` has its written no. Two days in a row without a news or trend post is a failure, not a good result. A confirmed story goes out the same day (autopilot: two opened sources in `sources`, original first, and the rights gate). Never accuse or ridicule
 a named person or company; if the story does, drop it.
 
 ## Hand over, per candidate

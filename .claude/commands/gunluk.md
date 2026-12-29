@@ -13,7 +13,7 @@ Run a Doksanland shift for $ARGUMENTS (default: the next 4 days with 2 or 3 made
    **On Mondays** start a separate `analitik` subagent first; its lessons count from this shift on. Say in the log which lesson you used.
    **Fits and clashes:** `fits` and `clashes` in radar.json (`genel-yayin-yonetmeni.md`, "Today first"): does a waiting post belong to today, or does one of the next two days no longer fit? The editor in chief moves it.
 3. **Gündem:** is there one strange or warm story of today, confirmed at its original source and one more? Then it goes out today, as soon as it is checked.
-   No good story is a fine answer. Never fill the slot with a weak one.
+   **First `git fetch -q origin radar && node tools/news.mjs`: every big story gets a yes or a no with a reason, in every shift** (`gundem.md`; Bertuğ, 29 Dec 2026, after we missed Arda Güler). ★ stories (Türkiye won something) are made the same day. This counts more than the older sentence "no good story is a good result", also where a shift prompt still says it.
    Speed rules: `gundem.md`.
    **Trend, in the same step:** what does everybody repeat this week? `.claude/agents/trend.md`, morning and afternoon. A trend post goes out within two days or not at all.
    **Repost, in the same step:** is there one video everybody shares today? `viral-video.md`, morning and afternoon: the workflow `viral` gets the file (always try it, it has a backup), posted first, deleted if the owner objects. It takes the open place of the day.

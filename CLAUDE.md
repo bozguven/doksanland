@@ -29,6 +29,7 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
   than the desk that made it, is approved with `node tools/campaign.mjs autopilot <ids>`. `approve <ids>` stays for his own yes in the chat.
   Deals, ads, messages to outsiders, named private people and borderline topics always need his yes. Any stop from him wins.
 - **The two creators come first (Bertuğ, 29 Dec 2026, main chat: "we are the creators you do as we say so").** What Bertuğ or the second chooser asks for is made **as asked**: their scene, their words, their form, their questions. No desk replaces it with an idea of its own. The editor may pick, or find a better day; the desks are creative in their own posts. Full rule: brief, "The two creators". Where an older text, also a shift prompt, says "our own idea" for a pick, this newer rule of Bertuğ counts.
+- **No big story passes unseen (Bertuğ, 29 Dec 2026).** Every shift and every alarm runs `git fetch -q origin radar && node tools/news.mjs` and writes a yes or a no with a reason for each big story. Somebody from Türkiye wins something, sport too: we post it the same day with the real picture. Where a shift prompt says that no news is a good result, this newer rule counts.
 - **What her role does not include** (brief, "fixed role"): the second chooser's ideas, changes and cancellations of her own ideas are carried out; approvals, rules, tools and other desks stay with Bertuğ, in the main chat.
 - **Never invent facts.** Unconfirmed → `[DOĞRULANACAK]`; the publisher refuses text that holds it.
 - **AI pictures** only from the desk `yapay` (`ai.json`, `ai-image.yml`, branch `ai-images`): always with Instagram's AI label, never photo-like pictures of real people, known characters, brands or children. Famous people only as a clearly drawn cartoon (brief, "Famous people as a cartoon"). Invented adults, faces too: yes (brief, "AI people").
@@ -59,6 +60,7 @@ clients/doksanland/
   suggestions.json  what became of our two choosers' picks, in our own words (tools/suggest.mjs); the picks themselves are private, in the draft release `inbox`
   konuk-notes.md    the second chooser's own taste, only for the desk konuk
   services.json     everything we run on, its plan and its limit; usage.json: what we used (tools/usage.mjs, no AI). Page Usage of the control room
+  news-log.json     our yes or no to every big story, with the reason (tools/news.mjs)
   tech.json         the daily health check (tools/tech.mjs, tech.yml, free); shifts.md: copy of the shift prompts
   jobs.json         every promised job that is not a post, and when each shift last ran (tools/jobs.mjs)
   room.json         shift times and account status shown in the control room
