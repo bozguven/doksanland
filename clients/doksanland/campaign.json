@@ -6419,13 +6419,13 @@
         ],
         "why": "four questions with answers to choose from, exactly as asked; big words, the real band opens it"
       },
-      "notes": "Pick 101, made as the second chooser asked: a carousel, four questions, the answers from the message, added from the most played of 2026: Daha İyi, Yalın, and the song Hayran as a clip. Bertuğ, 29 Dec 2026: ideas of the two creators are made as asked. The first version turned the questions into jokes; that was not the wish. A draft to talk about first, then out.",
+      "notes": "Pick 101, made as the second chooser asked: a carousel, four questions, the answers from the message, added from the most played of 2026: Daha İyi, Yalın, and the song Hayran as a clip. Bertuğ, 29 Dec 2026: ideas of the two creators are made as asked. The first version turned the questions into jokes; that was not the wish. A draft to talk about first, then out. 29 Dec 2026, second round (pick 105): Gülşen and M Lisa added to the solo singers, the clip of İllüzyon (Crush and Edis, 18 December, clip seen in several search results) to the clips. The draft was liked.",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
       "needs": [
-        "Show the draft to the second chooser on 30 December (job pop-draft), who wants to talk about it first. No answer by 31 December, 18:00: it goes out as it is",
-        "Rights gate: look at the finished cover"
+        "Editor in chief: decide on the finished carousel; the second chooser has seen it, liked it, and her two changes are in",
+        "Rights gate: look at the finished cover and the two changed slides (n126-3, n126-5)"
       ],
       "status": "draft",
       "approval": null
@@ -6676,6 +6676,39 @@
       "visuals": [],
       "needs": [],
       "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N132",
+      "date": "2027-01-01",
+      "time": "22:34",
+      "desk": "konuk",
+      "pick": 105,
+      "format": "post",
+      "title": "manifest’in yeni şarkısı çıktı: WE STAND ABOVE. Beğendiniz mi?",
+      "caption_tr": "ilk dinleyişte mi sardı, üçüncüde mi?",
+      "visuals": [
+        "n132-1"
+      ],
+      "star": "yazi",
+      "hook": "manifest releases the single and clip WE STAND ABOVE on 1 January 2027",
+      "send_to": "the friend who sends every new manifest song at midnight",
+      "subjects": [
+        "yeni şarkı",
+        "=manifest"
+      ],
+      "sources": [
+        "https://onedio.com/haber/manifest-ten-surpriz-is-birligi-yeni-teklisi-we-stand-above-1-ocak-ta-yayinda-1404474",
+        "https://www.magforher.com/manifestten-yeni-yil-surprizi-yeni-single-we-stand-above-m8-dunya-sampiyonasinin-resmi-sarkisi-olarak-1-ocakta-yayinda"
+      ],
+      "notes": "Pick 105, wish of the second chooser: when the new song is out on 1 January, announce it and ask the followers whether they like it. Wish list: announce, after the release, with that question. The sources were found by search on 29 Dec, the pages could not be opened from this run. The song is made with the game Mobile Legends for its M8 world championship: we are not paid, do not name or advertise the game. Same band as N126 (20:57) and N129 (2 January): the editor may choose another hour.",
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [
+        "On 1 January: open two sources and check that the song is really out, then editor and rights gate"
+      ],
+      "status": "draft",
       "approval": null
     }
   ]
