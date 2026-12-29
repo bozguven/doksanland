@@ -6858,7 +6858,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-29T08:55:00Z"
@@ -6897,6 +6897,15 @@
         "why": "Bertuğ wants exactly this scene, today. The two faces under each other are the joke, everybody who knows one of the two series sees it at once",
         "over": "the chat version of this morning",
         "of": "h8lx96"
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "17892976407622671",
+          "at": "2026-12-29T11:07:27.110Z"
+        }
       }
     },
     {
