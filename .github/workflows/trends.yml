@@ -22,6 +22,7 @@ jobs:
         with: { node-version: 22 }
       - run: node tools/trends.mjs
       - name: Keep it in the draft release
+        if: hashFiles('trends.json') != ''   # Meta's limit reached: the last list stays
         run: |
           ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" --jq '[.[]|select(.draft and .name=="inbox")][0].id // empty')
           [ -n "$ID" ] || ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" -f tag_name=inbox -f name=inbox -F draft=true --jq .id)

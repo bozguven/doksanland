@@ -39,6 +39,8 @@ He was told the risk for videos on 27 December: reports can come before we delet
 4. Caption: `Fotoğraf: <owner>`, written exactly as in `owner`. On a story, which has no caption, small at the bottom (`by`).
 5. Gate, editor, autopilot as for every post.
 
+**No file?** The run is green and says `NO FILE: <why>` in the log. That is an answer, not a fault: a green run alone does not mean that the file is there. Red means that something is broken (desk Teknik).
+
 **Videos:**
 0. **TV, series, films, matches: yes** (Bertuğ, 28 Dec 2026: "get rid of the 2 lets share these - everyone does"). He was told that Instagram often removes them by itself and that a removal counts against the page. So we give them the best chance:
    from the official account of the channel, producer or club · one short moment, 5 to 10 seconds, never a whole scene, a goal reel or an ending · our line on it, which makes it a joke of ours · no song under it, better our own music from Instagram's library · channel and title in the caption.

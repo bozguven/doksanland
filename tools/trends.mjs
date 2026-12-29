@@ -4,8 +4,9 @@
 //   3. the songs and sounds Instagram itself lists as trending (official Audio API)
 // The result has other people's captions: it goes to the DRAFT release "inbox" as trends.json (people with write access only). The log shows counts.
 // X and Google topics are in radar.json (tools/radar.mjs).
-import './publish/budget.mjs';
+import { limited } from './publish/budget.mjs';
 import fs from 'node:fs';
+process.on('uncaughtException', (e) => { if (!limited(e)) { console.error(e); process.exit(1); } console.log(`::notice::Meta's hourly limit, the next run tries again (${e.message})`); process.exit(0); });
 const T = process.env.META_PAGE_TOKEN, G = 'https://graph.facebook.com/v25.0', now = Date.now(), DAY = 864e5;
 const get = async (u, p) => { const x = new URL(`${G}/${u}`); for (const [k, v] of Object.entries(p)) x.searchParams.set(k, v);
   const j = await (await fetch(x, { headers: { Authorization: `OAuth ${T}` }, signal: AbortSignal.timeout(30000) })).json(); if (j.error) throw new Error(j.error.message); return j; };
@@ -35,8 +36,9 @@ for (const type of ['music', 'original_sound']) try {
   const r = await get('ig_audio', { audio_type: type, user_id: ig });
   sounds[type] = (r.audio || r.data || []).slice(0, 25).map((a) => ({ id: a.audio_id, title: a.title, by: a.display_artist || a.ig_username, link: `https://www.instagram.com/reels/audio/${a.audio_id}/` }));
 } catch (e) { sounds[type] = { error: e.message.slice(0, 120) }; }
+const bad = Object.entries(pages).filter(([, p]) => p.error), none = bad.length === Object.keys(pages).length;
+if (none && bad.some(([, p]) => limited(p.error))) throw new Error(`budget: no page could be read, ${bad[0][1].error}`);
 fs.writeFileSync('trends.json', JSON.stringify({ at: new Date(now).toISOString(), pages, rising: rising.sort((a, b) => b.times_normal - a.times_normal).slice(0, 40), phrases, sounds }, null, 1));
-const bad = Object.entries(pages).filter(([, p]) => p.error);
 console.log(`${Object.keys(pages).length - bad.length} pages read, ${bad.length} not: ${bad.map(([h, p]) => `${h} (${p.error})`).join(', ') || '-'}`);
 console.log(`${rising.length} posts far above normal, ${phrases.length} shared phrases, sounds: ${Object.entries(sounds).map(([k, v]) => `${k} ${v.length ?? v.error}`).join(', ')}`);
-if (bad.length === Object.keys(pages).length) process.exit(1);
+if (none) process.exit(1);

@@ -329,9 +329,10 @@ if (cmd === 'plan') {
     for (const [name, song] of [['song', i.audio.id], ['second choice', i.audio.alt]].filter((x) => x[1])) try {
       const k = (await api('POST', `${ig}/media`, { media_type: 'REELS', video_url: `${i.status === 'approved' ? RAW : RAW.replace('publish-media', 'previews')}/${targets(i)[0].file}`, caption: 'test', ...(i.cover_ms ? { thumb_offset: i.cover_ms } : {}), audio_configuration: { audio_id: String(song), audio_volume: i.audio.volume || 100, video_volume: i.audio.video_volume || 1 } })).id;
       await igWait(k); log(`OK   ${i.id} ${name}${name === 'song' ? ` "${i.audio.title}"` : ''} accepted (not published)`); res.push({ id: i.id, name, ok: true });
-    } catch (e) { log(`FAIL ${i.id} ${name}: ${e.message}`); res.push({ id: i.id, name, ok: false, why: e.message.slice(0, 120) }); if (!soon) process.exitCode = 1; }
+    } catch (e) { log(`FAIL ${i.id} ${name}: ${e.message}`); res.push({ id: i.id, name, ok: false, why: e.message.slice(0, 120) }); if (!soon) log(`::warning::FAIL ${i.id} ${name}: not accepted`); }
   }
-  if (soon) fs.writeFileSync('songs-check.json', JSON.stringify(res));
+  // A refused song is an answer for the desk, not a broken job: the run stays green, the last line says it
+  if (soon) fs.writeFileSync('songs-check.json', JSON.stringify(res)); else log(res.length && res.every((x) => x.ok) ? 'RESULT: OK, every song accepted' : `RESULT: NOT OK: ${res.filter((x) => !x.ok).map((x) => `${x.id} ${x.name}`).join(', ') || 'no Reel with a song found for these ids'}`);
 } else if (cmd === 'try-label') {
   // Does Instagram accept our AI label? Makes a container from one public JPEG, waits, never publishes: it expires by itself after a day.
   const { ig } = await ids(), f = args[0] || 'n02-1.jpg';
@@ -383,6 +384,8 @@ if (cmd === 'plan') {
   const only = args[0] === '--now' ? args[1] : null;
   if (LIVE && !TOKEN) { log('PUBLISH_ENABLED is true but META_PAGE_TOKEN is missing.'); process.exit(1); }
   let changed = false, failures = 0; const left = new Set();
+  // Meta's hourly limit: the next run, five minutes later, tries again. The run turns red (and GitHub writes a mail) only when the post is more than an hour late
+  const waits = (e, due) => /\(#4\)|request limit/.test(e.message) && Date.now() - due < 36e5;
   for (const { i, due } of queue) {
     if (only ? i.id !== only : (due - now > AHEAD_MS)) continue;
     if (i.status === 'draft') continue;
@@ -406,7 +409,7 @@ if (cmd === 'plan') {
           }
           const id = await onInstagram(i, t, due);
           if (id) { i.published = { ...(i.published || {}), [key]: { id, at: new Date().toISOString(), found: true } }; changed = true; save(c); log(`${i.id} is already on Instagram (${id}): written down, not posted again`); continue; }
-        } catch (e) { failures++; left.add(i.id); log(`wait ${i.id}: could not check for a double post, next run tries again (${e.message})`); break; }
+        } catch (e) { if (!waits(e, due)) failures++; left.add(i.id); log(`wait ${i.id}: could not check for a double post, next run tries again (${e.message})`); break; }
       }
       i.status = 'publishing'; i.attempts = i.attempts || {};
       i.attempts[key] = (i.attempts[key] || 0) + 1;
@@ -416,7 +419,7 @@ if (cmd === 'plan') {
         log(`published ${i.id} → ${key} (${id})`);
         if (key === 'instagram_reel' && i.audio?.id) { save(c); i.published[key].sound = await heard(id); log(`sound of ${i.id}: ${i.published[key].sound}`); }
       } catch (e) {
-        failures++;
+        if (!waits(e, due)) failures++;
         i.publish_errors = [...(i.publish_errors || []), { key, at: new Date().toISOString(), error: e.message }].slice(-5);
         log(`ERROR ${i.id} → ${key}: ${e.message}`);
         if (/\(#4\)|request limit/.test(e.message)) i.attempts[key]--;   // Meta's hourly limit is no fault of the post: try again until it opens (29 Dec 2026, N65)
