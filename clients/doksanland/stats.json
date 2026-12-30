@@ -1,33 +1,33 @@
 {
- "at": "2026-12-30T10:41:15.756Z",
+ "at": "2026-12-30T11:11:10.368Z",
  "followers": 13,
  "posts_count": 24,
  "account": {
   "d7": {
-   "views": 3863,
-   "reach": 1191,
-   "accounts_engaged": 25,
-   "total_interactions": 428,
-   "profile_views": 278,
+   "views": 3940,
+   "reach": 1212,
+   "accounts_engaged": 26,
+   "total_interactions": 429,
+   "profile_views": 279,
    "shares": 166,
    "saves": 23
   },
   "d30": {
-   "views": 3863,
-   "reach": 1191,
-   "accounts_engaged": 25,
-   "total_interactions": 428,
-   "profile_views": 278,
+   "views": 3940,
+   "reach": 1212,
+   "accounts_engaged": 26,
+   "total_interactions": 429,
+   "profile_views": 279,
    "shares": 166,
    "saves": 23
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 1957,
-    "FOLLOWER": 1906
+    "NON_FOLLOWER": 1994,
+    "FOLLOWER": 1946
    },
    "reach": {
-    "NON_FOLLOWER": 1187,
+    "NON_FOLLOWER": 1209,
     "FOLLOWER": 11
    }
   }
@@ -91,10 +91,10 @@
    "day": "2026-12-30",
    "followers": 13,
    "posts": 24,
-   "views": 308,
-   "reach": 120,
-   "interactions": 21,
-   "visits": 7
+   "views": 385,
+   "reach": 145,
+   "interactions": 22,
+   "visits": 8
   }
  ],
  "people": {
@@ -106,10 +106,10 @@
    "permalink": "https://www.instagram.com/reel/DhkYJMeOL7r/",
    "type": "VIDEO",
    "at": "2026-12-30T09:54:52+0000",
-   "likes": 3,
+   "likes": 4,
    "comments": 0,
-   "reach": 90,
-   "views": 155,
+   "reach": 112,
+   "views": 166,
    "shares": 1,
    "saves": 0
   },
@@ -121,7 +121,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 9,
-   "views": 72,
+   "views": 74,
    "shares": 6,
    "saves": 1
   },
@@ -168,8 +168,8 @@
    "at": "2026-12-29T11:07:24+0000",
    "likes": 4,
    "comments": 2,
-   "reach": 517,
-   "views": 753,
+   "reach": 522,
+   "views": 756,
    "shares": 23,
    "saves": 1
   },
