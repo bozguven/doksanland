@@ -2572,7 +2572,7 @@
         "n28-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-25T10:34:34+03:00"
@@ -2583,6 +2583,15 @@
         "at": "2026-12-25T10:34:34+03:00",
         "note": "Round 2: book blurred; Wednesday 15:43 correct",
         "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
+      },
+      "attempts": {
+        "instagram_story": 1
+      },
+      "published": {
+        "instagram_story": {
+          "id": "18096256100247453",
+          "at": "2026-12-30T12:43:11.397Z"
+        }
       }
     },
     {
