@@ -1,33 +1,33 @@
 {
- "at": "2026-12-30T09:41:13.911Z",
+ "at": "2026-12-30T10:11:11.094Z",
  "followers": 13,
- "posts_count": 23,
+ "posts_count": 24,
  "account": {
   "d7": {
-   "views": 3631,
-   "reach": 1079,
+   "views": 3702,
+   "reach": 1086,
    "accounts_engaged": 25,
-   "total_interactions": 423,
-   "profile_views": 273,
+   "total_interactions": 424,
+   "profile_views": 276,
    "shares": 165,
-   "saves": 22
+   "saves": 23
   },
   "d30": {
-   "views": 3631,
-   "reach": 1079,
+   "views": 3702,
+   "reach": 1086,
    "accounts_engaged": 25,
-   "total_interactions": 423,
-   "profile_views": 273,
+   "total_interactions": 424,
+   "profile_views": 276,
    "shares": 165,
-   "saves": 22
+   "saves": 23
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 1816,
-    "FOLLOWER": 1815
+    "NON_FOLLOWER": 1829,
+    "FOLLOWER": 1873
    },
    "reach": {
-    "NON_FOLLOWER": 1076,
+    "NON_FOLLOWER": 1083,
     "FOLLOWER": 11
    }
   }
@@ -90,11 +90,11 @@
   {
    "day": "2026-12-30",
    "followers": 13,
-   "posts": 23,
-   "views": 76,
-   "reach": 16,
-   "interactions": 16,
-   "visits": 2
+   "posts": 24,
+   "views": 147,
+   "reach": 28,
+   "interactions": 17,
+   "visits": 5
   }
  ],
  "people": {
@@ -102,16 +102,28 @@
  },
  "posts": [
   {
+   "item": "N134",
+   "permalink": "https://www.instagram.com/reel/DhkYJMeOL7r/",
+   "type": "VIDEO",
+   "at": "2026-12-30T09:54:52+0000",
+   "likes": 2,
+   "comments": 0,
+   "reach": 0,
+   "views": 4,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "item": "N66",
    "permalink": "https://www.instagram.com/p/DhkMi5cEfy4/",
    "type": "CAROUSEL_ALBUM",
    "at": "2026-12-30T08:13:12+0000",
    "likes": 4,
    "comments": 0,
-   "reach": 5,
-   "views": 43,
+   "reach": 8,
+   "views": 53,
    "shares": 6,
-   "saves": 0
+   "saves": 1
   },
   {
    "item": "N62",
@@ -120,8 +132,8 @@
    "at": "2026-12-29T18:26:07+0000",
    "likes": 5,
    "comments": 0,
-   "reach": 9,
-   "views": 38,
+   "reach": 10,
+   "views": 42,
    "shares": 0,
    "saves": 1
   },
@@ -133,7 +145,7 @@
    "likes": 7,
    "comments": 0,
    "reach": 10,
-   "views": 47,
+   "views": 49,
    "shares": 7,
    "saves": 0
   },
@@ -145,7 +157,7 @@
    "likes": 6,
    "comments": 3,
    "reach": 11,
-   "views": 52,
+   "views": 54,
    "shares": 0,
    "saves": 1
   },
@@ -156,8 +168,8 @@
    "at": "2026-12-29T11:07:24+0000",
    "likes": 4,
    "comments": 2,
-   "reach": 508,
-   "views": 735,
+   "reach": 515,
+   "views": 742,
    "shares": 23,
    "saves": 1
   },
@@ -169,7 +181,7 @@
    "likes": 6,
    "comments": 4,
    "reach": 12,
-   "views": 77,
+   "views": 78,
    "shares": 6,
    "saves": 1
   },
@@ -205,7 +217,7 @@
    "likes": 6,
    "comments": 0,
    "reach": 11,
-   "views": 127,
+   "views": 128,
    "shares": 6,
    "saves": 1
   },
@@ -217,7 +229,7 @@
    "likes": 8,
    "comments": 2,
    "reach": 14,
-   "views": 151,
+   "views": 152,
    "shares": 17,
    "saves": 1
   },
@@ -417,7 +429,7 @@
   "N27": {
    "at": "2026-12-29T16:08:37+0000",
    "reach": 10,
-   "views": 24,
+   "views": 25,
    "shares": 0,
    "replies": 0
   }
