@@ -1,34 +1,34 @@
 {
- "at": "2026-12-30T09:11:13.368Z",
+ "at": "2026-12-30T09:41:13.911Z",
  "followers": 13,
  "posts_count": 23,
  "account": {
   "d7": {
-   "views": 3619,
-   "reach": 1074,
+   "views": 3631,
+   "reach": 1079,
    "accounts_engaged": 25,
-   "total_interactions": 421,
+   "total_interactions": 423,
    "profile_views": 273,
    "shares": 165,
    "saves": 22
   },
   "d30": {
-   "views": 3619,
-   "reach": 1074,
+   "views": 3631,
+   "reach": 1079,
    "accounts_engaged": 25,
-   "total_interactions": 421,
+   "total_interactions": 423,
    "profile_views": 273,
    "shares": 165,
    "saves": 22
   },
   "who": {
    "views": {
-    "FOLLOWER": 1809,
-    "NON_FOLLOWER": 1810
+    "NON_FOLLOWER": 1816,
+    "FOLLOWER": 1815
    },
    "reach": {
-    "FOLLOWER": 11,
-    "NON_FOLLOWER": 1071
+    "NON_FOLLOWER": 1076,
+    "FOLLOWER": 11
    }
   }
  },
@@ -91,9 +91,9 @@
    "day": "2026-12-30",
    "followers": 13,
    "posts": 23,
-   "views": 64,
-   "reach": 10,
-   "interactions": 14,
+   "views": 76,
+   "reach": 16,
+   "interactions": 16,
    "visits": 2
   }
  ],
@@ -106,11 +106,11 @@
    "permalink": "https://www.instagram.com/p/DhkMi5cEfy4/",
    "type": "CAROUSEL_ALBUM",
    "at": "2026-12-30T08:13:12+0000",
-   "likes": 3,
+   "likes": 4,
    "comments": 0,
    "reach": 5,
-   "views": 28,
-   "shares": 0,
+   "views": 43,
+   "shares": 6,
    "saves": 0
   },
   {
@@ -121,7 +121,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 9,
-   "views": 35,
+   "views": 38,
    "shares": 0,
    "saves": 1
   },
@@ -133,7 +133,7 @@
    "likes": 7,
    "comments": 0,
    "reach": 10,
-   "views": 46,
+   "views": 47,
    "shares": 7,
    "saves": 0
   },
@@ -156,8 +156,8 @@
    "at": "2026-12-29T11:07:24+0000",
    "likes": 4,
    "comments": 2,
-   "reach": 500,
-   "views": 724,
+   "reach": 508,
+   "views": 735,
    "shares": 23,
    "saves": 1
   },
@@ -169,7 +169,7 @@
    "likes": 6,
    "comments": 4,
    "reach": 12,
-   "views": 76,
+   "views": 77,
    "shares": 6,
    "saves": 1
   },
@@ -181,7 +181,7 @@
    "likes": 7,
    "comments": 0,
    "reach": 10,
-   "views": 74,
+   "views": 76,
    "shares": 8,
    "saves": 1
   },
@@ -417,7 +417,7 @@
   "N27": {
    "at": "2026-12-29T16:08:37+0000",
    "reach": 10,
-   "views": 23,
+   "views": 24,
    "shares": 0,
    "replies": 0
   }
