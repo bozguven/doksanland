@@ -1,11 +1,11 @@
 {
- "at": "2026-12-30T08:44:03.025Z",
+ "at": "2026-12-30T09:11:13.368Z",
  "followers": 13,
  "posts_count": 23,
  "account": {
   "d7": {
-   "views": 3606,
-   "reach": 1073,
+   "views": 3619,
+   "reach": 1074,
    "accounts_engaged": 25,
    "total_interactions": 421,
    "profile_views": 273,
@@ -13,8 +13,8 @@
    "saves": 22
   },
   "d30": {
-   "views": 3606,
-   "reach": 1073,
+   "views": 3619,
+   "reach": 1074,
    "accounts_engaged": 25,
    "total_interactions": 421,
    "profile_views": 273,
@@ -23,12 +23,12 @@
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 1807,
-    "FOLLOWER": 1799
+    "FOLLOWER": 1809,
+    "NON_FOLLOWER": 1810
    },
    "reach": {
     "FOLLOWER": 11,
-    "NON_FOLLOWER": 1069
+    "NON_FOLLOWER": 1071
    }
   }
  },
@@ -91,8 +91,8 @@
    "day": "2026-12-30",
    "followers": 13,
    "posts": 23,
-   "views": 51,
-   "reach": 5,
+   "views": 64,
+   "reach": 10,
    "interactions": 14,
    "visits": 2
   }
@@ -106,10 +106,10 @@
    "permalink": "https://www.instagram.com/p/DhkMi5cEfy4/",
    "type": "CAROUSEL_ALBUM",
    "at": "2026-12-30T08:13:12+0000",
-   "likes": 2,
+   "likes": 3,
    "comments": 0,
-   "reach": 3,
-   "views": 21,
+   "reach": 5,
+   "views": 28,
    "shares": 0,
    "saves": 0
   },
@@ -156,8 +156,8 @@
    "at": "2026-12-29T11:07:24+0000",
    "likes": 4,
    "comments": 2,
-   "reach": 499,
-   "views": 720,
+   "reach": 500,
+   "views": 724,
    "shares": 23,
    "saves": 1
   },
