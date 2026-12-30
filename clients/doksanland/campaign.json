@@ -4417,7 +4417,7 @@
         "n66-6"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "credit": null,
       "star": "yazi",
       "send_to": "the friend who answers \"tamam\" without reading",
@@ -4442,6 +4442,15 @@
         "at": "2026-12-27T21:59Z",
         "why": "Everybody shares a year in numbers, and this one tells the truth about us. It has a look of its own and the last slide lands.",
         "of": "1pchq94"
+      },
+      "attempts": {
+        "instagram_carousel": 1
+      },
+      "published": {
+        "instagram_carousel": {
+          "id": "17956373739055315",
+          "at": "2026-12-30T08:13:16.412Z"
+        }
       }
     },
     {
