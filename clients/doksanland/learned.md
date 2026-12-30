@@ -1,10 +1,10 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-30T13:11:38.532Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-30T13:41:18.800Z. Do not edit by hand: judgement goes into lessons.md.
 
-Posts old enough to count: 19. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
+Posts old enough to count: 20. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
-Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
+Middle post: 102.4 sends, 69.0 saves, 480.8 likes per 1,000 reached.
 
 ## Desk
 
@@ -13,7 +13,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | konuk | 1 | 1214.3 | 71.4 | 14 | hint only |
 | trend | 3 | 461.5 | 76.9 | 13 | hint only |
 | magazin | 2 | 456.9 | 71.8 | 15 | hint only |
-| gundem | 5 | 230.8 | 25.6 | 39 | fair |
+| gundem | 6 | 149.0 | 51.3 | 26 | fair |
 | yapay | 2 | 76.0 | 35.7 | 115 | hint only |
 | nostalji | 1 | 71.4 | 71.4 | 14 | hint only |
 | mizah | 3 | 64.2 | 41.7 | 24 | hint only |
@@ -25,7 +25,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | Format | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | carousel | 4 | 346.2 | 71.4 | 14 | hint only |
-| post | 10 | 250.9 | 71.8 | 14 | fair |
+| post | 11 | 133.3 | 76.9 | 13 | fair |
 | reel | 5 | 64.2 | 9.2 | 109 | fair |
 
 ## Look
@@ -34,7 +34,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | cumle | 1 | 800.0 | 100.0 | 10 | hint only |
 | grafik | 1 | 368.4 | 52.6 | 19 | hint only |
-| foto | 10 | 323.7 | 71.4 | 14 | fair |
+| foto | 11 | 230.8 | 71.4 | 14 | fair |
 | klip | 5 | 64.2 | 9.2 | 109 | fair |
 | bolu | 1 | 43.8 | 1.9 | 525 | hint only |
 | cetvel | 1 | 0.0 | 83.3 | 12 | hint only |
@@ -46,15 +46,15 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | film | 1 | 1214.3 | 71.4 | 14 | hint only |
 | karisik | 1 | 545.5 | 90.9 | 11 | hint only |
 | altyazi | 1 | 500.0 | 83.3 | 12 | hint only |
-| duz | 11 | 71.4 | 41.7 | 24 | fair |
+| duz | 12 | 69.3 | 54.2 | 20 | good |
 | serif | 1 | 0.0 | 19.4 | 103 | hint only |
 
 ## Who plays in it
 
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| hayvan | 7 | 416.7 | 71.4 | 14 | fair |
 | yazi | 3 | 368.4 | 83.3 | 12 | hint only |
+| hayvan | 8 | 241.9 | 74.2 | 14 | fair |
 | insan | 5 | 230.8 | 66.7 | 15 | fair |
 | esya | 3 | 18.7 | 8.7 | 115 | hint only |
 | yer | 1 | 0.0 | 19.4 | 103 | hint only |
@@ -70,7 +70,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | Whose work | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | shared photo | 1 | 500.0 | 83.3 | 12 | hint only |
-| ours | 17 | 133.3 | 66.7 | 15 | good |
+| ours | 18 | 102.4 | 69.0 | 15 | good |
 | TV, series, film, match | 1 | 43.8 | 1.9 | 525 | hint only |
 
 ## Music
@@ -90,7 +90,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | 07-11 | 2 | 815.5 | 56.5 | 19 | hint only |
 | 21-24 | 1 | 800.0 | 100.0 | 10 | hint only |
 | 17-21 | 9 | 71.4 | 52.6 | 19 | fair |
-| 11-17 | 7 | 64.2 | 76.9 | 13 | fair |
+| 11-17 | 8 | 54.0 | 76.9 | 13 | fair |
 
 ## Best
 
@@ -102,8 +102,8 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 
 ## Weakest
 
-- N32 "“Beş dakikalığına bırakmıştı.” (Harry Potter parodisi, yapay zekâ)" (yapay, post): 18.7 sends, reach 214
 - N16 "“Biz yavaştan kalkalım.” “Çayı yeni demledim.”" (yasam, reel, Beethoven Symphony No. 5 10s): 17.4 sends, reach 115
+- N137 "“Hoş geldin tombişim.” Kilo aldığımı bana da böyle söyleyin. (fok)" (gundem, post): 0.0 sends, reach 11
 - N116 "“Beş dakika uzanacağım”: 19.00 uzandı, 23.20 uyandı, 03.10 gözler açık" (mizah, post): 0.0 sends, reach 12
 - N30 "“Gruba yazmıştık.” (kırmızı atkı akımı, martılar, yapay zekâ)" (trend, post): 0.0 sends, reach 13
 - N23 "İstanbul'da kar yağan tek yer: WhatsApp" (gundem, reel, Vivaldi's Winter, second movement): 0.0 sends, reach 103
