@@ -3003,7 +3003,7 @@
         "video:reel-n37"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-26T10:44:39+03:00"
@@ -3046,6 +3046,16 @@
         "why": "A weather warning for the joke that every father and colleague will make tomorrow. Exactly the right evening, and the calm voice does the work.",
         "over": "N76 on the same evening",
         "of": "1f92uma"
+      },
+      "attempts": {
+        "instagram_reel": 1
+      },
+      "published": {
+        "instagram_reel": {
+          "id": "18141813868677661",
+          "at": "2026-12-30T16:47:18.415Z",
+          "sound": "MUSIC"
+        }
       }
     },
     {
