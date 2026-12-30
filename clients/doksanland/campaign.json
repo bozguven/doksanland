@@ -7095,7 +7095,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-29T09:27:00Z"
@@ -7172,7 +7172,17 @@
           "on": "2026-12-29T14:39",
           "why": "Bertuğ was told this morning that the goal goes out on 30 December, and it is news of these days, not of next week. The fifth post of the day is a pick of a creator (N144)."
         }
-      ]
+      ],
+      "attempts": {
+        "instagram_reel": 1
+      },
+      "published": {
+        "instagram_reel": {
+          "id": "18354267844253663",
+          "at": "2026-12-30T09:54:59.246Z",
+          "sound": "MUSIC"
+        }
+      }
     },
     {
       "id": "N135",
