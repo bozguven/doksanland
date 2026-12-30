@@ -2835,7 +2835,7 @@
         "n34-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-26T10:44:39+03:00"
@@ -2873,7 +2873,16 @@
           "on": "2026-12-27T22:18",
           "why": "Still a good joke about the grapes, and one day closer to midnight it is even more useful. It gives its place to the famous face."
         }
-      ]
+      ],
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18492874126119306",
+          "at": "2026-12-30T11:36:29.392Z"
+        }
+      }
     },
     {
       "id": "N35",
