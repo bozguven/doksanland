@@ -7611,7 +7611,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-29T14:30:00Z"
@@ -7660,7 +7660,16 @@
           "why": "Today already has five posts and none of them can honestly move: the O Ses post must go out before the 31st. Tomorrow at 17:27 is the earliest good place, at the hour of the tea after work."
         }
       ],
-      "own_sound": true
+      "own_sound": true,
+      "attempts": {
+        "instagram_reel": 1
+      },
+      "published": {
+        "instagram_reel": {
+          "id": "18148777261720656",
+          "at": "2026-12-30T14:27:53.088Z"
+        }
+      }
     }
   ]
 }
