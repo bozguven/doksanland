@@ -1,30 +1,30 @@
 {
- "at": "2026-12-30T20:41:30.116Z",
+ "at": "2026-12-30T21:11:24.508Z",
  "followers": 14,
  "posts_count": 27,
  "account": {
   "d7": {
-   "views": 4496,
+   "views": 4514,
    "reach": 1328,
    "accounts_engaged": 29,
    "total_interactions": 465,
-   "profile_views": 326,
+   "profile_views": 327,
    "shares": 177,
    "saves": 23
   },
   "d30": {
-   "views": 4496,
+   "views": 4514,
    "reach": 1328,
    "accounts_engaged": 29,
    "total_interactions": 465,
-   "profile_views": 326,
+   "profile_views": 327,
    "shares": 177,
    "saves": 23
   },
   "who": {
    "views": {
-    "FOLLOWER": 2290,
-    "NON_FOLLOWER": 2206
+    "FOLLOWER": 2304,
+    "NON_FOLLOWER": 2210
    },
    "reach": {
     "NON_FOLLOWER": 1324,
@@ -91,14 +91,19 @@
    "day": "2026-12-30",
    "followers": 14,
    "posts": 27,
-   "views": 941,
+   "views": 959,
    "reach": 257,
    "interactions": 58,
-   "visits": 55
+   "visits": 56
+  },
+  {
+   "day": "2026-12-31",
+   "followers": 14,
+   "posts": 27
   }
  ],
  "people": {
-  "day": "2026-12-30"
+  "day": "2026-12-31"
  },
  "posts": [
   {
@@ -109,7 +114,7 @@
    "likes": 8,
    "comments": 0,
    "reach": 110,
-   "views": 156,
+   "views": 158,
    "shares": 9,
    "saves": 0
   },
@@ -121,7 +126,7 @@
    "likes": 3,
    "comments": 0,
    "reach": 10,
-   "views": 30,
+   "views": 31,
    "shares": 1,
    "saves": 0
   },
@@ -133,7 +138,7 @@
    "likes": 3,
    "comments": 2,
    "reach": 9,
-   "views": 74,
+   "views": 76,
    "shares": 0,
    "saves": 0
   },
@@ -145,7 +150,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 121,
-   "views": 193,
+   "views": 194,
    "shares": 1,
    "saves": 0
   },
@@ -157,7 +162,7 @@
    "likes": 6,
    "comments": 0,
    "reach": 10,
-   "views": 139,
+   "views": 143,
    "shares": 6,
    "saves": 1
   },
@@ -169,7 +174,7 @@
    "likes": 6,
    "comments": 0,
    "reach": 11,
-   "views": 73,
+   "views": 74,
    "shares": 0,
    "saves": 1
   },
@@ -253,7 +258,7 @@
    "likes": 6,
    "comments": 0,
    "reach": 11,
-   "views": 137,
+   "views": 139,
    "shares": 6,
    "saves": 1
   },
@@ -265,7 +270,7 @@
    "likes": 8,
    "comments": 2,
    "reach": 14,
-   "views": 161,
+   "views": 163,
    "shares": 17,
    "saves": 1
   },
@@ -478,43 +483,43 @@
   }
  },
  "peers": {
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "before": {
-   "halkekmag": 852627,
-   "onediocom": 2883054,
-   "aylakanimasyon": 336164,
-   "unfilteredcorporate": 402357,
-   "listelistcom": 137059,
-   "catsofistanbul": 25083
+   "halkekmag": 852693,
+   "onediocom": 2882744,
+   "aylakanimasyon": 336130,
+   "unfilteredcorporate": 402873,
+   "listelistcom": 137044,
+   "catsofistanbul": 25078
   },
   "list": [
    {
     "page": "halkekmag",
-    "followers": 852693,
-    "likes": 14690,
+    "followers": 852681,
+    "likes": 14732,
     "per_day": 2.1
    },
    {
     "page": "onediocom",
-    "followers": 2882744,
-    "likes": 4624,
-    "per_day": 13
+    "followers": 2882592,
+    "likes": 4640,
+    "per_day": 12.5
    },
    {
     "page": "aylakanimasyon",
-    "followers": 336130,
+    "followers": 336078,
     "likes": 2290,
-    "per_day": 0.8
+    "per_day": 0.9
    },
    {
     "page": "unfilteredcorporate",
-    "followers": 402873,
-    "likes": 3512,
-    "per_day": 3.3
+    "followers": 403374,
+    "likes": 3418,
+    "per_day": 3.2
    },
    {
     "page": "listelistcom",
-    "followers": 137044,
+    "followers": 137037,
     "likes": 283,
     "per_day": 0.2
    },
