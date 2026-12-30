@@ -1,33 +1,33 @@
 {
- "at": "2026-12-30T11:11:10.368Z",
- "followers": 13,
- "posts_count": 24,
+ "at": "2026-12-30T11:41:15.435Z",
+ "followers": 14,
+ "posts_count": 25,
  "account": {
   "d7": {
-   "views": 3940,
-   "reach": 1212,
+   "views": 3957,
+   "reach": 1216,
    "accounts_engaged": 26,
-   "total_interactions": 429,
-   "profile_views": 279,
-   "shares": 166,
+   "total_interactions": 430,
+   "profile_views": 280,
+   "shares": 167,
    "saves": 23
   },
   "d30": {
-   "views": 3940,
-   "reach": 1212,
+   "views": 3957,
+   "reach": 1216,
    "accounts_engaged": 26,
-   "total_interactions": 429,
-   "profile_views": 279,
-   "shares": 166,
+   "total_interactions": 430,
+   "profile_views": 280,
+   "shares": 167,
    "saves": 23
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 1994,
-    "FOLLOWER": 1946
+    "NON_FOLLOWER": 2000,
+    "FOLLOWER": 1957
    },
    "reach": {
-    "NON_FOLLOWER": 1209,
+    "NON_FOLLOWER": 1212,
     "FOLLOWER": 11
    }
   }
@@ -89,12 +89,12 @@
   },
   {
    "day": "2026-12-30",
-   "followers": 13,
-   "posts": 24,
-   "views": 385,
-   "reach": 145,
-   "interactions": 22,
-   "visits": 8
+   "followers": 14,
+   "posts": 25,
+   "views": 402,
+   "reach": 150,
+   "interactions": 23,
+   "visits": 9
   }
  ],
  "people": {
@@ -102,14 +102,26 @@
  },
  "posts": [
   {
+   "item": "N34",
+   "permalink": "https://www.instagram.com/p/DhkjzjFieGZ/",
+   "type": "IMAGE",
+   "at": "2026-12-30T11:36:26+0000",
+   "likes": 1,
+   "comments": 1,
+   "reach": 0,
+   "views": 6,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "item": "N134",
    "permalink": "https://www.instagram.com/reel/DhkYJMeOL7r/",
    "type": "VIDEO",
    "at": "2026-12-30T09:54:52+0000",
-   "likes": 4,
+   "likes": 5,
    "comments": 0,
-   "reach": 112,
-   "views": 166,
+   "reach": 115,
+   "views": 173,
    "shares": 1,
    "saves": 0
   },
@@ -121,7 +133,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 9,
-   "views": 74,
+   "views": 82,
    "shares": 6,
    "saves": 1
   },
@@ -132,8 +144,8 @@
    "at": "2026-12-29T18:26:07+0000",
    "likes": 5,
    "comments": 0,
-   "reach": 10,
-   "views": 47,
+   "reach": 11,
+   "views": 57,
    "shares": 0,
    "saves": 1
   },
@@ -145,7 +157,7 @@
    "likes": 7,
    "comments": 0,
    "reach": 10,
-   "views": 55,
+   "views": 59,
    "shares": 7,
    "saves": 0
   },
@@ -157,7 +169,7 @@
    "likes": 6,
    "comments": 3,
    "reach": 11,
-   "views": 60,
+   "views": 62,
    "shares": 0,
    "saves": 1
   },
@@ -168,8 +180,8 @@
    "at": "2026-12-29T11:07:24+0000",
    "likes": 4,
    "comments": 2,
-   "reach": 522,
-   "views": 756,
+   "reach": 525,
+   "views": 759,
    "shares": 23,
    "saves": 1
   },
@@ -181,7 +193,7 @@
    "likes": 6,
    "comments": 4,
    "reach": 12,
-   "views": 81,
+   "views": 83,
    "shares": 6,
    "saves": 1
   },
@@ -193,7 +205,7 @@
    "likes": 7,
    "comments": 0,
    "reach": 10,
-   "views": 80,
+   "views": 81,
    "shares": 8,
    "saves": 1
   },
@@ -205,7 +217,7 @@
    "likes": 6,
    "comments": 2,
    "reach": 12,
-   "views": 95,
+   "views": 96,
    "shares": 0,
    "saves": 1
   },
@@ -217,7 +229,7 @@
    "likes": 6,
    "comments": 0,
    "reach": 11,
-   "views": 130,
+   "views": 131,
    "shares": 6,
    "saves": 1
   },
@@ -229,7 +241,7 @@
    "likes": 8,
    "comments": 2,
    "reach": 14,
-   "views": 154,
+   "views": 155,
    "shares": 17,
    "saves": 1
   },
@@ -241,7 +253,7 @@
    "likes": 6,
    "comments": 2,
    "reach": 115,
-   "views": 203,
+   "views": 205,
    "shares": 2,
    "saves": 1
   },
@@ -262,10 +274,10 @@
    "permalink": "https://www.instagram.com/reel/DhdKl52C4Gs/",
    "type": "VIDEO",
    "at": "2026-12-27T14:41:43+0000",
-   "likes": 6,
+   "likes": 7,
    "comments": 6,
    "reach": 119,
-   "views": 204,
+   "views": 209,
    "shares": 7,
    "saves": 1
   },
@@ -313,7 +325,7 @@
    "likes": 7,
    "comments": 0,
    "reach": 102,
-   "views": 148,
+   "views": 150,
    "shares": 0,
    "saves": 2
   },
@@ -325,7 +337,7 @@
    "likes": 12,
    "comments": 6,
    "reach": 214,
-   "views": 409,
+   "views": 412,
    "shares": 4,
    "saves": 1
   },
@@ -349,7 +361,7 @@
    "likes": 8,
    "comments": 0,
    "reach": 13,
-   "views": 48,
+   "views": 49,
    "shares": 6,
    "saves": 1
   },
@@ -429,7 +441,7 @@
   "N27": {
    "at": "2026-12-29T16:08:37+0000",
    "reach": 10,
-   "views": 27,
+   "views": 29,
    "shares": 0,
    "replies": 0
   }

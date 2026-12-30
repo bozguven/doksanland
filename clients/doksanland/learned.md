@@ -1,8 +1,8 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-30T11:11:10.368Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-30T11:41:15.435Z. Do not edit by hand: judgement goes into lessons.md.
 
-Posts old enough to count: 19. Followers: 13. "Sends" = shares per 1,000 people reached, the number that decides.
+Posts old enough to count: 19. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
 Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 
@@ -17,7 +17,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | yapay | 2 | 76.0 | 35.7 | 115 | hint only |
 | nostalji | 1 | 71.4 | 71.4 | 14 | hint only |
 | mizah | 3 | 64.2 | 41.7 | 24 | hint only |
-| oneri | 1 | 44.1 | 1.9 | 522 | hint only |
+| oneri | 1 | 43.8 | 1.9 | 525 | hint only |
 | yasam | 1 | 17.4 | 8.7 | 115 | hint only |
 
 ## Format
@@ -36,7 +36,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | grafik | 1 | 388.9 | 55.6 | 18 | hint only |
 | foto | 10 | 323.7 | 71.4 | 14 | fair |
 | klip | 5 | 58.8 | 9.2 | 109 | fair |
-| bolu | 1 | 44.1 | 1.9 | 522 | hint only |
+| bolu | 1 | 43.8 | 1.9 | 525 | hint only |
 | cetvel | 1 | 0.0 | 83.3 | 12 | hint only |
 
 ## Lettering
@@ -71,7 +71,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | shared photo | 1 | 500.0 | 83.3 | 12 | hint only |
 | ours | 17 | 133.3 | 66.7 | 15 | good |
-| TV, series, film, match | 1 | 44.1 | 1.9 | 522 | hint only |
+| TV, series, film, match | 1 | 43.8 | 1.9 | 525 | hint only |
 
 ## Music
 
