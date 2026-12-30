@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-30T14:11:52.088Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-30T14:41:44.361Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 20. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -32,7 +32,7 @@ Middle post: 102.4 sends, 69.0 saves, 480.8 likes per 1,000 reached.
 
 | Look | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| cumle | 1 | 800.0 | 100.0 | 10 | hint only |
+| cumle | 1 | 727.3 | 90.9 | 11 | hint only |
 | grafik | 1 | 368.4 | 52.6 | 19 | hint only |
 | foto | 11 | 230.8 | 71.4 | 14 | fair |
 | klip | 5 | 64.2 | 9.2 | 109 | fair |
@@ -63,7 +63,7 @@ Middle post: 102.4 sends, 69.0 saves, 480.8 likes per 1,000 reached.
 
 | Trend | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| works without the trend | 1 | 800.0 | 100.0 | 10 | hint only |
+| works without the trend | 1 | 727.3 | 90.9 | 11 | hint only |
 
 ## Whose work
 
@@ -88,14 +88,14 @@ Middle post: 102.4 sends, 69.0 saves, 480.8 likes per 1,000 reached.
 | Hour in Istanbul | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | 07-11 | 2 | 815.5 | 56.5 | 19 | hint only |
-| 21-24 | 1 | 800.0 | 100.0 | 10 | hint only |
+| 21-24 | 1 | 727.3 | 90.9 | 11 | hint only |
 | 17-21 | 9 | 71.4 | 52.6 | 19 | fair |
 | 11-17 | 8 | 54.0 | 76.9 | 13 | fair |
 
 ## Best
 
 - N56 "Aralık / ayının / uzunluk. (uzun köpek, yapay zeka)" (konuk, carousel): 1214.3 sends, reach 14
-- N111 "“Perşembe yarım gün mü?” “Tam gün.” “Tamam da, öğlen mi çıkıyoruz?”" (trend, post): 800.0 sends, reach 10
+- N111 "“Perşembe yarım gün mü?” “Tam gün.” “Tamam da, öğlen mi çıkıyoruz?”" (trend, post): 727.3 sends, reach 11
 - N87 "Taşmak üzere olan sütü görünce ben. (Melissa Vargas, gerçek yüz)" (magazin, post): 545.5 sends, reach 11
 - N133 "“Arda iki ödül almış. Sen daha yatağını toplamadın.” (Arda Güler, gerçek yüz)" (gundem, post): 500.0 sends, reach 12
 - N53 "“Sana ne mesajlar geliyordur.” “Gelirken ekmek al.” (Afgan tazısı)" (trend, carousel): 461.5 sends, reach 13
