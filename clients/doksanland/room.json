@@ -130,12 +130,12 @@
   "repost": 0
  },
  "learn": {
-  "posts": 16,
+  "posts": 17,
   "needed": 20,
-  "reach": 841,
+  "reach": 853,
   "reach_needed": 3000,
   "shared": {
-   "posts": 0,
+   "posts": 1,
    "needed": 5
   }
  },

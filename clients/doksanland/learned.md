@@ -1,10 +1,10 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-30T10:11:11.094Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-30T10:41:15.756Z. Do not edit by hand: judgement goes into lessons.md.
 
-Posts old enough to count: 17. Followers: 13. "Sends" = shares per 1,000 people reached, the number that decides.
+Posts old enough to count: 18. Followers: 13. "Sends" = shares per 1,000 people reached, the number that decides.
 
-Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
+Middle post: 182.1 sends, 69.0 saves, 480.8 likes per 1,000 reached.
 
 ## Desk
 
@@ -13,7 +13,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | konuk | 1 | 1214.3 | 71.4 | 14 | hint only |
 | magazin | 2 | 467.2 | 73.2 | 15 | hint only |
 | trend | 3 | 461.5 | 76.9 | 13 | hint only |
-| gundem | 4 | 144.8 | 22.6 | 71 | hint only |
+| gundem | 5 | 230.8 | 25.6 | 39 | fair |
 | yapay | 2 | 76.0 | 35.7 | 115 | hint only |
 | nostalji | 1 | 71.4 | 71.4 | 14 | hint only |
 | mizah | 3 | 64.2 | 41.7 | 24 | hint only |
@@ -23,8 +23,8 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 
 | Format | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
+| post | 9 | 388.9 | 76.9 | 13 | fair |
 | carousel | 4 | 346.2 | 71.4 | 14 | hint only |
-| post | 8 | 261.1 | 71.8 | 14 | fair |
 | reel | 5 | 58.8 | 9.2 | 109 | fair |
 
 ## Look
@@ -33,7 +33,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | cumle | 1 | 800.0 | 100.0 | 10 | hint only |
 | grafik | 1 | 388.9 | 55.6 | 18 | hint only |
-| foto | 9 | 230.8 | 71.4 | 14 | fair |
+| foto | 10 | 323.7 | 71.4 | 14 | fair |
 | klip | 5 | 58.8 | 9.2 | 109 | fair |
 | cetvel | 1 | 0.0 | 83.3 | 12 | hint only |
 
@@ -43,6 +43,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | film | 1 | 1214.3 | 71.4 | 14 | hint only |
 | karisik | 1 | 545.5 | 90.9 | 11 | hint only |
+| altyazi | 1 | 500.0 | 83.3 | 12 | hint only |
 | duz | 11 | 71.4 | 41.7 | 24 | fair |
 | serif | 1 | 0.0 | 19.6 | 102 | hint only |
 
@@ -52,7 +53,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | hayvan | 7 | 416.7 | 71.4 | 14 | fair |
 | yazi | 3 | 388.9 | 83.3 | 12 | hint only |
-| insan | 3 | 230.8 | 66.7 | 15 | hint only |
+| insan | 4 | 365.4 | 75.0 | 14 | hint only |
 | esya | 3 | 18.7 | 8.7 | 115 | hint only |
 | yer | 1 | 0.0 | 19.6 | 102 | hint only |
 
@@ -66,6 +67,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 
 | Whose work | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
+| shared photo | 1 | 500.0 | 83.3 | 12 | hint only |
 | ours | 17 | 133.3 | 66.7 | 15 | good |
 
 ## Music
@@ -84,16 +86,16 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | 07-11 | 2 | 815.5 | 56.5 | 19 | hint only |
 | 21-24 | 1 | 800.0 | 100.0 | 10 | hint only |
+| 11-17 | 6 | 262.9 | 76.9 | 13 | fair |
 | 17-21 | 9 | 71.4 | 55.6 | 18 | fair |
-| 11-17 | 5 | 64.2 | 76.9 | 13 | fair |
 
 ## Best
 
 - N56 "Aralık / ayının / uzunluk. (uzun köpek, yapay zeka)" (konuk, carousel): 1214.3 sends, reach 14
 - N111 "“Perşembe yarım gün mü?” “Tam gün.” “Tamam da, öğlen mi çıkıyoruz?”" (trend, post): 800.0 sends, reach 10
 - N87 "Taşmak üzere olan sütü görünce ben. (Melissa Vargas, gerçek yüz)" (magazin, post): 545.5 sends, reach 11
+- N133 "“Arda iki ödül almış. Sen daha yatağını toplamadın.” (Arda Güler, gerçek yüz)" (gundem, post): 500.0 sends, reach 12
 - N53 "“Sana ne mesajlar geliyordur.” “Gelirken ekmek al.” (Afgan tazısı)" (trend, carousel): 461.5 sends, reach 13
-- N41 "Hogwarts mektubunuz dağıtıma çıktı (baykuş)" (gundem, reel, Sugar Plum Fairy 15s): 461.5 sends, reach 13
 
 ## Weakest
 
