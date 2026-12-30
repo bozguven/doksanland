@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-30T12:43:51.752Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-30T13:11:38.532Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 19. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -11,8 +11,8 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | konuk | 1 | 1214.3 | 71.4 | 14 | hint only |
-| magazin | 2 | 467.2 | 73.2 | 15 | hint only |
 | trend | 3 | 461.5 | 76.9 | 13 | hint only |
+| magazin | 2 | 456.9 | 71.8 | 15 | hint only |
 | gundem | 5 | 230.8 | 25.6 | 39 | fair |
 | yapay | 2 | 76.0 | 35.7 | 115 | hint only |
 | nostalji | 1 | 71.4 | 71.4 | 14 | hint only |
@@ -25,7 +25,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | Format | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | carousel | 4 | 346.2 | 71.4 | 14 | hint only |
-| post | 10 | 261.1 | 71.8 | 14 | fair |
+| post | 10 | 250.9 | 71.8 | 14 | fair |
 | reel | 5 | 64.2 | 9.2 | 109 | fair |
 
 ## Look
@@ -33,7 +33,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | Look | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | cumle | 1 | 800.0 | 100.0 | 10 | hint only |
-| grafik | 1 | 388.9 | 55.6 | 18 | hint only |
+| grafik | 1 | 368.4 | 52.6 | 19 | hint only |
 | foto | 10 | 323.7 | 71.4 | 14 | fair |
 | klip | 5 | 64.2 | 9.2 | 109 | fair |
 | bolu | 1 | 43.8 | 1.9 | 525 | hint only |
@@ -54,7 +54,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | hayvan | 7 | 416.7 | 71.4 | 14 | fair |
-| yazi | 3 | 388.9 | 83.3 | 12 | hint only |
+| yazi | 3 | 368.4 | 83.3 | 12 | hint only |
 | insan | 5 | 230.8 | 66.7 | 15 | fair |
 | esya | 3 | 18.7 | 8.7 | 115 | hint only |
 | yer | 1 | 0.0 | 19.4 | 103 | hint only |
@@ -89,7 +89,7 @@ Middle post: 133.3 sends, 66.7 saves, 461.5 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | 07-11 | 2 | 815.5 | 56.5 | 19 | hint only |
 | 21-24 | 1 | 800.0 | 100.0 | 10 | hint only |
-| 17-21 | 9 | 71.4 | 55.6 | 18 | fair |
+| 17-21 | 9 | 71.4 | 52.6 | 19 | fair |
 | 11-17 | 7 | 64.2 | 76.9 | 13 | fair |
 
 ## Best

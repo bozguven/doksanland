@@ -1,34 +1,34 @@
 {
- "at": "2026-12-30T12:43:51.752Z",
+ "at": "2026-12-30T13:11:38.532Z",
  "followers": 14,
  "posts_count": 25,
  "account": {
   "d7": {
-   "views": 4042,
+   "views": 4063,
    "reach": 1216,
    "accounts_engaged": 26,
    "total_interactions": 437,
-   "profile_views": 290,
+   "profile_views": 291,
    "shares": 167,
    "saves": 23
   },
   "d30": {
-   "views": 4042,
+   "views": 4063,
    "reach": 1216,
    "accounts_engaged": 26,
    "total_interactions": 437,
-   "profile_views": 290,
+   "profile_views": 291,
    "shares": 167,
    "saves": 23
   },
   "who": {
    "views": {
-    "FOLLOWER": 2025,
-    "NON_FOLLOWER": 2017
+    "NON_FOLLOWER": 2018,
+    "FOLLOWER": 2045
    },
    "reach": {
-    "FOLLOWER": 12,
-    "NON_FOLLOWER": 1212
+    "NON_FOLLOWER": 1212,
+    "FOLLOWER": 12
    }
   }
  },
@@ -91,10 +91,10 @@
    "day": "2026-12-30",
    "followers": 14,
    "posts": 25,
-   "views": 487,
-   "reach": 150,
+   "views": 508,
+   "reach": 151,
    "interactions": 30,
-   "visits": 19
+   "visits": 20
   }
  ],
  "people": {
@@ -107,9 +107,9 @@
    "type": "IMAGE",
    "at": "2026-12-30T11:36:26+0000",
    "likes": 2,
-   "comments": 1,
-   "reach": 4,
-   "views": 24,
+   "comments": 2,
+   "reach": 6,
+   "views": 35,
    "shares": 0,
    "saves": 0
   },
@@ -121,7 +121,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 116,
-   "views": 176,
+   "views": 177,
    "shares": 1,
    "saves": 0
   },
@@ -133,7 +133,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 9,
-   "views": 87,
+   "views": 88,
    "shares": 6,
    "saves": 1
   },
@@ -145,7 +145,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 11,
-   "views": 62,
+   "views": 63,
    "shares": 0,
    "saves": 1
   },
@@ -264,7 +264,7 @@
    "at": "2026-12-27T16:13:46+0000",
    "likes": 7,
    "comments": 0,
-   "reach": 18,
+   "reach": 19,
    "views": 98,
    "shares": 7,
    "saves": 1
@@ -441,7 +441,7 @@
   "N27": {
    "at": "2026-12-29T16:08:37+0000",
    "reach": 10,
-   "views": 37,
+   "views": 40,
    "shares": 0,
    "replies": 0
   }
