@@ -1,30 +1,30 @@
 {
- "at": "2026-12-30T14:41:44.361Z",
+ "at": "2026-12-30T15:11:23.865Z",
  "followers": 14,
  "posts_count": 26,
  "account": {
   "d7": {
-   "views": 4111,
+   "views": 4136,
    "reach": 1216,
    "accounts_engaged": 26,
-   "total_interactions": 439,
-   "profile_views": 296,
+   "total_interactions": 441,
+   "profile_views": 298,
    "shares": 167,
    "saves": 23
   },
   "d30": {
-   "views": 4111,
+   "views": 4136,
    "reach": 1216,
    "accounts_engaged": 26,
-   "total_interactions": 439,
-   "profile_views": 296,
+   "total_interactions": 441,
+   "profile_views": 298,
    "shares": 167,
    "saves": 23
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 2022,
-    "FOLLOWER": 2089
+    "FOLLOWER": 2103,
+    "NON_FOLLOWER": 2033
    },
    "reach": {
     "NON_FOLLOWER": 1212,
@@ -91,10 +91,10 @@
    "day": "2026-12-30",
    "followers": 14,
    "posts": 26,
-   "views": 556,
+   "views": 581,
    "reach": 152,
-   "interactions": 32,
-   "visits": 25
+   "interactions": 34,
+   "visits": 27
   }
  ],
  "people": {
@@ -106,10 +106,10 @@
    "permalink": "https://www.instagram.com/reel/Dhk3aL2zaIT/",
    "type": "VIDEO",
    "at": "2026-12-30T14:27:47+0000",
-   "likes": 0,
+   "likes": 2,
    "comments": 0,
-   "reach": 0,
-   "views": 6,
+   "reach": 6,
+   "views": 16,
    "shares": 0,
    "saves": 0
   },
@@ -121,7 +121,7 @@
    "likes": 2,
    "comments": 2,
    "reach": 8,
-   "views": 40,
+   "views": 44,
    "shares": 0,
    "saves": 0
   },
@@ -132,8 +132,8 @@
    "at": "2026-12-30T09:54:52+0000",
    "likes": 5,
    "comments": 0,
-   "reach": 118,
-   "views": 179,
+   "reach": 119,
+   "views": 181,
    "shares": 1,
    "saves": 0
   },
@@ -145,7 +145,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 10,
-   "views": 90,
+   "views": 92,
    "shares": 6,
    "saves": 1
   },
@@ -300,8 +300,8 @@
    "at": "2026-12-27T08:38:25+0000",
    "likes": 8,
    "comments": 0,
-   "reach": 13,
-   "views": 71,
+   "reach": 14,
+   "views": 72,
    "shares": 6,
    "saves": 1
   },
