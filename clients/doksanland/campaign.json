@@ -4372,7 +4372,7 @@
         "n65-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "credit": null,
       "star": "esya",
       "send_to": "the one who puts the kettle on again at 23.40",
@@ -4424,7 +4424,16 @@
         }
       ],
       "moves": [],
-      "notes": " Moved from 29 to 31 December: the seal takes today; the fifth post of that day is a pick of a creator (N57)."
+      "notes": " Moved from 29 to 31 December: the seal takes today; the fifth post of that day is a pick of a creator (N57).",
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18113130953203332",
+          "at": "2026-12-31T13:57:43.875Z"
+        }
+      }
     },
     {
       "id": "N66",
