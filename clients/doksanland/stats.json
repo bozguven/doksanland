@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T20:41:44.213Z",
+ "at": "2026-12-31T21:11:04.592Z",
  "followers": 14,
  "posts_count": 32,
  "account": {
@@ -7,8 +7,8 @@
    "views": 4768,
    "reach": 1430,
    "accounts_engaged": 30,
-   "total_interactions": 461,
-   "profile_views": 325,
+   "total_interactions": 462,
+   "profile_views": 326,
    "shares": 170,
    "saves": 23
   },
@@ -16,8 +16,8 @@
    "views": 4861,
    "reach": 1442,
    "accounts_engaged": 30,
-   "total_interactions": 489,
-   "profile_views": 339,
+   "total_interactions": 490,
+   "profile_views": 340,
    "shares": 185,
    "saves": 23
   },
@@ -27,8 +27,8 @@
     "FOLLOWER": 2494
    },
    "reach": {
-    "NON_FOLLOWER": 1438,
-    "FOLLOWER": 12
+    "FOLLOWER": 12,
+    "NON_FOLLOWER": 1438
    }
   }
  },
@@ -102,12 +102,17 @@
    "posts": 32,
    "views": 297,
    "reach": 127,
-   "interactions": 24,
-   "visits": 9
+   "interactions": 25,
+   "visits": 10
+  },
+  {
+   "day": "2027-01-01",
+   "followers": 14,
+   "posts": 32
   }
  ],
  "people": {
-  "day": "2026-12-31"
+  "day": "2027-01-01"
  },
  "posts": [
   {
@@ -119,7 +124,7 @@
    "comments": 0,
    "reach": 10,
    "views": 37,
-   "shares": 0,
+   "shares": 1,
    "saves": 0
   },
   {
@@ -554,49 +559,49 @@
   }
  },
  "peers": {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "before": {
-   "halkekmag": 852693,
-   "onediocom": 2882744,
-   "aylakanimasyon": 336130,
-   "unfilteredcorporate": 402873,
-   "listelistcom": 137044,
+   "halkekmag": 852681,
+   "onediocom": 2882592,
+   "aylakanimasyon": 336078,
+   "unfilteredcorporate": 403374,
+   "listelistcom": 137037,
    "catsofistanbul": 25078
   },
   "list": [
    {
     "page": "halkekmag",
-    "followers": 852681,
-    "likes": 14732,
-    "per_day": 2.1
+    "followers": 852749,
+    "likes": 14881,
+    "per_day": 3.3
    },
    {
     "page": "onediocom",
-    "followers": 2882592,
-    "likes": 4640,
-    "per_day": 12.5
+    "followers": 2882553,
+    "likes": 1542,
+    "per_day": 13.3
    },
    {
     "page": "aylakanimasyon",
-    "followers": 336078,
-    "likes": 2290,
-    "per_day": 0.9
+    "followers": 335998,
+    "likes": 1069,
+    "per_day": 1.2
    },
    {
     "page": "unfilteredcorporate",
-    "followers": 403374,
-    "likes": 3418,
-    "per_day": 3.2
+    "followers": 403703,
+    "likes": 2449,
+    "per_day": 3.3
    },
    {
     "page": "listelistcom",
-    "followers": 137037,
+    "followers": 137027,
     "likes": 283,
     "per_day": 0.2
    },
    {
     "page": "catsofistanbul",
-    "followers": 25078,
+    "followers": 25075,
     "likes": 1029,
     "per_day": 0
    }
