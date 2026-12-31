@@ -1,22 +1,22 @@
 {
- "at": "2026-12-31T08:41:17.624Z",
+ "at": "2026-12-31T09:10:54.949Z",
  "followers": 14,
  "posts_count": 28,
  "account": {
   "d7": {
-   "views": 4471,
+   "views": 4485,
    "reach": 1316,
    "accounts_engaged": 29,
-   "total_interactions": 437,
+   "total_interactions": 439,
    "profile_views": 316,
    "shares": 162,
    "saves": 23
   },
   "d30": {
-   "views": 4564,
+   "views": 4578,
    "reach": 1330,
    "accounts_engaged": 29,
-   "total_interactions": 465,
+   "total_interactions": 467,
    "profile_views": 330,
    "shares": 177,
    "saves": 23
@@ -24,7 +24,7 @@
   "who": {
    "views": {
     "NON_FOLLOWER": 2214,
-    "FOLLOWER": 2350
+    "FOLLOWER": 2364
    },
    "reach": {
     "NON_FOLLOWER": 1326,
@@ -100,9 +100,9 @@
    "day": "2026-12-31",
    "followers": 14,
    "posts": 28,
-   "views": 0,
-   "reach": 0,
-   "interactions": 0,
+   "views": 14,
+   "reach": 6,
+   "interactions": 2,
    "visits": 0
   }
  ],
@@ -115,10 +115,10 @@
    "permalink": "https://www.instagram.com/p/DhmyjAPjRt3/",
    "type": "IMAGE",
    "at": "2026-12-31T08:23:36+0000",
-   "likes": 2,
+   "likes": 3,
    "comments": 0,
-   "reach": 0,
-   "views": 2,
+   "reach": 6,
+   "views": 19,
    "shares": 0,
    "saves": 0
   },
