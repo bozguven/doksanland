@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T07:11:05.411Z",
+ "at": "2026-12-31T07:41:12.205Z",
  "followers": 14,
  "posts_count": 27,
  "account": {
@@ -8,7 +8,7 @@
    "reach": 1330,
    "accounts_engaged": 29,
    "total_interactions": 465,
-   "profile_views": 329,
+   "profile_views": 330,
    "shares": 177,
    "saves": 23
   },
@@ -17,7 +17,7 @@
    "reach": 1330,
    "accounts_engaged": 29,
    "total_interactions": 465,
-   "profile_views": 329,
+   "profile_views": 330,
    "shares": 177,
    "saves": 23
   },
@@ -94,7 +94,7 @@
    "views": 1008,
    "reach": 258,
    "interactions": 58,
-   "visits": 58
+   "visits": 59
   },
   {
    "day": "2026-12-31",
@@ -114,7 +114,7 @@
    "likes": 8,
    "comments": 0,
    "reach": 110,
-   "views": 160,
+   "views": 161,
    "shares": 9,
    "saves": 0
   },
