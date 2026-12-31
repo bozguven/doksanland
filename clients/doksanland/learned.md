@@ -1,17 +1,17 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-31T15:11:00.680Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-31T15:41:07.491Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 26. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
-Middle post: 83.6 sends, 58.3 saves, 480.8 likes per 1,000 reached.
+Middle post: 83.6 sends, 58.3 saves, 479.2 likes per 1,000 reached.
 
 ## Desk
 
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | konuk | 2 | 925.3 | 35.7 | 13 | hint only |
-| trend | 5 | 428.6 | 76.9 | 11 | fair |
+| trend | 5 | 428.6 | 71.4 | 11 | fair |
 | magazin | 3 | 350.0 | 90.9 | 11 | hint only |
 | yapay | 2 | 76.0 | 35.7 | 115 | hint only |
 | oneri | 2 | 71.8 | 0.9 | 269 | hint only |
@@ -26,7 +26,7 @@ Middle post: 83.6 sends, 58.3 saves, 480.8 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | carousel | 6 | 514.3 | 69.0 | 14 | fair |
 | reel | 7 | 64.2 | 8.7 | 109 | fair |
-| post | 13 | 43.6 | 76.9 | 12 | good |
+| post | 13 | 43.6 | 71.4 | 12 | good |
 
 ## Look
 
@@ -96,7 +96,7 @@ Middle post: 83.6 sends, 58.3 saves, 480.8 likes per 1,000 reached.
 | 07-11 | 2 | 815.5 | 56.5 | 19 | hint only |
 | 21-24 | 2 | 363.6 | 90.9 | 11 | hint only |
 | 17-21 | 11 | 100.0 | 25.6 | 15 | fair |
-| 11-17 | 11 | 43.6 | 71.4 | 13 | fair |
+| 11-17 | 11 | 43.6 | 71.4 | 14 | fair |
 
 ## Best
 
@@ -111,6 +111,6 @@ Middle post: 83.6 sends, 58.3 saves, 480.8 likes per 1,000 reached.
 - N62 "Televizyon yeni yıla erken girmiş. “Söylemeyin, izleyeceğim.” (aile grubu)" (magazin, post): 0.0 sends, reach 11
 - N137 "“Hoş geldin tombişim.” Kilo aldığımı bana da böyle söyleyin. (fok)" (gundem, post): 0.0 sends, reach 11
 - N116 "“Beş dakika uzanacağım”: 19.00 uzandı, 23.20 uyandı, 03.10 gözler açık" (mizah, post): 0.0 sends, reach 12
-- N30 "“Gruba yazmıştık.” (kırmızı atkı akımı, martılar, yapay zekâ)" (trend, post): 0.0 sends, reach 13
+- N30 "“Gruba yazmıştık.” (kırmızı atkı akımı, martılar, yapay zekâ)" (trend, post): 0.0 sends, reach 14
 - N23 "İstanbul'da kar yağan tek yer: WhatsApp" (gundem, reel, Vivaldi's Winter, second movement): 0.0 sends, reach 103
 
