@@ -1,11 +1,11 @@
 {
- "at": "2026-12-31T18:41:08.674Z",
+ "at": "2026-12-31T19:11:10.087Z",
  "followers": 14,
- "posts_count": 31,
+ "posts_count": 32,
  "account": {
   "d7": {
-   "views": 4709,
-   "reach": 1426,
+   "views": 4718,
+   "reach": 1430,
    "accounts_engaged": 30,
    "total_interactions": 458,
    "profile_views": 324,
@@ -13,8 +13,8 @@
    "saves": 23
   },
   "d30": {
-   "views": 4802,
-   "reach": 1438,
+   "views": 4811,
+   "reach": 1442,
    "accounts_engaged": 30,
    "total_interactions": 486,
    "profile_views": 338,
@@ -23,11 +23,11 @@
   },
   "who": {
    "views": {
-    "FOLLOWER": 2445,
-    "NON_FOLLOWER": 2357
+    "NON_FOLLOWER": 2363,
+    "FOLLOWER": 2448
    },
    "reach": {
-    "NON_FOLLOWER": 1434,
+    "NON_FOLLOWER": 1438,
     "FOLLOWER": 12
    }
   }
@@ -99,9 +99,9 @@
   {
    "day": "2026-12-31",
    "followers": 14,
-   "posts": 31,
-   "views": 238,
-   "reach": 124,
+   "posts": 32,
+   "views": 247,
+   "reach": 126,
    "interactions": 21,
    "visits": 8
   }
@@ -111,15 +111,27 @@
  },
  "posts": [
   {
+   "item": "N68",
+   "permalink": "https://www.instagram.com/p/Dhn6hfaifnH/",
+   "type": "IMAGE",
+   "at": "2026-12-31T18:52:42+0000",
+   "likes": 1,
+   "comments": 0,
+   "reach": 0,
+   "views": 10,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "item": "N57",
    "permalink": "https://www.instagram.com/reel/DhnqsTJBRZd/",
    "type": "VIDEO",
    "at": "2026-12-31T16:34:30+0000",
-   "likes": 2,
+   "likes": 3,
    "comments": 0,
-   "reach": 119,
-   "views": 145,
-   "shares": 0,
+   "reach": 120,
+   "views": 148,
+   "shares": 1,
    "saves": 0
   },
   {
@@ -129,8 +141,8 @@
    "at": "2026-12-31T13:57:41+0000",
    "likes": 2,
    "comments": 0,
-   "reach": 6,
-   "views": 12,
+   "reach": 7,
+   "views": 13,
    "shares": 0,
    "saves": 0
   },
@@ -141,8 +153,8 @@
    "at": "2026-12-31T11:26:26+0000",
    "likes": 3,
    "comments": 1,
-   "reach": 8,
-   "views": 24,
+   "reach": 10,
+   "views": 32,
    "shares": 6,
    "saves": 0
   },
@@ -536,7 +548,7 @@
   "N29": {
    "at": "2026-12-31T14:26:35+0000",
    "reach": 5,
-   "views": 5,
+   "views": 6,
    "shares": 0,
    "replies": 0
   }
