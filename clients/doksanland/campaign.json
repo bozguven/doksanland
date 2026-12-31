@@ -4573,7 +4573,7 @@
         "n68-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "credit": null,
       "star": "yazi",
       "send_to": "a neighbour, or the building's group",
@@ -4598,6 +4598,15 @@
         "at": "2026-12-27T21:59Z",
         "why": "A building that entered the year four seconds apart is an absurd problem in perfect management language, and the pen answer tops it. Right for the last hours.",
         "of": "smenf0"
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18347970877274993",
+          "at": "2026-12-31T18:52:44.705Z"
+        }
       }
     },
     {
