@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-31T14:41:15.274Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-31T15:11:00.680Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 26. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -10,7 +10,7 @@ Middle post: 83.6 sends, 58.3 saves, 480.8 likes per 1,000 reached.
 
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| konuk | 2 | 957.1 | 35.7 | 12 | hint only |
+| konuk | 2 | 925.3 | 35.7 | 13 | hint only |
 | trend | 5 | 428.6 | 76.9 | 11 | fair |
 | magazin | 3 | 350.0 | 90.9 | 11 | hint only |
 | yapay | 2 | 76.0 | 35.7 | 115 | hint only |
@@ -47,7 +47,7 @@ Middle post: 83.6 sends, 58.3 saves, 480.8 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | film | 1 | 1214.3 | 71.4 | 14 | hint only |
 | karisik | 1 | 545.5 | 90.9 | 11 | hint only |
-| etiket | 2 | 354.1 | 0.0 | 66 | hint only |
+| etiket | 2 | 322.3 | 0.0 | 67 | hint only |
 | altyazi | 2 | 250.0 | 41.7 | 11 | hint only |
 | duz | 13 | 67.2 | 41.7 | 15 | good |
 | serif | 1 | 0.0 | 19.4 | 103 | hint only |
@@ -72,7 +72,7 @@ Middle post: 83.6 sends, 58.3 saves, 480.8 likes per 1,000 reached.
 
 | Whose work | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| shared photo | 2 | 600.0 | 41.7 | 11 | hint only |
+| shared photo | 2 | 568.2 | 41.7 | 12 | hint only |
 | shared video | 1 | 100.0 | 0.0 | 10 | hint only |
 | ours | 21 | 67.2 | 66.7 | 14 | good |
 | TV, series, film, match | 2 | 25.9 | 0.9 | 325 | hint only |
@@ -102,7 +102,7 @@ Middle post: 83.6 sends, 58.3 saves, 480.8 likes per 1,000 reached.
 
 - N56 "Aralık / ayının / uzunluk. (uzun köpek, yapay zeka)" (konuk, carousel): 1214.3 sends, reach 14
 - N111 "“Perşembe yarım gün mü?” “Tam gün.” “Tamam da, öğlen mi çıkıyoruz?”" (trend, post): 727.3 sends, reach 11
-- N117 "Prag’da çocukların çizimlerini sokağa asmışlar. Benimki buzdolabında iki gün kaldı. (gerçek fotoğraflar)" (konuk, carousel): 700.0 sends, reach 10
+- N117 "Prag’da çocukların çizimlerini sokağa asmışlar. Benimki buzdolabında iki gün kaldı. (gerçek fotoğraflar)" (konuk, carousel): 636.4 sends, reach 11
 - N66 "2026 özetin hazır. “Tamam” yazdın: 214 kere. Mesajı okumuştun: 9." (trend, carousel): 600.0 sends, reach 10
 - N87 "Taşmak üzere olan sütü görünce ben. (Melissa Vargas, gerçek yüz)" (magazin, post): 545.5 sends, reach 11
 
