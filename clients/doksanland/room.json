@@ -135,8 +135,9 @@
   "reach": 1022,
   "reach_needed": 3000,
   "shared": {
-   "posts": 4,
-   "needed": 5
+   "posts": 5,
+   "needed": 5,
+   "score": 0.68
   }
  },
  "shared": 40
