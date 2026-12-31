@@ -4028,7 +4028,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "send_to": "the uncle or friend who says he does not dance and is the last one on the floor",
       "subjects": [
         "Tom Hiddleston",
@@ -4078,6 +4078,16 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-29T09:30:00Z"
+      },
+      "attempts": {
+        "instagram_reel": 1
+      },
+      "published": {
+        "instagram_reel": {
+          "id": "18152798401574073",
+          "at": "2026-12-31T16:34:37.082Z",
+          "sound": "MUSIC"
+        }
       }
     },
     {
