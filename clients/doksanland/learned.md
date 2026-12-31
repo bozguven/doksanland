@@ -1,17 +1,17 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-31T08:11:04.576Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-31T08:41:17.624Z. Do not edit by hand: judgement goes into lessons.md.
 
-Posts old enough to count: 22. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
+Posts old enough to count: 23. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
-Middle post: 100.3 sends, 66.7 saves, 500.0 likes per 1,000 reached.
+Middle post: 133.3 sends, 66.7 saves, 500.0 likes per 1,000 reached.
 
 ## Desk
 
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | konuk | 2 | 957.1 | 35.7 | 12 | hint only |
-| trend | 3 | 428.6 | 76.9 | 13 | hint only |
+| trend | 4 | 514.3 | 83.9 | 12 | hint only |
 | magazin | 3 | 350.0 | 90.9 | 11 | hint only |
 | gundem | 6 | 149.0 | 51.3 | 26 | fair |
 | yapay | 2 | 76.0 | 35.7 | 115 | hint only |
@@ -24,7 +24,7 @@ Middle post: 100.3 sends, 66.7 saves, 500.0 likes per 1,000 reached.
 
 | Format | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| carousel | 5 | 428.6 | 66.7 | 14 | fair |
+| carousel | 6 | 514.3 | 69.0 | 14 | fair |
 | post | 12 | 88.5 | 80.1 | 13 | good |
 | reel | 5 | 64.2 | 9.2 | 109 | fair |
 
@@ -33,6 +33,7 @@ Middle post: 100.3 sends, 66.7 saves, 500.0 likes per 1,000 reached.
 | Look | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | cumle | 1 | 727.3 | 90.9 | 11 | hint only |
+| ozet | 1 | 600.0 | 100.0 | 10 | hint only |
 | grafik | 1 | 350.0 | 50.0 | 20 | hint only |
 | foto | 12 | 323.7 | 69.0 | 14 | good |
 | klip | 5 | 64.2 | 9.2 | 109 | fair |
@@ -55,9 +56,9 @@ Middle post: 100.3 sends, 66.7 saves, 500.0 likes per 1,000 reached.
 
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
+| yazi | 5 | 350.0 | 90.9 | 11 | fair |
 | hayvan | 8 | 241.9 | 71.4 | 14 | fair |
 | insan | 5 | 230.8 | 66.7 | 15 | fair |
-| yazi | 4 | 175.0 | 87.1 | 12 | hint only |
 | esya | 4 | 42.7 | 6.7 | 65 | hint only |
 | yer | 1 | 0.0 | 19.4 | 103 | hint only |
 
@@ -72,7 +73,7 @@ Middle post: 100.3 sends, 66.7 saves, 500.0 likes per 1,000 reached.
 | Whose work | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | shared photo | 2 | 600.0 | 41.7 | 11 | hint only |
-| ours | 19 | 67.2 | 66.7 | 15 | good |
+| ours | 20 | 100.3 | 69.0 | 15 | good |
 | TV, series, film, match | 1 | 43.6 | 1.9 | 527 | hint only |
 
 ## Music
@@ -92,15 +93,15 @@ Middle post: 100.3 sends, 66.7 saves, 500.0 likes per 1,000 reached.
 | 07-11 | 2 | 815.5 | 56.5 | 19 | hint only |
 | 21-24 | 2 | 363.6 | 90.9 | 11 | hint only |
 | 17-21 | 10 | 100.3 | 37.8 | 18 | fair |
-| 11-17 | 8 | 53.9 | 74.2 | 14 | fair |
+| 11-17 | 9 | 64.2 | 76.9 | 13 | fair |
 
 ## Best
 
 - N56 "Aralık / ayının / uzunluk. (uzun köpek, yapay zeka)" (konuk, carousel): 1214.3 sends, reach 14
 - N111 "“Perşembe yarım gün mü?” “Tam gün.” “Tamam da, öğlen mi çıkıyoruz?”" (trend, post): 727.3 sends, reach 11
 - N117 "Prag’da çocukların çizimlerini sokağa asmışlar. Benimki buzdolabında iki gün kaldı. (gerçek fotoğraflar)" (konuk, carousel): 700.0 sends, reach 10
+- N66 "2026 özetin hazır. “Tamam” yazdın: 214 kere. Mesajı okumuştun: 9." (trend, carousel): 600.0 sends, reach 10
 - N87 "Taşmak üzere olan sütü görünce ben. (Melissa Vargas, gerçek yüz)" (magazin, post): 545.5 sends, reach 11
-- N133 "“Arda iki ödül almış. Sen daha yatağını toplamadın.” (Arda Güler, gerçek yüz)" (gundem, post): 500.0 sends, reach 12
 
 ## Weakest
 

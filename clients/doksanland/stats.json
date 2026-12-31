@@ -1,7 +1,7 @@
 {
- "at": "2026-12-31T08:11:04.576Z",
+ "at": "2026-12-31T08:41:17.624Z",
  "followers": 14,
- "posts_count": 27,
+ "posts_count": 28,
  "account": {
   "d7": {
    "views": 4471,
@@ -23,8 +23,8 @@
   },
   "who": {
    "views": {
-    "FOLLOWER": 2350,
-    "NON_FOLLOWER": 2214
+    "NON_FOLLOWER": 2214,
+    "FOLLOWER": 2350
    },
    "reach": {
     "NON_FOLLOWER": 1326,
@@ -99,7 +99,7 @@
   {
    "day": "2026-12-31",
    "followers": 14,
-   "posts": 27,
+   "posts": 28,
    "views": 0,
    "reach": 0,
    "interactions": 0,
@@ -110,6 +110,18 @@
   "day": "2026-12-31"
  },
  "posts": [
+  {
+   "item": "N67",
+   "permalink": "https://www.instagram.com/p/DhmyjAPjRt3/",
+   "type": "IMAGE",
+   "at": "2026-12-31T08:23:36+0000",
+   "likes": 2,
+   "comments": 0,
+   "reach": 0,
+   "views": 2,
+   "shares": 0,
+   "saves": 0
+  },
   {
    "item": "N37",
    "permalink": "https://www.instagram.com/reel/DhlHVRjvx5I/",
