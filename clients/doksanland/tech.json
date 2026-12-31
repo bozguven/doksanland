@@ -1,6 +1,6 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-31T18:22:11.519Z",
+ "at": "2026-12-31T23:42:54.889Z",
  "errors": 1,
  "findings": [
   {
@@ -29,13 +29,17 @@
    "fix": "Reels reach about eight times more people than photos on our page (learned.md): turn one idea into a Reel"
   },
   {
+   "level": "note",
+   "what": "the job community failed 3 times in 24 hours, but works again"
+  },
+  {
    "level": "error",
    "what": "the job render failed the last time (2026-12-29T14:36)",
    "fix": "https://github.com/bozguven/doksanland/actions/runs/52542982884"
   }
  ],
  "numbers": {
-  "posts_ready_3_days": 12,
+  "posts_ready_3_days": 11,
   "stock": 4,
   "ai_share": 11
  },
@@ -67,7 +71,7 @@
   },
   "community": {
    "runs": 291,
-   "failed": 2,
+   "failed": 3,
    "last": "success"
   },
   "face-search": {
