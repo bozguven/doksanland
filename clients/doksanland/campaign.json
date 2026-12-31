@@ -4495,7 +4495,7 @@
         "n67-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "credit": null,
       "star": "insan",
       "send_to": "the family group, or the cousin at the children's table",
@@ -4520,6 +4520,15 @@
         "at": "2026-12-27T21:59Z",
         "why": "Every family finds itself on this plan, and the 34-year-old at the children's table is the one people will send. A drawing among photos, on the one day it belongs to.",
         "of": "1s5ycj9"
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18229320199351147",
+          "at": "2026-12-31T08:23:40.863Z"
+        }
       }
     },
     {
