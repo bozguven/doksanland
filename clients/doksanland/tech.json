@@ -1,8 +1,13 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2026-12-30T23:44:52.709Z",
+ "at": "2026-12-31T18:22:11.519Z",
  "errors": 1,
  "findings": [
+  {
+   "level": "note",
+   "what": "1 post(s) of the next 3 days without a decision of the editor in chief: N92",
+   "fix": "The next shift starts the editor (gunluk.md, step 7)"
+  },
   {
    "level": "note",
    "what": "no place for the talk of the day on 01-01, 01-02",
@@ -30,9 +35,9 @@
   }
  ],
  "numbers": {
-  "posts_ready_3_days": 13,
+  "posts_ready_3_days": 12,
   "stock": 4,
-  "ai_share": 12
+  "ai_share": 11
  },
  "jobs": {
   "ai-image-pro": {
@@ -61,8 +66,8 @@
    "last": "success"
   },
   "community": {
-   "runs": 292,
-   "failed": 0,
+   "runs": 291,
+   "failed": 2,
    "last": "success"
   },
   "face-search": {
@@ -86,7 +91,7 @@
    "last": "success"
   },
   "radar": {
-   "runs": 292,
+   "runs": 291,
    "failed": 0,
    "last": "success"
   },
@@ -96,7 +101,7 @@
    "last": "failure"
   },
   "stats": {
-   "runs": 50,
+   "runs": 48,
    "failed": 0,
    "last": "success"
   },
@@ -111,7 +116,7 @@
    "last": "success"
   },
   "trends": {
-   "runs": 23,
+   "runs": 24,
    "failed": 0,
    "last": "success"
   },
