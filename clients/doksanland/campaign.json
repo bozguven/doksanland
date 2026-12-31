@@ -4931,7 +4931,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-28T01:47:00+03:00"
@@ -4975,6 +4975,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-28T01:47:00+03:00",
         "note": "'hayalimiz' is in, so it reads as us and not as his quote; new film in early development (FOX 4, Manşet Haber read); Turkish title right; public Q&A, adult; Commons log OK, CC BY 4.0 with address and change note; no bad news about him found."
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18140661565869130",
+          "at": "2026-12-31T11:26:29.715Z"
+        }
       }
     },
     {
