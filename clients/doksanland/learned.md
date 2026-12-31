@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2026-12-31T10:11:12.060Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2026-12-31T10:41:21.490Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 24. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -74,7 +74,7 @@ Middle post: 100.3 sends, 66.7 saves, 500.0 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | shared photo | 2 | 600.0 | 41.7 | 11 | hint only |
 | ours | 20 | 100.3 | 69.0 | 15 | good |
-| TV, series, film, match | 2 | 26.0 | 0.9 | 324 | hint only |
+| TV, series, film, match | 2 | 25.9 | 0.9 | 325 | hint only |
 
 ## Music
 
@@ -84,7 +84,7 @@ Middle post: 100.3 sends, 66.7 saves, 500.0 likes per 1,000 reached.
 | Pomp And Circumstance | 1 | 67.2 | 8.4 | 119 | hint only |
 | March of the Toy Soldiers | 1 | 64.2 | 9.2 | 109 | hint only |
 | Beethoven Symphony No. 5 10s | 1 | 17.4 | 8.7 | 115 | hint only |
-| Blue Danube | 1 | 8.3 | 0.0 | 121 | hint only |
+| Blue Danube | 1 | 8.2 | 0.0 | 122 | hint only |
 | Vivaldi's Winter, second movement | 1 | 0.0 | 19.4 | 103 | hint only |
 
 ## Hour in Istanbul
