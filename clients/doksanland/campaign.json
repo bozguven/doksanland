@@ -3554,7 +3554,7 @@
       "visuals": [
         "n48-1"
       ],
-      "status": "approved",
+      "status": "published",
       "channel": "instagram",
       "mode": "auto",
       "needs": [],
@@ -3568,6 +3568,15 @@
         "at": "2026-12-26T10:44:39+03:00",
         "note": "1 Jan 2027 is a Friday, 10:34 equals time; new render seen at full size: no clock, brand or person; no credit on the picture, as the rule wants; Pexels page not opened by the gate",
         "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
+      },
+      "attempts": {
+        "instagram_story": 1
+      },
+      "published": {
+        "instagram_story": {
+          "id": "18066812165576762",
+          "at": "2027-01-01T07:34:43.043Z"
+        }
       }
     },
     {
