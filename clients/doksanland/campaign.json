@@ -2381,7 +2381,7 @@
     },
     {
       "id": "N24",
-      "date": "2027-01-22",
+      "date": "2027-01-15",
       "time": "20:41",
       "desk": "mizah",
       "channel": "instagram",
@@ -2426,6 +2426,12 @@
           "to": "2027-01-22 20:41",
           "on": "2026-12-27T21:59",
           "why": "Two siblings at the border of a room, and the clip plays the scene exactly. It moves away from the other sibling post and the other cat."
+        },
+        {
+          "from": "2027-01-22 20:41",
+          "to": "2027-01-15 20:41",
+          "on": "2027-01-01T22:41",
+          "why": "takes the place of N90, which Bertuğ stopped"
         }
       ],
       "gate_move": "27 Dec: new date checked by haklar-guvenlik, words unchanged",
@@ -2437,8 +2443,7 @@
         "at": "2027-01-01T21:46Z",
         "why": "The short scene became a story: the small one goes round the box and is at the door again at the end.",
         "of": "c9im7v"
-      },
-      "stock": true
+      }
     },
     {
       "id": "N25",
@@ -3121,7 +3126,7 @@
     },
     {
       "id": "N39",
-      "date": "2027-01-26",
+      "date": "2027-01-24",
       "time": "19:23",
       "desk": "yapay",
       "channel": "instagram",
@@ -3157,6 +3162,12 @@
           "to": "2027-01-26 19:23",
           "on": "2026-12-27T07:20",
           "why": "a cat as building manager twelve days after the cat sticker in the building group (N54): too close, says the rights gate"
+        },
+        {
+          "from": "2027-01-26 19:23",
+          "to": "2027-01-24 19:23",
+          "on": "2027-01-01T22:41",
+          "why": "takes the place of N105, which Bertuğ stopped"
         }
       ],
       "star": "hayvan",
@@ -3166,8 +3177,7 @@
         "at": "2026-12-27T21:59Z",
         "why": "The only one who came is now the building manager: a complete small story, with a cat who does not react. One of our best AI pictures.",
         "of": "1a87kcc"
-      },
-      "stock": true
+      }
     },
     {
       "id": "N40",
@@ -5338,7 +5348,7 @@
         "Tasarım: a third look or a stronger picture (brighter plate, or a living room with a television, no show frame), then the editor's decision and the rights gate",
         "Editor: Nothing has changed since the last look: line and caption are good, but the plate is dark and there is no television in the picture, so the joke has to be worked out. It also comes three days after another plate with two spoken lines. A living room with a television, then again."
       ],
-      "status": "draft",
+      "status": "retired",
       "approval": null,
       "caption_tr": "tabağın sunumunu da beğenmedi. kendisi şu an tost yiyor.\n\nFotoğraf: Wiki.cullin / Wikimedia Commons, CC0",
       "credit": null,
@@ -5382,6 +5392,12 @@
         "at": "2026-12-29T07:18Z",
         "why": "Nothing has changed since the last look: line and caption are good, but the plate is dark and there is no television in the picture, so the joke has to be worked out. It also comes three days after another plate with two spoken lines. A living room with a television, then again.",
         "of": "1wdx4fo"
+      },
+      "stopped": {
+        "by": "Bertuğ",
+        "at": "2027-01-01T22:41Z",
+        "was": "draft",
+        "replaced_by": "N24"
       }
     },
     {
@@ -5891,7 +5907,7 @@
         "the editor in chief decides, then the rights gate",
         "Editor: A catalogue is a good look, but these are six old objects with small jokes, and the stove, the television and the mandarins come from our other posts. Fill it with things every home has today: the bag full of bags, the drawer with old cables, the key nobody knows."
       ],
-      "status": "draft",
+      "status": "retired",
       "approval": null,
       "credit": null,
       "star": "esya",
@@ -5914,6 +5930,12 @@
         "at": "2026-12-27T22:18Z",
         "why": "A catalogue is a good look, but these are six old objects with small jokes, and the stove, the television and the mandarins come from our other posts. Fill it with things every home has today: the bag full of bags, the drawer with old cables, the key nobody knows.",
         "of": "1h2xsop"
+      },
+      "stopped": {
+        "by": "Bertuğ",
+        "at": "2027-01-01T22:41Z",
+        "was": "draft",
+        "replaced_by": "N39"
       }
     },
     {
@@ -7661,7 +7683,7 @@
       "pick": 107,
       "channel": "instagram",
       "mode": "auto",
-      "status": "draft",
+      "status": "retired",
       "star": "insan",
       "hook": "Big5 Türkiye season 2 is on: one girl group and one boy group will come out of it; next elimination 2 January",
       "send_to": "the friend you watch Big5 with",
@@ -7702,6 +7724,12 @@
         "why": "Made as asked, and a question that fans of the show really want to answer in the comments. The weakest for people who do not watch it, so it stands last on its day, not first.",
         "over": "holding it until the groups are final, when nobody has to guess",
         "of": "l7j383"
+      },
+      "approval": null,
+      "stopped": {
+        "by": "Bertuğ",
+        "at": "2027-01-01T22:41Z",
+        "was": "draft"
       }
     },
     {
@@ -7712,7 +7740,7 @@
       "pick": 107,
       "channel": "instagram",
       "mode": "auto",
-      "status": "draft",
+      "status": "retired",
       "star": "yazi",
       "hook": "Big5 Türkiye season 2 is on: one girl group and one boy group will come out of it; next elimination 2 January",
       "send_to": "the friend you watch Big5 with",
@@ -7736,7 +7764,13 @@
         "Editor in chief: decision and day",
         "Rights gate"
       ],
-      "notes": "Wish of pick 107, second post: ask for name ideas for the two new groups. Date is only a proposal, a few days after N141."
+      "notes": "Wish of pick 107, second post: ask for name ideas for the two new groups. Date is only a proposal, a few days after N141.",
+      "approval": null,
+      "stopped": {
+        "by": "Bertuğ",
+        "at": "2027-01-01T22:41Z",
+        "was": "draft"
+      }
     },
     {
       "id": "N143",
@@ -8454,7 +8488,7 @@
       "channel": "instagram",
       "format": "reel",
       "mode": "auto",
-      "status": "draft",
+      "status": "retired",
       "credit": null,
       "own_sound": true,
       "star": "insan",
@@ -8504,6 +8538,12 @@
         "why": "Made as asked and big news for the fans of the band, but only while it is new. On that morning somebody checks that first images is still true; if the full video is out, the headline must say so.",
         "over": "the eighth, when the song would already be a week old",
         "of": "np34c0"
+      },
+      "approval": null,
+      "stopped": {
+        "by": "Bertuğ",
+        "at": "2027-01-01T22:41Z",
+        "was": "draft"
       }
     },
     {
