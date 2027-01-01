@@ -1,0 +1,17 @@
+{
+ "id": "n154",
+ "clip": "hp-quiz",
+ "start": 7.35,
+ "sec": 29.2,
+ "clip_audio": 1,
+ "fit": "blur",
+ "cut": "540:416:0:266",
+ "fit_y": 0.5,
+ "lines": [
+  {
+   "v": "n154-1-text",
+   "from": 0,
+   "to": 29.2
+  }
+ ]
+}

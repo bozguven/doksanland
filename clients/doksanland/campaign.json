@@ -8375,6 +8375,128 @@
         "standing": "2026-12-24",
         "gate": "2027-01-01T20:24:00Z"
       }
+    },
+    {
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "status": "draft",
+      "credit": null,
+      "own_sound": true,
+      "star": "insan",
+      "needs": [
+        "Editor in chief: decision and day",
+        "Rights gate"
+      ],
+      "id": "N154",
+      "date": "2027-01-12",
+      "time": "20:07",
+      "desk": "konuk",
+      "pick": 121,
+      "title": "Sen kaçını bilirdin? (Harry Potter yarışması, gerçek video)",
+      "caption_tr": "sınava hiç çalışmadım diyen kız, seni de unutmadık.\n\nVideo: @thefloorus",
+      "visuals": [
+        "video:reel-n154"
+      ],
+      "hook": "the Harry Potter series runs every week now; everybody wants to know how many faces they know",
+      "send_to": "the friend who says she did not study and gets the best mark",
+      "subjects": [
+        "Harry Potter",
+        "=The Floor"
+      ],
+      "sources": [
+        "https://www.instagram.com/reel/De31zDtRAHH/"
+      ],
+      "design": {
+        "tried": [
+          "duz",
+          "manset",
+          "etiket"
+        ],
+        "why": "one calm question above the screen"
+      },
+      "notes": "Picks 121 and 122, wish as a list: share this video with its owner named; the caption line about the girl who never studied. Only the part with adult characters; the sound of the show stays."
+    },
+    {
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "status": "draft",
+      "credit": null,
+      "own_sound": true,
+      "star": "insan",
+      "needs": [
+        "Editor in chief: decision and day",
+        "Rights gate"
+      ],
+      "id": "N155",
+      "date": "2027-01-08",
+      "time": "21:04",
+      "desk": "konuk",
+      "pick": 115,
+      "title": "manifest’in yeni şarkısından ilk görüntüler. (We Stand Above, gerçek video)",
+      "caption_tr": "şarkının adı we stand above. beğendin mi?\n\nVideo: @mlbbesports_official",
+      "visuals": [
+        "video:reel-n155"
+      ],
+      "hook": "manifest has a new song, We Stand Above, announced for 1 January 2027",
+      "send_to": "the friend who knows every dance of the band",
+      "subjects": [
+        "manifest"
+      ],
+      "sources": [
+        "https://www.instagram.com/reel/DhK2dzMMdYc/"
+      ],
+      "design": {
+        "tried": [
+          "manset",
+          "duz",
+          "etiket"
+        ],
+        "why": "the same plain headline as a news post"
+      },
+      "notes": "Picks 105 and 115, wish as a list: share this trailer with its owner named, ask whether they like it. The song was made for a game tournament; we are not paid and do not name the game in the text, its logo is in the last two seconds of the trailer."
+    },
+    {
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "status": "draft",
+      "credit": null,
+      "own_sound": true,
+      "star": "insan",
+      "needs": [
+        "Editor in chief: decision and day",
+        "Rights gate",
+        "Somebody looks at the profile of the owner in the app: does it say 'no repost'?"
+      ],
+      "id": "N156",
+      "date": "2027-01-05",
+      "time": "15:08",
+      "desk": "oneri",
+      "pick": 119,
+      "title": "Yılın özeti: 2026 Eser’le İbo’nun koltuğu gibiydi. (O Ses Türkiye, gerçek video)",
+      "caption_tr": "herkes oturdu, kimse rahat etmedi.\n\nVideo: @ozlem.eroglu",
+      "visuals": [
+        "video:reel-n156"
+      ],
+      "hook": "the New Year show of O Ses Türkiye, everybody saw it on 31 December",
+      "send_to": "the friend you share every sofa with",
+      "subjects": [
+        "O Ses Türkiye"
+      ],
+      "sources": [
+        "https://www.instagram.com/reel/DhisIfXJKRr/"
+      ],
+      "design": {
+        "tried": [
+          "etiket",
+          "duz",
+          "manset"
+        ],
+        "why": "a small label, the joke of the owner stays readable below"
+      },
+      "notes": "Pick 119, wish as a list: this video, he finds it very good. The owner's own line stays on it."
     }
   ]
 }

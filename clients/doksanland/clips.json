@@ -347,6 +347,45 @@
    "checked": "2027-01-01",
    "sound": "added",
    "sound_what": "her own music under it, no voice"
+  },
+  "hp-quiz": {
+   "source": "viral",
+   "owner": "@thefloorus",
+   "page": "https://www.instagram.com/reel/De31zDtRAHH/",
+   "file": "clip-pick-121.mp4",
+   "why": "pick 121 and 122 of the second chooser",
+   "license": "none (viral rule)",
+   "shows": "TV quiz The Floor (FOX): two players name characters of the Harry Potter films; we use only the part with adult characters and Dobby",
+   "people": "two adult players; film stills of adult actors",
+   "checked": "2027-01-01",
+   "sound": "real",
+   "sound_what": "the players answer, the studio"
+  },
+  "manifest-fragman": {
+   "source": "viral",
+   "owner": "@mlbbesports_official",
+   "page": "https://www.instagram.com/reel/DhK2dzMMdYc/",
+   "file": "clip-pick-115.mp4",
+   "why": "pick 115 of the second chooser",
+   "license": "none (viral rule)",
+   "shows": "trailer of the song We Stand Above by manifest: animated and real scenes in Istanbul, title at the end",
+   "people": "members of the band manifest",
+   "checked": "2027-01-01",
+   "sound": "real",
+   "sound_what": "the song"
+  },
+  "o-ses-koltuk": {
+   "source": "viral",
+   "owner": "@ozlem.eroglu",
+   "page": "https://www.instagram.com/reel/DhisIfXJKRr/",
+   "file": "clip-pick-119.mp4",
+   "why": "Bertuğ's pick 119",
+   "license": "none (viral rule)",
+   "shows": "filmed from the audience of O Ses Türkiye: the jury laughs, two men share one chair; her own words on it: 2026 eserle ibonun koltuğu gibiydi",
+   "people": "the jury and the host on stage, the audience small and in the dark",
+   "checked": "2027-01-01",
+   "sound": "real",
+   "sound_what": "the studio, people laugh"
   }
  }
 }

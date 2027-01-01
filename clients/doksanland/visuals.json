@@ -2515,5 +2515,32 @@
   "text": "2027 benim yılım olacak,\nriske atamam.",
   "at": "bottom",
   "type": "manset"
+ },
+ {
+  "id": "n154-1-text",
+  "format": "story",
+  "clip": "hp-quiz",
+  "text": "Sen kaçını bilirdin?",
+  "at": "top",
+  "type": "duz",
+  "layer": "text"
+ },
+ {
+  "id": "n155-1-text",
+  "format": "story",
+  "clip": "manifest-fragman",
+  "text": "manifest’in yeni şarkısından\nilk görüntüler.",
+  "at": "top",
+  "type": "manset",
+  "layer": "text"
+ },
+ {
+  "id": "n156-1-text",
+  "format": "story",
+  "clip": "o-ses-koltuk",
+  "text": "Yılın özeti:",
+  "at": "top",
+  "type": "etiket",
+  "layer": "text"
  }
 ]
