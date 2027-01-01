@@ -370,9 +370,9 @@
    "desk": "haklar-guvenlik",
    "at": "2026-12-31 08:30",
    "how": "Morning of the day, web search: N80 Mariah Carey 29 Dec, N82 Macaulay Culkin 31 Dec, N87 Melissa Vargas 2 Jan, N83 Timothée Chalamet 3 Jan, N81 Robert Downey Jr. 7 Jan, N85 gas and carbon monoxide 14 Jan, N86 earthquake 30 Jan. Sad or legal news: hold the post. After each one set `at` to the morning of the next one.",
-   "state": "planned",
-   "last": "2026-12-29 08:34",
-   "result": "29 December: nothing sad about Mariah Carey herself, only fan talk about an interview. N80 stays"
+   "state": "done",
+   "last": "2027-01-01 21:09",
+   "result": "Posts of 31 December and 1 January went out unchecked; 2 and 3 January checked now"
   },
   {
    "id": "jan5-post",
@@ -521,7 +521,9 @@
    "desk": "konuk",
    "at": "2027-01-01 09:20",
    "how": "Search for WE STAND ABOVE, open two sources. Out: remove the need on N132, editor in chief, rights gate, autopilot, out the same day. Not out: move N132 to the new date.",
-   "state": "planned"
+   "state": "done",
+   "last": "2027-01-01 21:09",
+   "result": "Out since 1 January, two sources. The editor said no: third post about the band in 25 hours"
   },
   {
    "id": "pop-finish",
@@ -574,12 +576,28 @@
    "name": "Old phones post (N92): anything new about the rule since 1 January?",
    "desk": "haklar",
    "at": "2027-01-03 07:52",
-   "how": "Open one source, look at the caption, write the gate, clear needs, autopilot. Goes out 11:38 Paris time.",
+   "how": "Open one source, look at the caption and the new subtitle lettering, editor's yes for the new picture, write the gate, clear needs, autopilot. Goes out 14:07 Paris time.",
+   "state": "planned"
+  },
+  {
+   "id": "gym-sign",
+   "name": "Road sign post (N70): a background without a road",
+   "desk": "tasarim",
+   "at": "2027-01-02 07:52",
+   "how": "Park path or sky, then editor and rights gate. Only until 8 January, else retired.",
+   "state": "planned"
+  },
+  {
+   "id": "gate-fingerprint",
+   "name": "A new cut of an approved Reel must go back to the rights gate by itself (N51 was replaced after its pass)",
+   "desk": "teknik",
+   "at": "2027-01-02 20:53",
+   "how": "Store the file's fingerprint in the gate, or clear the pass when a file changes.",
    "state": "planned"
   }
  ],
  "ran": {
-  "Morning meeting": "2026-12-29 08:38",
+  "Morning meeting": "2027-01-01 21:09",
   "Evening shift": "2027-01-01 21:04",
   "News and comments": "2026-12-29 14:50"
  }

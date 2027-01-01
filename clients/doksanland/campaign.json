@@ -1,7 +1,7 @@
 {
   "client": "doksanland",
   "timezone": "Europe/Istanbul",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "note": "Restart 24 Dec 2026 with real photos. D-items are retired. N-items are the launch set; nothing publishes unless status is 'approved'.",
   "items": [
     {
@@ -3681,8 +3681,8 @@
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-29T14:30:00Z",
-        "note": "New cut with the singer's own live sound; the phone number stays covered in all close-up frames checked, no readable plate, no recognisable child, owner @mug3mmel credited."
+        "at": "2027-01-01T20:09:10Z",
+        "note": "New 20 second cut of 1 January (the old gate saw only the 11 second one), looked at from publish-media, two pictures a second: phone number on the sign covered, plate of the parked scooter covered, plate of the passing taxi unreadable in every frame, no recognisable child, passers-by are not the joke. Singer's own live sound, owner @mug3mmel in the caption. 3 January is a Sunday."
       },
       "own_sound": true
     },
@@ -4313,7 +4313,7 @@
     {
       "id": "N64",
       "date": "2027-01-03",
-      "time": "16:04",
+      "time": "14:11",
       "desk": "yasam",
       "channel": "instagram",
       "format": "post",
@@ -4334,8 +4334,8 @@
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
-        "at": "2026-12-29T08:17:56Z",
-        "note": "Move to 3 January checked: 138 minutes after N83, 214 before N130, no same joke that day; N120 (third plate) is two days earlier, other joke. Picture opened again: two plates and a forearm, no date, brand or face."
+        "at": "2027-01-01T20:09:10Z",
+        "note": "New time 14:11 on 3 January checked: first post of the day, 116 minutes before N92, no same joke near; N120 (third plate) is two days earlier, other joke. Picture unchanged: two plates and a forearm, no date, brand or face."
       },
       "approval": {
         "standing": "2026-12-24",
@@ -4384,6 +4384,18 @@
           "to": "2027-01-03 16:04",
           "on": "2026-12-29T14:18",
           "why": "Back to its old place: the reason for the earlier hour is gone, and it needs five days after N130."
+        },
+        {
+          "from": "2027-01-03 16:04",
+          "to": "2027-01-03 11:43",
+          "on": "2027-01-01T20:07",
+          "why": "Three plain photos stood in a row from Saturday evening to Sunday noon; the two plates in between break the row, and before Sunday lunch is their hour too."
+        },
+        {
+          "from": "2027-01-03 11:43",
+          "to": "2027-01-03 14:11",
+          "on": "2027-01-01T20:07",
+          "why": "After Sunday lunch is the better hour for a full plate, and the last split picture is then five days away."
         }
       ],
       "design": {
@@ -4699,8 +4711,10 @@
       "visuals": [
         "n70-1"
       ],
-      "needs": [],
-      "status": "approved",
+      "needs": [
+        "Editor: Two days after the bus accident near Erzurum a big empty highway with a guard rail is the wrong picture, whatever the joke is. The sign itself is good: on a new background without a road, for example a park path, and only in the first days of January, because the 365 belongs to them. Nothing ready by 8 January, then it goes."
+      ],
+      "status": "draft",
       "credit": null,
       "star": "yer",
       "send_to": "the friend who starts sport on 1 January",
@@ -4715,15 +4729,12 @@
         "at": "2026-12-27T12:36:55+03:00",
         "note": "own sign, no plates or brands; poles to the edge (second round)"
       },
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-27T12:36:55+03:00"
-      },
+      "approval": null,
       "decision": {
-        "verdict": "yes",
+        "verdict": "later",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-27T21:59Z",
-        "why": "The fridge at zero kilometres is understood at a glance, and the sign is the joke itself, not a caption on a photo. Made for the first days of January.",
+        "at": "2027-01-01T20:07Z",
+        "why": "Two days after the bus accident near Erzurum a big empty highway with a guard rail is the wrong picture, whatever the joke is. The sign itself is good: on a new background without a road, for example a park path, and only in the first days of January, because the 365 belongs to them. Nothing ready by 8 January, then it goes.",
         "of": "1jfdqcp"
       }
     },
@@ -5354,7 +5365,7 @@
     {
       "id": "N92",
       "date": "2027-01-03",
-      "time": "13:38",
+      "time": "16:07",
       "desk": "gundem",
       "channel": "instagram",
       "format": "post",
@@ -5389,15 +5400,15 @@
           "dar",
           "altyazi"
         ],
-        "why": "white labels stay readable over so many small phones; big capitals covered them"
+        "why": "subtitle under the phones; the post before it has the white labels"
       },
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-29T07:18Z",
-        "why": "Everybody has that drawer, and the question treats old phones like relatives who must be told gently. The talk is about 1 January, so this evening is its day, and the caption says honestly that nothing closes in one go.",
-        "over": "keeping the evening empty, because this is the talk of the day itself",
-        "of": "1fjc7ks"
+        "at": "2027-01-01T20:07Z",
+        "why": "Still the question of these days: everybody asks whether the old phone is closed now. The new caption says in the past tense that 1 January was no closing day. The drawer stays the joke.",
+        "over": "moving it again, which would make it old",
+        "of": "1miib76"
       },
       "today": "people ask after 1 January whether their old phone was closed",
       "gate": {
@@ -5418,6 +5429,12 @@
           "to": "2027-01-03 13:38",
           "on": "2026-12-29T14:39",
           "why": "makes room for the Arda goal; 2 January was full, and people still ask after 1 January"
+        },
+        {
+          "from": "2027-01-03 13:38",
+          "to": "2027-01-03 16:07",
+          "on": "2027-01-01T20:07",
+          "why": "Changes place with the two plates, so that three plain photos no longer stand in a row; still two hours before the next post."
         }
       ]
     },
@@ -7140,8 +7157,16 @@
       "needs": [
         "On 1 January: open two sources and check that the song is really out, then editor and rights gate"
       ],
-      "status": "draft",
-      "approval": null
+      "status": "retired",
+      "approval": null,
+      "decision": {
+        "verdict": "no",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-01T20:07Z",
+        "why": "The third post about the same band within 25 hours, and the only one without a joke or a picture: an announcement with a question, while today's carousel already asked the same people. The song belongs to a game, so a bare announcement looks like an ad. The concert photo tomorrow stays as the better one.",
+        "over": "the free morning place, which may stay empty",
+        "of": "ov032f"
+      }
     },
     {
       "id": "N133",
