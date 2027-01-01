@@ -3468,8 +3468,8 @@
       "format": "post",
       "mode": "auto",
       "id": "N46",
-      "date": "2027-01-04",
-      "time": "19:26",
+      "date": "2027-01-10",
+      "time": "13:38",
       "desk": "konuk",
       "pick": 26,
       "title": "“Hogwarts da kentsel dönüşüme girmiş abi.” (şantiyedeki şato, yapay zeka)",
@@ -3509,7 +3509,15 @@
         "at": "2026-12-27T21:59Z",
         "why": "The strongest picture in January: a castle behind a building fence, and a sentence we all hear from a neighbour. It still goes out only if the news check on 4 January is clean.",
         "of": "tpa4c5"
-      }
+      },
+      "moved": [
+        {
+          "from": "2027-01-04 19:26",
+          "to": "2027-01-10 13:38",
+          "on": "2027-01-01T20:19",
+          "why": "Harry Potter news stands on 4 January and the word search on 6 January, so the castle gets a day of its own"
+        }
+      ]
     },
     {
       "id": "N47",
@@ -4312,8 +4320,8 @@
     },
     {
       "id": "N64",
-      "date": "2027-01-03",
-      "time": "14:11",
+      "date": "2027-01-18",
+      "time": "12:23",
       "desk": "yasam",
       "channel": "instagram",
       "format": "post",
@@ -4396,6 +4404,18 @@
           "to": "2027-01-03 14:11",
           "on": "2027-01-01T20:07",
           "why": "After Sunday lunch is the better hour for a full plate, and the last split picture is then five days away."
+        },
+        {
+          "from": "2027-01-03 14:11",
+          "to": "2027-01-11 12:23",
+          "on": "2027-01-01T20:19",
+          "why": "Timeless. Makes room on 3 January for the basketball news, and keeps nine days to the other two-picture post"
+        },
+        {
+          "from": "2027-01-11 12:23",
+          "to": "2027-01-18 12:23",
+          "on": "2027-01-01T20:19",
+          "why": "Two-picture posts need five days between them: one stands on 2 January and one on 13 January"
         }
       ],
       "design": {
@@ -5299,8 +5319,8 @@
     },
     {
       "id": "N90",
-      "date": "2027-01-05",
-      "time": "21:23",
+      "date": "2027-01-12",
+      "time": "20:37",
       "desk": "mizah",
       "channel": "instagram",
       "format": "post",
@@ -5337,6 +5357,12 @@
           "to": "2027-01-05 21:23",
           "on": "2026-12-28T06:16",
           "why": "Same day as another plate of food with two spoken lines, and it names nothing that belongs to today. The MasterChef final evening would be better once its date is confirmed."
+        },
+        {
+          "from": "2027-01-05 21:23",
+          "to": "2027-01-12 20:37",
+          "on": "2027-01-01T20:19",
+          "why": "Still waits for a better picture; its place on 5 January goes to finished posts"
         }
       ],
       "decision": {
@@ -5896,8 +5922,9 @@
       "title": "Kept open for a trend",
       "visuals": [],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "retired",
+      "approval": null,
+      "notes": " Place given to N150, 1 Jan 2027."
     },
     {
       "id": "N108",
@@ -7609,7 +7636,7 @@
     {
       "id": "N141",
       "date": "2027-01-05",
-      "time": "20:14",
+      "time": "21:17",
       "desk": "konuk",
       "pick": 107,
       "channel": "instagram",
@@ -7639,7 +7666,23 @@
         "Editor in chief: decision and day",
         "Rights gate"
       ],
-      "notes": "Wish of pick 107, as a list: carousel · one picture for the women, one for the men · the question who will get into the group · researched · shown to the second chooser as a draft first. No names on the slides: 13 women and 13 men are left, and an elimination on 2 January changes the list. The founder of the show was arrested in August 2026; the show goes on (episode 21 on 28 December). Date is only a proposal. The boys' still shows group 1 on purpose: one contestant, given as 17 in several news reports of summer 2026, danced in group 2 (denim costumes), so no still of that group; checked with the group list of trpophub.com and the official video titles. 1 Jan 2027, picks 111, 113 and 115: the draft was liked, the caption is now in the chooser's own words, and the show's page is tagged in it."
+      "notes": "Wish of pick 107, as a list: carousel · one picture for the women, one for the men · the question who will get into the group · researched · shown to the second chooser as a draft first. No names on the slides: 13 women and 13 men are left, and an elimination on 2 January changes the list. The founder of the show was arrested in August 2026; the show goes on (episode 21 on 28 December). Date is only a proposal. The boys' still shows group 1 on purpose: one contestant, given as 17 in several news reports of summer 2026, danced in group 2 (denim costumes), so no still of that group; checked with the group list of trpophub.com and the official video titles. 1 Jan 2027, picks 111, 113 and 115: the draft was liked, the caption is now in the chooser's own words, and the show's page is tagged in it.",
+      "moved": [
+        {
+          "from": "2027-01-05 20:14",
+          "to": "2027-01-05 21:17",
+          "on": "2027-01-01T20:19",
+          "why": "Three days after the elimination, in the TV hour, two days before the question about the names"
+        }
+      ],
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-01T20:19Z",
+        "why": "Made as asked, and a question that fans of the show really want to answer in the comments. The weakest for people who do not watch it, so it stands last on its day, not first.",
+        "over": "holding it until the groups are final, when nobody has to guess",
+        "of": "l7j383"
+      }
     },
     {
       "id": "N142",
@@ -7850,7 +7893,15 @@
         "why": "the boy who made it on top, the man who was first below: the question and its answer in one picture"
       },
       "today": "big Turkish success of 30 December; the shifts of 30 and 31 December did not run, so this is the first possible day",
-      "notes": "Pick 129, wish as a list: make this news. The laugh is on the relatives, never on the player."
+      "notes": "Pick 129, wish as a list: make this news. The laugh is on the relatives, never on the player.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-01T20:19Z",
+        "why": "A real Turkish success with both real faces in one picture, and every family knows the relative who asks who came first. The laugh is on the relatives, not on him.",
+        "over": "a plain news photo with his result",
+        "of": "1idtlzb"
+      }
     },
     {
       "channel": "instagram",
@@ -7863,8 +7914,8 @@
         "Rights gate"
       ],
       "id": "N146",
-      "date": "2027-01-04",
-      "time": "21:04",
+      "date": "2027-01-06",
+      "time": "19:37",
       "desk": "konuk",
       "pick": 112,
       "title": "Gördüğün ilk dört kelime, 2027 büyün olacak. (kelime avı, Harry Potter)",
@@ -7888,7 +7939,23 @@
         ],
         "why": "the chooser asked for exactly this kind of puzzle"
       },
-      "notes": "Pick 112, wish as a list: design this puzzle for Harry Potter. Same form: letter grid, first four words. 16 words hidden."
+      "notes": "Pick 112, wish as a list: design this puzzle for Harry Potter. Same form: letter grid, first four words. 16 words hidden.",
+      "moved": [
+        {
+          "from": "2027-01-04 21:04",
+          "to": "2027-01-06 19:37",
+          "on": "2027-01-01T20:19",
+          "why": "First working week of the year, two days after the Harry Potter news, and a text picture between photos"
+        }
+      ],
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-01T20:19Z",
+        "why": "People stop, search and send their four words to each other. I checked the grid: all sixteen words are in it. The first week of January is the only time for it.",
+        "over": "a third photo in a row on that day",
+        "of": "39oqbz"
+      }
     },
     {
       "channel": "instagram",
@@ -7902,7 +7969,7 @@
       ],
       "id": "N147",
       "date": "2027-01-03",
-      "time": "20:23",
+      "time": "11:08",
       "desk": "konuk",
       "pick": 124,
       "title": "Yılın ilk haftası. Hastanede değilim. Sadece kilo aldım. (düz yazı)",
@@ -7926,7 +7993,23 @@
         ],
         "why": "the original is a plain text post; asked for a very similar one"
       },
-      "notes": "Picks 124 and 125, wish as a list: a similar post in Turkish; without the political part; caption \"şükür moment\". Said about ourselves, nobody else. \"Last week\" became \"first week\" because of the day."
+      "notes": "Picks 124 and 125, wish as a list: a similar post in Turkish; without the political part; caption \"şükür moment\". Said about ourselves, nobody else. \"Last week\" became \"first week\" because of the day.",
+      "moved": [
+        {
+          "from": "2027-01-03 20:23",
+          "to": "2027-01-03 11:08",
+          "on": "2027-01-01T20:19",
+          "why": "Sunday late morning, the first look back at the week; stands between two photo posts"
+        }
+      ],
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-01T20:19Z",
+        "why": "Made as asked and works without any picture: everybody checks themselves like this after the holidays. Said about ourselves, so it hurts nobody.",
+        "over": "the two plates, which are timeless and can wait",
+        "of": "1pvk1cz"
+      }
     },
     {
       "channel": "instagram",
@@ -7940,10 +8023,10 @@
       ],
       "id": "N148",
       "date": "2027-01-03",
-      "time": "11:37",
+      "time": "13:12",
       "desk": "gundem",
       "title": "NBA’in en iyi Avrupalısı seçildi. Giresun’da herkes kuzeni. (Alperen Şengün, gerçek fotoğraf)",
-      "caption_tr": "alperen şengün, 2026’nın nba’deki en iyi avrupalı oyuncusu. fiba öyle diyor, biz zaten biliyorduk.\n\nFotoğraf: Zafer, Wikimedia Commons, CC BY 4.0\nKaynak: Hürriyet, FIBA",
+      "caption_tr": "alperen şengün, 2026’nın nba’deki en iyi avrupalı oyuncusu. fiba öyle diyor, biz zaten biliyorduk.\n\nFotoğraf: Zafer / Wikimedia Commons, CC BY 4.0 (creativecommons.org/licenses/by/4.0), kırpıldı, üzerine yazı eklendi\nKaynak: Hürriyet, FIBA",
       "visuals": [
         "n148-1"
       ],
@@ -7966,7 +8049,23 @@
         "why": "his face and the two short sentences are enough"
       },
       "today": "a Turkish success of 31 December, late because no shift ran",
-      "notes": "Born in Giresun. The laugh is on all of us who suddenly become relatives."
+      "notes": "Born in Giresun. The laugh is on all of us who suddenly become relatives.",
+      "moved": [
+        {
+          "from": "2027-01-03 11:37",
+          "to": "2027-01-03 13:12",
+          "on": "2027-01-01T20:19",
+          "why": "News of 31 December, first Sunday after it; the text post before it breaks up the photos"
+        }
+      ],
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-01T20:19Z",
+        "why": "Big Turkish sports news with his real face, and the cousin joke is true of every small town in this country. It is late already, so not later than Sunday.",
+        "over": "waiting for a better photo and losing the news",
+        "of": "l0e1z5"
+      }
     },
     {
       "channel": "instagram",
@@ -7980,7 +8079,7 @@
       ],
       "id": "N149",
       "date": "2027-01-04",
-      "time": "11:53",
+      "time": "20:17",
       "desk": "konuk",
       "pick": 126,
       "title": "Üç günde 46,8 milyon kişi izledi. Geri kalanımız mektup bekliyor. (Harry Potter dizisi)",
@@ -8008,7 +8107,23 @@
         "why": "one face, the number, one answer"
       },
       "today": "a new episode in Türkiye on 4 January, 04:00",
-      "notes": "Pick 126, wish as a list: the same news, in a similar form (picture of the series, short news text). Picture of an adult actor on purpose: the leads are children."
+      "notes": "Pick 126, wish as a list: the same news, in a similar form (picture of the series, short news text). Picture of an adult actor on purpose: the leads are children.",
+      "moved": [
+        {
+          "from": "2027-01-04 11:53",
+          "to": "2027-01-04 20:17",
+          "on": "2027-01-01T20:19",
+          "why": "The evening of the day with the new episode, when people sit down to watch; breaks up three photos in a row at noon"
+        }
+      ],
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-01T20:19Z",
+        "why": "Strong face, a number that surprises, and a second sentence that everybody who grew up with the books feels. It belongs to the day of the new episode.",
+        "over": "the castle on the building site for the same evening",
+        "of": "11fhmvw"
+      }
     },
     {
       "channel": "instagram",
@@ -8046,7 +8161,15 @@
         ],
         "why": "the game itself is the picture; drawn by us, no logo"
       },
-      "notes": "Pick 130, wish as a list: use this find. Fact: seen in his own screenshot; nothing of his own words is shown."
+      "notes": "Pick 130, wish as a list: use this find. Fact: seen in his own screenshot; nothing of his own words is shown.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-01T20:19Z",
+        "why": "A find that people try out at once and send to the friend with the old snake record. The game itself is the picture, nothing else on the page looks like it.",
+        "over": "the cooking show post that still waits for a picture",
+        "of": "3sgyo7"
+      }
     },
     {
       "channel": "instagram",
@@ -8093,7 +8216,91 @@
         ],
         "why": "short and calm, below her so that the board stays visible"
       },
-      "notes": "Pick 131, wish as a list: this video, a line like \"how I entered 2027\". Her own English text is cut away by the crop; only the part without a child in the picture."
+      "notes": "Pick 131, wish as a list: this video, a line like \"how I entered 2027\". Her own English text is cut away by the crop; only the part without a child in the picture.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-01T20:19Z",
+        "why": "Coffee in one hand, suitcase in the other, on a skateboard: you get it in one second, and it is how we would all like to arrive in the new year. Only works in the first days of January.",
+        "over": "the road sign that stood in this place",
+        "of": "1pq6kj4"
+      }
+    },
+    {
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "status": "draft",
+      "credit": null,
+      "needs": [
+        "Editor in chief: decision and day",
+        "Rights gate"
+      ],
+      "id": "N150",
+      "date": "2027-01-07",
+      "time": "20:16",
+      "desk": "konuk",
+      "pick": 128,
+      "title": "“Ne iş yapıyorsun?” “Elimden gelenin en iyisini.” (sombrerolu köpek, yapay zeka)",
+      "caption_tr": "mesai bitti, çay molası sürüyor.\n\nGörsel yapay zeka ile yapıldı.",
+      "visuals": [
+        "n150-1"
+      ],
+      "star": "hayvan",
+      "hook": "first working week of the year is nearly over, everybody is tired",
+      "send_to": "the colleague who survives the week with tea",
+      "subjects": [
+        "=sombrero",
+        "ne iş"
+      ],
+      "sources": [],
+      "design": {
+        "tried": [
+          "etiket",
+          "duz",
+          "manset"
+        ],
+        "why": "small labels stay out of the way of the hat"
+      },
+      "notes": "Pick 128, wish as a list: a very similar one in Turkish, with these two sentences. Made by us: our own picture, tea in the mug."
+    },
+    {
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "status": "draft",
+      "credit": null,
+      "needs": [
+        "Editor in chief: decision and day",
+        "Rights gate"
+      ],
+      "id": "N151",
+      "date": "2027-01-03",
+      "time": "20:23",
+      "desk": "konuk",
+      "pick": 120,
+      "title": "2027 benim yılım olacak, riske atamam. (ağzı üzüm dolu köpek, yapay zeka)",
+      "caption_tr": "on iki tane dediler, emin olamadım.\n\nGörsel yapay zeka ile yapıldı.",
+      "visuals": [
+        "n151-1"
+      ],
+      "star": "hayvan",
+      "hook": "twelve grapes at midnight on New Year’s Eve, everybody did it this year",
+      "send_to": "the friend who ate the grapes under the table",
+      "subjects": [
+        "=üzüm",
+        "2027"
+      ],
+      "sources": [],
+      "design": {
+        "tried": [
+          "manset",
+          "etiket",
+          "duz"
+        ],
+        "why": "the face stays free, one sentence below"
+      },
+      "notes": "Pick 120, wish as a list: a similar one, with this sentence. First weekend of the year, the last day it still fits."
     }
   ]
 }

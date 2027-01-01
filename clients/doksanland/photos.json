@@ -1370,6 +1370,28 @@
     "at": 0,
     "crop": "590:592:38:298"
    }
+  },
+  "ai-sombrero": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (MAI-Image-2.7 through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/sombrero-kopek-mai.jpg",
+   "prompt_id": "sombrero-kopek",
+   "shows": "AI: a tired white chihuahua with a big sombrero holds a small glass of tea",
+   "people": "none",
+   "checked": "2027-01-01"
+  },
+  "ai-uzum": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (Seedream through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/uzum-kopek-seedream.jpg",
+   "prompt_id": "uzum-kopek",
+   "shows": "AI: a black and tan bulldog in a red winter sweater at the kitchen table, mouth full of green grapes",
+   "people": "none",
+   "checked": "2027-01-01"
   }
  }
 }

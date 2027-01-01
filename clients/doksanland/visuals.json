@@ -2499,5 +2499,21 @@
   "text": "Üç günde 46,8 milyon kişi izledi.\nGeri kalanımız mektup bekliyor.",
   "at": "bottom",
   "type": "dar"
+ },
+ {
+  "id": "n150-1",
+  "format": "post",
+  "photo": "ai-sombrero",
+  "text": "“Ne iş yapıyorsun?”\n“Elimden gelenin en iyisini.”",
+  "at": "top",
+  "type": "etiket"
+ },
+ {
+  "id": "n151-1",
+  "format": "post",
+  "photo": "ai-uzum",
+  "text": "2027 benim yılım olacak,\nriske atamam.",
+  "at": "bottom",
+  "type": "manset"
  }
 ]
