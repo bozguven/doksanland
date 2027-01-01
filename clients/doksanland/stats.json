@@ -1,30 +1,30 @@
 {
- "at": "2027-01-01T20:10:54.750Z",
+ "at": "2027-01-01T20:41:01.635Z",
  "followers": 14,
  "posts_count": 36,
  "account": {
   "d7": {
-   "views": 4336,
-   "reach": 1280,
+   "views": 4360,
+   "reach": 1282,
    "accounts_engaged": 27,
-   "total_interactions": 394,
-   "profile_views": 275,
+   "total_interactions": 397,
+   "profile_views": 276,
    "shares": 138,
    "saves": 23
   },
   "d30": {
-   "views": 5103,
+   "views": 5127,
    "reach": 1442,
    "accounts_engaged": 30,
-   "total_interactions": 516,
-   "profile_views": 359,
+   "total_interactions": 519,
+   "profile_views": 360,
    "shares": 185,
    "saves": 23
   },
   "who": {
    "views": {
-    "FOLLOWER": 2726,
-    "NON_FOLLOWER": 2377
+    "NON_FOLLOWER": 2378,
+    "FOLLOWER": 2749
    },
    "reach": {
     "NON_FOLLOWER": 1438,
@@ -109,10 +109,10 @@
    "day": "2027-01-01",
    "followers": 14,
    "posts": 36,
-   "views": 227,
-   "reach": 11,
-   "interactions": 24,
-   "visits": 18
+   "views": 251,
+   "reach": 12,
+   "interactions": 27,
+   "visits": 19
   }
  ],
  "people": {
@@ -127,7 +127,7 @@
    "likes": 2,
    "comments": 0,
    "reach": 6,
-   "views": 22,
+   "views": 27,
    "shares": 0,
    "saves": 0
   },
@@ -139,7 +139,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 10,
-   "views": 56,
+   "views": 62,
    "shares": 0,
    "saves": 0
   },
@@ -150,8 +150,8 @@
    "at": "2027-01-01T12:37:31+0000",
    "likes": 4,
    "comments": 0,
-   "reach": 9,
-   "views": 44,
+   "reach": 10,
+   "views": 49,
    "shares": 0,
    "saves": 0
   },
@@ -162,8 +162,8 @@
    "at": "2027-01-01T09:53:24+0000",
    "likes": 6,
    "comments": 0,
-   "reach": 10,
-   "views": 49,
+   "reach": 11,
+   "views": 53,
    "shares": 0,
    "saves": 0
   },
@@ -175,7 +175,7 @@
    "likes": 5,
    "comments": 0,
    "reach": 10,
-   "views": 59,
+   "views": 61,
    "shares": 1,
    "saves": 0
   },
@@ -259,7 +259,7 @@
    "likes": 3,
    "comments": 4,
    "reach": 9,
-   "views": 81,
+   "views": 84,
    "shares": 0,
    "saves": 0
   },
