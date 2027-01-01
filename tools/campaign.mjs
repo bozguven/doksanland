@@ -10,6 +10,7 @@
 //   node tools/campaign.mjs autopilot <ids...>        Bertuğ's standing approval (24 Dec 2026): only items that passed the rights gate
 //   node tools/campaign.mjs stories                   makes the page's own story for every ready or approved post that has none; the rights gate checks it too
 //   node tools/campaign.mjs move <id> <YYYY-MM-DD> <HH:MM> "<why>"   the editor in chief moves a post (Istanbul time), its own story comes along
+//   node tools/campaign.mjs stop <ids...>             Bertuğ stopped it: out at once, and the next fitting finished post takes its place on that day (rule of 2 Jan 2027)
 //   node tools/campaign.mjs open <YYYY-MM-DD> <HH:MM> <desk>   keeps a place for what people talk about on that day (evening, Istanbul time)
 //   node tools/campaign.mjs status <status> <ids...>  scheduled | done | created-paused | retired ...
 //   node tools/campaign.mjs board                     builds out/<client>/board/index.html (+ img/)
@@ -93,6 +94,42 @@ if (cmd === 'today') {
   const d = t - at(i); (i.moved ||= []).push({ from: `${i.date} ${i.time}`, to: `${date} ${time}`, on: new Date().toISOString().slice(0, 16), why });
   for (const s of c.items.filter((x) => x.after === i.id && ['approved', 'ready', 'draft'].includes(x.status))) { const n = new Date(at(s) + d + 3 * 36e5); s.date = n.toISOString().slice(0, 10); s.time = n.toISOString().slice(11, 16); }
   i.date = date; i.time = time; delete i.stock; save(c); console.log(`${i.id} -> ${date} ${time}. Read line and caption once more: still true on this day? Then node tools/publish/meta.mjs plan, commit, push.`);
+} else if (cmd === 'stop') {
+  // Bertuğ, 2 Jan 2027: a stopped post never leaves a hole. Its day gets the next finished post that fits: the stock first, then a timeless post of a later day.
+  // The replacement keeps its own minute, because the minute comes from what it is about; only when that minute is taken or over, and the two are at most 3 hours apart, it takes the minute of the stopped one.
+  const { check } = await import('./looks.mjs'), at = (x) => Date.parse(`${x.date}T${x.time}:00+03:00`), OUT = ['approved', 'publishing', 'published'], now = Date.now(), min = (t) => +t.slice(0, 2) * 60 + +t.slice(3);
+  const subj = (x) => (x.subjects || []).map((q) => q.replace(/^=/, '').toLocaleLowerCase('tr'));
+  const Q = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(ROOT, 'clients', CLIENT, 'visuals.json'), 'utf8')).map((v) => [v.id, v])), pics = (x) => (x.visuals || []).flatMap((v) => [Q[v]?.photo, Q[v]?.photo2, Q[v]?.clip]).filter(Boolean);
+  const stopped = args.map((a) => a.toUpperCase()), todo = [];
+  for (const id of stopped) {
+    const i = c.items.find((x) => x.id === id);
+    if (!i || !['draft', 'ready', 'approved'].includes(i.status)) { console.error(`${id} NOT stopped: ${!i ? 'unknown id' : i.status === 'published' ? 'it is already out, ask Bertuğ before deleting' : `status is ${i.status}`}`); process.exitCode = 1; continue; }
+    const was = i.status; i.status = 'retired'; i.approval = null; delete i.stock; i.stopped = { by: 'Bertuğ', at: new Date().toISOString().slice(0, 16) + 'Z', was };
+    for (const s of c.items.filter((x) => x.after === id && ['draft', 'ready', 'approved'].includes(x.status))) { s.status = 'retired'; s.approval = null; }
+    console.log(`${id}: stopped`); todo.push([i, was]);
+  }
+  for (const [i, was] of todo) {
+    if (i.format === 'story' || !/^\d{4}-/.test(i.date)) continue;
+    const day = c.items.filter((x) => x.date === i.date && x.format !== 'story' && OUT.includes(x.status));
+    // A draft never had a sure place: it is replaced only when its day has fewer than 3 posts
+    if (was === 'draft' && day.length >= 3) { console.log(`  it was only a draft and ${i.date} has ${day.length} other posts: nothing to replace`); continue; }
+    if (Date.parse(`${i.date}T23:00:00+03:00`) < now + 36e5) { console.log('  its day is over: nothing to replace'); continue; }
+    const reel = !day.some((x) => x.format === 'reel'), wd = new Date(i.date + 'T12:00:00Z').getUTCDay();
+    const free = (t) => t >= '07:50' && t <= '23:20' && at({ date: i.date, time: t }) > now + 36e5 && !day.some((x) => Math.abs(at(x) - at({ date: i.date, time: t })) < 36e5);
+    const fits = c.items.filter((x) => x.status === 'approved' && x.mode === 'auto' && x.format !== 'story' && x.date > i.date && !(x.needs || []).length && !x.fixed && !x.today && !['gundem', 'trend', 'oneri', 'konuk'].includes(x.desk) && !(x.id === 'N11' && [0, 6].includes(wd)))
+      .map((x) => ({ x, time: free(x.time) ? x.time : free(i.time) && Math.abs(min(x.time) - min(i.time)) <= 180 ? i.time : null })).filter((o) => o.time)
+      .filter(({ x, time }) => { const d = { ...x, date: i.date, time }, L = c.items.map((y) => (y === x ? d : y));
+        return !check(L, d).length && !(x.star === 'hayvan' && day.some((y) => y.star === 'hayvan'))   // one animal a day
+          && !c.items.some((y) => y !== x && y !== i && y.format !== 'story' && OUT.includes(y.status) && Math.abs(at(y) - at(d)) < 14 * 864e5 && (subj(y).some((q) => subj(x).includes(q)) || pics(y).some((q) => pics(x).includes(q)))); })   // no same subject or photo within 14 days
+      .sort((a, b) => (reel && (b.x.format === 'reel') - (a.x.format === 'reel')) || !!b.x.stock - !!a.x.stock || Math.abs(min(a.time) - min(i.time)) - Math.abs(min(b.time) - min(i.time)));
+    if (!fits.length) { console.log(`  NO finished post fits on ${i.date}. Make a new one for that day now (gunluk.md, step 4), or the next shift that makes posts does.`); continue; }
+    const { x, time } = fits[0], d = at({ date: i.date, time }) - at(x);
+    (x.moved ||= []).push({ from: `${x.date} ${x.time}`, to: `${i.date} ${time}`, on: new Date().toISOString().slice(0, 16), why: `takes the place of ${i.id}, which Bertuğ stopped` });
+    for (const s of c.items.filter((y) => y.after === x.id && ['approved', 'ready', 'draft'].includes(y.status))) { const n = new Date(at(s) + d + 3 * 36e5); s.date = n.toISOString().slice(0, 10); s.time = n.toISOString().slice(11, 16); }
+    x.date = i.date; x.time = time; delete x.stock; i.stopped.replaced_by = x.id;
+    console.log(`  ${x.id} takes its place: ${x.date} ${x.time} "${x.title}"${fits.length > 1 ? `. Also possible: ${fits.slice(1, 4).map((o) => o.x.id).join(', ')}` : ''}\n  Read line and caption once more: true and kind on this day, no same joke beside it? The rights gate looks at the new day. Then meta.mjs plan, commit, push.`);
+  }
+  save(c);
 } else if (cmd === 'open') {
   // One place a day for today's talk. In the evening: the afternoon shift starts at 16:37 in Istanbul and must still be able to fill it.
   const [date, time, desk] = args, { EVENING } = await import('./decide.mjs'), t = Date.parse(`${date}T${time}:00+03:00`), no = [];

@@ -1,7 +1,7 @@
 {
   "client": "doksanland",
   "timezone": "Europe/Istanbul",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "note": "Restart 24 Dec 2026 with real photos. D-items are retired. N-items are the launch set; nothing publishes unless status is 'approved'.",
   "items": [
     {
@@ -4734,7 +4734,7 @@
       "needs": [
         "Editor: Two days after the bus accident near Erzurum a big empty highway with a guard rail is the wrong picture, whatever the joke is. The sign itself is good: on a new background without a road, for example a park path, and only in the first days of January, because the 365 belongs to them. Nothing ready by 8 January, then it goes."
       ],
-      "status": "draft",
+      "status": "retired",
       "credit": null,
       "star": "yer",
       "send_to": "the friend who starts sport on 1 January",
@@ -4756,6 +4756,11 @@
         "at": "2027-01-01T20:07Z",
         "why": "Two days after the bus accident near Erzurum a big empty highway with a guard rail is the wrong picture, whatever the joke is. The sign itself is good: on a new background without a road, for example a park path, and only in the first days of January, because the 365 belongs to them. Nothing ready by 8 January, then it goes.",
         "of": "1jfdqcp"
+      },
+      "stopped": {
+        "by": "Bertuğ",
+        "at": "2027-01-01T22:09Z",
+        "was": "draft"
       }
     },
     {
@@ -5763,7 +5768,7 @@
     },
     {
       "id": "N103",
-      "date": "2027-01-17",
+      "date": "2027-01-02",
       "time": "10:14",
       "desk": "mizah",
       "channel": "instagram",
@@ -5786,7 +5791,6 @@
       "subjects": [
         "günaydın mesajı"
       ],
-      "stock": true,
       "design": {
         "tried": [
           "kutlama",
@@ -5808,7 +5812,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-28T01:22:00+03:00",
         "note": "Picture opened at full size: no brand, no person; roses CC0 by Gkm563 (licence.mjs log OK); kind to the aunt, no private name; no same joke in 14 days."
-      }
+      },
+      "moved": [
+        {
+          "from": "2027-01-17 10:14",
+          "to": "2027-01-02 10:14",
+          "on": "2027-01-01T22:09",
+          "why": "takes the place of N129, which Bertuğ stopped"
+        }
+      ]
     },
     {
       "id": "N104",
@@ -7024,11 +7036,8 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2026-12-29T08:32:59Z"
-      },
+      "status": "retired",
+      "approval": null,
       "star": "insan",
       "send_to": "the friend you went to the concert with",
       "subjects": [
@@ -7078,7 +7087,13 @@
         "https://serbestiyet.com/haberler/kultur-sanat/turkiyenin-2026da-en-cok-dinledigi-sarki-manifestin-ajda-pekkanla-soyledigi-hileli-254898/",
         "https://tr.euronews.com/kultur/2026/09/08/spotify-turkiyede-2026-yazinin-en-cok-dinlenen-sarkisi-hileli"
       ],
-      "owner_ok": "Bertuğ, 29 Dec 2026, in the chat: share it, although the gate had stopped it because of news about the band"
+      "owner_ok": "Bertuğ, 29 Dec 2026, in the chat: share it, although the gate had stopped it because of news about the band",
+      "stopped": {
+        "by": "Bertuğ",
+        "at": "2027-01-01T22:09Z",
+        "was": "approved",
+        "replaced_by": "N103"
+      }
     },
     {
       "id": "N130",
