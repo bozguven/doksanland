@@ -43,7 +43,7 @@ if r.get('shots'):   # several clips: cut them together first, then go on as wit
     tmp = pathlib.Path(tempfile.gettempdir()) / f"shots-{r['id']}.mp4"; a = ['ffmpeg', '-y', '-loglevel', 'error']; f = []
     for k, x in enumerate(r['shots']):
         a += ['-ss', str(x.get('start', 0)), '-t', str(x['sec']), '-i', str(fetch(x['clip']))]
-        f.append(f"[{k}:v]fps=30,scale={round(540 * x.get('zoom', 1)) * 2}:{round(960 * x.get('zoom', 1)) * 2}:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{x.get('focus', .5)}:(ih-1920)*{x.get('focus_y', .5)},setsar=1,format=yuv420p" + (f"[a{k}];[a{k}]split[b{k}][c{k}];[c{k}]crop={x['blur'][2]}:{x['blur'][3]}:{x['blur'][0]}:{x['blur'][1]},gblur=sigma=14[d{k}];[b{k}][d{k}]overlay={x['blur'][0]}:{x['blur'][1]}" if x.get('blur') else '') + f"[s{k}]")
+        f.append(f"[{k}:v]fps=30,trim=end_frame={round(x['sec'] * 30)},setpts=PTS-STARTPTS,scale={round(540 * x.get('zoom', 1)) * 2}:{round(960 * x.get('zoom', 1)) * 2}:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{x.get('focus', .5)}:(ih-1920)*{x.get('focus_y', .5)},setsar=1,format=yuv420p" + (f"[a{k}];[a{k}]split[b{k}][c{k}];[c{k}]crop={x['blur'][2]}:{x['blur'][3]}:{x['blur'][0]}:{x['blur'][1]},gblur=sigma=14[d{k}];[b{k}][d{k}]overlay={x['blur'][0]}:{x['blur'][1]}" if x.get('blur') else '') + f"[s{k}]")
     f.append(''.join(f'[s{k}]' for k in range(len(f))) + f'concat=n={len(f)}:v=1[v]')
     snd = r.get('sound')   # the real sound of the shared clip, one unbroken piece under all the shots
     if snd: a += ['-ss', str(snd.get('start', 0)), '-t', str(r['sec']), '-i', str(fetch(r['shots'][0]['clip']))]; r['clip_audio'] = snd.get('volume', 1)
