@@ -1,7 +1,7 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2027-01-01T22:47:55.239Z",
- "errors": 0,
+ "at": "2027-01-01T23:49:38.677Z",
+ "errors": 1,
  "findings": [
   {
    "level": "note",
@@ -17,6 +17,11 @@
    "level": "note",
    "what": "no place for the talk of the day on 01-02, 01-03, 01-04, 01-05",
    "fix": "Move a timeless post, then campaign.mjs open"
+  },
+  {
+   "level": "error",
+   "what": "no news, trend or famous person on the page for 36 hours",
+   "fix": "node tools/news.mjs: what does the country talk about?"
   },
   {
    "level": "note",
@@ -56,7 +61,7 @@
    "last": "success"
   },
   "community": {
-   "runs": 294,
+   "runs": 293,
    "failed": 0,
    "last": "success"
   },
@@ -76,12 +81,12 @@
    "last": "success"
   },
   "publish": {
-   "runs": 292,
+   "runs": 291,
    "failed": 0,
    "last": "success"
   },
   "radar": {
-   "runs": 294,
+   "runs": 293,
    "failed": 2,
    "last": "success"
   },
