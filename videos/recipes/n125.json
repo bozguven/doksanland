@@ -2,13 +2,13 @@
  "id": "n125",
  "clip": "kedi-bakis",
  "start": 3,
- "sec": 7.5,
+ "sec": 12,
  "focus": 0.5,
  "lines": [
   {
    "v": "n125-1-text",
    "from": 0,
-   "to": 9
+   "to": 12
   }
  ],
  "spin": {
@@ -16,6 +16,8 @@
   "y": 0.73,
   "size": 230,
   "from": 1.6,
-  "to": 9
- }
+  "to": 12
+ },
+ "boomerang": true,
+ "src_sec": 6.5
 }

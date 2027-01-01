@@ -13,6 +13,7 @@ Recipe: {"id":"n13","clip":"penguen-ekip","start":0,"sec":9,"focus":0.5,"zoom":1
   hold        2 = the last picture stands still for 2 more seconds (the clip is shorter than the joke); sec counts them too
   fit         "blur" = keep a square or wide clip whole over a blurred copy; fit_y 0..1 where it stands
   cut         "540:420:0:262" (w:h:x:y of the source), only with fit: a part of the clip, for example without the words of the original around it
+  track       [[0, 0.2, 0.28], [1, 0.1, 0.29], ...] = time, left and top of the picture (0..1 of the source): follows somebody small in a wide clip, with zoom 2 to 2.3
   gamma       1.3 = a dark clip gets lighter, without washing out the bright parts
   clip_audio  volume of the clip's own sound (1 = as it is): whenever people came for that sound: somebody sings, plays, speaks, a crowd (rule: .claude/skills/ses, "Real sound first").
   sound       {start: 84.3}  the same for `shots`: one unbroken piece of the clip's sound under all shots. Shots whose start fits the sound stay in time with the lips
@@ -57,6 +58,14 @@ if r.get('boomerang'):
         '[0:v]fps=30,scale=1620:-2,split[a][b];[b]reverse[c];[a][c]concat=n=2:v=1,setpts=N/30/TB[v]', '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', str(part)], check=True)
     a = ['ffmpeg', '-y', '-loglevel', 'error', '-stream_loop', '-1', '-t', str(sec), '-i', str(part)]; has_audio = False
 else: a = ['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(r.get('start', 0)), '-t', str(sec * r.get('speed', 1)), '-i', str(tmp)]
+if r.get('track'):   # the picture follows somebody small in a wide clip: [[t, left, top], ...] of the source (0..1), smooth in between; zoom = how close
+    K = r['track']; zt = r.get('zoom', 2); part = pathlib.Path(tempfile.gettempdir()) / f"track-{r['id']}.mp4"
+    def ex(c):
+        e = str(K[-1][c])
+        for p0, p1 in reversed(list(zip(K, K[1:]))): u = f"((t-{p0[0]})/{p1[0] - p0[0]})"; e = f"if(lt(t,{p1[0]}),{p0[c]}+({p1[c] - p0[c]:.5f})*{u}*{u}*(3-2*{u}),{e})"
+        return e
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(tmp), '-an', '-vf', f"scale={round(540 * zt) * 2}:-2:flags=lanczos,crop=1080:1920:x='iw*({ex(1)})':y='ih*({ex(2)})'", '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', str(part)], check=True)
+    a[-1] = str(part); r['zoom'] = 1; has_audio = False
 if r.get('fit') == 'blur':   # a square or wide clip that must stay whole (its own words run to the edge): full width in the middle, over a blurred copy
     part = pathlib.Path(tempfile.gettempdir()) / f"fit-{r['id']}.mp4"
     subprocess.run(a + ['-filter_complex', f"[0:v]fps=30,{'crop=' + r['cut'] + ',' if r.get('cut') else ''}split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=45,eq=brightness=-0.12[bg];[b]scale=1080:-2:flags=lanczos[fg];[bg][fg]overlay=0:(H-h)*{r.get('fit_y', .5)}[v]", '-map', '[v]', '-map', '0:a?', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', str(part)], check=True)
