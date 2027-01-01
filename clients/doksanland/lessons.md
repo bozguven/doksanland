@@ -16,6 +16,7 @@ His full words and the story behind each line: `lessons-archive.md` (search it w
 - A post needs a small scene that makes you laugh before you think. True but sad is no joke (lit office window). Picture and line meet at first sight: nothing to work out first, no sentence pattern you must know (squirrel and charger, N55).
 - He likes @halkekmag, @heterosavar, @tatsizfotolar. What every page does (real faces, trends, AI jokes, viral clips) we do too, in our way.
 - A trend may be used even when it is not funny by itself; the numbers decide (`trend.md`, "Trend test").
+- On the page Drafts, 1 Jan 2027, pressed without words: yes to the airport skateboard (N153), the O Ses chair (N156) and the castle behind the building fence (N46); no to three posts about the new bands (N141, N142, N155), the 1996 home list (N105) and the father with the TV remote (N90). Real clips and one big scene, not lists and questions (our reading, he gave no reason).
 
 ## From Bertuğ: how we work
 

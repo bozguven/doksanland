@@ -329,8 +329,7 @@
    "id": "cizgi-yonetici",
    "models": [
     "mai",
-    "flux",
-    "seedream"
+    "flux"
    ],
    "prompt": "Hand-drawn newspaper cartoon, upright 4:5, clearly a drawing and not a photo: thick uneven black ink outlines, flat poster colours, visible paper texture, simple shapes, slightly large head, friendly caricature style. A friendly caricature of the actor Robert Pattinson, tousled brown hair, strong eyebrows, serious heroic look into the distance, as the manager of an ordinary Turkish apartment building. He wears a brown knitted vest over a checked shirt, holds a thick receipt book under one arm and a big ring of keys in the other hand. Behind him a beige apartment building with balconies and a stormy dramatic evening sky, composed like a grand film poster. He fills the middle, the lower third is only dark plain background, empty. Plain unmarked surfaces everywhere: no writing, no letters, no logos."
   },

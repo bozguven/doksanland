@@ -2381,7 +2381,7 @@
     },
     {
       "id": "N24",
-      "date": "2027-01-15",
+      "date": "2027-01-22",
       "time": "20:41",
       "desk": "mizah",
       "channel": "instagram",
@@ -2432,6 +2432,12 @@
           "to": "2027-01-15 20:41",
           "on": "2027-01-01T22:41",
           "why": "takes the place of N90, which Bertuğ stopped"
+        },
+        {
+          "from": "2027-01-15 20:41",
+          "to": "2027-01-22 20:41",
+          "on": "2027-01-01T22:42",
+          "why": "back to the day the rights gate had checked: 15 January stood five days after another sibling and cat post (N139) and two days after a cat (N128)"
         }
       ],
       "gate_move": "27 Dec: new date checked by haklar-guvenlik, words unchanged",
@@ -3126,7 +3132,7 @@
     },
     {
       "id": "N39",
-      "date": "2027-01-24",
+      "date": "2027-01-28",
       "time": "19:23",
       "desk": "yapay",
       "channel": "instagram",
@@ -3168,6 +3174,12 @@
           "to": "2027-01-24 19:23",
           "on": "2027-01-01T22:41",
           "why": "takes the place of N105, which Bertuğ stopped"
+        },
+        {
+          "from": "2027-01-24 19:23",
+          "to": "2027-01-28 19:23",
+          "on": "2027-01-01T22:43",
+          "why": "the rights gate: on 24 or 26 January it would follow the cat of N24 directly; two posts stand between them now"
         }
       ],
       "star": "hayvan",
@@ -5728,7 +5740,7 @@
     },
     {
       "id": "N102",
-      "date": "2027-01-28",
+      "date": "2027-01-24",
       "time": "20:38",
       "desk": "yasam",
       "channel": "instagram",
@@ -5773,6 +5785,12 @@
           "to": "2027-01-28 20:38",
           "on": "2026-12-27T22:18",
           "why": "One sentence that every child of a Turkish father has heard, with a year that makes it a story. It stands far from the other post about putting things off."
+        },
+        {
+          "from": "2027-01-28 20:38",
+          "to": "2027-01-24 20:38",
+          "on": "2027-01-01T22:43",
+          "why": "takes the place of N105, which Bertuğ stopped: words only, so no two cats in a row"
         }
       ],
       "gate": {
@@ -5841,7 +5859,7 @@
     },
     {
       "id": "N104",
-      "date": "2027-01-19",
+      "date": "2027-01-15",
       "time": "18:52",
       "desk": "nostalji",
       "channel": "instagram",
@@ -5865,7 +5883,6 @@
         "ev telefonu",
         "=dantel"
       ],
-      "stock": true,
       "design": {
         "tried": [
           "muze",
@@ -5888,7 +5905,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-28T01:22:00+03:00",
         "note": "Picture opened at full size; Pexels page opened: Yeşim Dereci, free; photo last used 26 Dec (N03), 24 days before; museum label is an obvious joke, no brand or person."
-      }
+      },
+      "moved": [
+        {
+          "from": "2027-01-19 18:52",
+          "to": "2027-01-15 18:52",
+          "on": "2027-01-01T22:42",
+          "why": "takes the place of N90, which Bertuğ stopped: an object, no cat and no father on the days beside it"
+        }
+      ]
     },
     {
       "id": "N105",
