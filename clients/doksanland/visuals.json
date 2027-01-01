@@ -2362,9 +2362,9 @@
  {
   "id": "n140-1-text",
   "format": "story",
-  "photo": "kopek-patron",
+  "clip": "dachshund-koltuk",
   "text": "Evde wifi şifresini\nbilen tek kişi:",
-  "at": "bottom",
+  "at": "top",
   "type": "etiket",
   "layer": "text"
  },

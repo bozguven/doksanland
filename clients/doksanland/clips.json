@@ -390,6 +390,16 @@
    "sound_what": "the studio, people laugh",
    "person": "Eser Yenenler, İbrahim Büyükak",
    "note": "only the first 14 seconds: in the close-up after that, faces of the audience are clear"
+  },
+  "dachshund-koltuk": {
+   "source": "pexels",
+   "id": 6953362,
+   "by": "Pavel Danilyuk",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/close-up-shot-of-a-dachshund-sitting-on-the-couch-6953362/",
+   "shows": "a brown dachshund on a green sofa looks at somebody from the side, like a boss",
+   "people": "a hand at the left edge in the first seconds, cropped away",
+   "checked": "2027-01-01"
   }
  }
 }

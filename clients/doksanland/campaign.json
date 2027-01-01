@@ -7520,7 +7520,8 @@
         "over": "N90",
         "of": "xfhnw9"
       },
-      "own_sound": true
+      "own_sound": true,
+      "short_why": "the whole clip is 8 s"
     },
     {
       "id": "N139",
@@ -7591,8 +7592,8 @@
       "pick": 64,
       "format": "reel",
       "mode": "auto",
-      "title": "Evde wifi şifresini bilen tek kişi (arabada patron köpek)",
-      "caption_tr": "misafir gelince önce ona selam veriliyor.\n\nFotoğraf: Fran S / Pexels",
+      "title": "Evde wifi şifresini bilen tek kişi (koltukta patron köpek)",
+      "caption_tr": "misafir gelince önce ona selam veriliyor.\n\nVideo: Pavel Danilyuk / Pexels",
       "visuals": [
         "video:reel-n140"
       ],
@@ -7616,7 +7617,7 @@
         "alt": "1430515457327745",
         "source": "Instagram Audio API"
       },
-      "notes": "Picks 63 and 64: the shared Reel (@pawblo.adventures) gives no file, its sound is copyrighted. The same joke, a dog drunk with power because it knows the family's password, with a free photo of a dog in a car.",
+      "notes": "Picks 63 and 64: the shared Reel (@pawblo.adventures) gives no file, its sound is copyrighted. The same joke, a dog drunk with power because it knows the family's password, with a free photo of a dog in a car. 1 Jan 2027, length rule: the still photo became a real clip of 12 s.",
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",

@@ -1,1 +1,16 @@
-{"id":"n140","shots":[{"v":"n140-1","sec":7}],"sound":"yok"}
+{
+ "id": "n140",
+ "clip": "dachshund-koltuk",
+ "start": 4.2,
+ "sec": 12,
+ "zoom": 1.25,
+ "focus": 0.5,
+ "focus_y": 1,
+ "lines": [
+  {
+   "v": "n140-1-text",
+   "from": 0,
+   "to": 12
+  }
+ ]
+}
