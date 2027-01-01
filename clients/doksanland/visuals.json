@@ -2466,5 +2466,21 @@
    0
   ],
   "text2": "Bizim akrabalar:\n“Birinci kim?”"
+ },
+ {
+  "id": "n152-1",
+  "format": "post",
+  "look": "yilan",
+  "title": "ChatGPT resim çizerken\nyılan oynanıyormuş.",
+  "say": "Acil lazım, çabuk çiz",
+  "wait": "Çiziliyor"
+ },
+ {
+  "id": "n148-1",
+  "format": "post",
+  "photo": "sengun",
+  "text": "NBA’in en iyi Avrupalısı seçildi.\nGiresun’da herkes kuzeni.",
+  "at": "bottom",
+  "type": "manset"
  }
 ]

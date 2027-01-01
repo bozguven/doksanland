@@ -17,6 +17,7 @@
   cetvel     a line drawn by hand on paper: title, marks: [{y (0..100), t, pen: "kirmizi"}], foot
   muze       the photo framed on a museum wall with its label: photo, title, year, tech, note, wall: "yesil|bordo|gri"
   bulmaca    a word search: title, words: [UPPERCASE Turkish words], sub (small, below), seed: a number (another mix)
+  yilan      an AI chat that is still drawing, with the dot snake in it: title, say (our own question), wait (the grey word)
   gonderi    a plain text post of our own page, with our round picture and name: text (empty line = new paragraph)
   kutlama    the family message with roses: photo, top, big, foot, sign (loud on purpose; the line must be dry) -->
 <html lang="tr"><head><meta charset="utf-8"><style>
@@ -141,6 +142,12 @@
 .bulmaca h1{position:absolute;left:60px;right:60px;top:58px;font:900 74px/1.06 Kapak;letter-spacing:-.02em;text-align:center}
 .bulmaca .gd{position:absolute;left:66px;right:66px;top:252px;height:968px;display:grid;grid-template-columns:repeat(18,1fr);grid-auto-rows:1fr;border-top:4px solid #2b1a12;border-bottom:4px solid #2b1a12;padding:14px 0}
 .bulmaca .gd b{font:600 40px/1 Kasa;display:grid;place-items:center}
+.yilan{background:#2b1055;color:#fff;display:flex;flex-direction:column;align-items:center}
+.yilan h1{font:900 78px/1.06 Archivo;letter-spacing:-.02em;text-align:center;margin:84px 0 54px;white-space:pre-line}
+.yilan .ekr{width:900px;flex:1;background:#fdfdfd;color:#111;border-radius:64px 64px 0 0;padding:56px 50px 0;display:flex;flex-direction:column}
+.yilan .say{align-self:flex-end;background:#e6f0ff;color:#1d4fb8;border-radius:40px;padding:26px 36px;font:400 42px/1.3 Tel;max-width:600px}
+.yilan .wt{color:#8a8a8a;font:400 38px/1 Tel;margin:44px 0 30px}
+.yilan svg{width:800px;height:640px}
 /* gonderi */
 .gonderi{background:#ffd23f;display:grid;place-items:center}
 .gonderi .pt{width:920px;background:#fff;color:#111418;border-radius:44px;padding:64px 66px 70px;box-shadow:0 22px 50px #0002}
@@ -183,6 +190,9 @@ const L={
  bulmaca:()=>{const W=18,H=21,g=[...Array(H)].map(()=>Array(W).fill('')),A='AEİIOUÜKLMNRSTYBDGŞZPVH';let n=(+c.seed||7)>>>0;const r=m=>{n=(Math.imul(n,1664525)+1013904223)>>>0;return Math.floor(n/4294967296*m)},D=[[1,0],[0,1],[1,1]];let bad=false;
   for(const w of [...c.words].sort((a,b)=>b.length-a.length)){const q=[...w];let ok=false;for(let k=0;k<4000&&!ok;k++){const [dx,dy]=D[r(3)],x=r(W),y=r(H);if(x+dx*(q.length-1)>=W||y+dy*(q.length-1)>=H)continue;if(q.every((l,j)=>!g[y+dy*j][x+dx*j])){q.forEach((l,j)=>g[y+dy*j][x+dx*j]=l);ok=true}}if(!ok)bad=true}
   if(bad)throw new Error('the words do not fit');return `<h1>${e(c.title)}</h1><div class="gd">${g.flat().map(l=>`<b>${l||A[r(A.length)]}</b>`).join('')}</div>${wm('left:66px;bottom:54px')}`},
+ yilan:()=>{const S=[[4,5],[4,6],[4,7],[4,8],[4,9],[5,9],[6,9],[7,9],[8,9],[9,9],[10,9],[10,8],[10,7],[10,6],[10,5],[10,4]],g=(x)=>20+x*44,n=S.length;let d='';for(let y=0;y<13;y++)for(let x=0;x<16;x++)d+=`<circle cx="${g(x)}" cy="${g(y)}" r="3" fill="#d9dce2"/>`;
+  S.forEach(([x,y],k)=>{d+=`<circle cx="${g(x)}" cy="${g(y)}" r="${k==n-1?19:13+k/5}" fill="#2f80ff" opacity="${.45+.55*k/(n-1)}"/>`});const[hx,hy]=S[n-1];d+=`<circle cx="${g(hx)-6}" cy="${g(hy)-3}" r="3.4" fill="#fff"/><circle cx="${g(hx)+6}" cy="${g(hy)-3}" r="3.4" fill="#fff"/><circle cx="${g(14)}" cy="${g(2)}" r="15" fill="#2f80ff"/>`;
+  return `<h1>${e(c.title)}</h1><div class="ekr"><div class="say">${e(c.say)}</div><div class="wt">${e(c.wait)}</div><svg viewBox="0 0 700 560">${d}</svg></div>`},
  gonderi:()=>`<div class="pt"><div class="hd"><div class="av"><i>DOK\nSAN\nLAND</i></div><div><b>Doksanland</b><span>@doksanland</span></div></div><p>${e(c.text)}</p></div>`,
  kutlama:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="r r1">${e(c.top)}</div><div class="r r2"><span>${e(c.big)}</span></div><div class="r r3">${e(c.foot)}</div><div class="r r4">${e(c.sign)}</div>${wm('left:60px;bottom:40px;text-shadow:0 1px 8px #000a')}`};
 document.body.innerHTML=`<div class="card ${c.look} ${c.look==='ozet'&&!c.big?'bos':''} ${c.ground||'mavi'} ${c.look==='ozet'?'z'+(c.tone||1):c.look==='cumle'?'c'+(c.tone||1):''} ${c.side?'yan':''} ${c.head?'mit':''} ${c.look==='muze'?c.wall||'yesil':''}">${L[c.look]()}</div>`;
