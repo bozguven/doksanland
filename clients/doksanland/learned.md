@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2027-01-01T21:10:56.176Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2027-01-01T21:41:05.209Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 32. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -11,7 +11,7 @@ Middle post: 74.5 sends, 22.5 saves, 451.4 likes per 1,000 reached.
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | konuk | 2 | 925.3 | 35.7 | 13 | hint only |
-| magazin | 4 | 447.7 | 70.5 | 11 | hint only |
+| magazin | 4 | 439.4 | 69.3 | 11 | hint only |
 | trend | 5 | 428.6 | 71.4 | 11 | fair |
 | yapay | 2 | 76.0 | 35.7 | 115 | hint only |
 | gundem | 8 | 74.5 | 22.5 | 71 | fair |
@@ -26,7 +26,7 @@ Middle post: 74.5 sends, 22.5 saves, 451.4 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | carousel | 6 | 514.3 | 69.0 | 14 | fair |
 | reel | 9 | 64.2 | 8.4 | 110 | fair |
-| post | 17 | 43.6 | 50.0 | 12 | good |
+| post | 17 | 43.6 | 47.6 | 12 | good |
 
 ## Look
 
@@ -34,7 +34,7 @@ Middle post: 74.5 sends, 22.5 saves, 451.4 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | cumle | 1 | 727.3 | 90.9 | 11 | hint only |
 | ozet | 1 | 600.0 | 100.0 | 10 | hint only |
-| grafik | 1 | 350.0 | 50.0 | 20 | hint only |
+| grafik | 1 | 333.3 | 47.6 | 21 | hint only |
 | foto | 14 | 323.7 | 66.7 | 14 | good |
 | duyuru | 1 | 100.0 | 0.0 | 10 | hint only |
 | klip | 9 | 64.2 | 8.4 | 110 | fair |
@@ -60,7 +60,7 @@ Middle post: 74.5 sends, 22.5 saves, 451.4 likes per 1,000 reached.
 
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| yazi | 6 | 225.0 | 87.1 | 11 | fair |
+| yazi | 6 | 216.7 | 87.1 | 11 | fair |
 | insan | 10 | 116.7 | 0.9 | 14 | fair |
 | hayvan | 9 | 67.2 | 71.4 | 14 | fair |
 | yer | 2 | 40.9 | 9.7 | 107 | hint only |
@@ -78,7 +78,7 @@ Middle post: 74.5 sends, 22.5 saves, 451.4 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | shared photo | 3 | 500.0 | 0.0 | 12 | hint only |
 | shared video | 1 | 100.0 | 0.0 | 10 | hint only |
-| ours | 26 | 74.5 | 45.8 | 14 | good |
+| ours | 26 | 74.5 | 44.6 | 14 | good |
 | TV, series, film, match | 2 | 25.9 | 0.9 | 325 | hint only |
 
 ## Music
@@ -101,7 +101,7 @@ Middle post: 74.5 sends, 22.5 saves, 451.4 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | 07-11 | 2 | 815.5 | 56.5 | 19 | hint only |
 | 21-24 | 3 | 100.0 | 90.9 | 11 | hint only |
-| 17-21 | 13 | 81.8 | 8.7 | 20 | good |
+| 17-21 | 13 | 81.8 | 8.7 | 21 | good |
 | 11-17 | 14 | 25.9 | 14.3 | 12 | good |
 
 ## Best
