@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - run: which ffmpeg || { for k in 1 2 3; do sudo timeout -k 5 100 sh -c 'apt-get update -q && apt-get install -yq ffmpeg' && break; done; which ffmpeg; }
       - run: node tools/art.mjs art
       - run: |
           cd art && ls && git init -q -b art-look && git add -A && git -c user.name=doksanland-look -c user.email=look@users.noreply.github.com commit -qm art

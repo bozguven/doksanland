@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm ci && npx playwright install --with-deps chromium
-      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - run: which ffmpeg || { for k in 1 2 3; do sudo timeout -k 5 100 sh -c 'apt-get update -q && apt-get install -yq ffmpeg' && break; done; which ffmpeg; }
       - name: Our own AI pictures
         run: git fetch -q --depth 1 origin ai-images && mkdir -p out/ai && git archive FETCH_HEAD | tar -x -C out/ai
       - name: Images

@@ -4,6 +4,7 @@
 //   node tools/publish/viral.mjs <key> <handle> "find:<words from the caption>"   when a screenshot shows the account and the first words, but there is no link
 // Instagram gives no file when the sound is copyrighted or the owner switched downloads off: then we do not take it from anywhere else.
 // The account is not a professional one ("Invalid user id")? Then, for ONE video a desk or a chooser picked, yt-dlp fetches the public post without any login (Bertuğ's yes, 28 Dec 2026). Never in bulk, never with cookies or a password.
+//   node tools/publish/viral.mjs <key> unknown <link to a Reel>   a chooser sent only the link: the backup tells who posted it. The name goes into clip-<key>.txt (private) and must stand in the caption
 import { limited } from './budget.mjs';
 import fs from 'node:fs'; import { execFileSync } from 'node:child_process';
 // "No, there is no file" is an answer: the run stays green and says NO FILE (log and summary). Red, with a mail to Bertuğ, only when something is broken.
@@ -26,17 +27,19 @@ function publicVideo() {
   const y = (...x) => execFileSync('yt-dlp', ['--ignore-config', '--no-playlist', '--no-warnings', ...x, `https://www.instagram.com/reel/${code(link)}/`], { encoding: 'utf8', timeout: 180000, maxBuffer: 5e7 });
   let i; try { i = JSON.parse(y('-J')); } catch (e) { const why = String(e.stderr || e.message).trim().split('\n').at(-1).slice(0, 400); if (/No video formats|no video in this post/i.test(why)) no('the backup finds no video in this post: is it a photo post?'); console.log(`the backup got nothing either: ${why}`); process.exit(1); }
   const by = [i.channel, i.uploader_id, i.uploader].filter(Boolean).map((x) => String(x).replace(/^@/, '').toLowerCase());
-  if (!by.includes(h.toLowerCase())) no(`posted by ${by.join(' / ') || 'nobody we can read'}, not by @${h}: not taken`);
+  if (h !== 'unknown' && !by.includes(h.toLowerCase())) no(`posted by ${by.join(' / ') || 'nobody we can read'}, not by @${h}: not taken`);
   y('-f', 'bv*+ba/b', '--merge-output-format', 'mp4', '--max-filesize', '200M', '-o', `clip-${key}.mp4`);
   if (!fs.existsSync(`clip-${key}.mp4`)) { console.log('the backup saved no file'); process.exit(1); }
-  console.log(`clip-${key}.mp4 by the backup (yt-dlp, no login): @${h}, ${i.duration || '?'} s, posted ${i.upload_date || '?'}`); words(i.description, null); process.exit(0);
+  console.log(`clip-${key}.mp4 by the backup (yt-dlp, no login): @${h}, ${i.duration || '?'} s, posted ${i.upload_date || '?'}`); words(i.description, null, i.channel || i.uploader_id || i.uploader); process.exit(0);
 }
 // What the owner wrote, for the rights gate, which may not open Instagram itself: the text of the post and, for a professional account, the bio. Private (inbox), never in the log
-function words(text, bio) {
+function words(text, bio, by) {
+  const h = by || String(who).replace(/^@/, '');
   fs.writeFileSync(`clip-${key}.txt`, `@${h}\n\nTEXT OF THE POST\n${text || '(none came back: empty, or not given to us)'}\n\nBIO\n${bio ?? 'not readable here: not a professional account. Somebody has to look in the app'}\n`);
   if (/(no|don'?t|do not|without)\s+(re-?posts?|re-?upload)|ne pas (republier|reposter)|izinsiz|all rights reserved|tous droits/i.test(`${text || ''} ${bio || ''}`)) console.log('LOOK: the owner may not want reposts, read the text file in the inbox');
   console.log(`clip-${key}.txt: ${bio == null ? 'text of the post, no bio' : 'text of the post and bio'}`);
 }
+if (h === 'unknown') { if (!code(link)) throw new Error('unknown needs the link to the post'); publicVideo(); }
 let after = '', m, n = 0, bio = '';
 for (let k = 0; k < (FIND ? 6 : 40) && !m; k++) {   // with a link also an old post: up to 2,000 posts back
   const a = (await get(ig, { fields: `business_discovery.username(${h}){biography,media.limit(50)${after ? `.after(${after})` : ''}{id,caption,timestamp,media_type,media_product_type,permalink,media_url,children{media_type,media_url}}}` }).catch((e) => { if (!/invalid user id/i.test(e.message)) throw e; if (FIND) no(`@${h} is not a professional account, so its posts can't be searched: the backup needs the link`); console.log(`@${h} is not a professional account, trying the backup`); publicVideo(); })).business_discovery;

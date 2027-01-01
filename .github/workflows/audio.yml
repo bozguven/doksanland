@@ -17,6 +17,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - run: which ffmpeg || { for k in 1 2 3; do sudo timeout -k 5 100 sh -c 'apt-get update -q && apt-get install -yq ffmpeg' && break; done; which ffmpeg; }
       - run: |
           if [ -z "$Q" ]; then node tools/publish/audio.mjs; else IFS='|' read -ra A <<< "$Q"; node tools/publish/audio.mjs "${A[@]}"; fi

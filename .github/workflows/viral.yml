@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - if: env.KEY != 'probe'
-        run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+        run: which ffmpeg || { for k in 1 2 3; do sudo timeout -k 5 100 sh -c 'apt-get update -q && apt-get install -yq ffmpeg' && break; done; which ffmpeg; }
       - name: Backup tool for accounts the official API can't see (one public video, no login)
         if: env.KEY != 'probe'
         run: pipx install yt-dlp==2026.12.12

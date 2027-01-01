@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - run: which ffmpeg || { for k in 1 2 3; do sudo timeout -k 5 100 sh -c 'apt-get update -q && apt-get install -yq ffmpeg' && break; done; which ffmpeg; }
       - env:
           IDS: ${{ github.event.inputs.clips }}
         run: |
