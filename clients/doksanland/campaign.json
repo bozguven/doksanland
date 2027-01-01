@@ -5319,7 +5319,7 @@
     },
     {
       "id": "N90",
-      "date": "2027-01-12",
+      "date": "2027-01-15",
       "time": "20:37",
       "desk": "mizah",
       "channel": "instagram",
@@ -5363,6 +5363,12 @@
           "to": "2027-01-12 20:37",
           "on": "2027-01-01T20:19",
           "why": "Still waits for a better picture; its place on 5 January goes to finished posts"
+        },
+        {
+          "from": "2027-01-12 20:37",
+          "to": "2027-01-15 20:37",
+          "on": "2027-01-01T20:54",
+          "why": "Still waits for a better picture, and its place on the 12th was half an hour after the quiz"
         }
       ],
       "decision": {
@@ -8262,10 +8268,11 @@
       },
       "notes": "Pick 131, wish as a list: this video, a line like \"how I entered 2027\". Her own English text is cut away by the crop; only the part without a child in the picture.",
       "decision": {
-        "verdict": "later",
+        "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2027-01-01T20:25Z",
-        "why": "The line and the board are right now, but the earlier start shows a small child with its face at the top right in the first half second. Start the clip about one second later, then it is a yes for the same place.",
+        "at": "2027-01-01T20:54Z",
+        "why": "Checked frame by frame at the top edge: no child any more, and the board, the suitcase and the coffee are clear from the first second. Only works in the first days of January.",
+        "over": "the cut before, in which a child could be seen",
         "of": "1pq6kj4"
       },
       "approval": null
@@ -8394,7 +8401,7 @@
       "desk": "konuk",
       "pick": 121,
       "title": "Sen kaçını bilirdin? (Harry Potter yarışması, gerçek video)",
-      "caption_tr": "sınava hiç çalışmadım diyen kız, seni de unutmadık.\n\nVideo: @thefloorus",
+      "caption_tr": "sınava hiç çalışmadım diyen kız, seni de unutmadık.\n\nVideo: The Floor (FOX), @thefloorus",
       "visuals": [
         "video:reel-n154"
       ],
@@ -8415,7 +8422,15 @@
         ],
         "why": "one calm question above the screen"
       },
-      "notes": "Picks 121 and 122, wish as a list: share this video with its owner named; the caption line about the girl who never studied. Only the part with adult characters; the sound of the show stays."
+      "notes": "Picks 121 and 122, wish as a list: share this video with its owner named; the caption line about the girl who never studied. Only the part with adult characters; the sound of the show stays.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-01T20:54Z",
+        "why": "Everybody who grew up with the films shouts the names at the screen and sends it to the friend who says she never studies. Made as asked, and you stay until the last face.",
+        "over": "putting it beside another Harry Potter post, where it would be one too many",
+        "of": "191ew8b"
+      }
     },
     {
       "channel": "instagram",
@@ -8430,12 +8445,12 @@
         "Rights gate"
       ],
       "id": "N155",
-      "date": "2027-01-08",
-      "time": "21:04",
+      "date": "2027-01-05",
+      "time": "15:08",
       "desk": "konuk",
       "pick": 115,
-      "title": "manifest’in yeni şarkısından ilk görüntüler. (We Stand Above, gerçek video)",
-      "caption_tr": "şarkının adı we stand above. beğendin mi?\n\nVideo: @mlbbesports_official",
+      "title": "manifest’in yeni şarkısı: We Stand Above. (fragman, gerçek video)",
+      "caption_tr": "fragmanı bu. beğendin mi?\n\nVideo: @mlbbesports_official",
       "visuals": [
         "video:reel-n155"
       ],
@@ -8455,7 +8470,23 @@
         ],
         "why": "the same plain headline as a news post"
       },
-      "notes": "Picks 105 and 115, wish as a list: share this trailer with its owner named, ask whether they like it. The song was made for a game tournament; we are not paid and do not name the game in the text, its logo is in the last two seconds of the trailer."
+      "notes": "Picks 105 and 115, wish as a list: share this trailer with its owner named, ask whether they like it. The song was made for a game tournament; we are not paid and do not name the game in the text, its logo is in the last two seconds of the trailer.",
+      "moved": [
+        {
+          "from": "2027-01-08 21:04",
+          "to": "2027-01-05 15:08",
+          "on": "2027-01-01T20:54",
+          "why": "News about a song of 1 January cannot wait until the 8th; almost three days after the other post about the band"
+        }
+      ],
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-01T20:54Z",
+        "why": "Made as asked and big news for the fans of the band, but only while it is new. On that morning somebody checks that first images is still true; if the full video is out, the headline must say so.",
+        "over": "the eighth, when the song would already be a week old",
+        "of": "np34c0"
+      }
     },
     {
       "channel": "instagram",
@@ -8471,12 +8502,12 @@
         "Somebody looks at the profile of the owner in the app: does it say 'no repost'?"
       ],
       "id": "N156",
-      "date": "2027-01-05",
-      "time": "15:08",
+      "date": "2027-01-04",
+      "time": "15:47",
       "desk": "oneri",
       "pick": 119,
       "title": "Yılın özeti: 2026 Eser’le İbo’nun koltuğu gibiydi. (O Ses Türkiye, gerçek video)",
-      "caption_tr": "herkes oturdu, kimse rahat etmedi.\n\nVideo: @ozlem.eroglu",
+      "caption_tr": "herkes oturdu, kimse rahat etmedi.\n\nO Ses Türkiye, TV8\nVideo: @ozlem.eroglu",
       "visuals": [
         "video:reel-n156"
       ],
@@ -8486,7 +8517,9 @@
         "O Ses Türkiye"
       ],
       "sources": [
-        "https://www.instagram.com/reel/DhisIfXJKRr/"
+        "https://www.instagram.com/reel/DhisIfXJKRr/",
+        "https://onedio.com/haber/o-ses-turkiye-yilbasi-ozel-den-ilk-kareler-geldi-buyulu-gecede-kimler-sahne-aldi-1406318",
+        "https://www.cnnturk.com/magazin/o-ses-turkiye-yilbasi-2027-juri-uyeleri-kimler-murat-boz-seda-sayan-hadise-ve-ikili-koltuk-iddiasi-gecen-yilin-jurisi-kimlerden-3517394"
       ],
       "design": {
         "tried": [
@@ -8496,7 +8529,24 @@
         ],
         "why": "a small label, the joke of the owner stays readable below"
       },
-      "notes": "Pick 119, wish as a list: this video, he finds it very good. The owner's own line stays on it."
+      "notes": "Pick 119, wish as a list: this video, he finds it very good. The owner's own line stays on it.",
+      "moved": [
+        {
+          "from": "2027-01-05 15:08",
+          "to": "2027-01-04 15:47",
+          "on": "2027-01-01T20:54",
+          "why": "A summary of 2026 gets older every day: the first working Monday is better than Tuesday, and the show is still fresh"
+        }
+      ],
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-01T20:54Z",
+        "why": "Two famous people who cannot share one seat as the summary of a whole year: you get it without knowing the show, and the caption finishes the joke.",
+        "over": "a fifth post on Tuesday, when the year is already forgotten",
+        "of": "1m5kp0w"
+      },
+      "person": "Eser Yenenler, İbrahim Büyükak"
     }
   ]
 }

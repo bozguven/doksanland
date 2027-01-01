@@ -2,14 +2,14 @@
  "id": "n155",
  "clip": "manifest-fragman",
  "start": 0,
- "sec": 9.4,
+ "sec": 6.9,
  "clip_audio": 1,
  "fit": "blur",
  "lines": [
   {
    "v": "n155-1-text",
    "from": 0,
-   "to": 9.4
+   "to": 6.9
   }
  ]
 }

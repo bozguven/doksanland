@@ -359,7 +359,8 @@
    "people": "two adult players; film stills of adult actors",
    "checked": "2027-01-01",
    "sound": "real",
-   "sound_what": "the players answer, the studio"
+   "sound_what": "the players answer, the studio",
+   "kind": "screen"
   },
   "manifest-fragman": {
    "source": "viral",
@@ -372,7 +373,8 @@
    "people": "members of the band manifest",
    "checked": "2027-01-01",
    "sound": "real",
-   "sound_what": "the song"
+   "sound_what": "the song",
+   "note": "The owner marks it as an advertisement (#reklam) and the logo of a game ends it: only with a yes of Bertuğ himself"
   },
   "o-ses-koltuk": {
    "source": "viral",
@@ -385,7 +387,9 @@
    "people": "the jury and the host on stage, the audience small and in the dark",
    "checked": "2027-01-01",
    "sound": "real",
-   "sound_what": "the studio, people laugh"
+   "sound_what": "the studio, people laugh",
+   "person": "Eser Yenenler, İbrahim Büyükak",
+   "note": "only the first 14 seconds: in the close-up after that, faces of the audience are clear"
   }
  }
 }
