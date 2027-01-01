@@ -3,6 +3,7 @@
 **Profiles to look at for the rights gate (Bertuğ's yes, 29 Dec 2026), first thing in the daily round, in the same Chrome tab:** Instagram's API can't show personal accounts, so the round opens the owner's profile and the one post, one at a time, only those on this list. Read: "no repost" (any language) in the bio or the post? Another filmer named? Only look: no follow, no like, no copying of anything else. Private, gone, or a warning from Instagram: write that and stop, never try around it.
 Write the answer behind the line (`looked <date>: clean` or what it says, in our own words), push, and put the same sentence into `notes` of the post in campaign.json. The next shift with the rights desk gates it again.
 Format: `- <post id> @<owner> <link to the post>`. Waiting now:
+- N153 @jikal.ha https://www.instagram.com/reel/DhktOq-oori/
 - N138 @1yagmurcnn https://www.instagram.com/reel/DhFTrMbtvSe/ → 29 Dec 2026: clean
 
 **Followed on 24 Dec 2026 (15), each profile opened first:** @halkekmag @onediocom @listelistcom @emrahablak @nuri.cetin
@@ -26,6 +27,7 @@ Main chat at the same time (12): @tesvikiyemahallesi (35.6K, neighbourhood) · @
 @the_cloud_collector (95.9K, drawings with one line) · @fevkaladebisey (13.4K, frog cartoons and animation, close to our tone) · @omergoksell (15.3K, cartoonist) · @pelillust (21.6K, animated daily life) · @antalyamimarisi (19.9K, buildings of Antalya)
 **Followed on 28 Dec 2026, for the new art desk (Bertuğ's wish, 5; day total 15, the limit):** @art (2.2M, followed by Bertuğ himself; one surprising fact about an object as a headline) · @peramuzesi (352K, museum in Beyoğlu) · @duygulariyerim (153K, drawings with one warm sentence, close to our tone) · @muzesergist (147K, exhibitions of Istanbul) · @streetartglobe (15.6M, street art)
 **Followed on 29 Dec 2026, from the art list (4; page went from 66 to 70, day total 15, the limit):** @istanbulmodern (409K) · @sanatatak (73.9K, art news with one sharp headline) · @contemporaryistanbul (228K, art fair) · @arteristanbul (151K, museum)
+**To follow in the next round, Bertuğ's wish of 31 Dec 2026:** @brutofficiel
 **Art, still to open:** @designboom @rijksmuseum @metmuseum @thisiscolossal. Not: @colossal (a gene company, not the art magazine).
 **Followed on 29 Dec 2026, daily task (11; page went from 55 to 66):** @istanbulartnouveau (6.3K, Art Nouveau buildings of Istanbul) · @suricininsesleri (8.4K, the old city inside the walls) · @kadikoyansiklopedisi (31.7K, old and new Kadıköy) · @crayona_ (19.7K, 2D animator) · @muratgul_art (27.6K, fantasy illustrator) · @istanbuloyuncakmuzesi (95.1K, toy museum) · @lavarlaa (71.7K, culture and city life in Ankara) · @mustafaayazmuzesi (12.2K, painter's museum in Ankara) · @aragulermuzesi (34.2K, Ara Güler's photos) · @ankarafili (12K, old Ankara in photos and maps) · @erimtanmuseum (46.3K, archaeology and arts museum in Ankara). No warning.
 

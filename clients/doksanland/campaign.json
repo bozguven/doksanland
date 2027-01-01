@@ -7855,12 +7855,9 @@
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "status": "draft",
+      "status": "approved",
       "credit": null,
-      "needs": [
-        "Editor in chief: decision and day",
-        "Rights gate"
-      ],
+      "needs": [],
       "id": "N145",
       "date": "2027-01-02",
       "time": "17:37",
@@ -7901,25 +7898,32 @@
         "why": "A real Turkish success with both real faces in one picture, and every family knows the relative who asks who came first. The laugh is on the relatives, not on him.",
         "over": "a plain news photo with his result",
         "of": "1idtlzb"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2027-01-01T20:24:00Z",
+        "note": "second in the world blitz, age, place and winner confirmed by Hürriyet and Oksijen; photographer and FIDE named"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2027-01-01T20:24:00Z"
       }
     },
     {
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "status": "draft",
+      "status": "approved",
       "credit": null,
-      "needs": [
-        "Editor in chief: decision and day",
-        "Rights gate"
-      ],
+      "needs": [],
       "id": "N146",
       "date": "2027-01-06",
       "time": "19:37",
       "desk": "konuk",
       "pick": 112,
       "title": "Gördüğün ilk dört kelime, 2027 büyün olacak. (kelime avı, Harry Potter)",
-      "caption_tr": "bana süpürge çıktı. temizlik mi uçmak mı belli değil.\n\nsizin dört kelimeniz?",
+      "caption_tr": "bana süpürge çıktı. temizlik mi uçmak mı belli değil.\n\nsenin dört kelimen?",
       "visuals": [
         "n146-1"
       ],
@@ -7951,22 +7955,29 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2027-01-01T20:19Z",
-        "why": "People stop, search and send their four words to each other. I checked the grid: all sixteen words are in it. The first week of January is the only time for it.",
+        "at": "2027-01-01T20:25Z",
+        "why": "Only the question in the caption changed, and it sounds like us now. People still stop, search and send their four words.",
         "over": "a third photo in a row on that day",
-        "of": "39oqbz"
+        "of": "eb5b2c"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2027-01-01T20:24:00Z",
+        "note": "all 16 words are in the grid, no logo or film lettering"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2027-01-01T20:24:00Z"
       }
     },
     {
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "status": "draft",
+      "status": "approved",
       "credit": null,
-      "needs": [
-        "Editor in chief: decision and day",
-        "Rights gate"
-      ],
+      "needs": [],
       "id": "N147",
       "date": "2027-01-03",
       "time": "11:08",
@@ -8009,24 +8020,31 @@
         "why": "Made as asked and works without any picture: everybody checks themselves like this after the holidays. Said about ourselves, so it hurts nobody.",
         "over": "the two plates, which are timeless and can wait",
         "of": "1pvk1cz"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2027-01-01T20:24:00Z",
+        "note": "said about ourselves, nobody mocked"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2027-01-01T20:24:00Z"
       }
     },
     {
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "status": "draft",
+      "status": "approved",
       "credit": null,
-      "needs": [
-        "Editor in chief: decision and day",
-        "Rights gate"
-      ],
+      "needs": [],
       "id": "N148",
       "date": "2027-01-03",
       "time": "13:12",
       "desk": "gundem",
       "title": "NBA’in en iyi Avrupalısı seçildi. Giresun’da herkes kuzeni. (Alperen Şengün, gerçek fotoğraf)",
-      "caption_tr": "alperen şengün, 2026’nın nba’deki en iyi avrupalı oyuncusu. fiba öyle diyor, biz zaten biliyorduk.\n\nFotoğraf: Zafer / Wikimedia Commons, CC BY 4.0 (creativecommons.org/licenses/by/4.0), kırpıldı, üzerine yazı eklendi\nKaynak: Hürriyet, FIBA",
+      "caption_tr": "alperen şengün, 2026’nın nba’deki en iyi avrupalı oyuncusu. fiba öyle diyor, biz zaten biliyorduk.\n\nFotoğraf: Zafer / Wikimedia Commons, CC BY 4.0 (creativecommons.org/licenses/by/4.0), kırpıldı, üzerine yazı eklendi\nKaynak: Hürriyet, Sözcü",
       "visuals": [
         "n148-1"
       ],
@@ -8038,7 +8056,9 @@
       ],
       "person": "Alperen Şengün",
       "sources": [
-        "https://www.hurriyet.com.tr/sporarena/alperen-sengun-nbade-2026-yilinin-en-iyi-avrupali-oyuncusu-43433636"
+        "https://www.hurriyet.com.tr/sporarena/alperen-sengun-nbade-2026-yilinin-en-iyi-avrupali-oyuncusu-43433636",
+        "https://www.sozcu.com.tr/alperen-sengun-e-buyuk-onur-nba-de-2026-yilinin-en-iyisi-secildi-p395285",
+        "https://www.giresunileri.com/alperen-nbade-2026-yilinin-en-iyi-avrupali-oyuncusu-secildi/72774"
       ],
       "design": {
         "tried": [
@@ -8049,7 +8069,7 @@
         "why": "his face and the two short sentences are enough"
       },
       "today": "a Turkish success of 31 December, late because no shift ran",
-      "notes": "Born in Giresun. The laugh is on all of us who suddenly become relatives.",
+      "notes": "From Giresun. The laugh is on all of us who suddenly become relatives.",
       "moved": [
         {
           "from": "2027-01-03 11:37",
@@ -8061,28 +8081,35 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2027-01-01T20:19Z",
-        "why": "Big Turkish sports news with his real face, and the cousin joke is true of every small town in this country. It is late already, so not later than Sunday.",
+        "at": "2027-01-01T20:25Z",
+        "why": "Same picture and joke; the sources named in the caption are now the ones we really read. Not later than Sunday.",
         "over": "waiting for a better photo and losing the news",
-        "of": "l0e1z5"
+        "of": "px0q7w"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2027-01-01T20:24:00Z",
+        "note": "FIBA title confirmed by Hürriyet, Sözcü and Giresun İleri; free photo, author and licence named"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2027-01-01T20:24:00Z"
       }
     },
     {
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "status": "draft",
+      "status": "approved",
       "credit": null,
-      "needs": [
-        "Editor in chief: decision and day",
-        "Rights gate"
-      ],
+      "needs": [],
       "id": "N149",
       "date": "2027-01-04",
       "time": "20:17",
       "desk": "konuk",
       "pick": 126,
-      "title": "Üç günde 46,8 milyon kişi izledi. Geri kalanımız mektup bekliyor. (Harry Potter dizisi)",
+      "title": "Üç günde 46,8 milyon kişi izledi. Dumbledore bile saymayı bıraktı. (Harry Potter dizisi)",
       "caption_tr": "yeni harry potter’ın ilk bölümü, hbo’nun şimdiye kadarki en büyük açılışı oldu.\n\nGörüntü: HBO\nKaynak: Cumhuriyet, FRPNET (Variety)",
       "visuals": [
         "n149-1"
@@ -8119,22 +8146,29 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2027-01-01T20:19Z",
-        "why": "Strong face, a number that surprises, and a second sentence that everybody who grew up with the books feels. It belongs to the day of the new episode.",
-        "over": "the castle on the building site for the same evening",
-        "of": "11fhmvw"
+        "at": "2027-01-01T20:25Z",
+        "why": "The new second sentence fits the tired face better than the letter did: picture, number and joke now belong together, and everybody knows the name.",
+        "over": "the first sentence about the letter, which had nothing to do with the picture",
+        "of": "15jmib0"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2027-01-01T20:24:00Z",
+        "note": "number and record confirmed by FRPNET and Cumhuriyet; adult actor, HBO named"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2027-01-01T20:24:00Z"
       }
     },
     {
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "status": "draft",
+      "status": "approved",
       "credit": null,
-      "needs": [
-        "Editor in chief: decision and day",
-        "Rights gate"
-      ],
+      "needs": [],
       "id": "N152",
       "date": "2027-01-05",
       "time": "19:36",
@@ -8161,7 +8195,7 @@
         ],
         "why": "the game itself is the picture; drawn by us, no logo"
       },
-      "notes": "Pick 130, wish as a list: use this find. Fact: seen in his own screenshot; nothing of his own words is shown.",
+      "notes": "Pick 130, wish as a list: use this find. Fact: seen in his own screenshot; nothing of his own words is shown. Bertuğ wrote with it that he had just noticed you can play snake while waiting: that is the proof that it is a game, not an animation.",
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
@@ -8169,6 +8203,16 @@
         "why": "A find that people try out at once and send to the friend with the old snake record. The game itself is the picture, nothing else on the page looks like it.",
         "over": "the cooking show post that still waits for a picture",
         "of": "3sgyo7"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2027-01-01T20:24:00Z",
+        "note": "no logo, none of his private words; Bertuğ played it himself"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2027-01-01T20:24:00Z"
       }
     },
     {
@@ -8178,8 +8222,8 @@
       "status": "draft",
       "credit": null,
       "needs": [
-        "Editor in chief: decision and day",
-        "Rights gate"
+        "Somebody looks at the profile of the owner in the app: does it say 'no repost'?",
+        "Editor: The line and the board are right now, but the earlier start shows a small child with its face at the top right in the first half second. Start the clip about one second later, then it is a yes for the same place."
       ],
       "id": "N153",
       "date": "2027-01-02",
@@ -8218,31 +8262,28 @@
       },
       "notes": "Pick 131, wish as a list: this video, a line like \"how I entered 2027\". Her own English text is cut away by the crop; only the part without a child in the picture.",
       "decision": {
-        "verdict": "yes",
+        "verdict": "later",
         "by": "genel-yayin-yonetmeni",
-        "at": "2027-01-01T20:19Z",
-        "why": "Coffee in one hand, suitcase in the other, on a skateboard: you get it in one second, and it is how we would all like to arrive in the new year. Only works in the first days of January.",
-        "over": "the road sign that stood in this place",
+        "at": "2027-01-01T20:25Z",
+        "why": "The line and the board are right now, but the earlier start shows a small child with its face at the top right in the first half second. Start the clip about one second later, then it is a yes for the same place.",
         "of": "1pq6kj4"
-      }
+      },
+      "approval": null
     },
     {
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "status": "draft",
+      "status": "approved",
       "credit": null,
-      "needs": [
-        "Editor in chief: decision and day",
-        "Rights gate"
-      ],
+      "needs": [],
       "id": "N150",
       "date": "2027-01-07",
       "time": "20:16",
       "desk": "konuk",
       "pick": 128,
       "title": "“Ne iş yapıyorsun?” “Elimden gelenin en iyisini.” (sombrerolu köpek, yapay zeka)",
-      "caption_tr": "mesai bitti, çay molası sürüyor.\n\nGörsel yapay zeka ile yapıldı.",
+      "caption_tr": "mesai bitti, çay molası sürüyor.\n\nGörsel: yapay zeka",
       "visuals": [
         "n150-1"
       ],
@@ -8262,25 +8303,40 @@
         ],
         "why": "small labels stay out of the way of the hat"
       },
-      "notes": "Pick 128, wish as a list: a very similar one in Turkish, with these two sentences. Made by us: our own picture, tea in the mug."
+      "notes": "Pick 128, wish as a list: a very similar one in Turkish, with these two sentences. Made by us: our own picture, tea in the mug.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-01T20:25Z",
+        "why": "Only the picture credit changed. Hat, closed eyes and tea still say exactly how the first working week ends.",
+        "over": "an empty place for a trend on that evening",
+        "of": "1vte758"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2027-01-01T20:24:00Z",
+        "note": "our own AI picture, label set, no brand"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2027-01-01T20:24:00Z"
+      }
     },
     {
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "status": "draft",
+      "status": "approved",
       "credit": null,
-      "needs": [
-        "Editor in chief: decision and day",
-        "Rights gate"
-      ],
+      "needs": [],
       "id": "N151",
       "date": "2027-01-03",
       "time": "20:23",
       "desk": "konuk",
       "pick": 120,
       "title": "2027 benim yılım olacak, riske atamam. (ağzı üzüm dolu köpek, yapay zeka)",
-      "caption_tr": "on iki tane dediler, emin olamadım.\n\nGörsel yapay zeka ile yapıldı.",
+      "caption_tr": "on iki tane dediler, emin olamadım.\ngerçek köpeğe üzüm verilmez, zararlı.\n\nGörsel: yapay zeka",
       "visuals": [
         "n151-1"
       ],
@@ -8300,7 +8356,25 @@
         ],
         "why": "the face stays free, one sentence below"
       },
-      "notes": "Pick 120, wish as a list: a similar one, with this sentence. First weekend of the year, the last day it still fits."
+      "notes": "Pick 120, wish as a list: a similar one, with this sentence. First weekend of the year, the last day it still fits.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-01T20:25Z",
+        "why": "The extra line is right: it is said flat, it does not spoil the joke, and it answers the first comment before it is written.",
+        "over": "the caption without it, which could give somebody a bad idea",
+        "of": "2ou6ci"
+      },
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2027-01-01T20:24:00Z",
+        "note": "our own AI picture, label set, line about real dogs is right"
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2027-01-01T20:24:00Z"
+      }
     }
   ]
 }
