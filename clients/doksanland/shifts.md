@@ -2,7 +2,7 @@
 
 The shifts are scheduled tasks in Claude, not files in GitHub. The desk Teknik compares their prompts here on Mondays, so they can be made again if one is lost. A copy only: changing this file changes nothing.
 Last compared: 1 January 2027, when they were written new (economy.md). Times are Europe/Paris. Push notification on, no e-mail.
-**Morning, afternoon and evening start a fresh thread in the project Doksanland every time**; before, each continued one endless conversation. They use the model of the project (Project settings). The alarm starts a fresh session outside the project. **Claude cannot change that task, only Bertuğ can** (claude.ai/code/routines): until he sets Sonnet and pastes the text below, it runs with its older prompt and model. The follows need his Mac and keep their one thread.
+**Morning, afternoon and evening start a fresh thread in the project Doksanland every time**; before, each continued one endless conversation. They use the model of the project (Project settings). The alarm starts a fresh session outside the project. **Claude cannot change that task, only Bertuğ can** (claude.ai/code/routines). He set it to Sonnet with the text below on 2 January 2027. The follows need his Mac and keep their one thread.
 
 | Task | When | Model |
 | --- | --- | --- |
@@ -10,7 +10,7 @@ Last compared: 1 January 2027, when they were written new (economy.md). Times ar
 | Doksanland: daily follows until 124 | every second day 09:26, needs his Mac (on hold by itself while the Mac is not reachable) | not set |
 | Doksanland öğleden sonra | every day 14:37 | the project's |
 | Doksanland akşam | every day 20:53 | the project's |
-| Doksanland gündem alarmı | when GitHub publishes a release `news-…`, `comments-…` or `chat-…` | wanted: Sonnet, with editor, gate and lines on Opus; waits for Bertuğ |
+| Doksanland gündem alarmı | when GitHub publishes a release `news-…`, `comments-…` or `chat-…` | Sonnet, editor, gate and lines on Opus |
 
 ## Doksanland sabah
 

@@ -68,3 +68,4 @@ His full words and the story behind each line: `lessons-archive.md` (search it w
 - **Credits:** author's name copied from the photo's own page, full Pexels link with its title. CC BY needs the licence address and what we changed. Search `photos.json` for the number first: no photo twice.
 - `ready` comes after the PASS, not before.
 - After a post look at the page itself, not only at our calendar (N53 was there twice).
+- **Quality over savings (Bertuğ, 2 Jan 2027):** content must stay good. What is seen or judged (lines, editor, gate, design, video) runs on Opus; no move to a smaller model there without comparing on our own posts first.

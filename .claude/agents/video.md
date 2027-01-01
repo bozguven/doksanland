@@ -1,7 +1,7 @@
 ---
 name: video
 description: Doksanland video desk. Builds Clip Reels (one real licensed clip, one dry line, our own sound), checks every frame, and hands the MP4 to the editor. Use after the editor picks a Reel.
-model: sonnet
+model: opus
 tools: Bash, Read, Edit, Write, Glob, Grep, WebSearch, WebFetch, Skill
 ---
 

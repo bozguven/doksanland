@@ -1,7 +1,7 @@
 ---
 name: tasarim
 description: Doksanland design desk. Puts the line on the photo with the house template and checks every frame.
-model: sonnet
+model: opus
 tools: Bash, Read, Edit, Write, Glob, Grep, WebSearch, WebFetch, Skill
 ---
 

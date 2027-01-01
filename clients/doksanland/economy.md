@@ -12,9 +12,9 @@ Four reasons, none of them good work: **(1)** every shift continued one endless 
 
 | Work | Model | Why |
 | --- | --- | --- |
-| Turkish lines, ideas, the creators' picks, editor in chief, rights gate | **Opus** | this is the quality people see, and the last look before publishing |
+| Turkish lines, ideas, the creators' picks, editor in chief, rights gate, design, video | **Opus** | this is the quality people see, and the last look before publishing. Design and video: taste matters, not yet compared (Bertuğ, 2 Jan 2027) |
 | Running a shift: tools, calendar, control room, searches | **Sonnet** when the project is set to it, else what the project says | steps with clear instructions, half the price |
-| Photo search, design, video assembly, repost search, numbers, comments, tech | **Sonnet** | clear instructions; editor and gate look at the result |
+| Photo search, repost search, numbers, comments, tech | **Sonnet** | clear instructions; editor and gate look at the result |
 | Counting, radar, trends, publishing, health check, hours, shares | **no AI** | free on GitHub, stays there |
 
 It stands as `model:` in `.claude/agents/*.md` (opus and sonnet always mean the newest). A scheduled task has no model of its own: it takes the one of the project (Project settings), only Bertuğ changes that.
