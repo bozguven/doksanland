@@ -16,6 +16,13 @@ tea, the penguins and the cat completely seriously. People should know it is us 
 - `clips.json`: `"sound": "real"` and `"sound_what"` in a few words. `added` = somebody laid a song over the clip; `none` = nothing worth hearing. Only for those two we choose music from the table below. The approval and the publisher refuse a shared clip without this field, and a `real` one with library music.
 - `campaign.json`: `"own_sound": true`, no `audio`. Recipe: `clip_audio: 1`; with `shots`: `"sound": {"start": …}`, one unbroken piece of the sound under all shots, and the main shot in time with the lips. Never chop a song into bits.
 - Cut for the ear: start just before the voice comes in, end on the end of a phrase. No text over the mouth.
+- **Joke first, then the music (Bertuğ, 29 Dec 2026: "do our joke about balcony but then show the audience some more of the music").** Such a Reel runs 15 to 35 seconds, or as long as the clip is when it is shorter:
+  1. Seconds 0 to 5 or 8: the best picture and our line. The sound runs from the first frame.
+  2. Then the line leaves for good and the singing goes on, best with the chorus. Change the picture every 2 to 4 seconds (the singer, the audience, the place), the voice in time with the lips.
+  3. End on the end of a phrase or on the best face, never in the middle of a word.
+  Easiest way: pick a stretch of the clip where the joke pictures and the singing face follow each other anyway; then every shot is in time by itself (N51, `videos/recipes/n51.json`).
+  Check the first frame of every shot with a blur: a number that is readable for one frame is readable.
+  More seconds are more frames to check: look at every shot for glasses, children, plates and phone numbers. Clips of TV, series, films and matches stay at 5 to 10 seconds (viral-video.md), and a joke without sound worth hearing stays short.
 - Instagram may mute a known song in somebody's video. Then the post stays or goes by Bertuğ's word; it is no reason to put other music over it beforehand.
 - The table below is for silent clips, photos and clips with an added song. A music video or a concert film of a label stays off the page (viral-video.md).
 

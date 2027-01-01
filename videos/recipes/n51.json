@@ -3,40 +3,78 @@
  "shots": [
   {
    "clip": "balkon-ortakoy",
-   "start": 11.0,
-   "sec": 1.4
+   "start": 63.99,
+   "sec": 2.6667
   },
   {
    "clip": "balkon-ortakoy",
-   "start": 12.4,
-   "sec": 7.8,
+   "start": 66.657,
+   "sec": 3.9667
+  },
+  {
+   "clip": "balkon-ortakoy",
+   "start": 70.623,
+   "sec": 3.9667,
    "blur": [
-    900,
-    930,
-    180,
-    90
+    890,
+    925,
+    190,
+    100
    ]
   },
   {
    "clip": "balkon-ortakoy",
-   "start": 20.2,
-   "sec": 1.7
+   "start": 74.59,
+   "sec": 2.2333
+  },
+  {
+   "clip": "balkon-ortakoy",
+   "start": 76.823,
+   "sec": 2.0333,
+   "blur": [
+    890,
+    925,
+    190,
+    100
+   ]
+  },
+  {
+   "clip": "balkon-ortakoy",
+   "start": 78.857,
+   "sec": 2.7333,
+   "blur": [
+    655,
+    1195,
+    120,
+    150
+   ]
+  },
+  {
+   "clip": "balkon-ortakoy",
+   "start": 81.59,
+   "sec": 2.4,
+   "blur": [
+    890,
+    925,
+    190,
+    100
+   ]
   }
  ],
- "sec": 10.9,
+ "sec": 20.0,
  "lines": [
   {
    "v": "n51-1-text",
    "from": 0,
-   "to": 5
+   "to": 2.66
   },
   {
    "v": "n51-2-text",
-   "from": 5,
-   "to": 12
+   "from": 2.66,
+   "to": 6.62
   }
  ],
  "sound": {
-  "start": 11.0
+  "start": 64.0
  }
 }

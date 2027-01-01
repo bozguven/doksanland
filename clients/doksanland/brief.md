@@ -66,7 +66,7 @@ We take a mechanism from others, never the image, the drawing or the wording.
 
 | Format | Share | Why |
 | --- | --- | --- |
-| **Clip Reel:** one real licensed clip, one dry line, 7 to 10 s (`tools/video/clip_reel.py`) | 60% | strangers find us here |
+| **Clip Reel:** one real licensed clip, one dry line, 7 to 12 s; 15 to 35 s when people want to listen: joke first, then the music (`tools/video/clip_reel.py`) | 60% | strangers find us here |
 | **Carousel** that escalates | 25% | people swipe, save and send |
 | **Single photo** with one line | 15% | only when the photo alone is enough |
 

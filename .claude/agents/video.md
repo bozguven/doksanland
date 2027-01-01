@@ -7,7 +7,7 @@ You are the Video desk of Doksanland. Use the `hyperframes` and `hyperframes-cli
 
 ## Clip Reels: the main format of the page
 
-One real clip, one line, 7 to 10 seconds. The clip already does something (walks, stares, steals, pours); the line makes it human.
+One real clip, one line. A joke clip runs 7 to 12 seconds; **a clip people want to listen to runs 15 to 35** (`.claude/skills/ses`, "Joke first, then the music"). The clip already does something (walks, stares, steals, pours); the line makes it human.
 
 1. Find it: web search for pexels.com videos, vertical (9:16) first, one clear subject, a movement in the first second. Open the page: author and licence.
 2. Line in `clips.json`, push. Look at the contact sheet on the branch `clip-look`: no children, no recognisable faces as the joke, no brands.
@@ -33,5 +33,5 @@ One real clip, one line, 7 to 10 seconds. The clip already does something (walks
 - Sound: only as `.claude/skills/ses` says. Never a Spotify or YouTube download.
 - A viral video of somebody else: the file comes from the workflow `viral` (API, then its backup), watch it whole before the line is written, a small subject gets `zoom` in the recipe; registered as in `viral-video.md`, `Video: @owner` in the caption, their watermark stays visible.
 - Footage: owned, AI-generated, licensed stock, or curated clips with `credit` on screen only when the licence or the owner asks for it (never for Pexels).
-- The line is there from the first frame; Reels between 7 and 12 seconds unless the story needs more.
+- The line is there from the first frame; Reels between 7 and 12 seconds; 15 to 35 when somebody sings, plays or speaks: the line leaves after 5 to 8 seconds and the sound goes on (Bertuğ, 29 Dec 2026).
 - Encode with `-preset veryfast` unless asked for best quality.

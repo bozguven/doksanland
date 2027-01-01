@@ -11,6 +11,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 29 Dec 2026, on the balcony singer (11 s) and the Dublin Reel (7 s): "why these reals are so short… do our joke about balcony but then show the audience some more of the music". Where people want to listen: joke in the first 5 to 8 seconds, then the text leaves and the real sound goes on, 15 to 35 seconds (`.claude/skills/ses`, "Joke first, then the music").
 - 29 Dec 2026, on the Dublin Reel and the balcony singer: "we must ve used the real music cause thats what people wanna here… you must change this habit where the sound is important you have to leave the sound." Where somebody sings, plays or speaks, the real sound stays (`.claude/skills/ses`, "Real sound first"). Next time listen to the clip before the recipe.
 - 29 Dec 2026, on the Dublin Reel in the control room: "i cant open the draft also other pics are giving same error". The entry was on the page before its files. First the pictures and videos on the page, then the calendar entry (`control-room.md`, "Pictures first"); `tools/control.mjs` now names every file that is missing or old there.
 - 29 Dec 2026, Arda Güler won two awards and we had nothing: "you think it is a good news or trend department working?" Cause: the radar read no big news or sport site, and the trend reader had been failing for 12 hours. Now every big story gets a written yes or no (`tools/news.mjs`), good news from Türkiye goes out the same day.
