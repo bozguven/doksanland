@@ -5464,8 +5464,9 @@
       "title": "Kept open for a trend",
       "visuals": [],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "retired",
+      "approval": null,
+      "notes": "Place given to N152, 1 Jan 2027."
     },
     {
       "id": "N81",
@@ -7926,6 +7927,173 @@
         "why": "the original is a plain text post; asked for a very similar one"
       },
       "notes": "Picks 124 and 125, wish as a list: a similar post in Turkish; without the political part; caption \"şükür moment\". Said about ourselves, nobody else. \"Last week\" became \"first week\" because of the day."
+    },
+    {
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "status": "draft",
+      "credit": null,
+      "needs": [
+        "Editor in chief: decision and day",
+        "Rights gate"
+      ],
+      "id": "N148",
+      "date": "2027-01-03",
+      "time": "11:37",
+      "desk": "gundem",
+      "title": "NBA’in en iyi Avrupalısı seçildi. Giresun’da herkes kuzeni. (Alperen Şengün, gerçek fotoğraf)",
+      "caption_tr": "alperen şengün, 2026’nın nba’deki en iyi avrupalı oyuncusu. fiba öyle diyor, biz zaten biliyorduk.\n\nFotoğraf: Zafer, Wikimedia Commons, CC BY 4.0\nKaynak: Hürriyet, FIBA",
+      "visuals": [
+        "n148-1"
+      ],
+      "star": "insan",
+      "hook": "FIBA named Alperen Şengün the best European player in the NBA in 2026 (31 December 2026)",
+      "send_to": "the friend from Giresun",
+      "subjects": [
+        "Alperen Şengün"
+      ],
+      "person": "Alperen Şengün",
+      "sources": [
+        "https://www.hurriyet.com.tr/sporarena/alperen-sengun-nbade-2026-yilinin-en-iyi-avrupali-oyuncusu-43433636"
+      ],
+      "design": {
+        "tried": [
+          "manset",
+          "bolu",
+          "kapak"
+        ],
+        "why": "his face and the two short sentences are enough"
+      },
+      "today": "a Turkish success of 31 December, late because no shift ran",
+      "notes": "Born in Giresun. The laugh is on all of us who suddenly become relatives."
+    },
+    {
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "status": "draft",
+      "credit": null,
+      "needs": [
+        "Editor in chief: decision and day",
+        "Rights gate"
+      ],
+      "id": "N149",
+      "date": "2027-01-04",
+      "time": "11:53",
+      "desk": "konuk",
+      "pick": 126,
+      "title": "Üç günde 46,8 milyon kişi izledi. Geri kalanımız mektup bekliyor. (Harry Potter dizisi)",
+      "caption_tr": "yeni harry potter’ın ilk bölümü, hbo’nun şimdiye kadarki en büyük açılışı oldu.\n\nGörüntü: HBO\nKaynak: Cumhuriyet, FRPNET (Variety)",
+      "visuals": [
+        "n149-1"
+      ],
+      "star": "insan",
+      "hook": "The Harry Potter series had HBO’s biggest opening ever: 46.8 million viewers in three days; a new episode comes on 4 January in Türkiye",
+      "send_to": "the friend who still waits for the letter",
+      "subjects": [
+        "Harry Potter",
+        "=Dumbledore"
+      ],
+      "sources": [
+        "https://www.cumhuriyet.com.tr/kultur-sanat/hbo-nun-harry-potter-dizisi-izlenme-rekoru-kirdi-2569264",
+        "https://frpnet.net/haberler/dizi-haberleri/harry-potter-dizisi-hbo-izlenme-rekoru"
+      ],
+      "design": {
+        "tried": [
+          "dar",
+          "bolu",
+          "manset"
+        ],
+        "why": "one face, the number, one answer"
+      },
+      "today": "a new episode in Türkiye on 4 January, 04:00",
+      "notes": "Pick 126, wish as a list: the same news, in a similar form (picture of the series, short news text). Picture of an adult actor on purpose: the leads are children."
+    },
+    {
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "status": "draft",
+      "credit": null,
+      "needs": [
+        "Editor in chief: decision and day",
+        "Rights gate"
+      ],
+      "id": "N152",
+      "date": "2027-01-05",
+      "time": "19:36",
+      "desk": "oneri",
+      "pick": 130,
+      "title": "ChatGPT resim çizerken yılan oynanıyormuş. (kendi çizimimiz)",
+      "caption_tr": "artık bitmese de olur, rekora gidiyorum.\n\nresim çizdirirken çıkıyor. ekran temsili.",
+      "visuals": [
+        "n152-1"
+      ],
+      "star": "esya",
+      "hook": "while ChatGPT draws a picture you can play snake; Bertuğ found it himself on 30 December 2026",
+      "send_to": "the friend who had the record on the old phone",
+      "subjects": [
+        "ChatGPT",
+        "yılan oyunu"
+      ],
+      "sources": [],
+      "design": {
+        "tried": [
+          "yilan",
+          "not",
+          "sohbet"
+        ],
+        "why": "the game itself is the picture; drawn by us, no logo"
+      },
+      "notes": "Pick 130, wish as a list: use this find. Fact: seen in his own screenshot; nothing of his own words is shown."
+    },
+    {
+      "channel": "instagram",
+      "format": "reel",
+      "mode": "auto",
+      "status": "draft",
+      "credit": null,
+      "needs": [
+        "Editor in chief: decision and day",
+        "Rights gate"
+      ],
+      "id": "N153",
+      "date": "2027-01-02",
+      "time": "11:27",
+      "desk": "oneri",
+      "pick": 131,
+      "title": "2027’ye girişim. (havalimanında kaykay)",
+      "caption_tr": "bavul hazır, plan yok.\n\nVideo: @jikal.ha",
+      "visuals": [
+        "video:reel-n153"
+      ],
+      "star": "insan",
+      "hook": "the first days of the year: everybody arrives in 2027 in some way",
+      "send_to": "the friend who takes everything easy",
+      "subjects": [
+        "2027",
+        "kaykay"
+      ],
+      "sources": [
+        "https://www.instagram.com/reel/DhktOq-oori/"
+      ],
+      "audio": {
+        "id": "4650417888346814",
+        "title": "Blue Danube",
+        "artist": "Johann Strauss II",
+        "alt": "247227693060059",
+        "source": "Instagram Audio API"
+      },
+      "design": {
+        "tried": [
+          "manset",
+          "duz",
+          "etiket"
+        ],
+        "why": "short and calm, below her so that the board stays visible"
+      },
+      "notes": "Pick 131, wish as a list: this video, a line like \"how I entered 2027\". Her own English text is cut away by the crop; only the part without a child in the picture."
     }
   ]
 }

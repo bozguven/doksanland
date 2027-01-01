@@ -1350,7 +1350,26 @@
    "checked": "2027-01-01",
    "person": "Alperen Şengün",
    "shows": "Alperen Şengün in the red national jersey of Türkiye, 23 August 2025",
-   "people": "Alperen Şengün; team mates at the edges"
+   "people": "Alperen Şengün; team mates at the edges",
+   "id": 173805557
+  },
+  "dumbledore-dizi": {
+   "source": "shared",
+   "kind": "screen",
+   "page": "https://www.instagram.com/p/DhegaN9pS97/",
+   "license": "none (share rule)",
+   "checked": "2027-01-01",
+   "person": "John Lithgow",
+   "owner": "HBO",
+   "by": "HBO, Harry Potter",
+   "file": "share-dumbledore-1.jpg",
+   "shows": "still of the series Harry Potter: John Lithgow as Dumbledore, hat, glasses, long beard",
+   "people": "John Lithgow",
+   "still": {
+    "clip": "share-barney-baba-1.jpg",
+    "at": 0,
+    "crop": "590:592:38:298"
+   }
   }
  }
 }

@@ -2482,5 +2482,22 @@
   "text": "NBA’in en iyi Avrupalısı seçildi.\nGiresun’da herkes kuzeni.",
   "at": "bottom",
   "type": "manset"
+ },
+ {
+  "id": "n153-1-text",
+  "format": "story",
+  "clip": "kaykay-havalimani",
+  "text": "2027’ye girişim.",
+  "at": "bottom",
+  "type": "manset",
+  "layer": "text"
+ },
+ {
+  "id": "n149-1",
+  "format": "post",
+  "photo": "dumbledore-dizi",
+  "text": "Üç günde 46,8 milyon kişi izledi.\nGeri kalanımız mektup bekliyor.",
+  "at": "bottom",
+  "type": "dar"
  }
 ]

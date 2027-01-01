@@ -47,7 +47,7 @@ export function photoUrl(key) {
       else if (p.still) {   // a still out of a clip that waits in the inbox: { "clip": "clip-x.mp4", "at": 25.33, "crop": "720:900:0:120" }
         const c = resolve(here, 'out/share', p.still.clip);
         if (!existsSync(c)) { const clip = inbox(p.still.clip); if (!clip) throw new Error(`${p.still.clip} is not in the inbox: run the workflow viral first`); writeFileSync(c, clip); }
-        execFileSync('ffmpeg', ['-y', '-v', 'error', '-ss', String(p.still.at), '-i', c, '-frames:v', '1', ...(p.still.crop ? ['-vf', `crop=${p.still.crop}`] : []), '-q:v', '1', f]);
+        execFileSync('ffmpeg', ['-y', '-v', 'error', ...(p.still.at ? ['-ss', String(p.still.at)] : []), '-i', c, '-frames:v', '1', ...(p.still.crop ? ['-vf', `crop=${p.still.crop}`] : []), '-q:v', '1', f]);
         if (!existsSync(f)) throw new Error(`no picture at ${p.still.at} s of ${p.still.clip}`);
       } else throw new Error(`${p.file} is not in the inbox: run the workflow viral first`);
     }
