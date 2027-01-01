@@ -160,6 +160,10 @@ if (cmd === 'today') {
       if (!/^haklar/.test(i.gate?.by || '')) no.push('a pick needs the pass of haklar-guvenlik itself');
       if (!i.pick) no.push('"pick" is missing: which pick is it?');
       if (on.filter((x) => x.date === i.date).length >= 5) no.push('the day already has five posts, move one of ours'); }
+    if (i.format === 'reel' && !i.short_why) for (const v of (i.visuals || []).filter((v) => v.startsWith('video:reel-'))) {   // Bertuğ, 1 Jan 2027: 6 to 7 seconds are too quick (video.md, "Length")
+      const f = path.join(ROOT, 'videos/recipes', v.slice(11) + '.json'); if (!fs.existsSync(f)) continue;
+      const r = JSON.parse(fs.readFileSync(f, 'utf8')), s = +r.sec || (Array.isArray(r.shots) ? r.shots.reduce((a, x) => a + (+x.sec || 0), 0) : 0);
+      if (s && s < 9.95) no.push(`the Reel runs only ${s.toFixed(1)} s, at least 10 (or "short_why": why it can't be longer)`); }
     if (i.mode !== 'auto') no.push(`mode ${i.mode}`);
     // A day has 3 made posts at most, the fourth place belongs to what people talk about on that day
     const same = c.items.filter((x) => x !== i && x.format !== 'story' && x.date === i.date && ['approved', 'published', 'publishing'].includes(x.status));

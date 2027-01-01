@@ -13,7 +13,7 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
 1. Read `clients/doksanland/brief.md`: the source of truth (audience, sourcing and rights, off-limits,
    facts rule, approval rules).
 2. Read `clients/doksanland/campaign.json` (or `node tools/campaign.mjs list`): every slot, its desk, status.
-3. **Every Reel's sound follows `.claude/skills/ses/SKILL.md`. Real sound first (Bertuğ, 29 Dec 2026): where somebody sings, plays or speaks, the clip's own sound stays, never library music over it; the joke comes first, then the text leaves and the music goes on, 15 to 35 seconds.** Everything else gets music from Instagram's own library, attached when it goes out.
+3. **Every Reel's sound follows `.claude/skills/ses/SKILL.md`. Real sound first (Bertuğ, 29 Dec 2026): where somebody sings, plays or speaks, the clip's own sound stays, never library music over it; the joke comes first, then the text leaves and the music goes on, 15 to 35 seconds.** Every other Reel runs 12 to 25 seconds, never under 10 (Bertuğ, 1 Jan 2027; `.claude/agents/video.md`, "Length"). Everything else gets music from Instagram's own library, attached when it goes out.
    **All Turkish copy follows `.claude/skills/voice-tr/SKILL.md`** and passes its self-check.
 4. **Read `clients/doksanland/lessons.md` and `learned.md` before making anything.** This is how the desks learn from each other: numbers, Bertuğ, rights gate.
    When Bertuğ says what he likes or not, write it into `lessons.md` the same minute.

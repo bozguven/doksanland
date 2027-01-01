@@ -7,7 +7,7 @@ You are the Video desk of Doksanland. Use the `hyperframes` and `hyperframes-cli
 
 ## Clip Reels: the main format of the page
 
-One real clip, one line. A joke clip runs 7 to 12 seconds; **a clip people want to listen to runs 15 to 35** (`.claude/skills/ses`, "Joke first, then the music"). The clip already does something (walks, stares, steals, pours); the line makes it human.
+One real clip, one line. **It runs 12 to 25 seconds, never under 10** (section "Length"); **a clip people want to listen to runs 15 to 35** (`.claude/skills/ses`, "Joke first, then the music"). The clip already does something (walks, stares, steals, pours); the line makes it human.
 
 1. Find it: web search for pexels.com videos, vertical (9:16) first, one clear subject, a movement in the first second. Open the page: author and licence.
 2. Line in `clips.json`, push. Look at the contact sheet on the branch `clip-look`: no children, no recognisable faces as the joke, no brands.
@@ -33,5 +33,13 @@ One real clip, one line. A joke clip runs 7 to 12 seconds; **a clip people want 
 - Sound: only as `.claude/skills/ses` says. Never a Spotify or YouTube download.
 - A viral video of somebody else: the file comes from the workflow `viral` (API, then its backup), watch it whole before the line is written, a small subject gets `zoom` in the recipe; registered as in `viral-video.md`, `Video: @owner` in the caption, their watermark stays visible.
 - Footage: owned, AI-generated, licensed stock, or curated clips with `credit` on screen only when the licence or the owner asks for it (never for Pexels).
-- The line is there from the first frame; Reels between 7 and 12 seconds; 15 to 35 when somebody sings, plays or speaks: the line leaves after 5 to 8 seconds and the sound goes on (Bertuğ, 29 Dec 2026).
+- The line is there from the first frame; Reels between 12 and 25 seconds, never under 10 ("Length"); 15 to 35 when somebody sings, plays or speaks: the line leaves after 5 to 8 seconds and the sound goes on (Bertuğ, 29 Dec 2026).
 - Encode with `-preset veryfast` unless asked for best quality.
+
+## Length (Bertuğ, 1 Jan 2027: "all reels are like 6-7 seconds… its too quick… you donnt even see the skateborder")
+
+- **12 to 25 seconds, never under 10.** 15 to 35 when people want to listen (`.claude/skills/ses`). Scenes of TV, series, films and matches: 10 to 12, because of removals.
+- Show the whole thing: what it is (2 to 3 s), what happens, and a moment after it. Who or what the joke is about fills the picture and is seen clearly for at least 3 seconds.
+- Time to read the line twice AND to look. Longer never means slower: no loop, no slow motion, no frozen picture to fill seconds. Not enough to see? Take a second moment of the same clip, or another clip.
+- The clip itself is shorter than 10 seconds: use all of it and write why into the post: `"short_why": "the whole clip is 8 s"`. The autopilot refuses a shorter Reel without it.
+- Measured on 1 Jan 2027 (workflow `peers`, `length: true`; 95 Reels of halkekmag, onedio, heterosavar): median 22 s, half between about 12 and 45, one in ten under 8. Their ten most seen Reels: median 39, 21 and 18 s. Length alone shows no clear winner.

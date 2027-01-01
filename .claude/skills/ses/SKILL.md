@@ -22,7 +22,7 @@ tea, the penguins and the cat completely seriously. People should know it is us 
   3. End on the end of a phrase or on the best face, never in the middle of a word.
   Easiest way: pick a stretch of the clip where the joke pictures and the singing face follow each other anyway; then every shot is in time by itself (N51, `videos/recipes/n51.json`).
   Check the first frame of every shot with a blur: a number that is readable for one frame is readable.
-  More seconds are more frames to check: look at every shot for glasses, children, plates and phone numbers. Clips of TV, series, films and matches stay at 5 to 10 seconds (viral-video.md), and a joke without sound worth hearing stays short.
+  More seconds are more frames to check: look at every shot for glasses, children, plates and phone numbers. Clips of TV, series, films and matches stay at 10 to 12 seconds (viral-video.md). All other Reels: 12 to 25 (`.claude/agents/video.md`, "Length").
 - Instagram may mute a known song in somebody's video. Then the post stays or goes by Bertuğ's word; it is no reason to put other music over it beforehand.
 - The table below is for silent clips, photos and clips with an added song. A music video or a concert film of a label stays off the page (viral-video.md).
 
