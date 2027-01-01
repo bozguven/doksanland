@@ -20,6 +20,18 @@ const visuals = read('visuals.json').filter((v) => only.size === 0 || only.has(v
 const outDir = resolve(here, 'out', client);
 mkdirSync(outDir, { recursive: true });
 
+// a file of the private draft release "inbox", or null
+let files;
+function inbox(name) {
+  const gh = (...x) => execFileSync('gh', ['api', ...x], { maxBuffer: 5e8 }), R = 'repos/bozguven/doksanland/releases';
+  if (!files) {
+    const box = JSON.parse(gh(`${R}?per_page=30`)).find((x) => x.draft && x.name === 'inbox'); files = [];
+    for (let k = 1; box && k < 20; k++) { const l = JSON.parse(gh(`${R}/${box.id}/assets?per_page=100&page=${k}`)); files.push(...l); if (l.length < 100) break; }
+  }
+  const id = files.find((x) => x.name === name)?.id;
+  return id ? gh('-H', 'Accept: application/octet-stream', `${R}/assets/${id}`) : null;
+}
+
 export function photoUrl(key) {
   const p = photos[key];
   if (!p) throw new Error(`photo "${key}" is not in photos.json: every photo needs a source and a licence`);
@@ -30,10 +42,14 @@ export function photoUrl(key) {
     const f = resolve(here, 'out/share', p.file);
     if (!existsSync(f)) {
       mkdirSync(dirname(f), { recursive: true });
-      const gh = (...x) => execFileSync('gh', ['api', ...x], { maxBuffer: 1e8 }), R = 'repos/bozguven/doksanland/releases';
-      const id = JSON.parse(gh(`${R}?per_page=30`)).find((x) => x.draft && x.name === 'inbox')?.assets.find((x) => x.name === p.file)?.id;
-      if (!id) throw new Error(`${p.file} is not in the inbox: run the workflow viral first`);
-      writeFileSync(f, gh('-H', 'Accept: application/octet-stream', `${R}/assets/${id}`));
+      const got = inbox(p.file);
+      if (got) writeFileSync(f, got);
+      else if (p.still) {   // a still out of a clip that waits in the inbox: { "clip": "clip-x.mp4", "at": 25.33, "crop": "720:900:0:120" }
+        const c = resolve(here, 'out/share', p.still.clip);
+        if (!existsSync(c)) { const clip = inbox(p.still.clip); if (!clip) throw new Error(`${p.still.clip} is not in the inbox: run the workflow viral first`); writeFileSync(c, clip); }
+        execFileSync('ffmpeg', ['-y', '-v', 'error', '-ss', String(p.still.at), '-i', c, '-frames:v', '1', ...(p.still.crop ? ['-vf', `crop=${p.still.crop}`] : []), '-q:v', '1', f]);
+        if (!existsSync(f)) throw new Error(`no picture at ${p.still.at} s of ${p.still.clip}`);
+      } else throw new Error(`${p.file} is not in the inbox: run the workflow viral first`);
     }
     return pathToFileURL(f).href;
   }

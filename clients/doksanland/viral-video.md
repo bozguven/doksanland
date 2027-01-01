@@ -37,6 +37,7 @@ He was told the risk for videos on 27 December: reports can come before we delet
 1. **Whose is it?** The photographer, or the page or office that published it as its own. Unknown after one round: another photo of the same thing.
 2. **The file:** `gh api -X POST repos/bozguven/doksanland/actions/workflows/viral.yml/dispatches -f ref=main -f 'inputs[key]=<name>' -f 'inputs[handle]=<owner>' -f 'inputs[link]=<the Instagram post, or picture addresses with commas>'`. It puts `share-<name>-1.jpg` … and a contact sheet `clip-<name>.jpg` into the private inbox.
 3. **Register** in `photos.json`: `"source": "shared"`, `"owner": "@…"` or the name, `"page"` (the owner's post or the article that names the owner), `"file": "share-<name>-1.jpg"`, `"license": "none (share rule)"`, `"shows"`, `"people"`, `"checked"`; a famous person: `"person"`, and on the item `hook` and two `sources`.
+   **A still out of a video** that the workflow already fetched: `"file": "share-<name>-1.jpg"` and `"still": {"clip": "clip-<name>.mp4", "at": 25.33, "crop": "720:900:0:120"}`. The render job cuts it by itself; nothing has to be uploaded.
 4. Caption: `Fotoğraf: <owner>`, written exactly as in `owner`. On a story, which has no caption, small at the bottom (`by`).
 5. Gate, editor, autopilot as for every post.
 

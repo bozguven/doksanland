@@ -7608,7 +7608,6 @@
         "n141-2"
       ],
       "needs": [
-        "Before rendering again: the two stills are not in the inbox (upload refused in the session of 29 Dec), only their clips clip-big5-kiz.mp4 and clip-big5-erkek.mp4. Cut them with the line `still` in photos.json into out/share/",
         "Editor in chief: decision and day",
         "Rights gate"
       ],
