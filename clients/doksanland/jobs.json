@@ -394,6 +394,14 @@
    "result": "Not needed: N112 taken out on 28 Dec, TRT put Teşkilat back on"
   },
   {
+   "id": "real-sound-test",
+   "name": "Balcony singer (N51): does a Reel with real singing reach strangers, or is it held back like the Dua Lipa one?",
+   "desk": "analitik",
+   "at": "2027-01-05 14:37",
+   "how": "stats.json: reach of N51 after two days against N144 (10) and the library music Reels of 30 and 31 December (110 to 123). Around 100 or more: the sound is not the problem. Around 10: tell Bertuğ, he chooses. Then also ask him about the longer Dua Lipa cut (recipe n144.json, needs a new rights gate pass).",
+   "state": "planned"
+  },
+  {
    "id": "trend-test",
    "name": "Trend test: do trends work for us when they are not funny by themselves?",
    "desk": "analitik",

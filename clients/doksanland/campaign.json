@@ -3639,7 +3639,7 @@
       "needs": [],
       "approval": {
         "standing": "2026-12-24",
-        "gate": "2026-12-29T14:30:00Z"
+        "gate": "2027-01-01T20:08:00Z"
       },
       "pick": 68,
       "permissions": [
@@ -3653,7 +3653,7 @@
       "sources": [
         "https://www.instagram.com/reel/DhdT4pQu3c5/"
       ],
-      "notes": "Bertuğ's pick 68, on a Sunday, the day of her concerts. Asked on 28 Dec; Bertuğ decided on 29 Dec 2026: use it, delete on a no. 29 Dec 2026, Bertuğ: the real sound stays where the sound matters. New cut with the real sound, no library music.",
+      "notes": "Bertuğ's pick 68, on a Sunday, the day of her concerts. Asked on 28 Dec; Bertuğ decided on 29 Dec 2026: use it, delete on a no. 29 Dec 2026, Bertuğ: the real sound stays where the sound matters. New cut with the real sound, no library music. Longer cut asked for by Bertuğ on 29 Dec: joke first, then the concert, 20 s.",
       "design": {
         "tried": [
           "etiket",
@@ -3673,8 +3673,8 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2026-12-29T14:36Z",
-        "why": "A balcony concert without the concert was half a post; now she lifts the microphone and sings.",
+        "at": "2027-01-01T20:06Z",
+        "why": "The joke is over after 7 seconds and her singing face comes at that very moment, every shot in time with one unbroken song.",
         "over": "N64",
         "of": "1tg5rqp"
       },
@@ -7771,7 +7771,7 @@
         ],
         "why": "The big plain letters stay readable on the dark coats, and the lettering was not used on a clip for a while"
       },
-      "notes": "Bertuğ's pick 108. His wish as a list: this Dua Lipa video; not the French copy but the original; without the words on it. Done: the original of the house itself. He left the line open, so it is ours: a 'we' line, not a quote of hers. Fourth cut after the rights gate: only moments without a glass (off-limits), each cropped on its own, the young man beside her kept out as far as possible. 29 Dec 2026, Bertuğ: the real sound stays where the sound matters. New cut with the real sound, no library music.",
+      "notes": "Bertuğ's pick 108. His wish as a list: this Dua Lipa video; not the French copy but the original; without the words on it. Done: the original of the house itself. He left the line open, so it is ours: a 'we' line, not a quote of hers. Fourth cut after the rights gate: only moments without a glass (off-limits), each cropped on its own, the young man beside her kept out as far as possible. 29 Dec 2026, Bertuğ: the real sound stays where the sound matters. New cut with the real sound, no library music. Went out on 30 Dec in the short cut (6.6 s): the longer cut Bertuğ asked for was not saved in time (usage limit). The longer recipe is in videos/recipes/n144.json.",
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",

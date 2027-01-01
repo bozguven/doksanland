@@ -1,7 +1,7 @@
 # Copy of the shift prompts
 
 The shifts are scheduled tasks in Claude, not files in GitHub. The desk Teknik keeps their prompts here every evening, so they can be made again if one is lost. A copy only: changing this file changes nothing.
-Last compared: 28 December 2026. Times are Europe/Paris. Push notification on, no e-mail.
+Last compared: 1 January 2027. Times are Europe/Paris. Push notification on, no e-mail.
 Since 27 December 2026 the four timed tasks live in the Claude project Doksanland: each has one thread of its own, and every run continues there. The alarm still starts a fresh session each time, outside the project.
 
 | Task | When | Model |
