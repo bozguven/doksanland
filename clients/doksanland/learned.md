@@ -1,10 +1,10 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2027-01-01T16:10:53.367Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2027-01-01T16:41:25.166Z. Do not edit by hand: judgement goes into lessons.md.
 
-Posts old enough to count: 30. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
+Posts old enough to count: 31. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
-Middle post: 74.5 sends, 33.7 saves, 451.4 likes per 1,000 reached.
+Middle post: 67.2 sends, 25.6 saves, 444.4 likes per 1,000 reached.
 
 ## Desk
 
@@ -15,8 +15,8 @@ Middle post: 74.5 sends, 33.7 saves, 451.4 likes per 1,000 reached.
 | trend | 5 | 428.6 | 71.4 | 11 | fair |
 | yapay | 2 | 76.0 | 35.7 | 115 | hint only |
 | gundem | 8 | 74.5 | 22.5 | 71 | fair |
-| oneri | 2 | 71.8 | 0.9 | 269 | hint only |
 | nostalji | 1 | 66.7 | 66.7 | 15 | hint only |
+| oneri | 3 | 43.6 | 0.0 | 123 | hint only |
 | mizah | 4 | 32.1 | 25.4 | 18 | hint only |
 | yasam | 2 | 8.7 | 4.3 | 62 | hint only |
 
@@ -25,7 +25,7 @@ Middle post: 74.5 sends, 33.7 saves, 451.4 likes per 1,000 reached.
 | Format | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | carousel | 6 | 514.3 | 69.0 | 14 | fair |
-| reel | 8 | 65.7 | 8.5 | 110 | fair |
+| reel | 9 | 64.2 | 8.4 | 110 | fair |
 | post | 16 | 31.2 | 58.3 | 12 | good |
 
 ## Look
@@ -36,7 +36,7 @@ Middle post: 74.5 sends, 33.7 saves, 451.4 likes per 1,000 reached.
 | ozet | 1 | 600.0 | 100.0 | 10 | hint only |
 | grafik | 1 | 350.0 | 50.0 | 20 | hint only |
 | foto | 14 | 323.7 | 66.7 | 14 | good |
-| klip | 8 | 65.7 | 8.5 | 110 | fair |
+| klip | 9 | 64.2 | 8.4 | 110 | fair |
 | bolu | 1 | 43.6 | 1.9 | 527 | hint only |
 | kapak | 1 | 0.0 | 0.0 | 9 | hint only |
 | sema | 1 | 0.0 | 0.0 | 9 | hint only |
@@ -50,9 +50,9 @@ Middle post: 74.5 sends, 33.7 saves, 451.4 likes per 1,000 reached.
 | film | 1 | 1214.3 | 71.4 | 14 | hint only |
 | karisik | 2 | 572.7 | 45.5 | 11 | hint only |
 | etiket | 2 | 322.3 | 0.0 | 67 | hint only |
-| altyazi | 2 | 250.0 | 41.7 | 11 | hint only |
 | manset | 1 | 81.8 | 0.0 | 110 | hint only |
 | duz | 13 | 67.2 | 41.7 | 15 | good |
+| altyazi | 3 | 8.1 | 0.0 | 12 | hint only |
 | serif | 1 | 0.0 | 19.4 | 103 | hint only |
 
 ## Who plays in it
@@ -60,7 +60,7 @@ Middle post: 74.5 sends, 33.7 saves, 451.4 likes per 1,000 reached.
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | yazi | 5 | 350.0 | 90.9 | 11 | fair |
-| insan | 9 | 133.3 | 1.9 | 12 | fair |
+| insan | 10 | 116.7 | 0.9 | 14 | fair |
 | hayvan | 9 | 67.2 | 71.4 | 14 | fair |
 | yer | 2 | 40.9 | 9.7 | 107 | hint only |
 | esya | 5 | 18.7 | 4.7 | 15 | fair |
@@ -75,7 +75,7 @@ Middle post: 74.5 sends, 33.7 saves, 451.4 likes per 1,000 reached.
 
 | Whose work | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| shared photo | 2 | 568.2 | 41.7 | 12 | hint only |
+| shared photo | 3 | 500.0 | 0.0 | 12 | hint only |
 | shared video | 1 | 100.0 | 0.0 | 10 | hint only |
 | ours | 25 | 67.2 | 50.0 | 14 | good |
 | TV, series, film, match | 2 | 25.9 | 0.9 | 325 | hint only |
@@ -91,6 +91,7 @@ Middle post: 74.5 sends, 33.7 saves, 451.4 likes per 1,000 reached.
 | March of the Toy Soldiers | 1 | 64.2 | 9.2 | 109 | hint only |
 | Beethoven Symphony No. 5 10s | 1 | 17.4 | 8.7 | 115 | hint only |
 | Blue Danube | 1 | 8.2 | 0.0 | 122 | hint only |
+| La Habanera | 1 | 8.1 | 0.0 | 123 | hint only |
 | Vivaldi's Winter, second movement | 1 | 0.0 | 19.4 | 103 | hint only |
 
 ## Hour in Istanbul
@@ -99,7 +100,7 @@ Middle post: 74.5 sends, 33.7 saves, 451.4 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | 07-11 | 2 | 815.5 | 56.5 | 19 | hint only |
 | 21-24 | 2 | 363.6 | 90.9 | 11 | hint only |
-| 17-21 | 12 | 90.9 | 17.2 | 18 | good |
+| 17-21 | 13 | 81.8 | 8.7 | 20 | good |
 | 11-17 | 14 | 25.9 | 14.3 | 12 | good |
 
 ## Best
