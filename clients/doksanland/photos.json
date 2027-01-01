@@ -1291,7 +1291,11 @@
    "people": "contestants of the show, not named by us",
    "occasion": "stage performance, Big5 Türkiye, December 2026",
    "checked": "2026-12-29",
-   "still": {"clip": "clip-big5-kiz.mp4", "at": 25.33, "crop": "720:900:0:120"}
+   "still": {
+    "clip": "clip-big5-kiz.mp4",
+    "at": 25.33,
+    "crop": "720:900:0:120"
+   }
   },
   "big5-erkek": {
    "source": "shared",
@@ -1305,7 +1309,11 @@
    "people": "contestants of the show, not named by us",
    "occasion": "stage performance, Big5 Türkiye, December 2026",
    "checked": "2026-12-29",
-   "still": {"clip": "clip-big5-erkek.mp4", "at": 28.0, "crop": "720:900:0:0"}
+   "still": {
+    "clip": "clip-big5-erkek.mp4",
+    "at": 28,
+    "crop": "720:900:0:0"
+   }
   },
   "salah-yol": {
    "source": "shared",
@@ -1319,6 +1327,19 @@
    "file": "share-salah-tas-1.jpg",
    "shows": "Mohamed Salah smiles on a stone path in the forest, light blue T-shirt and cap",
    "people": "Mohamed Salah; one passer-by from behind"
+  },
+  "ediz-alkis": {
+   "source": "shared",
+   "owner": "Michal Walusza / FIDE",
+   "by": "Michal Walusza / FIDE",
+   "license": "none (share rule)",
+   "person": "Ediz Gürel",
+   "occasion": "final of the World Blitz Championship, WOW Convention Center, Istanbul, 30 December 2026",
+   "checked": "2027-01-01",
+   "page": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
+   "file": "share-ediz-gurel-2.jpg",
+   "shows": "Magnus Carlsen applauds, Ediz Gürel smiles beside the chess board after the final, the audience behind them",
+   "people": "Ediz Gürel, Magnus Carlsen; spectators far behind, cropped away as far as possible"
   }
  }
 }

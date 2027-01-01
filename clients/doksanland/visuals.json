@@ -2414,5 +2414,57 @@
   "type": "duz",
   "layer": "text",
   "down": 340
+ },
+ {
+  "id": "n146-1",
+  "format": "post",
+  "look": "bulmaca",
+  "title": "Gördüğün ilk dört kelime,\n2027 büyün olacak.",
+  "words": [
+   "AZKABAN",
+   "DOBBY",
+   "İKSİR",
+   "BAYKUŞ",
+   "MUGGLE",
+   "LUMOS",
+   "PATRONUS",
+   "HAGRID",
+   "PELERİN",
+   "SLYTHERIN",
+   "GRYFFINDOR",
+   "ALOHOMORA",
+   "SÜPÜRGE",
+   "EJDERHA",
+   "HOGWARTS",
+   "QUIDDITCH"
+  ],
+  "seed": 7
+ },
+ {
+  "id": "n147-1",
+  "format": "post",
+  "look": "gonderi",
+  "text": "Yılın ilk haftası.\n\nHastanede değilim.\nToksik bir ilişkide değilim.\n\nSadece kilo aldım.\nUfak detay.\n\nHayat güzel."
+ },
+ {
+  "id": "n145-1",
+  "format": "post",
+  "look": "bolu",
+  "photo": "ediz-alkis",
+  "cut": [
+   6,
+   1,
+   28,
+   62
+  ],
+  "text": "Ediz Gürel\ndünya ikincisi oldu.",
+  "photo2": "ediz-alkis",
+  "cut2": [
+   4,
+   54,
+   24,
+   0
+  ],
+  "text2": "Bizim akrabalar:\n“Birinci kim?”"
  }
 ]

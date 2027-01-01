@@ -333,6 +333,22 @@
     "seedream"
    ],
    "prompt": "Hand-drawn newspaper cartoon, upright 4:5, clearly a drawing and not a photo: thick uneven black ink outlines, flat poster colours, visible paper texture, simple shapes, slightly large head, friendly caricature style. A friendly caricature of the actor Robert Pattinson, tousled brown hair, strong eyebrows, serious heroic look into the distance, as the manager of an ordinary Turkish apartment building. He wears a brown knitted vest over a checked shirt, holds a thick receipt book under one arm and a big ring of keys in the other hand. Behind him a beige apartment building with balconies and a stormy dramatic evening sky, composed like a grand film poster. He fills the middle, the lower third is only dark plain background, empty. Plain unmarked surfaces everywhere: no writing, no letters, no logos."
+  },
+  {
+   "id": "sombrero-kopek",
+   "models": [
+    "mai",
+    "seedream"
+   ],
+   "prompt": "Documentary photograph, a small white chihuahua with closed, satisfied, very tired eyes sits at a plain table like a person after work. It wears a big dark blue embroidered sombrero. Its two front paws hold a small tulip-shaped glass of Turkish black tea on a saucer. The dog is in the right half of the picture, the left half is an empty light grey wall. Soft daylight. Serious realistic photography, natural colours, slight film grain. No text, no letters, no logos. Vertical composition 4:5"
+  },
+  {
+   "id": "uzum-kopek",
+   "models": [
+    "mai",
+    "seedream"
+   ],
+   "prompt": "Candid phone photograph, a stocky black and tan English bulldog sits on a wooden kitchen chair at the table like a person and looks straight into the camera, completely serious, slightly worried. Its mouth and cheeks are stuffed full of green grapes, five big green grapes are visible between its lips. It wears a red knitted winter sweater with white snowflakes. Warm kitchen light, blurred kitchen behind it. Serious realistic photography, natural colours, slight film grain. No text, no letters, no logos. Vertical composition 4:5"
   }
  ]
 }
