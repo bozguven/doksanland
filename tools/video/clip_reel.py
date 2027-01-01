@@ -5,6 +5,7 @@
 
 Recipe: {"id":"n13","clip":"penguen-ekip","start":0,"sec":9,"focus":0.5,"zoom":1,
          "lines":[{"v":"n13-1-text","from":0,"to":9}]}
+  lines       "dy": 230 puts a line 230 px lower than its picture, when it covers what the joke is about
   clip        key in clients/doksanland/clips.json (no licence there = no Reel); focus 0..1 = which part of a wide clip
   shots       instead of clip and start: [{"clip":"begonvil","start":0,"sec":2.4,"focus":0.5}, ...] several clips cut one after the other; each may have its own "zoom", "focus", "focus_y" (to keep a glass or a stranger out). "blur": [x,y,w,h] of 1080x1920 hides a phone number or a plate, never a watermark. Only free Pexels clips, or a few moments of one shared clip;
               sec of the recipe = the sum of the shots. For a feeling made of small moments, the line still carries the joke
@@ -73,7 +74,7 @@ if r.get('fit') == 'blur':   # a square or wide clip that must stay whole (its o
 z = r.get('zoom', 1); W, H = round(1080 * z / 2) * 2, round(1920 * z / 2) * 2
 fc = [f"[0:v]setpts=PTS/{r.get('speed', 1)},fps=30,scale={W}:{H}:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{r.get('focus', .5)}:(ih-1920)*{r.get('focus_y', .5)},setsar=1{',tpad=stop_mode=clone:stop_duration=' + str(r['hold']) if r.get('hold') else ''}{',eq=gamma=' + str(r['gamma']) if r.get('gamma') else ''}[b0]"]; n = 1
 for k, l in enumerate(r['lines']):
-    a += ['-i', str(out / f"{l['v']}.png")]; fc.append(f"[b{k}][{n}]overlay=enable='gte(t,{l['from']})*lt(t,{l['to']})'[b{k+1}]"); n += 1
+    a += ['-i', str(out / f"{l['v']}.png")]; fc.append(f"[b{k}][{n}]overlay=y={l.get('dy', 0)}:enable='gte(t,{l['from']})*lt(t,{l['to']})'[b{k+1}]"); n += 1
 last = f"[b{len(r['lines'])}]"
 if r.get('spin'):   # the turning wheel of a page that is still loading: spin {x, y (centre, 0..1), size (px), from, to}
     import numpy as np
