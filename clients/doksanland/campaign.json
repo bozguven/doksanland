@@ -6799,7 +6799,7 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-29T09:30:00Z"
@@ -6825,7 +6825,16 @@
           "on": "2026-12-29T09:31",
           "why": "two posts about the same band should not follow each other in the evening"
         }
-      ]
+      ],
+      "attempts": {
+        "instagram_carousel": 1
+      },
+      "published": {
+        "instagram_carousel": {
+          "id": "18229029559346649",
+          "at": "2027-01-01T15:24:01.628Z"
+        }
+      }
     },
     {
       "id": "N127",
