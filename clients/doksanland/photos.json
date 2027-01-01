@@ -1291,7 +1291,7 @@
    "people": "contestants of the show, not named by us",
    "occasion": "stage performance, Big5 Türkiye, December 2026",
    "checked": "2026-12-29",
-   "still": "ffmpeg -ss 25.33 -i clip-big5-kiz.mp4 -frames:v 1 -vf crop=720:900:0:120 -q:v 1 out/share/share-big5-kiz-1.jpg"
+   "still": {"clip": "clip-big5-kiz.mp4", "at": 25.33, "crop": "720:900:0:120"}
   },
   "big5-erkek": {
    "source": "shared",
@@ -1305,7 +1305,7 @@
    "people": "contestants of the show, not named by us",
    "occasion": "stage performance, Big5 Türkiye, December 2026",
    "checked": "2026-12-29",
-   "still": "ffmpeg -ss 28.0 -i clip-big5-erkek.mp4 -frames:v 1 -vf crop=720:900:0:0 -q:v 1 out/share/share-big5-erkek-1.jpg"
+   "still": {"clip": "clip-big5-erkek.mp4", "at": 28.0, "crop": "720:900:0:0"}
   },
   "salah-yol": {
    "source": "shared",
