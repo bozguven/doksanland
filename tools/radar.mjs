@@ -3,7 +3,7 @@
 // A headline here is a lead, never a source: the news desk opens the original.
 // When something is hot it wakes the editor on duty (news and trends together) through a GitHub release (radar.yml). At most 3 times a day (one more for a real win), never shortly before a shift: the shift sees the same list (economy.md, 1 Jan 2027).
 // Every wake is written down with its reason (wake_log): the control room shows it.
-import { writeFileSync, appendFileSync, existsSync, readFileSync } from 'node:fs'; import { about } from './topics.mjs';
+import { writeFileSync, appendFileSync, existsSync, readFileSync } from 'node:fs'; import { about } from './topics.mjs'; import { same } from './news.mjs';
 const FEEDS = [
   ['trends', 'https://trends.google.com/trending/rss?geo=TR'],
   ['onedio-goygoy', 'https://onedio.com/Publisher/publisher-goygoy.rss'],
