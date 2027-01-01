@@ -28,7 +28,7 @@
    "license": "Pexels License",
    "page": "https://www.pexels.com/video/6869665/",
    "shows": "white cat drinking from a crystal glass on a dining table",
-   "people": "a blurred figure behind the cat before 2.0 s and after 5.7 s: use only 2.0 to 5.6 s",
+   "people": "a blurred figure behind the cat before 2.0 s and after 5.7 s: uncropped use only 2.0 to 5.6 s; the tighter moving crop in the recipe n14 keeps the figure out for the whole 14 s (rights gate, 1 Jan 2027)",
    "checked": "2026-12-24"
   },
   "kedi-pasta": {
@@ -398,7 +398,7 @@
    "license": "Pexels License",
    "page": "https://www.pexels.com/video/close-up-shot-of-a-dachshund-sitting-on-the-couch-6953362/",
    "shows": "a brown dachshund on a green sofa looks at somebody from the side, like a boss",
-   "people": "a hand at the left edge in the first seconds, cropped away",
+   "people": "only a blurred fingertip at the top left for a moment",
    "checked": "2027-01-01"
   }
  }
