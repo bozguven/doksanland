@@ -1,18 +1,18 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2027-01-01T11:10:52.946Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2027-01-01T11:40:50.896Z. Do not edit by hand: judgement goes into lessons.md.
 
-Posts old enough to count: 28. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
+Posts old enough to count: 29. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
-Middle post: 74.5 sends, 45.8 saves, 451.4 likes per 1,000 reached.
+Middle post: 81.8 sends, 41.7 saves, 444.4 likes per 1,000 reached.
 
 ## Desk
 
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | konuk | 2 | 925.3 | 35.7 | 13 | hint only |
+| magazin | 4 | 447.7 | 70.5 | 11 | hint only |
 | trend | 5 | 428.6 | 71.4 | 11 | fair |
-| magazin | 3 | 350.0 | 90.9 | 11 | hint only |
 | yapay | 2 | 76.0 | 35.7 | 115 | hint only |
 | gundem | 8 | 74.5 | 22.5 | 71 | fair |
 | oneri | 2 | 71.8 | 0.9 | 269 | hint only |
@@ -26,7 +26,7 @@ Middle post: 74.5 sends, 45.8 saves, 451.4 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | carousel | 6 | 514.3 | 69.0 | 14 | fair |
 | reel | 8 | 65.7 | 8.5 | 110 | fair |
-| post | 14 | 31.2 | 69.0 | 12 | good |
+| post | 15 | 43.6 | 66.7 | 12 | good |
 
 ## Look
 
@@ -35,7 +35,7 @@ Middle post: 74.5 sends, 45.8 saves, 451.4 likes per 1,000 reached.
 | cumle | 1 | 727.3 | 90.9 | 11 | hint only |
 | ozet | 1 | 600.0 | 100.0 | 10 | hint only |
 | grafik | 1 | 350.0 | 50.0 | 20 | hint only |
-| foto | 13 | 230.8 | 66.7 | 14 | good |
+| foto | 14 | 323.7 | 66.7 | 14 | good |
 | klip | 8 | 65.7 | 8.5 | 110 | fair |
 | bolu | 1 | 43.6 | 1.9 | 527 | hint only |
 | sema | 1 | 0.0 | 0.0 | 9 | hint only |
@@ -47,7 +47,7 @@ Middle post: 74.5 sends, 45.8 saves, 451.4 likes per 1,000 reached.
 | Lettering | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | film | 1 | 1214.3 | 71.4 | 14 | hint only |
-| karisik | 1 | 545.5 | 90.9 | 11 | hint only |
+| karisik | 2 | 572.7 | 45.5 | 11 | hint only |
 | etiket | 2 | 322.3 | 0.0 | 67 | hint only |
 | altyazi | 2 | 250.0 | 41.7 | 11 | hint only |
 | manset | 1 | 81.8 | 0.0 | 110 | hint only |
@@ -59,7 +59,7 @@ Middle post: 74.5 sends, 45.8 saves, 451.4 likes per 1,000 reached.
 | Who plays in it | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
 | yazi | 5 | 350.0 | 90.9 | 11 | fair |
-| insan | 8 | 116.7 | 13.8 | 14 | fair |
+| insan | 9 | 133.3 | 1.9 | 12 | fair |
 | hayvan | 9 | 67.2 | 71.4 | 14 | fair |
 | esya | 4 | 42.7 | 6.7 | 65 | hint only |
 | yer | 2 | 40.9 | 9.7 | 107 | hint only |
@@ -76,7 +76,7 @@ Middle post: 74.5 sends, 45.8 saves, 451.4 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | shared photo | 2 | 568.2 | 41.7 | 12 | hint only |
 | shared video | 1 | 100.0 | 0.0 | 10 | hint only |
-| ours | 23 | 67.2 | 66.7 | 14 | good |
+| ours | 24 | 74.5 | 58.3 | 14 | good |
 | TV, series, film, match | 2 | 25.9 | 0.9 | 325 | hint only |
 
 ## Music
@@ -99,15 +99,15 @@ Middle post: 74.5 sends, 45.8 saves, 451.4 likes per 1,000 reached.
 | 07-11 | 2 | 815.5 | 56.5 | 19 | hint only |
 | 21-24 | 2 | 363.6 | 90.9 | 11 | hint only |
 | 17-21 | 12 | 90.9 | 17.2 | 18 | good |
-| 11-17 | 12 | 25.9 | 45.4 | 13 | good |
+| 11-17 | 13 | 43.6 | 19.4 | 12 | good |
 
 ## Best
 
 - N56 "Aralık / ayının / uzunluk. (uzun köpek, yapay zeka)" (konuk, carousel): 1214.3 sends, reach 14
 - N111 "“Perşembe yarım gün mü?” “Tam gün.” “Tamam da, öğlen mi çıkıyoruz?”" (trend, post): 727.3 sends, reach 11
 - N117 "Prag’da çocukların çizimlerini sokağa asmışlar. Benimki buzdolabında iki gün kaldı. (gerçek fotoğraflar)" (konuk, carousel): 636.4 sends, reach 11
+- N82 "Evde tek başına kalmak. 1990: kabus. 2026: hayalimiz. (Macaulay Culkin, gerçek yüz)" (magazin, post): 600.0 sends, reach 10
 - N66 "2026 özetin hazır. “Tamam” yazdın: 214 kere. Mesajı okumuştun: 9." (trend, carousel): 600.0 sends, reach 10
-- N87 "Taşmak üzere olan sütü görünce ben. (Melissa Vargas, gerçek yüz)" (magazin, post): 545.5 sends, reach 11
 
 ## Weakest
 
