@@ -1,30 +1,30 @@
 {
- "at": "2027-01-01T18:40:49.396Z",
+ "at": "2027-01-01T19:11:03.064Z",
  "followers": 14,
  "posts_count": 36,
  "account": {
   "d7": {
-   "views": 4314,
+   "views": 4330,
    "reach": 1280,
    "accounts_engaged": 27,
-   "total_interactions": 393,
-   "profile_views": 273,
+   "total_interactions": 394,
+   "profile_views": 274,
    "shares": 138,
    "saves": 23
   },
   "d30": {
-   "views": 5081,
+   "views": 5097,
    "reach": 1442,
    "accounts_engaged": 30,
-   "total_interactions": 515,
-   "profile_views": 357,
+   "total_interactions": 516,
+   "profile_views": 358,
    "shares": 185,
    "saves": 23
   },
   "who": {
    "views": {
     "NON_FOLLOWER": 2377,
-    "FOLLOWER": 2704
+    "FOLLOWER": 2720
    },
    "reach": {
     "FOLLOWER": 12,
@@ -109,10 +109,10 @@
    "day": "2027-01-01",
    "followers": 14,
    "posts": 36,
-   "views": 205,
+   "views": 221,
    "reach": 11,
-   "interactions": 23,
-   "visits": 16
+   "interactions": 24,
+   "visits": 17
   }
  ],
  "people": {
@@ -124,10 +124,10 @@
    "permalink": "https://www.instagram.com/p/DhqZBgQmlTp/",
    "type": "IMAGE",
    "at": "2027-01-01T17:57:32+0000",
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
-   "reach": 3,
-   "views": 14,
+   "reach": 5,
+   "views": 20,
    "shares": 0,
    "saves": 0
   },
@@ -163,7 +163,7 @@
    "likes": 6,
    "comments": 0,
    "reach": 10,
-   "views": 47,
+   "views": 48,
    "shares": 0,
    "saves": 0
   },
