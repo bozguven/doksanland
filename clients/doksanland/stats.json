@@ -1,30 +1,30 @@
 {
- "at": "2027-01-01T12:40:55.257Z",
+ "at": "2027-01-01T13:10:59.563Z",
  "followers": 14,
  "posts_count": 34,
  "account": {
   "d7": {
-   "views": 4141,
+   "views": 4162,
    "reach": 1280,
    "accounts_engaged": 27,
-   "total_interactions": 373,
-   "profile_views": 258,
+   "total_interactions": 375,
+   "profile_views": 259,
    "shares": 138,
    "saves": 23
   },
   "d30": {
-   "views": 4908,
+   "views": 4929,
    "reach": 1442,
    "accounts_engaged": 30,
-   "total_interactions": 495,
-   "profile_views": 342,
+   "total_interactions": 497,
+   "profile_views": 343,
    "shares": 185,
    "saves": 23
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 2372,
-    "FOLLOWER": 2536
+    "NON_FOLLOWER": 2373,
+    "FOLLOWER": 2556
    },
    "reach": {
     "NON_FOLLOWER": 1438,
@@ -109,10 +109,10 @@
    "day": "2027-01-01",
    "followers": 14,
    "posts": 34,
-   "views": 32,
+   "views": 53,
    "reach": 10,
-   "interactions": 3,
-   "visits": 1
+   "interactions": 5,
+   "visits": 2
   }
  ],
  "people": {
@@ -124,10 +124,10 @@
    "permalink": "https://www.instagram.com/p/Dhp0YWLD_B0/",
    "type": "IMAGE",
    "at": "2027-01-01T12:37:31+0000",
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
-   "reach": 0,
-   "views": 0,
+   "reach": 4,
+   "views": 9,
    "shares": 0,
    "saves": 0
   },
@@ -139,7 +139,7 @@
    "likes": 3,
    "comments": 0,
    "reach": 8,
-   "views": 22,
+   "views": 25,
    "shares": 0,
    "saves": 0
   },
@@ -151,7 +151,7 @@
    "likes": 3,
    "comments": 0,
    "reach": 10,
-   "views": 44,
+   "views": 47,
    "shares": 1,
    "saves": 0
   },
@@ -163,7 +163,7 @@
    "likes": 3,
    "comments": 0,
    "reach": 122,
-   "views": 154,
+   "views": 155,
    "shares": 1,
    "saves": 0
   },
@@ -175,7 +175,7 @@
    "likes": 3,
    "comments": 0,
    "reach": 9,
-   "views": 17,
+   "views": 18,
    "shares": 0,
    "saves": 0
   },
@@ -187,7 +187,7 @@
    "likes": 3,
    "comments": 1,
    "reach": 10,
-   "views": 35,
+   "views": 36,
    "shares": 6,
    "saves": 0
   },
