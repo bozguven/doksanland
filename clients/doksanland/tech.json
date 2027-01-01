@@ -1,7 +1,7 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2027-01-01T20:20:56.628Z",
- "errors": 0,
+ "at": "2027-01-01T20:25:44.724Z",
+ "errors": 1,
  "findings": [
   {
    "level": "note",
@@ -27,18 +27,23 @@
    "level": "note",
    "what": "no Reel on 2027-01-01",
    "fix": "Reels reach about eight times more people than photos on our page (learned.md): turn one idea into a Reel"
+  },
+  {
+   "level": "error",
+   "what": "the job ai-image-pro failed the last time (2027-01-01T20:14)",
+   "fix": "https://github.com/bozguven/doksanland/actions/runs/53193436279"
   }
  ],
  "numbers": {
-  "posts_ready_3_days": 9,
+  "posts_ready_3_days": 8,
   "stock": 4,
   "ai_share": 13
  },
  "jobs": {
   "ai-image-pro": {
    "runs": 2,
-   "failed": 0,
-   "last": "success"
+   "failed": 1,
+   "last": "failure"
   },
   "ai-image": {
    "runs": 1,
@@ -61,7 +66,7 @@
    "last": "success"
   },
   "community": {
-   "runs": 293,
+   "runs": 292,
    "failed": 0,
    "last": "success"
   },
@@ -76,7 +81,7 @@
    "last": "success"
   },
   "photo-search": {
-   "runs": 4,
+   "runs": 5,
    "failed": 0,
    "last": "success"
   },
@@ -86,12 +91,12 @@
    "last": "success"
   },
   "radar": {
-   "runs": 292,
+   "runs": 291,
    "failed": 1,
    "last": "success"
   },
   "render": {
-   "runs": 7,
+   "runs": 8,
    "failed": 1,
    "last": "cancelled"
   },
@@ -101,7 +106,7 @@
    "last": "success"
   },
   "tech": {
-   "runs": 3,
+   "runs": 4,
    "failed": 0,
    "last": "success"
   },
