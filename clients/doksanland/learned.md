@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2027-01-01T12:11:19.611Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2027-01-01T12:40:55.257Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 29. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -112,7 +112,7 @@ Middle post: 81.8 sends, 41.7 saves, 444.4 likes per 1,000 reached.
 ## Weakest
 
 - N62 "Televizyon yeni yıla erken girmiş. “Söylemeyin, izleyeceğim.” (aile grubu)" (magazin, post): 0.0 sends, reach 11
-- N137 "“Hoş geldin tombişim.” Kilo aldığımı bana da böyle söyleyin. (fok)" (gundem, post): 0.0 sends, reach 11
+- N137 "“Hoş geldin tombişim.” Kilo aldığımı bana da böyle söyleyin. (fok)" (gundem, post): 0.0 sends, reach 12
 - N116 "“Beş dakika uzanacağım”: 19.00 uzandı, 23.20 uyandı, 03.10 gözler açık" (mizah, post): 0.0 sends, reach 12
 - N30 "“Gruba yazmıştık.” (kırmızı atkı akımı, martılar, yapay zekâ)" (trend, post): 0.0 sends, reach 14
 - N23 "İstanbul'da kar yağan tek yer: WhatsApp" (gundem, reel, Vivaldi's Winter, second movement): 0.0 sends, reach 103
