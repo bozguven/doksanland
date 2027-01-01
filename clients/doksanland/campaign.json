@@ -5449,8 +5449,9 @@
       "title": "Kept open for today's talk",
       "visuals": [],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "retired",
+      "approval": null,
+      "notes": "Place given to N146, 1 Jan 2027."
     },
     {
       "id": "N94",
@@ -7348,8 +7349,9 @@
       "title": "Kept open for today's talk",
       "visuals": [],
       "needs": [],
-      "status": "planned",
-      "approval": null
+      "status": "retired",
+      "approval": null,
+      "notes": "Place given to N147, 1 Jan 2027."
     },
     {
       "id": "N136",
@@ -7627,7 +7629,7 @@
       "credit": null,
       "format": "carousel",
       "title": "Big5: sizce gruplara kimler girecek? (kızlar, erkekler)",
-      "caption_tr": "tahminleri yorumlara yazın, final gelince geri dönüp bakacağız.\n\nFotoğraf: @big5.turkiye",
+      "caption_tr": "biz girlband ülkesiyiz.\nbiz boyband ülkesiyiz.\n\ntahminlerinizi yorumlarda bekliyoruz.\n\nFotoğraf: @big5.turkiye",
       "visuals": [
         "n141-1",
         "n141-2"
@@ -7636,7 +7638,7 @@
         "Editor in chief: decision and day",
         "Rights gate"
       ],
-      "notes": "Wish of pick 107, as a list: carousel · one picture for the women, one for the men · the question who will get into the group · researched · shown to the second chooser as a draft first. No names on the slides: 13 women and 13 men are left, and an elimination on 2 January changes the list. The founder of the show was arrested in August 2026; the show goes on (episode 21 on 28 December). Date is only a proposal. The boys' still shows group 1 on purpose: one contestant, given as 17 in several news reports of summer 2026, danced in group 2 (denim costumes), so no still of that group; checked with the group list of trpophub.com and the official video titles."
+      "notes": "Wish of pick 107, as a list: carousel · one picture for the women, one for the men · the question who will get into the group · researched · shown to the second chooser as a draft first. No names on the slides: 13 women and 13 men are left, and an elimination on 2 January changes the list. The founder of the show was arrested in August 2026; the show goes on (episode 21 on 28 December). Date is only a proposal. The boys' still shows group 1 on purpose: one contestant, given as 17 in several news reports of summer 2026, danced in group 2 (denim costumes), so no still of that group; checked with the group list of trpophub.com and the official video titles. 1 Jan 2027, picks 111, 113 and 115: the draft was liked, the caption is now in the chooser's own words, and the show's page is tagged in it."
     },
     {
       "id": "N142",
@@ -7804,6 +7806,126 @@
           "at": "2026-12-30T14:27:53.088Z"
         }
       }
+    },
+    {
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "status": "draft",
+      "credit": null,
+      "needs": [
+        "Editor in chief: decision and day",
+        "Rights gate"
+      ],
+      "id": "N145",
+      "date": "2027-01-02",
+      "time": "17:37",
+      "desk": "konuk",
+      "pick": 129,
+      "title": "Ediz Gürel dünya ikincisi oldu. Bizim akrabalar: “Birinci kim?” (gerçek fotoğraf)",
+      "caption_tr": "18 yaşında, yıldırım satrançta, istanbul’da.\nbirinci magnus carlsen. itirazımız yok.\n\nFotoğraf: Michal Walusza / FIDE\nKaynak: Hürriyet, ChessBase",
+      "visuals": [
+        "n145-1"
+      ],
+      "star": "insan",
+      "hook": "Ediz Gürel (18) finished second at the World Blitz Championship in Istanbul on 30 December 2026, only Magnus Carlsen was better",
+      "send_to": "the friend whose family always asks who came first",
+      "subjects": [
+        "Ediz Gürel",
+        "=satranç"
+      ],
+      "person": "Ediz Gürel",
+      "sources": [
+        "https://www.hurriyet.com.tr/sporarena/satrancta-tarihi-basari-ediz-gurel-dunya-ikincisi-43432407",
+        "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
+        "https://gazeteoksijen.com/spor/ediz-gurel-dunya-yildirim-satranc-sampiyonasinda-ikinci-oldu-301257"
+      ],
+      "design": {
+        "tried": [
+          "bolu",
+          "foto",
+          "kapak"
+        ],
+        "why": "the boy who made it on top, the man who was first below: the question and its answer in one picture"
+      },
+      "today": "big Turkish success of 30 December; the shifts of 30 and 31 December did not run, so this is the first possible day",
+      "notes": "Pick 129, wish as a list: make this news. The laugh is on the relatives, never on the player."
+    },
+    {
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "status": "draft",
+      "credit": null,
+      "needs": [
+        "Editor in chief: decision and day",
+        "Rights gate"
+      ],
+      "id": "N146",
+      "date": "2027-01-04",
+      "time": "21:04",
+      "desk": "konuk",
+      "pick": 112,
+      "title": "Gördüğün ilk dört kelime, 2027 büyün olacak. (kelime avı, Harry Potter)",
+      "caption_tr": "bana süpürge çıktı. temizlik mi uçmak mı belli değil.\n\nsizin dört kelimeniz?",
+      "visuals": [
+        "n146-1"
+      ],
+      "star": "yazi",
+      "hook": "word searches with \"the first four words you see are your 2027\" are everywhere in the first week of January; the Harry Potter series is on",
+      "send_to": "the friend who still waits for the letter",
+      "subjects": [
+        "Harry Potter",
+        "kelime avı"
+      ],
+      "sources": [],
+      "design": {
+        "tried": [
+          "bulmaca",
+          "liste",
+          "not"
+        ],
+        "why": "the chooser asked for exactly this kind of puzzle"
+      },
+      "notes": "Pick 112, wish as a list: design this puzzle for Harry Potter. Same form: letter grid, first four words. 16 words hidden."
+    },
+    {
+      "channel": "instagram",
+      "format": "post",
+      "mode": "auto",
+      "status": "draft",
+      "credit": null,
+      "needs": [
+        "Editor in chief: decision and day",
+        "Rights gate"
+      ],
+      "id": "N147",
+      "date": "2027-01-03",
+      "time": "20:23",
+      "desk": "konuk",
+      "pick": 124,
+      "title": "Yılın ilk haftası. Hastanede değilim. Sadece kilo aldım. (düz yazı)",
+      "caption_tr": "şükür moment.",
+      "visuals": [
+        "n147-1"
+      ],
+      "star": "yazi",
+      "hook": "first week of the year, everybody counts what is left of them",
+      "send_to": "the friend who starts the diet on Monday",
+      "subjects": [
+        "yeni yıl",
+        "kilo"
+      ],
+      "sources": [],
+      "design": {
+        "tried": [
+          "gonderi",
+          "not",
+          "cumle"
+        ],
+        "why": "the original is a plain text post; asked for a very similar one"
+      },
+      "notes": "Picks 124 and 125, wish as a list: a similar post in Turkish; without the political part; caption \"şükür moment\". Said about ourselves, nobody else. \"Last week\" became \"first week\" because of the day."
     }
   ]
 }
