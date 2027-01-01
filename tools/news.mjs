@@ -6,7 +6,7 @@
 import fs from 'node:fs'; import { execSync } from 'node:child_process';
 const F = 'clients/doksanland/news-log.json', log = fs.existsSync(F) ? JSON.parse(fs.readFileSync(F, 'utf8')) : [];
 const w = (s) => new Set(String(s).toLocaleLowerCase('tr').replace(/['’]\S*/g, '').split(/[^\p{L}\p{N}]+/u).filter((x) => x.length > 3).map((x) => x.slice(0, 6)));
-const same = (a, b) => { const k = w(a), n = [...w(b)].filter((x) => k.has(x)).length; return n >= Math.min(3, w(b).size, k.size); };
+export const same = (a, b) => { const k = w(a), n = [...w(b)].filter((x) => k.has(x)).length; return n >= Math.min(3, w(b).size, k.size); };
 export const bigNews = () => { let r; try { r = JSON.parse(execSync('git show origin/radar:radar.json', { encoding: 'utf8', maxBuffer: 5e7 })); } catch { return []; } return (r.big || []).map((b) => ({ ...b, said: log.find((l) => same(`${b.title} ${b.also}`, l.title)) })); };
 if (process.argv[1]?.endsWith('news.mjs')) {
   const [v, words, why, post] = process.argv.slice(2), all = bigNews();

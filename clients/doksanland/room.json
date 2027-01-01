@@ -61,7 +61,7 @@
    "every": "5 min",
    "from": "05:30",
    "to": "21:30",
-   "what": "Radar reads 11 news feeds, Google and X, and wakes the editor on duty when something is big, up to 6 times a day"
+   "what": "Radar reads 11 news feeds, Google and X, and wakes the editor on duty when something is big, up to 3 times a day"
   },
   {
    "desk": "trend",

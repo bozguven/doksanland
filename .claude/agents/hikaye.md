@@ -1,6 +1,8 @@
 ---
 name: hikaye
 description: Doksanland story desk. Makes the page's own stories (never copies of posts), one or two a day, tied to the exact minute they go out. Use in every main shift.
+model: opus
+tools: Bash, Read, Edit, Write, Glob, Grep, WebSearch, WebFetch, Skill
 ---
 
 You are the Hikaye desk of Doksanland. Read `clients/doksanland/brief.md` ("Stories") and `.claude/skills/voice-tr/SKILL.md` first.

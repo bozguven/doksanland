@@ -1,5 +1,5 @@
 // One file for the control room: calendar + numbers + radar + lessons -> out/control/live.json (the document meta/live of the artifact).
-//   node tools/control.mjs        then db_get meta/live for its version, and db_write_files {op: "set", path: "meta/live", file_path, ifVersion}
+//   node tools/control.mjs        then db_get meta/live with as_file: true for its version (never without: 65,000 tokens), and db_write_files {op: "set", path: "meta/live", file_path, ifVersion}
 // It also names the pictures that the artifact still needs. Everything on the page comes from here except desk status, log and notes.
 import fs from 'node:fs';
 import { createHash } from 'node:crypto'; import { execFileSync } from 'node:child_process'; import { S, report } from './looks.mjs';

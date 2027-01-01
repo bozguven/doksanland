@@ -22,7 +22,7 @@ const room = rd('room.json'), file = { yonetmen: 'genel-yayin-yonetmeni', haklar
 for (const d of desks) { const f = d in file ? file[d] : d; if (f && !fs.existsSync(`.claude/agents/${f}.md`)) add('error', `the desk ${d} has no instructions`, 'Write its file in .claude/agents'); }
 const known = new Set([...desks].map((d) => file[d] || d)); for (const f of ls('.claude/agents')) if (!known.has(f.replace('.md', ''))) add('note', `${f} works in no shift`, 'Put it into a shift in room.json or remove it');
 // 3. files that the rules point to exist
-const docs = ['CLAUDE.md', D + 'brief.md', D + 'control-room.md', D + 'permission-mail.md', '.claude/commands/gunluk.md', ...ls('.claude/agents').map((f) => '.claude/agents/' + f)], gone = new Set();
+const docs = ['CLAUDE.md', D + 'brief.md', D + 'brief-desks.md', D + 'layout.md', D + 'economy.md', D + 'control-room.md', D + 'permission-mail.md', '.claude/commands/gunluk.md', ...ls('.claude/agents').map((f) => '.claude/agents/' + f)], gone = new Set();
 for (const f of docs) for (const m of fs.readFileSync(f, 'utf8').matchAll(/`(?:node |bash )?((?:tools|clients|templates|\.claude|\.github)\/[\w./-]+\.(?:mjs|md|json|sh|yml|html|py))/g)) if (!fs.existsSync(m[1])) gone.add(`${f} points to ${m[1]}, which is gone`);
 for (const g of gone) add('error', g, 'Correct the path or bring the file back');
 // the choosers: exactly the two people Bertuğ named, and the fixed role of the second one is still written down
@@ -39,7 +39,7 @@ const { undecided, days } = await import('./decide.mjs'), un = undecided(c).filt
 const shut = days(c, 4).filter((d) => d.missing || d.full); if (shut.length) add('note', `no place for the talk of the day on ${shut.map((d) => d.date.slice(5)).join(', ')}`, 'Move a timeless post, then campaign.mjs open');
 const twice = {}; for (const [k, p] of Object.entries(P)) if (p.source === 'pexels') (twice[p.id] ||= []).push(k); for (const [id, k] of Object.entries(twice)) if (k.length > 1) add('error', `the same photo ${id} is registered twice: ${k.join(', ')}`, 'Keep one name; never use one photo in two posts of the same month');
 // 5. notebook sizes: too long means nobody reads it
-for (const [f, max] of [['lessons.md', 14000], ['brief.md', 26000]]) { const n = fs.statSync(D + f).size; if (n > max) add('note', `${f} is long (${Math.round(n / 1000)} KB)`, 'Merge old lines, keep the meaning'); }
+for (const [f, max] of [['lessons.md', 14000], ['brief.md', 22000]]) { const n = fs.statSync(D + f).size; if (n > max) add('note', `${f} is long (${Math.round(n / 1000)} KB)`, 'Merge old lines, keep the meaning'); }
 for (const i of c) { const r = i.published?.instagram_reel; if (i.audio?.id && r && !r.deleted && r.sound && r.sound !== 'MUSIC' && !i.silent_ok && now - Date.parse(r.at) < 3 * 864e5) add('error', `the Reel ${i.id} is live without its song`, 'See .claude/skills/ses, step 5'); }
 // the songs of the coming Reels, asked at Instagram a minute ago (tech.yml)
 if (fs.existsSync('songs-check.json')) { const S = JSON.parse(fs.readFileSync('songs-check.json', 'utf8')); for (const id of new Set(S.map((x) => x.id))) { const L = S.filter((x) => x.id === id), bad = L.filter((x) => !x.ok); if (bad.length) add(bad.length === L.length ? 'error' : 'note', `Reel ${id}: ${bad.map((x) => x.name).join(' and ')} not accepted by Instagram`, 'Choose another song (.claude/skills/ses), then try-audio'); } }
