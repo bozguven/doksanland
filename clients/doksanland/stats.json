@@ -1,30 +1,30 @@
 {
- "at": "2027-01-01T20:41:01.635Z",
+ "at": "2027-01-01T21:10:56.176Z",
  "followers": 14,
  "posts_count": 36,
  "account": {
   "d7": {
-   "views": 4360,
+   "views": 4364,
    "reach": 1282,
    "accounts_engaged": 27,
    "total_interactions": 397,
-   "profile_views": 276,
+   "profile_views": 277,
    "shares": 138,
    "saves": 23
   },
   "d30": {
-   "views": 5127,
+   "views": 5131,
    "reach": 1442,
    "accounts_engaged": 30,
    "total_interactions": 519,
-   "profile_views": 360,
+   "profile_views": 361,
    "shares": 185,
    "saves": 23
   },
   "who": {
    "views": {
     "NON_FOLLOWER": 2378,
-    "FOLLOWER": 2749
+    "FOLLOWER": 2753
    },
    "reach": {
     "NON_FOLLOWER": 1438,
@@ -109,14 +109,19 @@
    "day": "2027-01-01",
    "followers": 14,
    "posts": 36,
-   "views": 251,
+   "views": 255,
    "reach": 12,
    "interactions": 27,
-   "visits": 19
+   "visits": 20
+  },
+  {
+   "day": "2027-01-02",
+   "followers": 14,
+   "posts": 36
   }
  ],
  "people": {
-  "day": "2027-01-01"
+  "day": "2027-01-02"
  },
  "posts": [
   {
@@ -618,49 +623,49 @@
   }
  },
  "peers": {
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "before": {
-   "halkekmag": 852681,
-   "onediocom": 2882592,
-   "aylakanimasyon": 336078,
-   "unfilteredcorporate": 403374,
-   "listelistcom": 137037,
-   "catsofistanbul": 25078
+   "halkekmag": 852749,
+   "onediocom": 2882553,
+   "aylakanimasyon": 335998,
+   "unfilteredcorporate": 403703,
+   "listelistcom": 137027,
+   "catsofistanbul": 25075
   },
   "list": [
    {
     "page": "halkekmag",
-    "followers": 852749,
-    "likes": 14881,
+    "followers": 852684,
+    "likes": 17455,
     "per_day": 3.3
    },
    {
     "page": "onediocom",
-    "followers": 2882553,
-    "likes": 1542,
-    "per_day": 13.3
+    "followers": 2882222,
+    "likes": 2726,
+    "per_day": 14.2
    },
    {
     "page": "aylakanimasyon",
-    "followers": 335998,
-    "likes": 1069,
+    "followers": 336022,
+    "likes": 1378,
     "per_day": 1.2
    },
    {
     "page": "unfilteredcorporate",
-    "followers": 403703,
-    "likes": 2449,
-    "per_day": 3.3
+    "followers": 404050,
+    "likes": 2331,
+    "per_day": 3.9
    },
    {
     "page": "listelistcom",
-    "followers": 137027,
+    "followers": 136987,
     "likes": 283,
     "per_day": 0.2
    },
    {
     "page": "catsofistanbul",
-    "followers": 25075,
+    "followers": 25076,
     "likes": 1029,
     "per_day": 0
    }
