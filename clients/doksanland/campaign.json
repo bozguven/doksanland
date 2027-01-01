@@ -1125,7 +1125,7 @@
       "visuals": [
         "n74-1"
       ],
-      "status": "approved",
+      "status": "published",
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
@@ -1186,6 +1186,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-29T09:05:00Z",
         "note": "caption true on 1 January only"
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18386803057215081",
+          "at": "2027-01-01T17:57:34.504Z"
+        }
       }
     },
     {
@@ -2537,7 +2546,7 @@
         "n27-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-25T10:34:34+03:00"
@@ -2548,6 +2557,15 @@
         "at": "2026-12-25T10:34:34+03:00",
         "note": "Tuesday 19:08 correct; author read on the Pexels page",
         "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
+      },
+      "attempts": {
+        "instagram_story": 1
+      },
+      "published": {
+        "instagram_story": {
+          "id": "18121248599107653",
+          "at": "2026-12-29T16:08:39.109Z"
+        }
       }
     },
     {
@@ -2563,7 +2581,7 @@
         "n28-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-25T10:34:34+03:00"
@@ -2574,6 +2592,15 @@
         "at": "2026-12-25T10:34:34+03:00",
         "note": "Round 2: book blurred; Wednesday 15:43 correct",
         "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
+      },
+      "attempts": {
+        "instagram_story": 1
+      },
+      "published": {
+        "instagram_story": {
+          "id": "18096256100247453",
+          "at": "2026-12-30T12:43:11.397Z"
+        }
       }
     },
     {
@@ -2589,7 +2616,7 @@
         "n29-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-25T10:34:34+03:00"
@@ -2600,6 +2627,15 @@
         "at": "2026-12-25T10:34:34+03:00",
         "note": "Thursday 17:26 correct; \"taş\" confirmed",
         "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
+      },
+      "attempts": {
+        "instagram_story": 1
+      },
+      "published": {
+        "instagram_story": {
+          "id": "18085989497380264",
+          "at": "2026-12-31T14:26:36.668Z"
+        }
       }
     },
     {
@@ -2826,7 +2862,7 @@
         "n34-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-26T10:44:39+03:00"
@@ -2864,7 +2900,16 @@
           "on": "2026-12-27T22:18",
           "why": "Still a good joke about the grapes, and one day closer to midnight it is even more useful. It gives its place to the famous face."
         }
-      ]
+      ],
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18492874126119306",
+          "at": "2026-12-30T11:36:29.392Z"
+        }
+      }
     },
     {
       "id": "N35",
@@ -2976,7 +3021,7 @@
         "video:reel-n37"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-26T10:44:39+03:00"
@@ -3019,6 +3064,16 @@
         "why": "A weather warning for the joke that every father and colleague will make tomorrow. Exactly the right evening, and the calm voice does the work.",
         "over": "N76 on the same evening",
         "of": "1f92uma"
+      },
+      "attempts": {
+        "instagram_reel": 1
+      },
+      "published": {
+        "instagram_reel": {
+          "id": "18141813868677661",
+          "at": "2026-12-30T16:47:18.415Z",
+          "sound": "MUSIC"
+        }
       }
     },
     {
@@ -3508,7 +3563,7 @@
       "visuals": [
         "n48-1"
       ],
-      "status": "approved",
+      "status": "published",
       "channel": "instagram",
       "mode": "auto",
       "needs": [],
@@ -3522,6 +3577,15 @@
         "at": "2026-12-26T10:44:39+03:00",
         "note": "1 Jan 2027 is a Friday, 10:34 equals time; new render seen at full size: no clock, brand or person; no credit on the picture, as the rule wants; Pexels page not opened by the gate",
         "restyled": "2026-12-28T01:47:26+03:00: new lettering, same words and photo, looked at again: pass"
+      },
+      "attempts": {
+        "instagram_story": 1
+      },
+      "published": {
+        "instagram_story": {
+          "id": "18066812165576762",
+          "at": "2027-01-01T07:34:43.043Z"
+        }
       }
     },
     {
@@ -3982,7 +4046,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "send_to": "the uncle or friend who says he does not dance and is the last one on the floor",
       "subjects": [
         "Tom Hiddleston",
@@ -4032,6 +4096,16 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-29T09:30:00Z"
+      },
+      "attempts": {
+        "instagram_reel": 1
+      },
+      "published": {
+        "instagram_reel": {
+          "id": "18152798401574073",
+          "at": "2026-12-31T16:34:37.082Z",
+          "sound": "MUSIC"
+        }
       }
     },
     {
@@ -4126,7 +4200,7 @@
         "n62-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "credit": null,
       "star": "yazi",
       "sources": [
@@ -4172,7 +4246,16 @@
           "on": "2026-12-29T09:00",
           "why": "The Harry Potter post goes first today, as Bertuğ wants it. A chat about television suits the evening."
         }
-      ]
+      ],
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "17972397438248757",
+          "at": "2026-12-29T18:26:10.507Z"
+        }
+      }
     },
     {
       "id": "N63",
@@ -4326,7 +4409,7 @@
         "n65-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "credit": null,
       "star": "esya",
       "send_to": "the one who puts the kettle on again at 23.40",
@@ -4378,7 +4461,16 @@
         }
       ],
       "moves": [],
-      "notes": " Moved from 29 to 31 December: the seal takes today; the fifth post of that day is a pick of a creator (N57)."
+      "notes": " Moved from 29 to 31 December: the seal takes today; the fifth post of that day is a pick of a creator (N57).",
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18113130953203332",
+          "at": "2026-12-31T13:57:43.875Z"
+        }
+      }
     },
     {
       "id": "N66",
@@ -4399,7 +4491,7 @@
         "n66-6"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "credit": null,
       "star": "yazi",
       "send_to": "the friend who answers \"tamam\" without reading",
@@ -4424,6 +4516,15 @@
         "at": "2026-12-27T21:59Z",
         "why": "Everybody shares a year in numbers, and this one tells the truth about us. It has a look of its own and the last slide lands.",
         "of": "1pchq94"
+      },
+      "attempts": {
+        "instagram_carousel": 1
+      },
+      "published": {
+        "instagram_carousel": {
+          "id": "17956373739055315",
+          "at": "2026-12-30T08:13:16.412Z"
+        }
       }
     },
     {
@@ -4440,7 +4541,7 @@
         "n67-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "credit": null,
       "star": "insan",
       "send_to": "the family group, or the cousin at the children's table",
@@ -4465,6 +4566,15 @@
         "at": "2026-12-27T21:59Z",
         "why": "Every family finds itself on this plan, and the 34-year-old at the children's table is the one people will send. A drawing among photos, on the one day it belongs to.",
         "of": "1s5ycj9"
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18229320199351147",
+          "at": "2026-12-31T08:23:40.863Z"
+        }
       }
     },
     {
@@ -4481,7 +4591,7 @@
         "n68-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "credit": null,
       "star": "yazi",
       "send_to": "a neighbour, or the building's group",
@@ -4506,6 +4616,15 @@
         "at": "2026-12-27T21:59Z",
         "why": "A building that entered the year four seconds apart is an absurd problem in perfect management language, and the pen answer tops it. Right for the last hours.",
         "of": "smenf0"
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18347970877274993",
+          "at": "2026-12-31T18:52:44.705Z"
+        }
       }
     },
     {
@@ -4522,7 +4641,7 @@
         "n69-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "credit": null,
       "star": "yazi",
       "send_to": "your brother or sister, who got the same six calls",
@@ -4556,6 +4675,15 @@
           "not"
         ],
         "why": "mother writes on WhatsApp in real life, and our own message from the night makes the five answers funnier"
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18184391986446134",
+          "at": "2027-01-01T09:53:27.419Z"
+        }
       }
     },
     {
@@ -4867,7 +4995,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-28T01:47:00+03:00"
@@ -4911,6 +5039,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-28T01:47:00+03:00",
         "note": "'hayalimiz' is in, so it reads as us and not as his quote; new film in early development (FOX 4, Manşet Haber read); Turkish title right; public Q&A, adult; Commons log OK, CC BY 4.0 with address and change note; no bad news about him found."
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "18140661565869130",
+          "at": "2026-12-31T11:26:29.715Z"
+        }
       }
     },
     {
@@ -6107,7 +6244,7 @@
         "n117-4"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-28T13:20:00+03:00"
@@ -6147,6 +6284,15 @@
         "why": "The wobbly figures in lights are funny before you read anything, and the fridge line turns a foreign story into everybody's own childhood. Now, while the whole press shows them; not on the 28th, because a pick of the same desk is out that day already.",
         "over": "an open place for a trend of the evening",
         "of": "17hxut0"
+      },
+      "attempts": {
+        "instagram_carousel": 1
+      },
+      "published": {
+        "instagram_carousel": {
+          "id": "17884133955562096",
+          "at": "2026-12-29T16:42:31.106Z"
+        }
       }
     },
     {
@@ -6284,7 +6430,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-29T07:26:02Z"
@@ -6318,6 +6464,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-29T07:26:02Z",
         "note": "Full size: seal and shore only. Pexels page: Francisco Feliciani, Free. Line is our own, not the POV line of the shared post. Only true on 1 January. Seal also in N31 (27 Dec), other joke."
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "17916582867312478",
+          "at": "2027-01-01T12:37:34.562Z"
+        }
       }
     },
     {
@@ -6653,7 +6808,7 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-29T09:30:00Z"
@@ -6679,7 +6834,16 @@
           "on": "2026-12-29T09:31",
           "why": "two posts about the same band should not follow each other in the evening"
         }
-      ]
+      ],
+      "attempts": {
+        "instagram_carousel": 1
+      },
+      "published": {
+        "instagram_carousel": {
+          "id": "18229029559346649",
+          "at": "2027-01-01T15:24:01.628Z"
+        }
+      }
     },
     {
       "id": "N127",
@@ -7059,7 +7223,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-29T09:27:00Z"
@@ -7136,7 +7300,17 @@
           "on": "2026-12-29T14:39",
           "why": "Bertuğ was told this morning that the goal goes out on 30 December, and it is news of these days, not of next week. The fifth post of the day is a pick of a creator (N144)."
         }
-      ]
+      ],
+      "attempts": {
+        "instagram_reel": 1
+      },
+      "published": {
+        "instagram_reel": {
+          "id": "18354267844253663",
+          "at": "2026-12-30T09:54:59.246Z",
+          "sound": "MUSIC"
+        }
+      }
     },
     {
       "id": "N135",
@@ -7547,7 +7721,7 @@
       ],
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-29T14:30:00Z"
@@ -7596,7 +7770,16 @@
           "why": "Today already has five posts and none of them can honestly move: the O Ses post must go out before the 31st. Tomorrow at 17:27 is the earliest good place, at the hour of the tea after work."
         }
       ],
-      "own_sound": true
+      "own_sound": true,
+      "attempts": {
+        "instagram_reel": 1
+      },
+      "published": {
+        "instagram_reel": {
+          "id": "18148777261720656",
+          "at": "2026-12-30T14:27:53.088Z"
+        }
+      }
     }
   ]
 }
