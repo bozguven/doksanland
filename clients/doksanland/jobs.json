@@ -593,7 +593,9 @@
    "desk": "tasarim",
    "at": "2027-01-02 07:52",
    "how": "Park path or sky, then editor and rights gate. Only until 8 January, else retired.",
-   "state": "planned"
+   "state": "done",
+   "last": "2027-01-01 23:12",
+   "result": "Bertuğ dropped the post on 1 January 2027"
   },
   {
    "id": "gate-fingerprint",
