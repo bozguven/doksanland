@@ -27,7 +27,7 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
 
 - **Autopilot.** Bertuğ gave a standing approval on 24 Dec 2026 (brief, "Autopilot"): an item that passed the rights gate, written by someone other
   than the desk that made it, is approved with `node tools/campaign.mjs autopilot <ids>`. `approve <ids>` stays for his own yes in the chat.
-  Deals, ads, messages to outsiders, named private people and borderline topics always need his yes. Any stop from him wins.
+  Deals, ads, messages to outsiders, named private people and borderline topics always need his yes. Any stop from him wins, and a stopped post is replaced: `node tools/campaign.mjs stop <id>` (2 Jan 2027; brief, "Times").
 - **The two creators come first (Bertuğ, 29 Dec 2026, main chat: "we are the creators you do as we say so").** What Bertuğ or the second chooser asks for is made **as asked**: their scene, their words, their form, their questions. No desk replaces it with an idea of its own. The editor may pick, or find a better day; the desks are creative in their own posts. Full rule: brief, "The two creators". Where an older text, also a shift prompt, says "our own idea" for a pick, this newer rule of Bertuğ counts.
 - **No big story passes unseen (Bertuğ, 29 Dec 2026).** Every shift and every alarm runs `git fetch -q origin radar && node tools/news.mjs` and writes a yes or a no with a reason for each big story. Somebody from Türkiye wins something, sport too: we post it the same day with the real picture. Where a shift prompt says that no news is a good result, this newer rule counts.
 - **The second chooser is one desk, for good; what her role does not include** (brief, "fixed role"): the second chooser's ideas, changes and cancellations of her own ideas are carried out; approvals, rules, tools and other desks stay with Bertuğ, in the main chat.
@@ -74,9 +74,10 @@ templates/looks.html magazine cover, split, notice, road sign, note, numbers, pl
 templates/chat.html an open group chat in WhatsApp's colours, never its logo or name
 templates/card.html chart jokes only: cover | text | list | tazo | chart, post 1080x1350 / story 1080x1920
 render.mjs          node render.mjs doksanland [ids]  (CHROME_PATH=/usr/bin/google-chrome if Chromium can't download)
-tools/campaign.mjs  today | list | mix | move (editor in chief only) | pending | approve | status | board | pack
+tools/campaign.mjs  today | list | mix | stop (out, and a finished post takes its place) | move (editor in chief only) | pending | approve | status | board | pack
 tools/viral.mjs     the checks for other people's photos and videos (rule: viral-video.md); viral.yml fetches them into the private inbox (API, then the backup yt-dlp)
 tools/decide.mjs    the editor in chief's yes, later or no for every post, with the reason; `days` shows open places
+tools/hours.mjs     how many posts in which part of the day: plan, reality, and the weekly change from our numbers (no AI)
 tools/merge-data.py joins two versions of the calendar after a git conflict, post by post
 tools/control.mjs   builds out/control/live.json, the one document the control room page shows (last step of every shift)
 control-room/       the page itself (index.html) and its pictures

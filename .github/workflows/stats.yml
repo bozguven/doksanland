@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/stats.yml', 'tools/learn.mjs', 'tools/mix.mjs']
+    paths: ['.github/workflows/stats.yml', 'tools/learn.mjs', 'tools/mix.mjs', 'tools/hours.mjs']
 permissions:
   contents: write
 concurrency:
@@ -24,13 +24,13 @@ jobs:
         with: { node-version: 22 }
       - run: node tools/publish/meta.mjs stats
       - run: node tools/learn.mjs   # stats.json -> learned.md, what every desk reads
-      - name: Save it, and on Mondays move the desk shares towards what people like (tools/mix.mjs)
+      - name: Save it, and on Mondays move the desk shares and the hours towards what people like (tools/mix.mjs, tools/hours.mjs)
         run: |
           git config user.name doksanland-stats; git config user.email stats@users.noreply.github.com   # the rebase needs a name too
           # no rebase: our count is put on top of the newest main as it is, so a push in the same minute cannot stop it
           cp clients/doksanland/stats.json clients/doksanland/learned.md "$RUNNER_TEMP/"
           for n in 1 2 3 4; do
-            git fetch -q origin main && git reset -q --hard FETCH_HEAD && cp "$RUNNER_TEMP/stats.json" "$RUNNER_TEMP/learned.md" clients/doksanland/ && node tools/mix.mjs --weekly
+            git fetch -q origin main && git reset -q --hard FETCH_HEAD && cp "$RUNNER_TEMP/stats.json" "$RUNNER_TEMP/learned.md" clients/doksanland/ && node tools/mix.mjs --weekly && node tools/hours.mjs --weekly
             git add clients/doksanland/stats.json clients/doksanland/learned.md clients/doksanland/room.json
             git diff --cached --quiet && exit 0
             git commit -qm "stats [skip ci]" && git push -q origin HEAD:main && exit 0

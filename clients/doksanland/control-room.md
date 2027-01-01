@@ -10,12 +10,12 @@ https://doksanland-live-bozguven.vercel.app/live.json (Vercel project `doksanlan
 
 ## At the start of a shift
 
-`db_query` on `notes` where `state == "new"`. Only Bertuğ can write there. `kind: hold` → set the post to `draft` with `needs: ["HOLD: Bertuğ"]` in campaign.json and push,
-before reading anything else if it is due within the hour. `kind: note` → that desk acts on it. Then set the note's `state` to `done` and log what changed.
+`db_query` on `notes` where `state == "new"`. Only Bertuğ can write there. `kind: hold` → `node tools/campaign.mjs stop <id>` and push, before reading anything else.
+The tool also puts another finished post in its place (rule of 2 Jan 2027, brief, "Times"): read its line and caption for the new day, let `haklar-guvenlik` look at the new day, and write into the note's `reply` which post came instead. It says NO post fits → make one for that day in this shift (the evening shift leaves it to the morning). `kind: note` → that desk acts on it. Then set the note's `state` to `done` and log what changed.
 `kind: comment` (page Drafts, 28 Dec 2026) → his opinion on one draft: `post` is the id, `verdict` says what he pressed, `text` is what he wrote (may be empty):
 - `like`: goes to the editor in chief as a strong argument for a yes. The rights gate and open `needs` stay.
 - `change`: the desk in `agent` makes exactly that, with Tasarım, Video or Fotoğraf if needed. Then a new picture for the control room, a new decision (`tools/decide.mjs`) and the rights gate. The evening shift makes no posts: it leaves the comment `new` for the morning.
-- `drop`: a stop. `node tools/campaign.mjs status retired <id>` and push, at once, in every shift. If the post is already `approved`, the same; if it is already out, say so in the reply and ask him in the chat before deleting.
+- `drop`: a stop. `node tools/campaign.mjs stop <id>` (it replaces the post when its day needs one) and push, at once, in every shift. If the post is already `approved`, the same; if it is already out, say so in the reply and ask him in the chat before deleting.
 If the draft was approved meanwhile and is not out yet, `change` still counts: set it back to `draft`, change it, check it again.
 **Every comment gets an answer:** `db_write` merge on the note with `ifVersion`: `state: "done"`, `reply` (one or two plain English sentences: what changed, or why not), `by` (desk id), `done_at` (ISO). He reads it under the draft, or under "What became of your comments".
 What he says about taste goes into `lessons.md` the same minute. **Nobody waits for his comment:** a draft without one goes its normal way, and no comment is ever asked for.

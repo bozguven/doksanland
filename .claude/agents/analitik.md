@@ -30,5 +30,5 @@ Every Monday in the morning shift, and whenever a post gets five times the middl
    over 35 → home, parents, 90s; many outside Türkiye → homesick topics, and hours that fit both; many in one city → its weather and ferries. Compare with the brief's audience, change topics and hours, never aim a joke at a group.
    A group under a tenth decides nothing. Say what you changed.
 7. **Change the rest of the plan yourself** (standing approval, brief "Autopilot"): the format shares in the brief by at most 10 points a week, the order of songs in
-   `.claude/skills/ses`, the hours. Say each change in the control room log and in `meta/tests`. Never touch the rules on rights, facts, off-limits or autopilot.
+   `.claude/skills/ses`. The hours move by themselves on Mondays (`tools/hours.mjs`, `hours_history` in room.json): explain the change in one sentence, and have the editor move one to three timeless posts towards it. Say each change in the control room log and in `meta/tests`. Never touch the rules on rights, facts, off-limits or autopilot.
 8. Tell Bertuğ in the shift's last message: best post, weakest post, what changes. Three sentences.

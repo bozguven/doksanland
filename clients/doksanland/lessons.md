@@ -12,6 +12,7 @@ The numbers themselves are in `learned.md` (written by a script after every coun
 
 ## From Bertuğ (word for word when possible)
 
+- 2 Jan 2027: "once i click stop post on our control room is there a replacement takin its place? if not new rule apply it." There was none. Now `campaign.mjs stop` puts a finished post there. And on the hours: "i think i never see a change on timeline". True: set on 24 December, the promised Monday review never touched them. Now `tools/hours.mjs` moves them, and the Planner shows it.
 - 1 Jan 2027, on all our Reels: "all reels are like 6-7 seconds… its too quick… the lugggage reels is too quick 6 seconnds you donnt even see the skateborder". Every Reel runs 12 to 25 seconds, never under 10, and the one the joke is about is seen clearly (`.claude/agents/video.md`, "Length"). The big pages: median 22 s.
 - 29 Dec 2026, on the balcony singer (11 s) and the Dublin Reel (7 s): "why these reals are so short… do our joke about balcony but then show the audience some more of the music". Where people want to listen: joke in the first 5 to 8 seconds, then the text leaves and the real sound goes on, 15 to 35 seconds (`.claude/skills/ses`, "Joke first, then the music").
 - 29 Dec 2026, on the Dublin Reel and the balcony singer: "we must ve used the real music cause thats what people wanna here… you must change this habit where the sound is important you have to leave the sound." Where somebody sings, plays or speaks, the real sound stays (`.claude/skills/ses`, "Real sound first"). Next time listen to the clip before the recipe.

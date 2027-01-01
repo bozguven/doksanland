@@ -140,5 +140,25 @@
    "score": 0.99
   }
  },
- "shared": 40
+ "shared": 40,
+ "hours": {
+  "07-11": 13,
+  "11-17": 41,
+  "17-21": 29,
+  "21-24": 17
+ },
+ "hours_from": "2027-01-02, six Turkish pages (workflow peers)",
+ "hours_learn": {
+  "posts": 32,
+  "needed": 30,
+  "reach": 1858,
+  "reach_needed": 3000,
+  "each": 5,
+  "count": {
+   "07-11": 2,
+   "11-17": 14,
+   "17-21": 13,
+   "21-24": 3
+  }
+ }
 }

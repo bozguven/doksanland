@@ -97,7 +97,12 @@ Every post gets **its own minute, from what it is about** (Europe/Istanbul). Nev
 - news: as soon as it is checked and ready, whatever the clock says (never between 00:30 and 07:30)
 - 2 or 3 posts a day, some days 1, a strong day 4. At least 90 minutes apart, unless it is news.
 
-The table above is where we start. `analitik` reads our own numbers every Monday, and after 30 posts moves it to when *our* people are there.
+**How many posts in which part of the day:** `hours` in room.json (`node tools/hours.mjs` shows plan and reality). It started on 2 January 2027 from six Turkish pages we watch, read that night:
+07-11 13%, 11-17 41%, 17-21 29%, 21-24 17%. On Mondays it moves by itself by at most 5 points towards the hours in which our own posts do better than other posts of their kind (from 30 counted posts, 3,000 people reached and 5 posts in that part).
+It is a balance over two weeks, never a fixed slot: the minute still comes from what the post is about. On the big pages the hour changes the likes very little (middle post of each part of the day: 0.9 to 1.0 of the usual).
+
+**A post that Bertuğ stops is replaced (Bertuğ, 2 Jan 2027: "is there a replacement taking its place? if not new rule apply it").** `node tools/campaign.mjs stop <id>` takes it out and puts the next fitting finished post on that day, the stock first.
+Nothing fits? The desk that is most below its share makes a new one for that day, in the same shift. The evening shift leaves it to the morning. The rights gate looks at the new day, as with every move.
 
 ## Departments
 

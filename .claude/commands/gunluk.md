@@ -32,7 +32,8 @@ Run a Doksanland shift for $ARGUMENTS (default: the next 4 days with 2 or 3 made
    every Reel at a readable size. Text on a face or on the joke, a broken line, a child, a phone number, a plate: fix it.
    **Hikaye:** one "Şu an" story for each of the next days (`.claude/agents/hikaye.md`).
    **Reels:** real sound first, else music from `.claude/skills/ses` (its first section decides), then for library music `try-audio` must say OK.
-6. **Times:** its own minute, from what it is about (brief, "Times"). Never a round one.
+6. **Times:** its own minute, from what it is about (brief, "Times"). Never a round one. `node tools/hours.mjs` shows which part of the day has too few or too many posts: a timeless post goes where there are too few.
+   **On Mondays** the plan of the hours may have moved: the editor moves one to three timeless posts of the coming week towards it (`campaign.mjs move`), and the log says which.
    **The editor decides, before the rights gate:** a separate subagent (`genel-yayin-yonetmeni`, section "The decision") that made none of the posts goes through `node tools/decide.mjs`: yes, later or no, each with its reason. Tell it nothing about who had the idea. Only a yes goes on. On Mondays it looks at the whole plan (`decide.mjs all`).
 7. `node tools/campaign.mjs status ready <ids>` → push. Then **Haklar ve Güvenlik**, posts and stories: a separate subagent (`haklar-guvenlik`) that did not make the item. Write its verdict into `gate`. No PASS → `draft` with `needs`,
    and one line in `lessons.md` under "From the rights gate" if another desk could make the same mistake.
