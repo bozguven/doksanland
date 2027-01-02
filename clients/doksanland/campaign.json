@@ -8334,11 +8334,9 @@
       "channel": "instagram",
       "format": "reel",
       "mode": "auto",
-      "status": "draft",
+      "status": "approved",
       "credit": null,
-      "needs": [
-        "Somebody looks at the profile of the owner in the app: does it say 'no repost'?"
-      ],
+      "needs": [],
       "id": "N153",
       "date": "2027-01-07",
       "time": "12:43",
@@ -8374,7 +8372,7 @@
         ],
         "why": "short and calm, below her so that the board stays visible"
       },
-      "notes": "Pick 131, wish as a list: this video, a line like \"how I entered 2027\". Her own English text is cut away by the crop; only the part without a child in the picture. Editor yes and rights gate pass on 1 January for the cut from second 6; only the profile is open. Owner profile looked 2 Jan 2027: clean (no 'no repost' in the bio or the post; the post names no other filmer; bio gives a contact mail only).",
+      "notes": "Pick 131, wish as a list: this video, a line like \"how I entered 2027\". Her own English text is cut away by the crop; only the part without a child in the picture. Editor yes and the gate of 2 January looked at the 12 second cut from second 0; only the profile is open. Owner profile looked 2 Jan 2027: clean (no 'no repost' in the bio or the post; the post names no other filmer; bio gives a contact mail only).",
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
@@ -8382,7 +8380,10 @@
         "why": "You see the board and the whole ride now, 12 seconds instead of 6, and no child is in the picture.",
         "of": "1pq6kj4"
       },
-      "approval": null,
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2027-01-02T11:45:00+03:00"
+      },
       "moved": [
         {
           "from": "2027-01-02 11:27",
@@ -8390,7 +8391,13 @@
           "on": "2027-01-02T06:55",
           "why": "owner's profile not looked at yet"
         }
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2027-01-02T11:45:00+03:00",
+        "note": "Owner's profile looked at on 2 January, clean; the 12 second cut from second 0 looked at again, no recognisable child; music test OK on 2 January; 7 January fits."
+      }
     },
     {
       "channel": "instagram",
@@ -8619,13 +8626,11 @@
       "channel": "instagram",
       "format": "reel",
       "mode": "auto",
-      "status": "draft",
+      "status": "approved",
       "credit": null,
       "own_sound": true,
       "star": "insan",
-      "needs": [
-        "Somebody looks at the profile of the owner in the app: does it say 'no repost'?"
-      ],
+      "needs": [],
       "id": "N156",
       "date": "2027-01-04",
       "time": "15:47",
@@ -8671,7 +8676,17 @@
         "over": "waiting until the year is forgotten",
         "of": "1xbd5z6"
       },
-      "person": "Eser Yenenler, İbrahim Büyükak"
+      "person": "Eser Yenenler, İbrahim Büyükak",
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2027-01-02T11:45:00+03:00",
+        "note": "Owner's profile looked at on 2 January, clean; owner, show and TV8 named, real studio sound, no recognisable child in the 14.3 second cut."
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2027-01-02T11:45:00+03:00"
+      }
     },
     {
       "channel": "instagram",
