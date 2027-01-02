@@ -8900,8 +8900,8 @@
       "time": "19:23",
       "desk": "gundem",
       "format": "post",
-      "title": "Dalgıç: “Kim kırdı bunu?” Balık: “Ben geldiğimde kırıktı.” (Kekova batığı, gerçek fotoğraf)",
-      "caption_tr": "bbc 2026’nın en önemli yedi bilimsel keşfini seçti, liste kekova batığıyla başlıyor.\nbalık ifadesini değiştirmiyor.\n\nFotoğraf: Akdeniz Üniversitesi\nKaynak: Akdeniz Üniversitesi, Hürriyet, Diken",
+      "title": "4.400 yıl sonra ilk misafir. Balık: “Haber verseydiniz ortalığı toplardım.” (Kekova batığı, gerçek fotoğraf)",
+      "caption_tr": "bbc 2026’nın en önemli yedi bilimsel keşfini seçti, liste kekova batığıyla başlıyor.\n\nFotoğraf: Akdeniz Üniversitesi\nKaynak: Akdeniz Üniversitesi, Hürriyet, Diken",
       "visuals": [
         "n162-1"
       ],
@@ -8909,7 +8909,7 @@
       "mode": "auto",
       "credit": null,
       "needs": [
-        "Bertuğ’s yes for the new joke"
+        "Bertuğ picks one of three versions: n162-1 lionfish, n162-2 robot vacuum, n162-3 name tag"
       ],
       "status": "draft",
       "star": "esya",
@@ -8936,7 +8936,7 @@
         ],
         "why": "diver and lionfish beside a broken jar: two speech bubbles make the scene; wide photo kept sharp (not stretched) with water above it"
       },
-      "notes": "Bertuğ, 2 Jan 2027, on the first version (museum label, “Annem görse: Bunun kapağı nerede?”): not funny, try something else and play with the picture. This is the second version, held until his yes. Lines tried: 1) this one. 2) “4.700 yıl denizde kalmış. Annem: Atma, yoğurt koyarız.” 3) “Dünyanın en eski batığında yayık olabilirmiş. Peyniri evden götürmüşler.” The BBC article itself could not be opened (https://www.bbc.com/news/articles/cwlym70y08n7o). The university's gallery has no captions: nothing says that the jar in the photo is the churn, so we don't either. The cargo may also have been wine: left out on purpose.",
+      "notes": "Bertuğ said no to the lid line and to “Kim kırdı bunu?” (2 Jan 2027). n162-2 and n162-3 are the other two versions; if one of them is picked, point visuals at it, and for n162-2 say in the caption that it is the excavation robot. The BBC article itself could not be opened (https://www.bbc.com/news/articles/cwlym70y08n7o). The university's gallery has no captions: nothing says that the jar in the photo is the churn, so we don't either. The cargo may also have been wine: left out on purpose.",
       "approval": null
     }
   ]

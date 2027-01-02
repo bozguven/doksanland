@@ -2073,7 +2073,7 @@
   "photo2": "bardak-kedi",
   "text2": "Henüz\niçmemiş olan",
   "focus2": "100% 62%",
-  "zoom2": 2.0
+  "zoom2": 2
  },
  {
   "id": "n129-1",
@@ -2575,23 +2575,38 @@
   "lower": 900,
   "ground": "linear-gradient(180deg,#06346e 0,#0a78cc 45%)",
   "focus": "45% 50%",
-  "head": "Antalya’da 4.400 yıllık batık.",
+  "head": "4.400 yıl sonra ilk misafir.",
   "type": "balon",
   "bubbles": [
    {
-    "t": "Kim kırdı bunu?",
-    "x": 7,
-    "y": 34,
-    "w": 48,
-    "tail": "bl"
-   },
-   {
-    "t": "Ben geldiğimde kırıktı.",
-    "x": 47,
-    "y": 82.5,
-    "w": 47,
-    "tail": "tl"
+    "t": "Haber verseydiniz\nortalığı toplardım.",
+    "x": 10,
+    "y": 76,
+    "w": 60,
+    "tail": "tr"
    }
   ]
+ },
+ {
+  "id": "n162-2",
+  "format": "post",
+  "photo": "kekova-robot",
+  "lower": 900,
+  "ground": "linear-gradient(180deg,#06346e 0,#0a78cc 45%)",
+  "focus": "32% 50%",
+  "head": "Robot süpürge 4.400 yıllık batığa inmiş.",
+  "text": "Bizimki terliği geçemiyor.",
+  "type": "etiket"
+ },
+ {
+  "id": "n162-3",
+  "format": "post",
+  "photo": "kekova-etiket",
+  "lower": 900,
+  "ground": "linear-gradient(180deg,#06346e 0,#0a78cc 45%)",
+  "focus": "60% 50%",
+  "head": "4.400 yıl denizde durmuş.",
+  "text": "İlk gelen üstüne\nadını yazmış.",
+  "type": "etiket"
  }
 ]

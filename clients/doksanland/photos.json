@@ -1327,7 +1327,10 @@
    "page": "https://www.instagram.com/p/DdRjuWvjlr_/",
    "found": "https://www.fanatik.com.tr/en/mohamed-salahs-tour-of-trabzon-2637813",
    "file": "share-salah-tas-hd.jpg",
-   "still": { "clip": "share-salah-hd-3.jpg", "crop": "1176:1470:1050:1791" },
+   "still": {
+    "clip": "share-salah-hd-3.jpg",
+    "crop": "1176:1470:1050:1791"
+   },
    "shows": "Mohamed Salah smiles on a stone path in the forest, light blue T-shirt and cap",
    "people": "Mohamed Salah; one passer-by from behind"
   },
@@ -1443,6 +1446,32 @@
    "shows": "a diver with a red mask looks at a broken clay jar in the rock, a lionfish in front of it",
    "people": "one adult diver behind a mask, not recognisable",
    "checked": "2027-01-02"
+  },
+  "kekova-robot": {
+   "source": "shared",
+   "owner": "Akdeniz Üniversitesi",
+   "by": "Akdeniz Üniversitesi",
+   "license": "none (share rule)",
+   "page": "https://akdeniz.edu.tr/tr/haber/akdeniz_universitesinden_dunya_arkeoloji_tarihine_gececek_kesif-4477",
+   "original": "https://webis.akdeniz.edu.tr/uploads/1/contentGallery/4477/0ed21439-0ec5-44bc-aa36-1fd799cddcbe.jpeg",
+   "occasion": "excavation of the Early Bronze Age wreck off Kekova, published by the university on 15 October 2026 without captions or photographer",
+   "shows": "the excavation robot and its suction pipe on the sand beside the wreck site",
+   "people": "none",
+   "checked": "2027-01-02",
+   "url": "https://webis.akdeniz.edu.tr/uploads/1/contentGallery/4477/0ed21439-0ec5-44bc-aa36-1fd799cddcbe.jpeg"
+  },
+  "kekova-etiket": {
+   "source": "shared",
+   "owner": "Akdeniz Üniversitesi",
+   "by": "Akdeniz Üniversitesi",
+   "license": "none (share rule)",
+   "page": "https://akdeniz.edu.tr/tr/haber/akdeniz_universitesinden_dunya_arkeoloji_tarihine_gececek_kesif-4477",
+   "original": "https://webis.akdeniz.edu.tr/uploads/1/contentGallery/4477/26cef9ac-7afb-455b-8081-32aabea24f07.jpeg",
+   "occasion": "excavation of the Early Bronze Age wreck off Kekova, published by the university on 15 October 2026 without captions or photographer",
+   "shows": "a diver works with the suction pipe beside a jar that carries a paper finds label",
+   "people": "one adult diver in profile, not recognisable",
+   "checked": "2027-01-02",
+   "url": "https://webis.akdeniz.edu.tr/uploads/1/contentGallery/4477/26cef9ac-7afb-455b-8081-32aabea24f07.jpeg"
   }
  }
 }
