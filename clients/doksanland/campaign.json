@@ -6872,7 +6872,7 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-29T09:05:00Z"
@@ -6910,6 +6910,16 @@
         "at": "2027-01-01T21:46Z",
         "why": "Time to read the line, look at the empty stare and wait with the loading wheel. The waiting is the joke.",
         "of": "r9pmy6"
+      },
+      "attempts": {
+        "instagram_reel": 1
+      },
+      "published": {
+        "instagram_reel": {
+          "id": "17869834209692713",
+          "at": "2027-01-02T10:49:58.884Z",
+          "sound": "MUSIC"
+        }
       }
     },
     {
