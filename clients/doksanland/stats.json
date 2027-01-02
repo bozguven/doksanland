@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T14:11:43.803Z",
+ "at": "2027-01-02T14:41:37.024Z",
  "followers": 15,
- "posts_count": 38,
+ "posts_count": 39,
  "account": {
   "d7": {
-   "views": 4198,
+   "views": 4212,
    "reach": 1211,
    "accounts_engaged": 27,
    "total_interactions": 395,
@@ -13,7 +13,7 @@
    "saves": 22
   },
   "d30": {
-   "views": 5421,
+   "views": 5435,
    "reach": 1567,
    "accounts_engaged": 33,
    "total_interactions": 545,
@@ -23,8 +23,8 @@
   },
   "who": {
    "views": {
-    "FOLLOWER": 2897,
-    "NON_FOLLOWER": 2524
+    "NON_FOLLOWER": 2534,
+    "FOLLOWER": 2901
    },
    "reach": {
     "NON_FOLLOWER": 1562,
@@ -117,8 +117,8 @@
   {
    "day": "2027-01-02",
    "followers": 15,
-   "posts": 38,
-   "views": 271,
+   "posts": 39,
+   "views": 285,
    "reach": 111,
    "interactions": 23,
    "visits": 20
@@ -129,18 +129,30 @@
  },
  "posts": [
   {
+   "item": "N145",
+   "permalink": "https://www.instagram.com/p/Dhsm8vtDaBd/",
+   "type": "IMAGE",
+   "at": "2027-01-02T14:37:52+0000",
+   "likes": 0,
+   "comments": 0,
+   "reach": 0,
+   "views": 0,
+   "shares": 0,
+   "saves": 0
+  },
+  {
    "item": "N125",
    "permalink": "https://www.instagram.com/reel/DhsM04YzHL5/",
    "type": "VIDEO",
    "at": "2027-01-02T10:49:47+0000",
-   "likes": 6,
+   "likes": 7,
    "comments": 0,
    "reach": 110,
-   "views": 141,
+   "views": 150,
    "shares": 1,
    "saves": 0,
-   "watch": 4.5,
-   "skip": 79.1
+   "watch": 4.6,
+   "skip": 77.7
   },
   {
    "item": "N103",
@@ -150,7 +162,7 @@
    "likes": 6,
    "comments": 0,
    "reach": 9,
-   "views": 49,
+   "views": 54,
    "shares": 6,
    "saves": 0
   },
@@ -671,7 +683,7 @@
   },
   "N59": {
    "at": "2027-01-02T12:52:09+0000",
-   "reach": 7,
+   "reach": 8,
    "views": 13,
    "shares": 0,
    "replies": 0

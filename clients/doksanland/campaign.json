@@ -7989,7 +7989,7 @@
       "channel": "instagram",
       "format": "post",
       "mode": "auto",
-      "status": "approved",
+      "status": "published",
       "credit": null,
       "needs": [],
       "id": "N145",
@@ -8042,6 +8042,15 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2027-01-01T20:24:00Z"
+      },
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "17912664774340836",
+          "at": "2027-01-02T14:37:55.145Z"
+        }
       }
     },
     {
