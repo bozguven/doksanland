@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T00:42:18.907Z",
+ "at": "2027-01-02T01:11:00.483Z",
  "followers": 14,
  "posts_count": 36,
  "account": {
@@ -23,12 +23,12 @@
   },
   "who": {
    "views": {
-    "NON_FOLLOWER": 2378,
-    "FOLLOWER": 2767
+    "FOLLOWER": 2767,
+    "NON_FOLLOWER": 2378
    },
    "reach": {
-    "NON_FOLLOWER": 1438,
-    "FOLLOWER": 12
+    "FOLLOWER": 12,
+    "NON_FOLLOWER": 1438
    }
   }
  },
@@ -110,7 +110,7 @@
    "followers": 14,
    "posts": 36,
    "views": 269,
-   "reach": 13,
+   "reach": 14,
    "interactions": 27,
    "visits": 21
   },
@@ -132,7 +132,7 @@
    "likes": 2,
    "comments": 0,
    "reach": 7,
-   "views": 30,
+   "views": 31,
    "shares": 0,
    "saves": 0
   },
