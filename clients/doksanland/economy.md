@@ -38,7 +38,7 @@ Never Haiku for anything that is published or checked.
 2. Never open `campaign.json`, `photos.json`, `visuals.json`, `ai.json`, `clips.json`, `lessons-archive.md` or radar.json whole. `node tools/shift.mjs item <id>`, the tools, `grep`.
 3. Read a file once. Long output: `| cut -c1-200`, `| head`, `| tail`. Independent commands go into one call.
 4. Pictures: a contact sheet first, then the one that matters at full size. Before something goes out each picture is still opened by itself.
-5. At most one editor and one gate a shift, with everything together; corrections go back to the same helper. No other helpers, except `mizah` for the lines when the shift runs on Sonnet, and `analitik` on Mondays.
+5. At most one editor and one gate a shift, with everything together; corrections go back to the same helper. **When the shift runs on Sonnet, it does not make the visible work itself:** lines go to `mizah`, the creators' picks to `oneri`/`konuk`, pictures to `tasarim`, Reels to `video`, AI pictures to `yapay` (all Opus), each at most once a shift with all its items. No other helpers, except `analitik` on Mondays.
 6. `db_get` always with `as_file: true`. One sync, at the end.
 7. Waiting for a GitHub job: one command that waits (`until …; do sleep 20; done` with a limit), never look every few seconds.
 8. Stop when the work is done. "Nothing today" is a good shift.
