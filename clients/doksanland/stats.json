@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T15:41:26.602Z",
+ "at": "2027-01-02T15:43:23.171Z",
  "followers": 15,
  "posts_count": 39,
  "account": {
@@ -27,8 +27,8 @@
     "FOLLOWER": 2942
    },
    "reach": {
-    "NON_FOLLOWER": 1562,
-    "FOLLOWER": 13
+    "FOLLOWER": 13,
+    "NON_FOLLOWER": 1562
    }
   }
  },
@@ -148,7 +148,7 @@
    "likes": 7,
    "comments": 0,
    "reach": 110,
-   "views": 151,
+   "views": 152,
    "shares": 2,
    "saves": 0,
    "watch": 5.1,
@@ -684,7 +684,7 @@
   "N59": {
    "at": "2027-01-02T12:52:09+0000",
    "reach": 8,
-   "views": 14,
+   "views": 17,
    "shares": 0,
    "replies": 0
   }
