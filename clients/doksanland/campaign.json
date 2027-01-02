@@ -1256,7 +1256,8 @@
           "on": "2026-12-27T22:23",
           "why": "The sign is still the best way to tell the lunch question, but we made a joke about the same question on 25 December. Three weeks later, at lunch on a working day, it is fresh again."
         }
-      ]
+      ],
+      "stock": true
     },
     {
       "id": "N05",
@@ -2974,7 +2975,8 @@
           "on": "2026-12-29T09:00",
           "why": "Timeless; makes room for the car mirror"
         }
-      ]
+      ],
+      "stock": true
     },
     {
       "id": "N36",
@@ -4836,7 +4838,8 @@
           "on": "2026-12-27T22:19",
           "why": "The receipt about the long goodbye is good, but the tea Reel of 27 December told the same joke. More than two weeks later it is fresh again."
         }
-      ]
+      ],
+      "stock": true
     },
     {
       "id": "N72",
@@ -5913,7 +5916,8 @@
           "on": "2027-01-01T22:42",
           "why": "takes the place of N90, which Bertuğ stopped: an object, no cat and no father on the days beside it"
         }
-      ]
+      ],
+      "stock": true
     },
     {
       "id": "N105",
@@ -6408,7 +6412,7 @@
     },
     {
       "id": "N118",
-      "date": "2027-01-08",
+      "date": "2027-01-11",
       "time": "12:37",
       "desk": "sanat",
       "channel": "instagram",
@@ -6464,6 +6468,12 @@
           "to": "2027-01-08 12:37",
           "on": "2026-12-29T09:00",
           "why": "A timeless painting; its Saturday place goes to the cat of the second chooser"
+        },
+        {
+          "from": "2027-01-08 12:37",
+          "to": "2027-01-11 12:37",
+          "on": "2027-01-02T06:55",
+          "why": "8 January had four; a timeless painting goes to a thin day"
         }
       ]
     },
@@ -6752,7 +6762,7 @@
     },
     {
       "id": "N124",
-      "date": "2027-01-06",
+      "date": "2027-01-15",
       "time": "14:27",
       "desk": "sanat",
       "format": "post",
@@ -6797,7 +6807,15 @@
         "by": "haklar-guvenlik",
         "at": "2026-12-29T07:26:02Z",
         "note": "Museum page opened: Gustave Caillebotte (died 1894), Portrait of a Man, 1880, public domain, open access. Cropped only, no text in the picture, artist and museum in the caption. The line is a general home talk, no claim about the sitter."
-      }
+      },
+      "moved": [
+        {
+          "from": "2027-01-06 14:27",
+          "to": "2027-01-15 14:27",
+          "on": "2027-01-02T06:55",
+          "why": "6 January had four made posts; a timeless painting goes to a thin day"
+        }
+      ]
     },
     {
       "id": "N125",
@@ -7067,7 +7085,8 @@
           "on": "2026-12-29T10:35",
           "why": "three animals in three days, the cup can wait"
         }
-      ]
+      ],
+      "stock": true
     },
     {
       "id": "N129",
@@ -8304,8 +8323,8 @@
         "Somebody looks at the profile of the owner in the app: does it say 'no repost'?"
       ],
       "id": "N153",
-      "date": "2027-01-02",
-      "time": "11:27",
+      "date": "2027-01-07",
+      "time": "12:43",
       "desk": "oneri",
       "pick": 131,
       "title": "2027’ye girişim. (havalimanında kaykay)",
@@ -8346,7 +8365,15 @@
         "why": "You see the board and the whole ride now, 12 seconds instead of 6, and no child is in the picture.",
         "of": "1pq6kj4"
       },
-      "approval": null
+      "approval": null,
+      "moved": [
+        {
+          "from": "2027-01-02 11:27",
+          "to": "2027-01-07 12:43",
+          "on": "2027-01-02T06:55",
+          "why": "owner's profile not looked at yet"
+        }
+      ]
     },
     {
       "channel": "instagram",
@@ -8628,6 +8655,109 @@
         "of": "1xbd5z6"
       },
       "person": "Eser Yenenler, İbrahim Büyükak"
+    },
+    {
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "id": "N157",
+      "date": "2027-01-05",
+      "time": "09:38",
+      "desk": "konuk",
+      "pick": 135,
+      "format": "post",
+      "title": "“2026 hedeflerim” listesini açıp başlığını “2027” yapan ben. (sırıtan yavru köpek)",
+      "caption_tr": "maddeler gayet iyi durumda. hiç kullanılmamış.\n\nFotoğraf: Vanserline Vandenberg / Pexels",
+      "visuals": [
+        "n157-1"
+      ],
+      "star": "hayvan",
+      "send_to": "the friend who makes the same list every January",
+      "subjects": [
+        "yeni yıl kararları",
+        "köpek"
+      ],
+      "hook": "first days of January, last year's list gets a new title",
+      "sources": [],
+      "notes": "Wish, made as asked: similar content, her sentence kept (in Turkish), the picture a sweet dog."
+    },
+    {
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "id": "N159",
+      "date": "2027-01-05",
+      "time": "11:38",
+      "desk": "hikaye",
+      "format": "story",
+      "title": "Salı, 11:38. “Öğlen ne yiyoruz?” (boş tabak)",
+      "visuals": [
+        "s159"
+      ],
+      "star": "esya",
+      "subjects": [
+        "öğle yemeği"
+      ]
+    },
+    {
+      "id": "N160",
+      "date": "2027-01-05",
+      "time": "21:26",
+      "desk": "gundem",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for today's talk",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "id": "N161",
+      "date": "2027-01-07",
+      "time": "22:12",
+      "desk": "trend",
+      "channel": "instagram",
+      "format": "open",
+      "mode": "auto",
+      "title": "Kept open for a trend",
+      "visuals": [],
+      "needs": [],
+      "status": "planned",
+      "approval": null
+    },
+    {
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "id": "N158",
+      "date": "2027-01-10",
+      "time": "11:47",
+      "desk": "konuk",
+      "pick": 136,
+      "format": "post",
+      "title": "Zombi istilasında apartman nasıl korunur? (koşu bantları, yapay zeka)",
+      "caption_tr": "“koşu bantlarını kapatmayınız.”\napartman yönetimi\n\nGörsel: yapay zeka",
+      "visuals": [
+        "n158-1"
+      ],
+      "star": "yer",
+      "send_to": "the friend who has a zombie plan",
+      "subjects": [
+        "zombi",
+        "apartman",
+        "koşu bandı"
+      ],
+      "hook": "January, treadmills everywhere",
+      "sources": [],
+      "notes": "Wish, made as asked: something like the shared post (how to protect your home in a zombie apocalypse, treadmills all around the house)."
     }
   ]
 }

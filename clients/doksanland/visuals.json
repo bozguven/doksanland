@@ -2542,5 +2542,30 @@
   "at": "top",
   "type": "etiket",
   "layer": "text"
+ },
+ {
+  "id": "n157-1",
+  "format": "post",
+  "look": "gonderi",
+  "photo": "pom-siritan",
+  "text": "“2026 hedeflerim” listesini açıp başlığını “2027” yapan ben.",
+  "focus": "50% 30%"
+ },
+ {
+  "id": "s159",
+  "focus": "64% 50%",
+  "format": "story",
+  "photo": "bos-tabak",
+  "text": "Salı, 11:38.\n“Öğlen ne yiyoruz?”\nKarar çıkmadı.",
+  "at": "top",
+  "type": "serif"
+ },
+ {
+  "id": "n158-1",
+  "format": "post",
+  "photo": "ai-zombi",
+  "text": "Zombi istilasında apartman\nnasıl korunur?",
+  "at": "top",
+  "type": "manset"
  }
 ]

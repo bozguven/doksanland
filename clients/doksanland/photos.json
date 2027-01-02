@@ -1393,6 +1393,39 @@
    "shows": "AI: a black and tan bulldog in a red winter sweater at the kitchen table, mouth full of green grapes",
    "people": "none",
    "checked": "2027-01-01"
+  },
+  "pom-siritan": {
+   "source": "pexels",
+   "id": 1619690,
+   "by": "Vanserline Vandenberg",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/pomeranian-puppy-1619690/",
+   "url": "https://images.pexels.com/photos/1619690/pexels-photo-1619690.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "a cream Pomeranian puppy squinting with a wide grin, red harness",
+   "people": "none",
+   "checked": "2027-01-02"
+  },
+  "bos-tabak": {
+   "source": "pexels",
+   "id": 39129712,
+   "by": "Maddy Freddie",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/photo/minimalist-white-plate-with-fork-on-table-39129712/",
+   "url": "https://images.pexels.com/photos/39129712/pexels-photo-39129712.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "shows": "an empty white plate with one fork on a white table, from above",
+   "people": "none",
+   "checked": "2027-01-02"
+  },
+  "ai-zombi": {
+   "source": "ai",
+   "by": "Doksanland",
+   "license": "AI picture made by us (MAI through Vercel AI Gateway)",
+   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/zombi-apartman-mai.jpg",
+   "prompt_id": "zombi-apartman",
+   "shows": "AI: an old apartment building ringed by treadmills, an orange cat on one",
+   "people": "none",
+   "checked": "2027-01-02"
   }
  }
 }

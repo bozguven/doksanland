@@ -978,8 +978,8 @@
    "n": 131,
    "day": "2027-01-01",
    "state": "idea",
-   "idea": "The woman who rolls into the new year with her suitcase; ready for 2 January, waits only for a look at the owner's profile",
-   "decided": "2027-01-01",
+   "idea": "Airport skateboard Reel N153 moved to 7 January: the owner profile is still not looked at",
+   "decided": "2027-01-02",
    "post": "N153"
   },
   {
@@ -1002,6 +1002,22 @@
    "state": "note",
    "idea": "Belongs to 133",
    "decided": "2027-01-01"
+  },
+  {
+   "n": 135,
+   "day": "2027-01-02",
+   "who": "konuk",
+   "state": "idea",
+   "idea": "Resolutions list retitled 2027 with a sweet dog: made as asked, draft N157 for 5 January, the editor decides",
+   "decided": "2027-01-02"
+  },
+  {
+   "n": 136,
+   "day": "2027-01-02",
+   "who": "konuk",
+   "state": "idea",
+   "idea": "Zombie defence with treadmills around the home: made as asked on a Turkish apartment block, AI picture, draft N158 for 10 January",
+   "decided": "2027-01-02"
   }
  ]
 }
