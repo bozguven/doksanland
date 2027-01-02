@@ -5823,7 +5823,7 @@
         "n103-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-28T01:22:00+03:00"
@@ -5864,7 +5864,16 @@
           "why": "takes the place of N129, which Bertuğ stopped"
         }
       ],
-      "gate_move": "2 Jan 2027, haklar-guvenlik: PASS for Saturday 2 January, 10:14, words and picture unchanged"
+      "gate_move": "2 Jan 2027, haklar-guvenlik: PASS for Saturday 2 January, 10:14, words and picture unchanged",
+      "attempts": {
+        "instagram_post": 1
+      },
+      "published": {
+        "instagram_post": {
+          "id": "17963786955260477",
+          "at": "2027-01-02T07:14:34.571Z"
+        }
+      }
     },
     {
       "id": "N104",
