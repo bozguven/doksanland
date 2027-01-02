@@ -149,14 +149,14 @@
  },
  "hours_from": "2027-01-02, six Turkish pages (workflow peers)",
  "hours_learn": {
-  "posts": 33,
+  "posts": 34,
   "needed": 30,
-  "reach": 1870,
+  "reach": 1880,
   "reach_needed": 3000,
   "each": 5,
   "count": {
    "07-11": 2,
-   "11-17": 15,
+   "11-17": 16,
    "17-21": 13,
    "21-24": 3
   }

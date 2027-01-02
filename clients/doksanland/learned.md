@@ -1,16 +1,16 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2027-01-02T12:11:07.544Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2027-01-02T12:41:19.409Z. Do not edit by hand: judgement goes into lessons.md.
 
-Posts old enough to count: 33. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
+Posts old enough to count: 34. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
-Middle post: 67.2 sends, 19.4 saves, 458.3 likes per 1,000 reached.
+Middle post: 66.9 sends, 14.3 saves, 451.4 likes per 1,000 reached.
 
 ## Desk
 
 | Desk | Posts | Sends | Saves | Reach | Trust |
 | --- | --- | --- | --- | --- | --- |
-| konuk | 2 | 925.3 | 35.7 | 13 | hint only |
+| konuk | 3 | 636.4 | 0.0 | 11 | hint only |
 | magazin | 4 | 439.4 | 69.3 | 11 | hint only |
 | trend | 5 | 428.6 | 71.4 | 11 | fair |
 | yapay | 2 | 76.0 | 35.7 | 115 | hint only |
@@ -26,7 +26,7 @@ Middle post: 67.2 sends, 19.4 saves, 458.3 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | carousel | 6 | 514.3 | 69.0 | 14 | fair |
 | reel | 9 | 64.2 | 8.4 | 110 | fair |
-| post | 18 | 31.2 | 44.6 | 12 | good |
+| post | 19 | 18.7 | 41.7 | 11 | good |
 
 ## Look
 
@@ -35,7 +35,7 @@ Middle post: 67.2 sends, 19.4 saves, 458.3 likes per 1,000 reached.
 | cumle | 1 | 727.3 | 90.9 | 11 | hint only |
 | ozet | 1 | 600.0 | 100.0 | 10 | hint only |
 | grafik | 1 | 333.3 | 47.6 | 21 | hint only |
-| foto | 14 | 323.7 | 66.7 | 14 | good |
+| foto | 15 | 230.8 | 66.7 | 14 | good |
 | duyuru | 1 | 100.0 | 0.0 | 10 | hint only |
 | klip | 9 | 64.2 | 8.4 | 110 | fair |
 | bolu | 1 | 43.6 | 1.9 | 527 | hint only |
@@ -50,9 +50,9 @@ Middle post: 67.2 sends, 19.4 saves, 458.3 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | film | 1 | 1214.3 | 71.4 | 14 | hint only |
 | karisik | 2 | 572.7 | 45.5 | 11 | hint only |
-| etiket | 2 | 322.3 | 0.0 | 67 | hint only |
 | manset | 1 | 81.8 | 0.0 | 110 | hint only |
 | duz | 13 | 67.2 | 41.7 | 15 | good |
+| etiket | 3 | 8.2 | 0.0 | 11 | hint only |
 | altyazi | 3 | 8.1 | 0.0 | 12 | hint only |
 | serif | 1 | 0.0 | 19.4 | 103 | hint only |
 
@@ -62,7 +62,7 @@ Middle post: 67.2 sends, 19.4 saves, 458.3 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | insan | 10 | 116.7 | 0.9 | 14 | fair |
 | yazi | 7 | 100.0 | 83.3 | 11 | fair |
-| hayvan | 9 | 67.2 | 71.4 | 14 | fair |
+| hayvan | 10 | 65.7 | 56.5 | 14 | fair |
 | yer | 2 | 40.9 | 9.7 | 107 | hint only |
 | esya | 5 | 18.7 | 4.7 | 15 | fair |
 
@@ -78,7 +78,7 @@ Middle post: 67.2 sends, 19.4 saves, 458.3 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | shared photo | 3 | 500.0 | 0.0 | 12 | hint only |
 | shared video | 1 | 100.0 | 0.0 | 10 | hint only |
-| ours | 27 | 67.2 | 41.7 | 14 | good |
+| ours | 28 | 66.9 | 33.7 | 14 | good |
 | TV, series, film, match | 2 | 25.9 | 0.9 | 325 | hint only |
 
 ## Music
@@ -102,7 +102,7 @@ Middle post: 67.2 sends, 19.4 saves, 458.3 likes per 1,000 reached.
 | 07-11 | 2 | 815.5 | 56.5 | 19 | hint only |
 | 21-24 | 3 | 100.0 | 90.9 | 11 | hint only |
 | 17-21 | 13 | 81.8 | 8.6 | 21 | good |
-| 11-17 | 15 | 8.2 | 9.2 | 12 | good |
+| 11-17 | 16 | 4.1 | 5.5 | 12 | good |
 
 ## Reels: how long people stay
 
