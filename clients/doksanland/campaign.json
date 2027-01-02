@@ -8113,7 +8113,7 @@
       "credit": null,
       "needs": [],
       "id": "N147",
-      "date": "2027-01-03",
+      "date": "2027-01-10",
       "time": "11:08",
       "desk": "konuk",
       "pick": 124,
@@ -8127,7 +8127,8 @@
       "send_to": "the friend who starts the diet on Monday",
       "subjects": [
         "yeni yıl",
-        "kilo"
+        "kilo",
+        "hastane"
       ],
       "sources": [],
       "design": {
@@ -8145,6 +8146,12 @@
           "to": "2027-01-03 11:08",
           "on": "2027-01-01T20:19",
           "why": "Sunday late morning, the first look back at the week; stands between two photo posts"
+        },
+        {
+          "from": "2027-01-03 11:08",
+          "to": "2027-01-10 11:08",
+          "on": "2027-01-02T13:49",
+          "why": "three days after the Erzurum bus accident the hospital line can hurt; on 10 January the first full week is just over"
         }
       ],
       "decision": {
