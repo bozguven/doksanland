@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2027-01-02T09:11:00.277Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2027-01-02T09:41:21.553Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 32. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -118,7 +118,7 @@ Watched = average seconds, replays count. Gone = share who swiped away in the fi
 | N16 “Biz yavaştan kalkalım.” “Çayı yeni demledim.” | 115 | 4.4 s | 70.3% |
 | N23 İstanbul'da kar yağan tek yer: WhatsApp | 103 | 3.9 s | 69.5% |
 | N13 Öğle yemeğine çıkan ekip | 109 | 3.8 s | 77.4% |
-| N57 Dayım: “Ben hiç oynamam.” İki şarkı sonra: (Tom Hiddleston, Chuck'ın Hayatı) | 123 | 3.7 s | 63.5% |
+| N57 Dayım: “Ben hiç oynamam.” İki şarkı sonra: (Tom Hiddleston, Chuck'ın Hayatı) | 123 | 3.7 s | 63.8% |
 
 ## Best
 
