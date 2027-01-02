@@ -348,6 +348,14 @@
     "seedream"
    ],
    "prompt": "Candid phone photograph, a stocky black and tan English bulldog sits on a wooden kitchen chair at the table like a person and looks straight into the camera, completely serious, slightly worried. Its mouth and cheeks are stuffed full of green grapes, five big green grapes are visible between its lips. It wears a red knitted winter sweater with white snowflakes. Warm kitchen light, blurred kitchen behind it. Serious realistic photography, natural colours, slight film grain. No text, no letters, no logos. Vertical composition 4:5"
+  },
+  {
+   "id": "zombi-apartman",
+   "models": [
+    "mai",
+    "flux"
+   ],
+   "prompt": "Documentary photograph, 35mm, overcast daylight, slight grain. An ordinary old four storey apartment building in an Istanbul neighbourhood with balconies and laundry, seen from the street. The pavement and the whole front of the entrance door are completely surrounded by dozens of gym treadmills standing side by side in a half circle, all with their running belts pointing away from the door toward the viewer, so anyone who steps on one walks in place and never reaches the door. One orange street cat sits calmly on the nearest treadmill. The upper third of the picture is plain grey sky. Plain unmarked surfaces, the street is empty of people."
   }
  ]
 }

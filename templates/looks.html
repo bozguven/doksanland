@@ -154,6 +154,7 @@
 .gonderi .hd{display:flex;align-items:center;gap:26px;margin-bottom:44px}.gonderi .av{width:128px;height:128px;border-radius:50%;background:#2b1055;display:grid;place-items:center}.gonderi .av i{width:102px;height:102px;border-radius:50%;background:#ffd23f;color:#2b1055;font:900 27px/.95 Archivo;display:grid;place-items:center;text-align:center;font-style:normal;transform:rotate(-6deg)}
 .gonderi .hd b{display:block;font:800 46px/1.1 Tel}.gonderi .hd span{font:400 36px/1.2 Tel;color:#666b74}
 .gonderi .pt>p{font:400 62px/1.3 Tel;letter-spacing:-.01em}
+.gonderi .pic{position:relative;height:640px;margin-top:40px;border-radius:28px;overflow:hidden}.gonderi .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 /* kutlama */
 .kutlama .ph{filter:saturate(1.5) contrast(1.05)}
 .kutlama .r{position:absolute;left:30px;right:30px;text-align:center}
@@ -193,7 +194,7 @@ const L={
  yilan:()=>{const S=[[4,5],[4,6],[4,7],[4,8],[4,9],[5,9],[6,9],[7,9],[8,9],[9,9],[10,9],[10,8],[10,7],[10,6],[10,5],[10,4]],g=(x)=>20+x*44,n=S.length;let d='';for(let y=0;y<13;y++)for(let x=0;x<16;x++)d+=`<circle cx="${g(x)}" cy="${g(y)}" r="3" fill="#d9dce2"/>`;
   S.forEach(([x,y],k)=>{d+=`<circle cx="${g(x)}" cy="${g(y)}" r="${k==n-1?19:13+k/5}" fill="#2f80ff" opacity="${.45+.55*k/(n-1)}"/>`});const[hx,hy]=S[n-1];d+=`<circle cx="${g(hx)-6}" cy="${g(hy)-3}" r="3.4" fill="#fff"/><circle cx="${g(hx)+6}" cy="${g(hy)-3}" r="3.4" fill="#fff"/><circle cx="${g(14)}" cy="${g(2)}" r="15" fill="#2f80ff"/>`;
   return `<h1>${e(c.title)}</h1><div class="ekr"><div class="say">${e(c.say)}</div><div class="wt">${e(c.wait)}</div><svg viewBox="0 0 700 560">${d}</svg></div>`},
- gonderi:()=>`<div class="pt"><div class="hd"><div class="av"><i>DOK\nSAN\nLAND</i></div><div><b>Doksanland</b><span>@doksanland</span></div></div><p>${e(c.text)}</p></div>`,
+ gonderi:()=>`<div class="pt"><div class="hd"><div class="av"><i>DOK\nSAN\nLAND</i></div><div><b>Doksanland</b><span>@doksanland</span></div></div><p>${e(c.text)}</p>${c.photo_url?`<div class="pic">${img(c.photo_url,c.focus,c.zoom)}</div>`:''}</div>`,
  kutlama:()=>`${img(c.photo_url,c.focus,c.zoom)}<div class="r r1">${e(c.top)}</div><div class="r r2"><span>${e(c.big)}</span></div><div class="r r3">${e(c.foot)}</div><div class="r r4">${e(c.sign)}</div>${wm('left:60px;bottom:40px;text-shadow:0 1px 8px #000a')}`};
 document.body.innerHTML=`<div class="card ${c.look} ${c.look==='ozet'&&!c.big?'bos':''} ${c.ground||'mavi'} ${c.look==='ozet'?'z'+(c.tone||1):c.look==='cumle'?'c'+(c.tone||1):''} ${c.side?'yan':''} ${c.head?'mit':''} ${c.look==='muze'?c.wall||'yesil':''}">${L[c.look]()}</div>`;
 Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode())]).then(()=>{
