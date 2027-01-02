@@ -1,8 +1,8 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2027-01-02T12:41:19.409Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2027-01-02T13:11:01.399Z. Do not edit by hand: judgement goes into lessons.md.
 
-Posts old enough to count: 34. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
+Posts old enough to count: 34. Followers: 15. "Sends" = shares per 1,000 people reached, the number that decides.
 
 Middle post: 66.9 sends, 14.3 saves, 451.4 likes per 1,000 reached.
 
@@ -111,14 +111,14 @@ Watched = average seconds, replays count. Gone = share who swiped away in the fi
 | Reel | Reach | Watched | Gone |
 | --- | --- | --- | --- |
 | N41 Hogwarts mektubunuz dağıtıma çıktı (baykuş) | 13 | 11.1 s | 39.1% |
-| N134 Babam: “Oradan vurulmaz.” Gol. “Ben size demiştim.” (Arda Güler, yılın golü) | 122 | 7.8 s | 40.9% |
-| N144 “Bir çay içip kalkarız” dediğimiz yer: (Dua Lipa, gerçek video) | 10 | 7.3 s | 64.7% |
+| N134 Babam: “Oradan vurulmaz.” Gol. “Ben size demiştim.” (Arda Güler, yılın golü) | 122 | 7.8 s | 40.6% |
+| N144 “Bir çay içip kalkarız” dediğimiz yer: (Dua Lipa, gerçek video) | 10 | 7.3 s | 61.1% |
 | N31 TDK 2026’nın kelimesini seçiyor. “Bizim adayımız: neyse.” (fok) | 119 | 6.5 s | 58.6% |
-| N37 Yarın yurt genelinde “seneye görüşürüz” şakası bekleniyor. | 110 | 5.3 s | 57.3% |
+| N37 Yarın yurt genelinde “seneye görüşürüz” şakası bekleniyor. | 110 | 5.3 s | 56.8% |
 | N16 “Biz yavaştan kalkalım.” “Çayı yeni demledim.” | 116 | 4.4 s | 70.5% |
 | N23 İstanbul'da kar yağan tek yer: WhatsApp | 103 | 3.9 s | 69.5% |
 | N13 Öğle yemeğine çıkan ekip | 109 | 3.8 s | 77.4% |
-| N57 Dayım: “Ben hiç oynamam.” İki şarkı sonra: (Tom Hiddleston, Chuck'ın Hayatı) | 123 | 3.7 s | 63.8% |
+| N57 Dayım: “Ben hiç oynamam.” İki şarkı sonra: (Tom Hiddleston, Chuck'ın Hayatı) | 123 | 3.7 s | 63.3% |
 
 ## Best
 
