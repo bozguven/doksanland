@@ -1,0 +1,1861 @@
+{
+ "at": "2027-01-02T16:16:01.682Z",
+ "health": {
+  "onedio-goygoy": "2 of 18",
+  "onedio-tv": "13 of 143",
+  "webtekno": "1 of 34",
+  "trends": "3 of 10",
+  "knowyourmeme": "0 of 7",
+  "upi-odd": "0 of 25",
+  "gnews": "21 of 34",
+  "goodnews": "5 of 50",
+  "bigumigu": "0 of 10",
+  "shiftdelete": "33 of 50",
+  "gnews-spor": "37 of 66",
+  "webrazzi": "0 of 20",
+  "trt-spor": "0 of 60",
+  "hurriyet": "34 of 67",
+  "hurriyet-spor": "31 of 89",
+  "trt": "3 of 60",
+  "sabah-spor": "9 of 10",
+  "sabah-magazin": "8 of 10",
+  "sabah": "4 of 10",
+  "hurriyet-magazin": "0 of 84",
+  "fotomac": "0 of 50",
+  "listelist": "2 of 10",
+  "aspor": "40 of 100",
+  "haberturk-spor": "19 of 30",
+  "haberturk": "67 of 100",
+  "cnnturk-spor": "24 of 35",
+  "cnnturk": "26 of 35",
+  "gnews-magazin": "29 of 63",
+  "milliyet": "3 of 20",
+  "x": "35 topics, 20 min old",
+  "trend reader": "25 min old"
+ },
+ "big": [
+  {
+   "title": "Galatasaray'dan Barış Alper Yılmaz için görüşme! Keçiörengücü'nden açıklama geldi...",
+   "also": "hurriyet-spor: Keçiörengücü Başkanı Sedat Tahiroğlu'ndan Barış Alper Yılmaz açıklaması: 'Dursun Özbek'e bir rakam söyledik!'",
+   "link": "https://www.sabah.com.tr/spor/futbol/2027/01/02/galatasaraydan-baris-alper-yilmaz-icin-gorusme-keciorengucunden-aciklama-geldi",
+   "voices": 7,
+   "pride": true,
+   "first": "2027-01-02T09:56:22.392Z",
+   "last": "2027-01-02T16:11:23.041Z"
+  },
+  {
+   "title": "Sevilen dizi yayın akışından çıkarıldı - Sözcü Gazetesi",
+   "also": "gnews-magazin: Sevilen oyuncu diziye veda etti: ''Yeraltı dünyasında fazla uzun yaşanmıyor malum'' - Sözcü Gazetesi",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRVIzX3lNV3VBNEF2a1R6TlNCaGJseVJUSU5pWC1hc2JKNVk2NVdtcHc3cGZwTWxkTy1rN01NMHFMNzl2bGI2R0psZEhPV1Z2dG00eVY1V20wY2ZBN2lLdFcwaDVTTXFEVWlMWDdSTmdjVUdSTGZsengtR0hOYVFYbQ?oc=5",
+   "voices": 7,
+   "pride": true,
+   "first": "2027-01-02T00:31:21.735Z",
+   "last": "2027-01-02T16:05:51.120Z"
+  },
+  {
+   "title": "Paolo Galbiati, Barcelona'nın başına geçti!",
+   "also": "aspor: Barcelona'da Paolo Galbiati dönemi! Tarihe geçen anlaşma imzalandı",
+   "link": "https://www.sabah.com.tr/spor/basketbol/2027/01/01/paolo-galbiati-barcelonanin-basina-gecti",
+   "voices": 4,
+   "pride": true,
+   "first": "2027-01-01T15:11:26.039Z",
+   "last": "2027-01-02T14:41:13.153Z"
+  },
+  {
+   "title": "Filenin Sultanları dünya devleri arasında! Yılın takımları oylamasında ilk 10'da",
+   "also": "haberturk-spor: Filenin Sultanları en iyiler arasında!",
+   "link": "https://www.aspor.com.tr/voleybol/2027/01/01/filenin-sultanlari-dunya-devleri-arasinda-yilin-takimlari-oylamasinda-ilk-10da",
+   "voices": 4,
+   "pride": true,
+   "first": "2027-01-01T19:15:55.332Z",
+   "last": "2027-01-01T22:11:15.303Z"
+  },
+  {
+   "title": "Honor, Yeni Telefonunu 300 Kez Düşürerek Guinness Dünya Rekoru Kırdı",
+   "also": "gnews: Honor, Yeni Telefonunu 300 Kez Düşürerek Guinness Dünya Rekoru Kırdı - Webtekno",
+   "link": "https://www.webtekno.com/honor-yeni-telefonu-guinness-dunya-rekoru-kirdi-h231634.html",
+   "voices": 3,
+   "pride": true,
+   "first": "2027-01-01T08:25:54.212Z",
+   "last": "2027-01-01T10:01:34.737Z"
+  },
+  {
+   "title": "fernando muslera",
+   "also": "sabah-spor: Fernando Muslera, Galatasaray’a geri dönecek mi? Fenerbahçe ve Lugano itirafı",
+   "link": "https://www.hurriyet.com.tr/sporarena/fernando-musleradan-fenerbahce-derbisi-itirafi-ayak-bilegime-attilar-43434709",
+   "voices": 8,
+   "pride": false,
+   "first": "2027-01-01T21:26:06.580Z",
+   "last": "2027-01-02T16:16:01.682Z"
+  },
+  {
+   "title": "61 yaşındaki ünlü sunucu \"Beni affedin\" deyip gerçeği açıkladı! Serap Paköz'ün kanser tedavisinde kritik eşik... - Sabah",
+   "also": "hurriyet: Kanser ile mücadele ediyordu... Ünlü sunucudan aylar sonra ilk paylaşım",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWE1ZR2hMZmdjV0xjZE1ZeU1yYjJBTnNoNjdHWnoyUXdveVpJLXBzejg4bmRScTZORUphZGR0bzdJNWx1UXpWcDlaSXVUUW5ueWpnc0xBbEg4ZkZyVXpMc2RDVDMxMXhKZll6OHlRWHRuU2FxZ0JDdlNKZEFZMmQ3QldxM0VLekxnU0NJdWlnQXNNc29uSWhmTHRoZk96YXR6dnl5QkJNTGhQUkZZVF9ReE9GNEdvUEF2RjJSbUdRUUljZmZGZEpfQnlkdHlDRHhqdS1MamZOZ3kxakRLQkhB0gHiAUFVX3lxTE8xY0MzU29Eal96T1duUzJ5ZHJqZ0VfQ0hsakNNU0pvR2JTTjNxcWplVlZsWlZNQ1owaTdRVGhyaW5yQ3hCSzJBLWFvUjQ3c1RuWE1kd2ZtN25rZHJGRmY5bXBPYzhCWlJiaEk0UWZPMDJucnl1Rm9ud2dMOEtqaktUaW5RRUp1aVFYMFV0cHJ4eHg4TG9ZQzJFSUxIM2tsV2pZWnh6QWlnRFZBb1lHUEJjaDNRMl9nLUJMU2xreWdJaWREN2EzVmg0RUJGMUp0UWJEM2FWYnk2a3VXdXJFODZlb1E?oc=5",
+   "voices": 7,
+   "pride": false,
+   "first": "2027-01-01T19:11:03.145Z",
+   "last": "2027-01-02T10:36:19.494Z"
+  },
+  {
+   "title": "Fenerbahçe’den orta saha çıkarması! Galatasaray ve Beşiktaş’ın eski yıldızları…",
+   "also": "aspor: Fenerbahçe'den transferde sürpriz hamle! 2 eski Beşiktaşlı, 1 eski Galatasaraylı gündemde",
+   "link": "https://www.sabah.com.tr/spor/futbol/2027/01/01/fenerbahceden-orta-saha-cikarmasi-galatasaray-ve-besiktasin-eski-yildizlari",
+   "voices": 6,
+   "pride": false,
+   "first": "2027-01-01T22:31:18.227Z",
+   "last": "2027-01-02T15:11:41.086Z"
+  },
+  {
+   "title": "Kojo Oppong: 'Süper Kupa’yı kazanmak istiyoruz!' - Hürriyet",
+   "also": "hurriyet: Kojo Oppong: 'Süper Kupa’yı kazanmak istiyoruz!'",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObkx2WnRIWXpmYWJpdEROM0FJUFBBZnd5UGlySEJKbFBqVV93MGkyREJVNFVuVXhIMGFiRXI3RG4ydHV1M2VfTGJaTzcxXzVzWS1NbS15RndzWlZvaEswVjUxUUJNZ0NrZlM3NlN5LVU0bUI2Y05nN1NLNzhCY1Q4dUd2TzFoX18tc1RUZkVETzBmSloy?oc=5",
+   "voices": 5,
+   "pride": false,
+   "first": "2027-01-01T17:11:03.964Z",
+   "last": "2027-01-02T14:06:17.238Z"
+  },
+  {
+   "title": "trabzonspor haberleri",
+   "also": "gnews: Richarlison, Trabzon'a vardı! - Hürriyet",
+   "link": "https://www.hurriyet.com.tr/sporarena/richarlison-trabzona-vardi-43434513",
+   "voices": 5,
+   "pride": false,
+   "first": "2027-01-01T16:11:20.252Z",
+   "last": "2027-01-02T04:06:08.003Z"
+  },
+  {
+   "title": "Acun Ilıcalı, O Ses Türkiye Yılbaşı Özel'in Yeni Yıla Girerken Ulaştığı Share'i Açıkladı",
+   "also": "onedio-tv: Acun Ilıcalı Ekrana Getirdi: Zehra Güneş 10 Yıl Önce O Ses Türkiye'ye Arkadaşı İçin Gelmiş!",
+   "link": "https://onedio.com/haber/acun-ilicali-o-ses-turkiye-yilbasi-ozel-in-yeni-yila-girerken-ulastigi-share-i-acikladi-1407389",
+   "voices": 5,
+   "pride": false,
+   "first": "2027-01-02T07:15:14.488Z",
+   "last": "2027-01-02T07:31:26.349Z"
+  },
+  {
+   "title": "Epic Games'in yılbaşı ücretsiz oyunu belli oldu! 31 Aralık - 1 Ocak - DonanımHaber",
+   "also": "shiftdelete: PAYDAY 3 Epic Games'te ücretsiz oldu",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcm9MTHA5ME81c3hsNmc1U2x5ak5FcXFQeC14TVl0dGFHZnZ3Z3pYQlZ0RV9LYW05cl9KUXNNbEsza2dYREs0ZVVSVGt6NXhKRnBUNGZZdjB5SGhxWVZCTXNKeEVxYkYzcEZiUXpsY08xcEViQk40eHdXTVlldnVGMWtWVEpieGNXNlJXeF9HRS1uWGtscElIbjZn?oc=5",
+   "voices": 4,
+   "pride": false,
+   "first": "2027-01-01T05:16:01.727Z",
+   "last": "2027-01-02T06:46:28.876Z"
+  },
+  {
+   "title": "2027'nin ilk bebeği Van'da dünyaya geldi - Cumhuriyet",
+   "also": "trt: 2027'nin ilk bebekleri dünyaya geldi",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUGF1WVhkdUdYaGtjQzF4UDJxY1BTQjJWSTRNSzhDSE1kSXJKQ0VEWTh0SmFrSlIxc2h3bHF5ZUpuS19GTUdYMFJYUFZmVEE4WEtsc3NTbzZjUG1NcUtBb3JFM3o1bUdPZkgzR1pPYVR0UmVGa05zaTFrSEEwYWVjcUVoaFBDTVNuR21EN0pIaw?oc=5",
+   "voices": 4,
+   "pride": false,
+   "first": "2027-01-01T06:41:14.304Z",
+   "last": "2027-01-01T06:41:14.304Z"
+  },
+  {
+   "title": "nicky hayen",
+   "also": "aspor: Kasımpaşa teknik direktörlük görevi için Nicky Hayen ile görüşmelere başladı",
+   "link": "https://www.hurriyet.com.tr/sporarena/kasimpasa-nicky-hayen-ile-gorusmelere-basladi-43434445",
+   "voices": 4,
+   "pride": false,
+   "first": "2027-01-01T11:36:08.632Z",
+   "last": "2027-01-01T16:55:57.790Z"
+  },
+  {
+   "title": "BBC’nin 2026 yılının en önemli 7 bilimsel keşfi listesinde ilk sırada Türkiye var!",
+   "also": "trt: Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde zirvede",
+   "link": "https://www.hurriyet.com.tr/gundem/bbcnin-2026-yilinin-en-onemli-7-bilimsel-kesfi-listesinde-ilk-sirada-turkiye-var-43434432",
+   "voices": 4,
+   "pride": false,
+   "first": "2027-01-01T12:05:56.388Z",
+   "last": "2027-01-01T12:31:15.462Z"
+  },
+  {
+   "title": "Davie Selke resmen Union Berlin'de | Başakşehir tarihine geçmişti - Fanatik",
+   "also": "sabah-spor: Başakşehir'de Davie Selke ile yollar ayrıldı!",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbTViWE5tZWMwMmxpaVIxSHQ1S0prazM5dW51QVU4Y29XNEJmdm9tbFBzam14eHJwVmN6d051RDNWZUNYM3NBNmM4THVTV3Q4STZCbDNySlVfS2lVR2t4cDhVSkNkX05HQmtwVlJGTGRjLUpOUTVLT3ZVdkFsS0ZkRm1RSDd5d2VaYVJ5Si1NellLUExjTTZ2S3kyUFRtN2ROM3hDeWxQNzdkd1dW?oc=5",
+   "voices": 4,
+   "pride": false,
+   "first": "2027-01-01T20:16:00.297Z",
+   "last": "2027-01-02T15:55:57.441Z"
+  },
+  {
+   "title": "Emre Belözoğlu kararını verdi: Orta sahaya 3 yerli aday - NTVSpor",
+   "also": "gnews-spor: Emre Belözoğlu kararını verdi: Orta sahaya 3 yerli aday - NTVSpor",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbjRfTjQ1Mkl2YmNTNTFzUUFScEtZODg5emUwQndJNlRyQXU0TlBBbHdJU1JwczQ2dHVBX2J5bEVDUzBfdVRvUHFBT0c0ZmZDNFA2RVAzVmJoR1d2MEhqOGU1Q0JKZ2lDR3h2OFZuNHlpSkh1bm5ma0tUeC1tYU9mWUdLMThyT2NaakwxeEpmZlZkN09DX21yZjFpU2lnZXhT0gGmAUFVX3lxTE5QV2xvVXhJcklzMDQzaGtkbUZfdmdldHFsOGJIRG9VWld5b1djNUJ1SkpSdWNFampmdW9tTmhOc21pNzN3NDhYQXM2Sy1RUjdtOVNqc3ZSNmFEOUJTdFoxYWRuUGVucmppcDVsNUFWSVhHcUJMc25vUUs1SG5GbThIcmRPMi1jQmQtdS14US1yb0NpVFFhMURKRzA3UG9tMmttOU5IQUE?oc=5",
+   "voices": 4,
+   "pride": false,
+   "first": "2027-01-01T20:16:00.297Z",
+   "last": "2027-01-02T09:35:59.710Z"
+  },
+  {
+   "title": "kargolar bugün açık mı",
+   "also": "hurriyet: Bugün ne pişirsem diyenlere: Günün ev yemeği menüsü (2 Ocak 2027)",
+   "link": "https://www.hurriyet.com.tr/bilgi/galeri/bugun-hastaneler-tatil-mi-kapali-mi-yilbasinda-ve-1-ocakta-hastaneler-saglik-ocaklari-acik-mi-2027-yilbasi-calisma-saatleri-43434089",
+   "voices": 4,
+   "pride": false,
+   "first": "2027-01-02T06:51:11.426Z",
+   "last": "2027-01-02T07:21:10.192Z"
+  },
+  {
+   "title": "Hamal İlk Bölümüyle Zirveye Yerleşti, Taşacak Bu Deniz İkinci Oldu: 1 Ocak Cuma Reyting Sonuçları",
+   "also": "sabah-magazin: atv'den yeni yılın ilk zaferi! Hamal ilk bölümüyle tahtı kimseye bırakmadı! Reytinglerde zirvede",
+   "link": "https://onedio.com/haber/hamal-ilk-bolumuyle-zirveye-yerlesti-tasacak-bu-deniz-ikinci-oldu-1-ocak-cuma-reyting-sonuclari-1407425",
+   "voices": 4,
+   "pride": false,
+   "first": "2027-01-02T08:29:24.968Z",
+   "last": "2027-01-02T09:11:06.701Z"
+  },
+  {
+   "title": "Fenerbahçe’nin Norwich’e kiraladığı Musaba fırtına gibi esiyor!",
+   "also": "aspor: Fenerbahçe’nin Norwich’e kiraladığı Musaba, son 5 maçta 4 gol attı",
+   "link": "https://www.sabah.com.tr/spor/futbol/2027/01/02/fenerbahcenin-norwiche-kiraladigi-musaba-firtina-gibi-esiyor",
+   "voices": 4,
+   "pride": false,
+   "first": "2027-01-02T10:41:16.638Z",
+   "last": "2027-01-02T10:41:16.638Z"
+  },
+  {
+   "title": "Real Madrid’in yıldızı sezonu kapattı: Mourinho kötü haberi verdi - Sözcü Gazetesi",
+   "also": "hurriyet-spor: Real Madrid'de sakatlanan Endrick sezonu kapattı!",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdHhMaG9ncGJVUy1PMnFHajl6ZHhIUy1IbHlXWE12X2hYRWIwTjB5WEEyX3lSdzNaNHV1aXZQRGhUblQ2WDhlSDRsbjlkeFQyci1yOWZsekVMWUVoaC01dlJlbHNvTVNPRjVraDZNNUtZaW92Z3NZaGwwdlBlaWh2TlRleXFuNDJlMm1SOTAtZmo3WlRiaEZOZ2dLcVRqUQ?oc=5",
+   "voices": 4,
+   "pride": false,
+   "first": "2027-01-02T14:26:09.045Z",
+   "last": "2027-01-02T15:25:53.450Z"
+  },
+  {
+   "title": "Brighton, Manchester United'ı 4 golle yıktı!",
+   "also": "aspor: Brighton sahasında Manchester United'ı mağlup etti!",
+   "link": "https://www.sabah.com.tr/spor/futbol/2027/01/02/brighton-manchester-unitedi-4-golle-yikti",
+   "voices": 4,
+   "pride": false,
+   "first": "2027-01-02T15:35:52.714Z",
+   "last": "2027-01-02T15:51:26.267Z"
+  }
+ ],
+ "wakes": [
+  "2027-01-01T04:31:06.331Z",
+  "2027-01-01T04:35:50.543Z",
+  "2027-01-01T05:36:12.389Z",
+  "2027-01-01T06:16:21.848Z",
+  "2027-01-01T06:25:59.273Z",
+  "2027-01-01T06:50:53.195Z",
+  "2027-01-01T08:25:54.212Z",
+  "2027-01-01T09:25:59.939Z",
+  "2027-01-02T04:31:18.571Z",
+  "2027-01-02T10:01:38.152Z",
+  "2027-01-02T15:01:16.279Z"
+ ],
+ "wake_log": [
+  {
+   "at": "2026-12-30T09:26:01.559Z",
+   "why": [
+    "Trabzonspor Başkanı Ertuğrul Doğan'dan şampiyonluk açıklaması!",
+    "13 Reytinge Fırladı, Özetiyle Rakiplerini Geçti: 29 Aralık Salı Reyting Sonuçları"
+   ]
+  },
+  {
+   "at": "2026-12-31T04:31:34.996Z",
+   "why": [
+    "Our post N127 (2027-01-09) fits today: Apple’ın 20. Yıl Sürprizi: iPhone 20 Pro Daha Küçük",
+    "A post of @heterosavar runs 13 times above normal",
+    "Ediz Gürel, Dünya Satranç Şampiyonası'nda ikinci oldu"
+   ]
+  },
+  {
+   "at": "2026-12-31T04:35:58.535Z",
+   "why": [
+    "Ertuğrul Doğan'dan transfer açıklamaları: Önemli bir dünya yıldızını getirebiliriz",
+    "Kasımpaşa teknik direktörü Schreuder, Club Brugge’ün başına geçti",
+    "Gençlerbirliği'nden orta sahaya transfer"
+   ]
+  },
+  {
+   "at": "2026-12-31T04:41:23.967Z",
+   "why": [
+    "Büyükusta unvanlı Ediz Gürel, Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda finale yükse",
+    "Ertuğrul Doğan’dan transfer açıklamaları! İsim isim yanıt verdi - 61SAAT",
+    "Emre Belözoğlu'nun ardından Schreuder de ayrıldı - Hollandalı teknik adam Club Brugge'de -"
+   ]
+  },
+  {
+   "at": "2026-12-31T04:46:12.451Z",
+   "why": [
+    "Our post N90 (2027-01-05) fits today: MasterChef'te İkinci Finalist Belli Oldu: Muhammed'i",
+    "Satrançta tarihi başarı: Ediz Gürel dünya ikincisi!",
+    "MasterChef'te İkinci Finalist Belli Oldu: Muhammed'in Rakibi Kim Oldu?"
+   ]
+  },
+  {
+   "at": "2026-12-31T05:41:40.317Z",
+   "why": [
+    "Dünya Satranç Şampiyonası'nda Ediz Gürel gümüş madalya kazandı - NTV Haber",
+    "Club Brugge Kasımpaşa nın teknik direktörünü göreve getirdi - beinsports.com.tr",
+    "Trabzonspor ile Turkcell'in sponsorluk anlaşması resmileşti: İşte yıllık kazanç - NTVSpor"
+   ]
+  },
+  {
+   "at": "2026-12-31T05:51:05.917Z",
+   "why": [
+    "Tarihe geçecek miktar Ünlü teknik direktör için servet ödeyecekler - beinsports.com.tr",
+    "İstanbul’da yılbaşı ve Galata Köprüsü’ndeki yürüyüş nedeniyle kapanacak yollar açıklandı -"
+   ]
+  },
+  {
+   "at": "2026-12-31T05:56:07.650Z",
+   "why": [
+    "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası’nda ikinci oldu - Gazete Oksijen",
+    "Fenerbahçe'den Julio Enciso için resmî teklif - Yazın Galatasaray ile anılmıştı - Transfer"
+   ]
+  },
+  {
+   "at": "2026-12-31T06:46:19.104Z",
+   "why": [
+    "Ediz Gürel, Dünya Satranç Şampiyonası'nda ikinci oldu - TRT Haber",
+    "Fenerbahçe'de transferde domino etkisi! Romelu Lukaku ve Alexander Sörloth... - Habertürk",
+    "TRANSFER HABERİ | Fenerbahçe’ye sürpriz golcü: Folarin Balogun - CNN Türk"
+   ]
+  },
+  {
+   "at": "2027-01-01T04:31:06.331Z",
+   "why": [
+    "Look at our post N74 (2027-01-01) again: MTV, pasaport, ehliyet ve cep telefonu vergileri…",
+    "Our post N127 (2027-01-09) fits today: Cerny'ye sürpriz talip: Eski Beşiktaşlı ile takım a",
+    "Galatasaray'dan Süper Lig'e flaş transfer! Kulüpler arası anlaşma sağlandı"
+   ]
+  },
+  {
+   "at": "2027-01-01T04:35:50.543Z",
+   "why": [
+    "Galatasaray da ayrılık Trendyol Süper Lig ekibiyle anlaşmaya varıldı - beinsports.com.tr",
+    "Beşiktaş ın transferinde fark azalıyor Hadj Moussa rest çekti - beinsports.com.tr",
+    "Geliş saati belli oldu: Trabzonspor, Richarlison'a kavuşuyor - Cumhuriyet"
+   ]
+  },
+  {
+   "at": "2027-01-01T05:36:12.389Z",
+   "why": [
+    "Look at our post N120 (2027-01-01) again: namaz vakitleri",
+    "Devrim Özkan, O Ses Türkiye Yılbaşı Özel'de Sözlerini Rıza Sarıtaş'la Birlikte Yazdığı Şar",
+    "Araç sahipleri dikkat! Köprü ve otoyol ücretleri güncellendi: FSM, YSS ve Osmangazi'de gid"
+   ]
+  },
+  {
+   "at": "2027-01-01T06:16:21.848Z",
+   "why": [
+    "Süper Lig'de devre arası transfer rekorları!",
+    "Beşiktaş Hadj Moussa transferinde sona geldi!",
+    "Real Madrid'e Courtois'dan kötü haber!"
+   ]
+  },
+  {
+   "at": "2027-01-01T06:25:59.273Z",
+   "why": [
+    "Galatasaray'a Süper Lig'den sürpriz transfer! O isim gelmeye can atıyor...",
+    "Alperen Şengün, NBA'de 2026 yılının en iyi Avrupalı oyuncusu!",
+    "Ömer Faruk Yurtseven'in yeni takımı belli oldu!"
+   ]
+  },
+  {
+   "at": "2027-01-01T06:50:53.195Z",
+   "why": [
+    "Acun Ilıcalı Açıkladı: O Ses Türkiye Yılbaşı Özel'in Kazananı Belli Oldu",
+    "Avrupa, Fenerbahçe için golcü arıyor!",
+    "2027'nin ilk bebekleri dünyaya geldi"
+   ]
+  },
+  {
+   "at": "2027-01-01T08:25:54.212Z",
+   "why": [
+    "Honor, Yeni Telefonunu 300 Kez Düşürerek Guinness Dünya Rekoru Kırdı",
+    "Serdal Adalı: '2027'de Beşiktaşlıları güzel günler bekliyor' - Sözcü Gazetesi",
+    "Kanserle mücadele eden Serap Paköz'ün son hali ortaya çıktı - Sözcü Gazetesi"
+   ]
+  },
+  {
+   "at": "2027-01-01T09:25:59.939Z",
+   "why": [
+    "Honor, Yeni Telefonunu 300 Kez Düşürerek Guinness Dünya Rekoru Kırdı - Webtekno",
+    "Acun Ilıcalı Açıkladı: O Ses Türkiye Yılbaşı Özel'in Kazananı Belli Oldu - Onedio",
+    "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı"
+   ]
+  },
+  {
+   "at": "2027-01-02T04:31:18.571Z",
+   "why": [
+    "Look at our post N147 (2027-01-03) again: Katil İsrailin yeni yılın ilk gününde Gazze'ye y",
+    "Our post N147 (2027-01-03) fits today: Yeni yılın futbol dünyasını yasa boğan haberi Güney",
+    "Our post N127 (2027-01-09) fits today: Yeni yıla sürpriz düet!"
+   ]
+  },
+  {
+   "at": "2027-01-02T10:01:38.152Z",
+   "why": [
+    "süper kupa maçları"
+   ]
+  },
+  {
+   "at": "2027-01-02T15:01:16.279Z",
+   "why": [
+    "Potadaki derbide kazanan Fenerbahçe Tarfin!",
+    "Real Madrid'de sakatlanan Endrick sezonu kapattı!",
+    "Keçiörengücü Başkanı Sedat Tahiroğlu'ndan Barış Alper Yılmaz açıklaması: 'Dursun Özbek'e b"
+   ]
+  }
+ ],
+ "told": [
+  "Harry Potter dizisi HBO Max'te yayınlandı",
+  "taşıt",
+  "epic games store",
+  "sınav",
+  "ankara",
+  "fit:N46:2026-12-26",
+  "ziraat kupası kura çekimi",
+  "aston villa - leeds united",
+  "zehra güneş",
+  "liverpool",
+  "alexis mac allister",
+  "fit:N46:2026-12-27",
+  "masterchef yarı finale kim çıktı",
+  "melissa vargas",
+  "mert hakan yandaş",
+  "acun ilıcalı",
+  "manchester united",
+  "fit:N85:2026-12-28",
+  "masterchef son bölüm",
+  "ömür usta dizisi 14 bölüm",
+  "emre belözoğlu",
+  "ösym",
+  "fit:N121:2026-12-28",
+  "ognjen mimović",
+  "vestel yapılandırma",
+  "futbol",
+  "fit:N121:2026-12-29",
+  "fit:N46:2026-12-29",
+  "O Ses Yılbaşı'nın İlk Karelerinden Survivor'ın Yayın Tarihine TV Dünyasında Bugün Yaşananlar",
+  "fit:N122:2026-12-29",
+  "kar",
+  "Galatasaray Çağdaş Faktoring, Halkbank Kadınlar Türkiye Kupası'nı kazandı!",
+  "Arda Güler, Maradona ödülü aldı dünyada manşet oldu: Türk futbolu için kutlama nedeni",
+  "Türkiye Kupası'nda son 16 turu heyecanı 12 Ocak'ta başlayacak",
+  "Anadolu Efes, EuroLeague'de Barcelona'yı ağırlayacak",
+  "Greenwood sürprizi! Kenan Yıldız sonrası ilk aday",
+  "Barış Alper Yılmaz'a Premier Lig'de çifte kanca: Temsilcisi İngiltere'de!",
+  "Beşiktaş'ta Cerny gelişmesi! Ayrılık için formül aranıyor",
+  "Galatasaray Çağdaş Faktoring 55-51 Fenerbahçe Tarfin - Fenerbahce.org",
+  "6 ATAK helikopteri için Bangladeş ile imzalar atıldı",
+  "Mauro Icardi Süper Lig'e dönüyor: Galatasaray'a rakip olacak - Sözcü Gazetesi",
+  "Trendyol Süper Lig 17. Hafta Programında Değişiklik - TFF",
+  "Beşiktaş'ta Cerny gelişmesi! Ayrılık için formül aranıyor - Hürriyet",
+  "fit:N134:2026-12-29",
+  "Ziraat Türkiye Kupası son 16 turu programı açıklandı - Fenerbahce.org",
+  "Dev finalde kazanan Galatasaray Çağdaş Faktoring - beinsports.com.tr",
+  "Beşiktaş Fuzul, EuroLeague'de Bayern Münih'e konuk olacak",
+  "Boston Celtics'ten üst üste 12. galibiyet",
+  "Greenwood sürprizi! Kenan Yıldız sonrası ilk aday - Hürriyet",
+  "Fenerbahçe kamp kadrosunu açıkladı - Dört futbolcu Antalya’ya götürülmeyecek - Transfermarkt",
+  "Cem Yiğit Üzümoğlu: İtalya’da sokakta kaldım",
+  "Rizespor'dan Mustafa Hekimoğlu iddialarına yanıt!",
+  "fit:N140:2026-12-29",
+  "fit:N127:2026-12-29",
+  "Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı",
+  "Beşiktaş Fuzul, Euroleague'de yarın Bayern Münih'e konuk olacak",
+  "Fenerbahçe'den Marco Asensio'ya ültimatom: 'Kalırsan sadece kupa maçlarında oynarsın!'",
+  "Metehan Mimaroğlu, Trabzonspor'dan ayrıldı!",
+  "Yunanistan'da Kovid-19 alarmı! Maske zorunluluğu başladı - Hürriyet",
+  "PSG transfer için ilk adımı attı: Kenan Yıldız, Arda Turan'ın rekorunu kırabilir - Cumhuriyet",
+  "Barış Alper Yılmaz, Galatasaray ile yol ayrımında! Menajeri, İngiltere'ye gitti",
+  "Cem Yiğit Üzümoğlu anlattı: 'İtalya'da bir süre sokakta kaldım' - Cumhuriyet",
+  "fit:N127:2026-12-30",
+  "fit:N90:2026-12-30",
+  "https://www.instagram.com/reel/Dhiyu9pKTu3/",
+  "MasterChef'te İlk Finalist Belli Oldu, Finale Kim Yükseldi?",
+  "Kenan Yıldız'ın transferinde 20 milyon euroluk fark - PSG'den resmî teklif bekleniyor - Transfermarkt",
+  "Emre Belözoğlu'ndan transfer ve ayrılık yanıtı - Sporx.com",
+  "Altay'ın başkanı \"26 yaşındaki\" Meriç Yorulmaz oldu - NTVSpor",
+  "Beşiktaş, Hadj Moussa için kesenin ağzını açtı: 3 milyon euroluk pazarlık! - Hürriyet",
+  "Eyüpspor'da sportif direktörlüğe Zafer Turan getirildi - NTVSpor",
+  "Trabzonspor dan ayrılmıştı Metehan Mimaroğlu yeni takımıyla imzaladı - beinsports.com.tr",
+  "Premier League ekiplerinin hedefinde Barış Alper Yılmaz var - Galatasaray'da yüzde 20'lik satış payı hesabı - Transfermarkt",
+  "Türkiye günlerce onu konuşmuştu: Yapay zekaya aşık olan Rabia Teyze'den haber var! - Bursada Bugün",
+  "Beşiktaş Fuzul, EuroLeague'de Bayern Münih'e konuk oluyor!",
+  "NBA'de Boston Celtics durdurulamıyor! Üst üste 12. kez kazandılar",
+  "Fenerbahçe'den transfer açıklaması - NTVSpor",
+  "Will Clyburn ve Wade Baldwin Sırtladı; Fenerbahçe Tarfin, Panathinaikos’a Geçit Vermedi - Eurohoops",
+  "Hull City evinde 5 golle dağıldı! Kusursuz seri sona erdi - Hürriyet",
+  "Fenerbahçe'de Romelu Lukaku'nun ayrılık pazarlığı! İstediği rakam ortaya çıktı - A Spor",
+  "Alanyaspor, Metehan Mimaroğlu'nu kadrosuna kattı - Trabzonspor'da ayrılık resmileşti - Transfermarkt",
+  "Eyüpspor, Zafer Turan ile anlaşma sağladı!",
+  "Susuz Yaz'da Lizge Cömert ve Alp Kaan Tuna'nın Benzerliği Dikkat Çekti: \"Gerçek Anne-Oğul Gibiler\"",
+  "Arda Güler'in 'Globe Soccer' ödülleri İspanya'da gündem oldu! - Habertürk",
+  "Fenerbahçe den transfer dönemine dair kritik açıklama - beinsports.com.tr",
+  "Başantrenörümüz Sarunas Jasikevicius, Panathinaikos galibiyetini değerlendirdi - Fenerbahce.org",
+  "Fenerbahçe'nin hedefindeki sürpriz golcü ortaya çıktı. Adı ilk kez anıldı - NTV Haber",
+  "Tuzlu Kahve'de Ayrılıklar Durmuyor! Enis Arıkan'dan Sonra Giden 4. İsim Belli Oldu",
+  "TürkiyeAB ticaretinde yeni dönem",
+  "MasterChef'te 89 Puanla Finale Çıkan Muhammed Uykusuz Gecelerini Anlattı",
+  "Galatasaray, Barış Alper Yılmaz için kararını verdi! İngilizler kapıda bekliyor - Hürriyet",
+  "Fenerbahçe'den transfer yetkisi açıklaması!",
+  "tuzlu kahve",
+  "Corendon Alanyaspor Metehan Mimaroğlu transferini açıkladı!",
+  "MASTERCHEF'TE İLK FİNALİST KİM OLDU? 29 Aralık MasterChef'te kim kazandı? İşte finale çıkan ilk isim!",
+  "SON DAKİKA! Türkiye AB ticaretinde yeni dönem",
+  "Fenerbahçe Tarfin, Panathinaikos’u mağlup etti!",
+  "Alanyaspor, Metehan Mimaroğlu ile 1,5 yıllık sözleşme imzaladı!",
+  "Arda'nın ödülleri İspanya'da gündem oldu!",
+  "Gençlerbirliği’nden Arda Güler’e tebrik!",
+  "Metin Öztürk'ten disiplin kararına tepki! 'Asla kabul edilemez'",
+  "Galatasaray, Barış Alper Yılmaz için kararını verdi! İngilizler kapıda bekliyor",
+  "Fenerbahçe'den transfer döneminde dair açıklama!",
+  "Son dakika... Fon vurgununda yeni gelişme: Eski BDDK 4. Daire Başkanı Mustafa Alper Taş dahil 4 kişi tahliye edildi! - Cumhuriyet",
+  "Trabzonspor Başkanı Ertuğrul Doğan'dan şampiyonluk açıklaması!",
+  "13 Reytinge Fırladı, Özetiyle Rakiplerini Geçti: 29 Aralık Salı Reyting Sonuçları",
+  "fit:N127:2026-12-31",
+  "https://www.instagram.com/reel/DhlWszcBa_N/",
+  "Ediz Gürel, Dünya Satranç Şampiyonası'nda ikinci oldu",
+  "Fenerbahçe'den Alexander Sörloth hamlesi! Atletico Madrid'in istediği rakam belli oldu",
+  "Gençlerbirliği'nden orta sahaya Norveçli takviye: Morten Bjorlo",
+  "Survivor 2027'nin Yeni Fragmanı Yayınlandı: Turabi ve Ogeday'ın Takımları Karşı Karşıya",
+  "Keçiörengücü Başkanı Sedat Tahiroğlu'ndan Barış Alper Yılmaz açıklaması! - Hürriyet",
+  "RAMS Park’ın yeni zemini havadan görüntülendi!",
+  "Geleneksel Türk okçuluğunda lisanslı sporcu sayısı yaklaşık 40 bine ulaştı",
+  "Ertuğrul Doğan'dan transfer açıklamaları: Önemli bir dünya yıldızını getirebiliriz",
+  "Kasımpaşa teknik direktörü Schreuder, Club Brugge’ün başına geçti",
+  "Gençlerbirliği'nden orta sahaya transfer",
+  "Hakan Çalhanoğlu imzayı atıyor!",
+  "Liverpool'dan müthiş geri dönüş! Aston Villa'nın 13 maçlık serisini bitirdi",
+  "Fenerbahçe, Sörloth için görüşmelere başladı!",
+  "Büyükusta unvanlı Ediz Gürel, Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda finale yükseldi! - Cumhuriyet",
+  "Ertuğrul Doğan’dan transfer açıklamaları! İsim isim yanıt verdi - 61SAAT",
+  "Emre Belözoğlu'nun ardından Schreuder de ayrıldı - Hollandalı teknik adam Club Brugge'de - Transfermarkt",
+  "Anlaşma sağlandı Hakan Çalhanoğlu imzayı atıyor - beinsports.com.tr",
+  "Beşiktaş Fuzul, Bayern Münih'i son saniye üçlüğüyle devirdi! - Hürriyet",
+  "Beşiktaş'tan stopere sürpriz hamle: Galatasaray'ın da listesinde yer alıyor - NTVSpor",
+  "Gençlerbirliği, Morten Bjørlo'yu transfer etti - Norveçli futbolcu Süper Lig'e döndü - Transfermarkt",
+  "Fenerbahçe, Sörloth için görüşmelere başladı! - Hürriyet",
+  "65 yıllık dostlar buluştu: Türkiye'deki jönlerimiz, yabancı aktörlerden yakışıklıydı",
+  "Galatasaray'ın verdiği ceza sonrası Metin Öztürk'ten flaş tepki - NTVSpor",
+  "fit:N90:2026-12-31",
+  "Satrançta tarihi başarı: Ediz Gürel dünya ikincisi!",
+  "MasterChef'te İkinci Finalist Belli Oldu: Muhammed'in Rakibi Kim Oldu?",
+  "Türkiye Geleneksel Türk Okçuluk Federasyonu, lisanslı sporcu sayısındaki artıştan memnun",
+  "Dünya Satranç Şampiyonası'nda Ediz Gürel gümüş madalya kazandı - NTV Haber",
+  "Club Brugge Kasımpaşa nın teknik direktörünü göreve getirdi - beinsports.com.tr",
+  "Trabzonspor ile Turkcell'in sponsorluk anlaşması resmileşti: İşte yıllık kazanç - NTVSpor",
+  "Metin Öztürk'ten Galatasaray Disiplin Kurulu kararlarına tepki! - Habertürk",
+  "Tarihe geçecek miktar Ünlü teknik direktör için servet ödeyecekler - beinsports.com.tr",
+  "İstanbul’da yılbaşı ve Galata Köprüsü’ndeki yürüyüş nedeniyle kapanacak yollar açıklandı - Medyascope",
+  "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası’nda ikinci oldu - Gazete Oksijen",
+  "Fenerbahçe'den Julio Enciso için resmî teklif - Yazın Galatasaray ile anılmıştı - Transfermarkt",
+  "Ediz Gürel, Dünya Satranç Şampiyonası'nda ikinci oldu - TRT Haber",
+  "Fenerbahçe'de transferde domino etkisi! Romelu Lukaku ve Alexander Sörloth... - Habertürk",
+  "TRANSFER HABERİ | Fenerbahçe’ye sürpriz golcü: Folarin Balogun - CNN Türk",
+  "Fenerbahçe'de yeni yılın ilk transferi Golovin olabilir! Görüşmeler başladı - A Spor",
+  "Galatasaray'dan Gift Orban için dev anlaşma: Amedspor yerine gelecek ismi bile belirledi - Halk TV",
+  "2026'nın acı kayıpları! Sanat dünyasının unutulmaz isimlerine veda ettik - Milliyet",
+  "clash:N74:2027-01-01",
+  "fit:N127:2027-01-01",
+  "Galatasaray'dan Süper Lig'e flaş transfer! Kulüpler arası anlaşma sağlandı",
+  "Süper Lig'de takımların harcama limiti güncellendi - Diken",
+  "Beşiktaş, Hadj Moussa'da mutlu sona yakın! Transferde Orkun Kökçü detayı...",
+  "Beşiktaş Başkanı Serdal Adalı'dan yeni yıl mesajı! \"Beşiktaşlıları güzel günler bekliyor\"",
+  "TFF Başkanı İbrahim Hacıosmanoğlu'ndan yeni yıl mesajı",
+  "PAYDAY 3 Epic Games'te ücretsiz oldu",
+  "Dualı yeni yıl mesajları 2027",
+  "Acun Ilıcalı Paylaştı: O Ses Türkiye Yılbaşı Özel'den Yeni Tanıtım",
+  "Fenerbahçe, Balogun için görüşmelere başladı! 5 ocak sürprizi",
+  "Fenerbahçe Tarfin'den Emma Meesseman açıklaması!",
+  "Galatasaray da ayrılık Trendyol Süper Lig ekibiyle anlaşmaya varıldı - beinsports.com.tr",
+  "Beşiktaş ın transferinde fark azalıyor Hadj Moussa rest çekti - beinsports.com.tr",
+  "Geliş saati belli oldu: Trabzonspor, Richarlison'a kavuşuyor - Cumhuriyet",
+  "Beşiktaş Kulübü Başkanı Serdal Adalı'dan yeni yıl mesajı!",
+  "Fenerbahçe Tarfin'de Emma Meesseman, üç ay ABD'de oynayacak",
+  "Fenerbahçe yeni on numarasını buldu Görüşmeler başladı - beinsports.com.tr",
+  "clash:N120:2027-01-01",
+  "Devrim Özkan, O Ses Türkiye Yılbaşı Özel'de Sözlerini Rıza Sarıtaş'la Birlikte Yazdığı Şarkıyı Söyledi - Onedio",
+  "Araç sahipleri dikkat! Köprü ve otoyol ücretleri güncellendi: FSM, YSS ve Osmangazi'de gidiş-dönüş tarifesi ne kadar oldu? İşte 2027 yeni ücretler",
+  "Trabzonspor, Richarlison'a kavuşuyor!",
+  "Süper Lig'de devre arası transfer rekorları!",
+  "Beşiktaş Hadj Moussa transferinde sona geldi!",
+  "Real Madrid'e Courtois'dan kötü haber!",
+  "Galatasaray'a Süper Lig'den sürpriz transfer! O isim gelmeye can atıyor...",
+  "Alperen Şengün, NBA'de 2026 yılının en iyi Avrupalı oyuncusu!",
+  "Ömer Faruk Yurtseven'in yeni takımı belli oldu!",
+  "Fırtına yeni yıldızına kavuşuyor! İşte Trabzon'a geliş saati",
+  "Acun Ilıcalı Açıkladı: O Ses Türkiye Yılbaşı Özel'in Kazananı Belli Oldu",
+  "Avrupa, Fenerbahçe için golcü arıyor!",
+  "2027'nin ilk bebekleri dünyaya geldi",
+  "Vaclav Cerny ayrılığa 'evet' dedi: Tek bir şart koştu, hesaplar karıştı - NTVSpor",
+  "Honor, Yeni Telefonunu 300 Kez Düşürerek Guinness Dünya Rekoru Kırdı",
+  "Serdal Adalı: '2027'de Beşiktaşlıları güzel günler bekliyor' - Sözcü Gazetesi",
+  "Kanserle mücadele eden Serap Paköz'ün son hali ortaya çıktı - Sözcü Gazetesi",
+  "Honor, Yeni Telefonunu 300 Kez Düşürerek Guinness Dünya Rekoru Kırdı - Webtekno",
+  "Acun Ilıcalı Açıkladı: O Ses Türkiye Yılbaşı Özel'in Kazananı Belli Oldu - Onedio",
+  "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı",
+  "Park halindeki otomobilin camına yorgun mermi isabet etti",
+  "Beşiktaş'ta Anis Hadj Moussa transferinde sona doğru! Orkun Kökçü devrede",
+  "clash:N147:2027-01-02",
+  "fit:N147:2027-01-02",
+  "fit:N127:2027-01-02",
+  "TBF'den Fenerbahçe ve Galatasaray'a tarihi ceza!",
+  "süper kupa maçları",
+  "Potadaki derbide kazanan Fenerbahçe Tarfin!",
+  "Real Madrid'de sakatlanan Endrick sezonu kapattı!",
+  "Keçiörengücü Başkanı Sedat Tahiroğlu'ndan Barış Alper Yılmaz açıklaması: 'Dursun Özbek'e bir rakam söyledik!'",
+  "Brighton, Manchester United'ı 4 golle yıktı!",
+  "Esin Moralıoğlu'nun acı günü - Habertürk"
+ ],
+ "x": {
+  "at": 1798905357441,
+  "topics": [
+   "Iran",
+   "#OzgurOzelFonSozumuz",
+   "#ClawbackYokSefaletVarTMSF",
+   "#Tahran",
+   "#FonTamAnaParaOdeBuisBitsin",
+   "#ParaPiyasasiFonu110GunOldu",
+   "Tucker",
+   "Güney Kıbrıs",
+   "Kazim",
+   "Kitabın",
+   "12 Türk",
+   "Brighton",
+   "AdliMahkuma AynıÇerçeve",
+   "suudi arabistan",
+   "Suriye",
+   "Manchester United",
+   "Felipe Melo",
+   "Arda Ünyay",
+   "Osman Gökçek",
+   "Irak",
+   "Bağdat Büyükelçiliği",
+   "Ferdi Kadıoğlu",
+   "Natanz",
+   "Tel Aviv",
+   "Kitap",
+   "Orta Doğu'daki",
+   "Abdülkadir Uraloğlu",
+   "Umman Denizi'ndeki",
+   "Mazlum",
+   "Körfez",
+   "Colani",
+   "Yağız Sabuncuoğlu",
+   "Mücteba Hamaney",
+   "fadime",
+   "Destansı Öfke"
+  ]
+ },
+ "fits": [
+  {
+   "id": "N46",
+   "date": "2027-01-10",
+   "post": "“Hogwarts da kentsel dönüşüme girmiş abi.” (şantiyedeki şato, yapay zeka)",
+   "strong": false,
+   "why": [
+    "Harry Potter’ın arkasındaki imparatorluk - Tuğçe Madayanti Şen yazdı - BirGün Gazetesi"
+   ]
+  },
+  {
+   "id": "N127",
+   "date": "2027-01-09",
+   "post": "“Yok ya, sürpriz falan yok. Normal gel.” (doğum günü balonu)",
+   "strong": true,
+   "why": [
+    "Wilfried Singo’ya doğum günü pastasını Sara ikram etti - Haber Global",
+    "Fenerbahçe’de beklenmedik gelişme! Tam gidiyor derken sürpriz geldi - Sözcü Gazetesi",
+    "Hatırlayanlar duygulandı! Deniz Yıldızı'nın Banu'su Begüm Topçu'dan eşi ve kızlarıyla yeni yıl sürprizi"
+   ]
+  },
+  {
+   "id": "N146",
+   "date": "2027-01-06",
+   "post": "Gördüğün ilk dört kelime, 2027 büyün olacak. (kelime avı, Harry Potter)",
+   "strong": false,
+   "why": [
+    "Harry Potter’ın arkasındaki imparatorluk - Tuğçe Madayanti Şen yazdı - BirGün Gazetesi"
+   ]
+  },
+  {
+   "id": "N147",
+   "date": "2027-01-10",
+   "post": "Yılın ilk haftası. Hastanede değilim. Sadece kilo aldım. (düz yazı)",
+   "strong": true,
+   "why": [
+    "Acun Ilıcalı, O Ses Türkiye Yılbaşı Özel'in Yeni Yıla Girerken Ulaştığı Share'i Açıkladı",
+    "Leeds United'a ilk yarıdaki 3 gol yetti: Yeni yıla galibiyetle başladı - NTVSpor",
+    "ABD'den 10 yıl sonra bir ilk! İran'dan yeni tehdit: Füzelerin babası"
+   ]
+  },
+  {
+   "id": "N148",
+   "date": "2027-01-03",
+   "post": "NBA’in en iyi Avrupalısı seçildi. Giresun’da herkes kuzeni. (Alperen Şengün, gerçek fotoğraf)",
+   "strong": false,
+   "why": [
+    "NBA'de Rockets, Alperen Şengün'ün 21 sayı attığı maçta Mavericks'e yenildi",
+    "Alperen Şengün'lü Rockets, Batı Konferansı'nda geriledi"
+   ]
+  },
+  {
+   "id": "N149",
+   "date": "2027-01-04",
+   "post": "Üç günde 46,8 milyon kişi izledi. Dumbledore bile saymayı bıraktı. (Harry Potter dizisi)",
+   "strong": false,
+   "why": [
+    "Harry Potter’ın arkasındaki imparatorluk - Tuğçe Madayanti Şen yazdı - BirGün Gazetesi"
+   ]
+  },
+  {
+   "id": "N150",
+   "date": "2027-01-07",
+   "post": "“Ne iş yapıyorsun?” “Elimden gelenin en iyisini.” (sombrerolu köpek, yapay zeka)",
+   "strong": false,
+   "why": [
+    "SURVİVOR EMRE KİMDİR? Emre Sarıaydın kaç yaşında, nereli, evli mi bekar mı? İşte mesleği!",
+    "SURVİVOR TUĞRA KİMDİR? Tuğra Tekeş nereli ve kaç yaşında? İşte mesleği!",
+    "SURVİVOR EKİN KİMDİR? Elif Ekin İleli kaç yaşında ve nereli? İşte mesleği!"
+   ]
+  },
+  {
+   "id": "N154",
+   "date": "2027-01-12",
+   "post": "Sen kaçını bilirdin? (Harry Potter yarışması, gerçek video)",
+   "strong": false,
+   "why": [
+    "Harry Potter’ın arkasındaki imparatorluk - Tuğçe Madayanti Şen yazdı - BirGün Gazetesi"
+   ]
+  },
+  {
+   "id": "N156",
+   "date": "2027-01-04",
+   "post": "Yılın özeti: 2026 Eser’le İbo’nun koltuğu gibiydi. (O Ses Türkiye, gerçek video)",
+   "strong": false,
+   "why": [
+    "Bülent İnal, O Ses Türkiye'de Neden Seda Sayan'ı Seçtiğini Açıkladı: \"Hocamı Hiç Kıramam\"",
+    "O Ses Türkiye Yılbaşı Özel'in YouTube'da En Çok İzlenen 10 Performansı",
+    "Acun Ilıcalı, O Ses Türkiye Yılbaşı Özel'in Yeni Yıla Girerken Ulaştığı Share'i Açıkladı"
+   ]
+  }
+ ],
+ "clashes": [],
+ "leads": [
+  {
+   "src": "fit",
+   "title": "Our post N147 (2027-01-10) fits today: Acun Ilıcalı, O Ses Türkiye Yılbaşı Özel'in Yeni Yıla Girerken Ulaştığı Share'i Açıkladı",
+   "mark": "fit:N147:2027-01-02",
+   "at": "2027-01-02T16:16:01.682Z",
+   "sources": [
+    "fit"
+   ],
+   "searches": 0,
+   "hot": true,
+   "also": [
+    "Leeds United'a ilk yarıdaki 3 gol yetti: Yeni yıla galibiyetle başladı - NTVSpor",
+    "ABD'den 10 yıl sonra bir ilk! İran'dan yeni tehdit: Füzelerin babası"
+   ]
+  },
+  {
+   "src": "fit",
+   "title": "Our post N127 (2027-01-09) fits today: Wilfried Singo’ya doğum günü pastasını Sara ikram etti - Haber Global",
+   "mark": "fit:N127:2027-01-02",
+   "at": "2027-01-02T16:16:01.682Z",
+   "sources": [
+    "fit"
+   ],
+   "searches": 0,
+   "hot": true,
+   "also": [
+    "Fenerbahçe’de beklenmedik gelişme! Tam gidiyor derken sürpriz geldi - Sözcü Gazetesi",
+    "Hatırlayanlar duygulandı! Deniz Yıldızı'nın Banu'su Begüm Topçu'dan eşi ve kızlarıyla yeni yıl sürprizi"
+   ]
+  },
+  {
+   "src": "hurriyet",
+   "title": "Emre Belözoğlu transfer planını açıkladı: Balogun ve Enciso yanıtı!",
+   "link": "https://www.hurriyet.com.tr/sporarena/emre-belozoglu-transfer-planini-acikladi-balogun-ve-enciso-yaniti-43435443",
+   "at": "2027-01-02T15:32:00.000Z",
+   "searches": 0,
+   "sources": [
+    "hurriyet",
+    "hurriyet-spor",
+    "sabah-spor",
+    "sabah",
+    "aspor",
+    "haberturk-spor",
+    "haberturk"
+   ],
+   "voices": 4,
+   "hot": true,
+   "huge": false,
+   "also": [
+    "hurriyet-spor: Emre Belözoğlu transfer planını açıkladı: Balogun ve Enciso yanıtı!",
+    "sabah-spor: Fenerbahçe'de Emre Belözoğlu'ndan Folarin Balogun ve Julio Enciso cevabı! \"Ön bölgeye transfer önceliğimiz\"",
+    "sabah: Fenerbahçe'de Emre Belözoğlu'ndan Folarin Balogun ve Julio Enciso cevabı! \"Ön bölgeye transfer önceliğimiz\""
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Başkan bizzat duyurdu Barış Alper Yılmaz için resmi transfer açıklama - beinsports.com.tr",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSGNQakR5d0FkZ2l3R1BtT2Z1Z0ZyRUY2SXFFSnVzWjdZRmRmMVpjM2hySUVDN2Jsbl9HVy1oVXRMbWt5cy1oRFI2amQ3R083LWRFdGR3QnNLZWtvYUd3REFEbnhRc241WkRLMVktcnA0dGc1Q2Q1cVZtbkpzWnF5ZTVDbDlwVk5Hb3lqR21OUFFHSmhreTVqVU9KdEM2eHNHdlEwVXh30gGuAUFVX3lxTE1zNlZoWk8yUnRYcGhjTHkxT0RRUVVjcm9WbXJfZzJMYW1HR3Juc21jWGh0dVpkN1pmcUJSdEtLY1FzYXVyNVdfWkRoaTg1SjhXX3pmbFJkSlRyQ0lrb1oyb0prdHpMclg5VEVKb1hjQm1SNTZyYkotUDh6Um5MRUx3TF9sYnVXWS02V0tyV1dGaW9XMXFDQno5a1BuVFE4QlFicnhEQlQwaW9Gc0xNQQ?oc=5",
+   "at": "2027-01-02T09:10:12.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "hurriyet",
+    "hurriyet-spor",
+    "aspor",
+    "haberturk-spor",
+    "haberturk",
+    "cnnturk-spor"
+   ],
+   "voices": 5,
+   "hot": true,
+   "huge": false,
+   "also": [
+    "hurriyet: Keçiörengücü Başkanı Sedat Tahiroğlu'ndan Barış Alper Yılmaz açıklaması: 'Dursun Özbek'e bir rakam söyledik!'",
+    "hurriyet-spor: Keçiörengücü Başkanı Sedat Tahiroğlu'ndan Barış Alper Yılmaz açıklaması: 'Dursun Özbek'e bir rakam söyledik!'",
+    "aspor: Galatasaray'da Barış Alper için resmi transfer açıklaması! Yapılan görüşme ortaya çıktı"
+   ]
+  },
+  {
+   "src": "gnews",
+   "title": "Süper Kupa yarı final maçlarının hakemleri açıklandı! - Hürriyet",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmduX3hxV19iRGxmOHpzNUlvWUVCQWdZcld1MXNLSUhnT09acEwwZ3BDRXVyaXd6ODJSU3AyTl8tUXY0T2g3WjhKWWFhbVFEeDNGakdfU2N4SWZaUGJJd01NLWtJSXFCZmJTTDlLU1ZYM3RuUmlWd05la29PZkk4RHlFWGlMTGhTZzdDZzNXOXJMaHJWMHQ1amxtVGJVdnUy?oc=5",
+   "at": "2027-01-02T09:05:49.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews",
+    "gnews-spor",
+    "hurriyet-spor",
+    "aspor",
+    "haberturk-spor",
+    "haberturk",
+    "cnnturk-spor"
+   ],
+   "voices": 5,
+   "hot": true,
+   "huge": false,
+   "also": [
+    "gnews-spor: Süper Kupa yarı final maçlarının hakemleri açıklandı! - Hürriyet",
+    "hurriyet-spor: Süper Kupa yarı final maçlarının hakemleri açıklandı!",
+    "aspor: Turkcell Süper Kupa yarı final maçlarının hakemleri açıklandı!"
+   ]
+  },
+  {
+   "src": "hurriyet",
+   "title": "Potadaki derbide kazanan Fenerbahçe Tarfin!",
+   "link": "https://www.hurriyet.com.tr/sporarena/potadaki-derbide-kazanan-fenerbahce-tarfin-43435409",
+   "at": "2027-01-02T14:33:22.000Z",
+   "searches": 0,
+   "sources": [
+    "hurriyet",
+    "hurriyet-spor",
+    "sabah-spor",
+    "haberturk-spor",
+    "haberturk"
+   ],
+   "voices": 3,
+   "hot": true,
+   "huge": false,
+   "also": [
+    "hurriyet-spor: Potadaki derbide kazanan Fenerbahçe Tarfin!",
+    "sabah-spor: 2027'nin ilk derbisini kazanan Fenerbahçe Tarfin!",
+    "haberturk-spor: Potadaki dev derbide zafer Fenerbahçe'nin!"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Arda Ünyay, Başakşehir’e transfer oldu - Galatasaray sonraki satıştan yüzde 25 pay alacak - Transfermarkt",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRERDZndrTWo1LVAxS25iYzV0M2VKOThLUDVHVUR0UGZHdG9Mb3F4eXpfa1dCbkE4T1RzY0RjR1R0TzR0cXUxX0tRMklaekFyek1LY2FRbDRzNmdQUzBzVEx6ZmMzejhzMUo5aklLeXB6aWtjcjBZdHl6c3d6LTRjaDlxcUNNalBNQk9BRkJqQmlCdWs0b2ZlUDFFOFM2cEVNYUhTclJ0VDVqSWh0WmhHX1dDcXFlakVhemdfb0t1NFdLZE1BRnBDdTFGUk9NZTFP?oc=5",
+   "at": "2027-01-02T14:30:35.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "hurriyet-spor",
+    "aspor",
+    "cnnturk-spor",
+    "x"
+   ],
+   "voices": 5,
+   "hot": true,
+   "huge": false,
+   "also": [
+    "hurriyet-spor: Galatasaray'da Arda Ünyay ile yollar ayrıldı!",
+    "hurriyet-spor: Galatasaray'dan Arda Ünyay için Fenerbahçe ve Beşiktaş yasağı!",
+    "aspor: Galatasaray'dan ayrılan Arda Ünyay'ın yeni takımı belli oldu!"
+   ]
+  },
+  {
+   "src": "gnews",
+   "title": "İstanbul'da tatil yapan Meloni haberi duyunca apar topar ülkesine döndü - Sözcü Gazetesi",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZDE3RG5UekxuZm5FeWhweUVMN0lGU09XbjVkejI1M1pLbVRsdm1pSVgtTC1mbWRSWWdicW1MMm45MWREeGNYUVZGMldza2ZKNzMyTXQ3SDlSSUNGSFFjVWl2bFNlemJoNG8tTnEtUjhQRmZRNjNNOXNGYTBVY0dkYms0QXB2UmdqTmtrQXBRQUxOd1FPdVRoWXgwYnpWS3p2bVNDZ19WMA?oc=5",
+   "at": "2027-01-02T13:57:00.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews",
+    "gnews-spor",
+    "haberturk-spor",
+    "haberturk",
+    "cnnturk-spor"
+   ],
+   "voices": 3,
+   "hot": true,
+   "huge": false,
+   "also": [
+    "gnews: Rafael Benitez Premier Lig'e geri döndü - Sözcü Gazetesi",
+    "gnews-spor: Rafael Benitez Premier Lig'e geri döndü - Sözcü Gazetesi",
+    "haberturk-spor: Rafael Benitez, Premier Lig'e geri döndü!"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Danilo'nun bonservisi belli oldu! Beşiktaş, Fenerbahçe, Trabzonspor derken sonunda kararını verdi - NTVSpor",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYTBMSTVYMlRlTzBIQTFaMWlJdGg2dmhCOTRZdUJpbjh1LVkzTlkzZFZIZ3RuaVJvNm4xT1ExUHVhRWtPWFVSVzE2YjJOX29CR0lQaE8xOEhXVVgzMjZLYVdvWUxNMHV4VlVKdE81bVVfTTJlUW5UenFSNGwzM2lpYTdtV0NrYUdTVm1Qdzk0YjhWN1FMV04tVkgxRnpOb2p2VHdWSHN2c0NZMWtnQkhLMjIzdnJjOEpiYV83dTQ3emxGR0t2eGZLYU1ycWdRSWhkMDNuNg?oc=5",
+   "at": "2027-01-02T10:47:54.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "hurriyet-spor",
+    "sabah-magazin",
+    "aspor",
+    "haberturk-spor"
+   ],
+   "voices": 5,
+   "pride": false,
+   "big": true,
+   "hot": true,
+   "huge": false,
+   "also": [
+    "hurriyet-spor: Beşiktaş'ta Olaitan'a Avrupa'dan 6 talip! Kararını verdi",
+    "sabah-magazin: Seda Sayan yeni yılda frene basacak! Yoğun geçen 2026'nın ardından kararını verdi: \"Duracağım derken...\"",
+    "aspor: Trabzonspor'dan Luca Pellegrini hamlesi! Lazio'nun bonservis talebi belli oldu"
+   ]
+  },
+  {
+   "src": "gnews",
+   "title": "Fenerbahçe Tarfin 93-80 Galatasaray MCT Technic - Fenerbahce.org",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWFOaGE2bm9Fd1hqb2gxcHpIQXM3bGxXR04tWkVUWllYb1FQc18yYUxWU0pKdlhJRlRYNmVkSWxnUHBQeXpYNWNnMS0xVFFtNV9JbW93NDFEQUZjTS0wNDNkSnhxUW1SWVlIVkZ4WjNhOXFLUlJFcDJRM3FfbVEyM2kxanRtdUtlUXA4TTQtNnRRbW5abUtwZlFBRzhqYUFnSEY0Qm5JYUZ5UQ?oc=5",
+   "at": "2027-01-02T14:35:19.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews",
+    "gnews-spor",
+    "aspor",
+    "cnnturk-spor"
+   ],
+   "voices": 3,
+   "hot": true,
+   "huge": false,
+   "also": [
+    "gnews-spor: Fenerbahçe Tarfin 93-80 Galatasaray MCT Technic - Fenerbahce.org",
+    "aspor: Derbide Galatasaray MCT Technic'e karşı kazanan Fenerbahçe Tarfin!",
+    "aspor: TBF'den Galatasaray Çağdaş Faktoring ve Fenerbahçe Tarfin'e ağır ceza"
+   ]
+  },
+  {
+   "src": "hurriyet-spor",
+   "title": "Real Madrid'de sakatlanan Endrick sezonu kapattı!",
+   "link": "https://www.hurriyet.com.tr/sporarena/real-madridde-sakatlanan-endrick-sezonu-kapatti-43435271",
+   "at": "2027-01-02T11:52:02.000Z",
+   "searches": 0,
+   "sources": [
+    "hurriyet-spor",
+    "haberturk-spor",
+    "haberturk",
+    "cnnturk-spor"
+   ],
+   "voices": 3,
+   "hot": true,
+   "huge": false,
+   "also": [
+    "haberturk-spor: Real Madrid'e Endrick şoku!",
+    "haberturk: Real Madrid'e Endrick şoku!",
+    "cnnturk-spor: Real Madrid'de büyük şok! Endrick sezonu kapattı"
+   ]
+  },
+  {
+   "src": "shiftdelete",
+   "title": "Honor Power 3 için geri sayım başladı",
+   "link": "https://shiftdelete.net/honor-power-3-on-kayit-tarihi-tasarim",
+   "at": "2027-01-02T09:42:30.000Z",
+   "searches": 0,
+   "sources": [
+    "shiftdelete",
+    "aspor",
+    "cnnturk-spor"
+   ],
+   "voices": 3,
+   "hot": true,
+   "huge": false,
+   "also": [
+    "aspor: Fenerbahçe'de Folarin Balogun transferi için geri sayım başladı",
+    "aspor: Fenerbahçe ve Beşiktaş karşı karşıya! Amir Rrahmani için transfer yarışı başladı",
+    "cnnturk-spor: Monaco’dan Fenerbahçe’ye Folarin Balogun müjdesi"
+   ]
+  },
+  {
+   "src": "sabah-spor",
+   "title": "Kasımpaşa'nın yeni teknik direktörü Nicky Hayen oldu!",
+   "link": "https://www.sabah.com.tr/spor/futbol/2027/01/02/kasimpasanin-yeni-teknik-direktoru-nicky-hayen-oldu",
+   "at": "2027-01-02T15:07:51.000Z",
+   "searches": 0,
+   "sources": [
+    "sabah-spor",
+    "haberturk-spor",
+    "haberturk"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "haberturk-spor: Kasımpaşa'da Nicky Hayen dönemi!",
+    "haberturk: Kasımpaşa'da Nicky Hayen dönemi!"
+   ]
+  },
+  {
+   "src": "haberturk-spor",
+   "title": "Ferdi asist yaptı, Brighton MANU'yu devirdi!",
+   "link": "https://www.haberturk.com/spor/brighton-hove-albion-manchester-united-mac-sonucu-iste-brighton-hove-albion-manchester-united-maci-ozeti-ve-golleri-ingiltere-premier-ligi-3939660",
+   "at": "2027-01-02T14:48:16.000Z",
+   "searches": 0,
+   "sources": [
+    "haberturk-spor",
+    "haberturk",
+    "x"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "haberturk: Ferdi asist yaptı, Brighton MANU'yu devirdi!",
+    "x: Ferdi asist yaptı, Brighton MANU'yu devirdi!",
+    "x: Ferdi asist yaptı, Brighton MANU'yu devirdi!"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Trabzonspor'da Richarlison imzayı attı! - Hürriyet",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSERNVUg4ZzhJb05Ed2FXTkxkejI3aGZlXzVXV2pJei1mMklQeFRSaFNVaFdLZ3hTTDJXVUNGSmpQNV9WRWQ5WllFV0Q0dTZXRjZQSXpJTE5wM1hOd19hNjlhQUN6UnJEZW1wTTdiNEQ3TDZOYnRrVEp1TkdsQ3hNUDNSeXpidDRjRVF3bQ?oc=5",
+   "at": "2027-01-02T13:22:59.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "hurriyet",
+    "hurriyet-spor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "hurriyet: Trabzonspor'da Richarlison imzayı attı!",
+    "hurriyet-spor: Trabzonspor'da Richarlison imzayı attı!"
+   ]
+  },
+  {
+   "src": "gnews",
+   "title": "Orta Doğu’da Hava Sahaları Kapandı: 9 Türk Uçağı Mahsur Kaldı, 7 Yabancı Uçak İstanbul’a Yönlendirildi - Para Analiz",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObEtjRmdiUkpzQkZRdWYyeHhia24zcmVxOFlqeHI0TzBUdGtNdmd3ZGdhZDdXbWwyazFTM0llZ1drYS10aE9ZTDBkTjhMWWp0ajBaUWNjSkQtWkxSQzlIZkNMQk1YaHY3WjdSTU9IbU1IaWN4dkxsOHhzSDZRRkYxYjlxYzhRelRZMzV0Ry0tUmJKWjF0Z1pIZV92QkxxbHkwcVBSY0JRLVROazZvMHI3d0pCZkRKSkE?oc=5",
+   "at": "2027-01-02T12:06:13.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews",
+    "haberturk",
+    "x"
+   ],
+   "voices": 3,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "haberturk: Bölgede 12 Türk uçağı yerde kaldı",
+    "haberturk: Hava sahaları kapandı, uçaklar İstanbul'a döndü",
+    "x: Orta Doğu’da Hava Sahaları Kapandı: 9 Türk Uçağı Mahsur Kaldı, 7 Yabancı Uçak İstanbul’a Yönlendirildi - Para Analiz"
+   ]
+  },
+  {
+   "src": "hurriyet",
+   "title": "Selçuk İnan'dan Berkan Kutlu açıklaması: 'Resmi bir teklif olmadı!'",
+   "link": "https://www.hurriyet.com.tr/sporarena/selcuk-inandan-berkan-kutlu-aciklamasi-resmi-bir-teklif-olmadi-43435181",
+   "at": "2027-01-02T10:47:37.000Z",
+   "searches": 0,
+   "sources": [
+    "hurriyet",
+    "hurriyet-spor",
+    "cnnturk-spor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "hurriyet-spor: Selçuk İnan'dan Berkan Kutlu açıklaması: 'Resmi bir teklif olmadı!'",
+    "cnnturk-spor: Fenerbahçe'de Berkan Kutlu sürprizi! Selçuk İnan transfer iddialarına son noktayı koydu"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Fenerbahçe, pazarlıklara başladı! 23'lük Asensio geliyor - Hürriyet",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOVc2OG5BSXhtSDNlTVp0ejlTcGlsb29GUWZlM25pSklSeFRfd2RqQVQxYkthb3kwQktGOEJFMWpBRi1TaXZuM2lxTEwza1BtWjBNR3Z1aG9uV1R4QTVUWUMwWFJEVlBQbDNoT0JLSFF5d3lqWndRVVFQbUM3cFFIaUNHb1hvSG5VSDdndGRLUnVYVjFyVEJkQk9qUTZXdjl4bWc?oc=5",
+   "at": "2027-01-02T07:55:57.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "hurriyet",
+    "hurriyet-spor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "hurriyet: Fenerbahçe, pazarlıklara başladı! 23'lük Asensio geliyor",
+    "hurriyet-spor: Fenerbahçe, pazarlıklara başladı! 23'lük Asensio geliyor"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Galatasaraylıların varlığını bile unuttuğu futbolcu 16 ay sonra geri döndü! - NTVSpor",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWW0zOUZPYTRzc3lrS0MyLVhOVGR6RWtmS2V2cnRtd2dyamJCejkzRG1oYjRRMWxqekd2WWwxcjMteDFBUHNMMGQyQUs0b3lFelptdXpmZXMwVmpiWEtZRC05d2ZncTc4NjN5dUk3S3RNNnI1SDdBdzBBNzg5U080Z2FWSmhRU1p0VGkyWFpmVDZuYW5JU1AyR29HNDV1a3hUOUQ4cWQ0WF9VVVNHSjJuZ2NWQUx6WHVrWk9B0gHAAUFVX3lxTE9ySVo1cWdtM3NBOWF2M1lSR2pYeXU2ZU1aTmxBbnFVd1BPVy1GQS1iMHR4Mk5LOW1QRExkTXU0NFRleWJXbjd5WnJQZklXdjNBT3p2UkdCSmpneDBRNi1NMDlKNkRJOExxQkk3dnEtTURMT1Z4cHpuSWhuMW9QMWQ4bTRjWi14OXlHYW80STV4eUJiMWJtYXo0WjhlYk9IeHJNWmxhTmxUNG5sLV9ZZks4eENYMmR5QjdueDRfQk9GOA?oc=5",
+   "at": "2027-01-02T07:18:17.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "haberturk-spor",
+    "haberturk"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "haberturk-spor: Galatasaray'a geri döndü!",
+    "haberturk: Galatasaray'a geri döndü!"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Fernando Muslera'dan yıllar sonra gelen Fenerbahçe derbisi itirafı - A Spor",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3kwNFlmX192clZibVhpenM2aEhPNGRRTXdmZTIwUWt4dkZpQlZCWHRCNFdOY2lJbTVoeHdlaW5IRnJMU25UUVBPbzJTMUxIQzhxM3hhTmhocm1Ia3V3TDdROUpOVVVkREtMLTJKcEU0d3NtNmdRU01hRlpYT3hNWWFxVGt4Mm5UWWdlMTd2QlFHclJZc3VkbG0xZjQyWWVYVVBwZlNTVlFRQk9JMm1OTDl0b9IBuAFBVV95cUxPRlhvbWFCcFpmNndBbWdteXMzTmJPa3hTUFRqbDlWZUJaVEpLMnVvUTJMNndmU1FNRHdHZkpfaGgyX0dRb255NmJ3NkVKUUtFTWFKeUZUS0J2OVZoUXczNkJyazNJUVVyRWZnSjJtWG42T0ctU2lXMXFWdmJNNEYyWHJhYU40bWtJQjNaTjhEdlNMekRoU3IyNDdFSHRXVHBHaU8xRklIUV9zdGRZYUVJeF9qNGg5d2JN?oc=5",
+   "at": "2027-01-01T17:08:27.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "hurriyet-spor",
+    "aspor"
+   ],
+   "voices": 3,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "hurriyet-spor: Fernando Muslera'dan Fenerbahçe derbisi itirafı: 'Ayak bileğime attılar!'",
+    "aspor: Fernando Muslera'dan yıllar sonra gelen Fenerbahçe derbisi itirafı"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Beşiktaş'ın gündemindeydi: Feyenoord'dan Anis Hadj Moussa kararı - Cumhuriyet",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRHZzNkJ2LWRjQjRrdGVwZWZsb0htbmdudkJLanBMQ3ZjX2J5a2dodWMyXzhOY1ZwZGRiVnhFTVJSLUJnVWRVMl9IdlRlei1nT200WGVBU0hKc3J4SEkySEpRZXBwNm1qc293bUtZVlFod0FNLW5TVkNvTmdEdENsd3l3c01QNUo0MWxRQXNlSFB6Q2tFUDBDa2ZDOGg1VGdZenN6MU9QOXZNdw?oc=5",
+   "at": "2027-01-02T15:25:00.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "aspor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "aspor: Feyenoord'dan flaş Hadj Moussa hamlesi! Beşiktaş'ta transfer..."
+   ]
+  },
+  {
+   "src": "haberturk",
+   "title": "Melih Görgün profesör oldu",
+   "link": "https://www.haberturk.com/magazin/foto/melih-gorgun-profesor-oldu-3939666",
+   "at": "2027-01-02T15:19:48.000Z",
+   "searches": 0,
+   "sources": [
+    "haberturk",
+    "gnews-magazin"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "gnews-magazin: 14 Bahar şarkısıyla tanınan Melih Görgün profesör unvanı aldı - Odatv"
+   ]
+  },
+  {
+   "src": "sabah-spor",
+   "title": "Marco Asensio için üç oyuncu feda edilecek! İspanya temsilcisi gemileri yaktı",
+   "link": "https://www.sabah.com.tr/spor/futbol/2027/01/02/marco-asensio-icin-uc-oyuncu-feda-edilecek-ispanya-temsilcisi-gemileri-yakti",
+   "at": "2027-01-02T14:49:15.000Z",
+   "searches": 0,
+   "sources": [
+    "sabah-spor",
+    "sabah"
+   ],
+   "voices": 1,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "sabah: Marco Asensio için üç oyuncu feda edilecek! İspanya temsilcisi gemileri yaktı"
+   ]
+  },
+  {
+   "src": "sabah-spor",
+   "title": "Trabzonspor'dan transfer iddialarına ilişkin açıklama!",
+   "link": "https://www.sabah.com.tr/spor/futbol/2027/01/02/trabzonspordan-transfer-iddialarina-iliskin-aciklama",
+   "at": "2027-01-02T14:37:25.000Z",
+   "searches": 0,
+   "sources": [
+    "sabah-spor",
+    "aspor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "aspor: Trabzonspor'dan transfer açıklaması!"
+   ]
+  },
+  {
+   "src": "aspor",
+   "title": "Brighton sahasında Manchester United'ı mağlup etti!",
+   "link": "https://www.aspor.com.tr/futbol/2027/01/02/brighton-sahasinda-manchester-unitedi-maglup-etti",
+   "at": "2027-01-02T14:27:53.000Z",
+   "searches": 0,
+   "sources": [
+    "aspor",
+    "x"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "x: Brighton sahasında Manchester United'ı mağlup etti!"
+   ]
+  },
+  {
+   "src": "hurriyet",
+   "title": "Sırrı, kulaklara küpe yapılacak türden: Sinemanın 101 yaşındaki çınarı, uzun yaşamak isteyenlere ders oldu",
+   "link": "https://www.hurriyet.com.tr/kelebek/magazin/sirri-kulaklara-kupe-yapilacak-turden-sinemanin-101-yasindaki-cinari-uzun-yasamak-isteyenlere-ders-oldu-43435345",
+   "at": "2027-01-02T13:48:00.000Z",
+   "searches": 0,
+   "sources": [
+    "hurriyet",
+    "gnews-magazin"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "gnews-magazin: Sırrı, kulaklara küpe yapılacak türden: Sinemanın 101 yaşındaki çınarı, uzun yaşamak isteyenlere ders oldu - Hürriyet"
+   ]
+  },
+  {
+   "src": "gnews",
+   "title": "Bahar'ın usta oyuncusu Füsun Demirel yeni dizisini buldu! Rolü de belli oldu - Haberler",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNREpWR2F3cDMwNEZRUHhXdjN5X1JxWXJJcnhKX1VtUDJVSDRPcHFucDV5blBKVUVTN2tLX29ReGhJSXNWelpadDQwcTRfUUhxSkdnNzV3VzZoMEdyWl9iMVdrZkYwQmwzcDFaSHFPRmxZU0VTT05ZZ3pvTVowYlpRSzNxemRkSjk3NmtObTRndGNKRzNvR0M4d054NVVUX1NjeUHSAZsBQVVfeXFMTXF3TGdkTXkyUmFMYzM1cWtYOVp1ZU9jOGlWbkZIcjRadW5VZlpXMHY0Yk9RZG1yUl9wcFh5c0tqZ0dJZVpZd2NSRGxMSl9JN1ZiWW1sRjVwX19fX055bWtsNTY4UGVtd2k3TGFsVW95dnpWMy1waERHdVp6U2I0a0ZfYm5oSGFLSlNqTWxreUc0aVA5d1V6ZEw4eTQ?oc=5",
+   "at": "2027-01-02T13:37:08.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews",
+    "gnews-magazin"
+   ],
+   "voices": 1,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "gnews-magazin: Bahar'ın usta oyuncusu Füsun Demirel yeni dizisini buldu! Rolü de belli oldu - Haberler"
+   ]
+  },
+  {
+   "src": "hurriyet",
+   "title": "Para, aşk, güzel çocuklar... Şu hayatta ne dilediyse hepsi oldu: Yılların eskitemediği ünlü güzel yeni yılda yeni bir sayfa açtı",
+   "link": "https://www.hurriyet.com.tr/kelebek/magazin/para-ask-guzel-cocuklar-su-hayatta-ne-dilediyse-hepsi-oldu-yillarin-eskitemedigi-model-bembeyaz-bir-sayfa-acti-43435234",
+   "at": "2027-01-02T12:23:00.000Z",
+   "searches": 0,
+   "sources": [
+    "hurriyet",
+    "gnews-magazin"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "gnews-magazin: Para, aşk, güzel çocuklar... Şu hayatta ne dilediyse hepsi oldu: Yılların eskitemediği ünlü güzel yeni yılda yeni bir sayfa açtı - Hürriyet"
+   ]
+  },
+  {
+   "src": "gnews",
+   "title": "Saba Tümer'in ateş başında verdiği pozlar olay oldu: Herkes aynı detaya yorum yaptı - Sözcü Gazetesi",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmNjQXl3NFg5cGFqdXFhR05KQmlNblREUl9BalQzcVF3YmVzMzFWTTNuVTM5STc4VUxZVEpFSXdSYmdVVncwRXA3MkVPQmZ2c0Nza3RFbnNkbDlUck1jWm14bTlETTR0S1J3TV8tT0hJeHNWTGp2bDE1cjZHWGZ2TUxaV2hweWMzV0RVR3ZiUkF0TzhvVkM4MEZmd0JDSmZOOC1lVVBwczNzdjJzd1Y1WHlEdFpQZw?oc=5",
+   "at": "2027-01-02T12:21:55.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews",
+    "gnews-magazin"
+   ],
+   "voices": 1,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "gnews-magazin: Saba Tümer'in ateş başında verdiği pozlar olay oldu: Herkes aynı detaya yorum yaptı - Sözcü Gazetesi"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Fenerbahçe derbi hazırlıklarını sürdürdü - Fanatik",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZTRDR0F0cDlYZlVmcFhMVE1KR2lCYk9YaUlsbGd4Zk56NWRpblZlb1V5TDhEWTFBQ2l6SXNuOWl2Tm9xSGl4R1pDdTc2SW1qWWI5QU1uVVlFTTZ3cm5WaHBlYklOWDl2QTUwaUNPWGpRMi1GN0VoZ3E2NGJ2MlZ0SGhpYkJ0S19IRXRQQjZtaw?oc=5",
+   "at": "2027-01-02T12:11:26.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "cnnturk-spor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "cnnturk-spor: Fenerbahçe, Antalya kampında Trabzonspor hazırlıklarını sürdürüyor"
+   ]
+  },
+  {
+   "src": "gnews",
+   "title": "İran füzeleri havada imha edildi, parçaları Suriye'ye düştü - Milliyet",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQelptZlpBUU9vWE5hMm5nWVdvcnUxc1hvbEpmbGw3amNLaXA5MUVpNlFHZEllNm1lSXRJbzdNeTZVZG1CZDJ0M2FaSWFXSlZWeVBIU1YwVU1CbGhkaUxra2tpby1sbG92a3hERWE4dXJvT1laYWl4cjFJa1NTR3BWa1FLS2hhUktoeW8xbW1KbTZIWUgyZVFvcGNqb0Ryd0FZX0E?oc=5",
+   "at": "2027-01-02T11:14:00.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews",
+    "sabah"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "sabah: İran füzesinde çarpıcı ABD detayı: ‘Made in USA’ yazısı dikkat çekti! Suriye’ye düşen parçalar merak uyandırdı"
+   ]
+  },
+  {
+   "src": "haberturk-spor",
+   "title": "Galatasaray'da ayrılık açıklandı!",
+   "link": "https://www.haberturk.com/spor/son-dakika-galatasaray-da-arda-unyay-ile-yollar-ayrildi-3939616",
+   "at": "2027-01-02T11:12:35.000Z",
+   "searches": 0,
+   "sources": [
+    "haberturk-spor",
+    "haberturk"
+   ],
+   "voices": 1,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "haberturk: Galatasaray'da ayrılık açıklandı!"
+   ]
+  },
+  {
+   "src": "hurriyet-spor",
+   "title": "Fenerbahçe’nin Norwich’e kiraladığı Musaba, son 5 maçta 4 gol attı!",
+   "link": "https://www.hurriyet.com.tr/sporarena/fenerbahcenin-norwiche-kiraladigi-musaba-son-5-macta-4-gol-atti-43435159",
+   "at": "2027-01-02T10:08:18.000Z",
+   "searches": 0,
+   "sources": [
+    "hurriyet-spor",
+    "aspor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "aspor: Fenerbahçe’nin Norwich’e kiraladığı Musaba, son 5 maçta 4 gol attı"
+   ]
+  },
+  {
+   "src": "haberturk-spor",
+   "title": "Berkan Kutlu F.Bahçe'ye gidecek mi?",
+   "link": "https://www.haberturk.com/spor/kocaelispor-da-berkan-kutlu-fenerbahce-ye-gidecek-mi-selcuk-inan-acikladi-3939600",
+   "at": "2027-01-02T09:52:34.000Z",
+   "searches": 0,
+   "sources": [
+    "haberturk-spor",
+    "haberturk"
+   ],
+   "voices": 1,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "haberturk: Berkan Kutlu F.Bahçe'ye gidecek mi?"
+   ]
+  },
+  {
+   "src": "gnews",
+   "title": "Karakuyu'nun iki yüzü! Fikriye'nin eli Ferda'nın kalbinde - Milliyet",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2JNR2o5TVdCWjdqRlRkcFJGeld3THkxcmp6amlRclNCblBlSnd1SjdCc1kySXFld3FqeVhEY3FFNV9vdFlseGg4RkU4WmI5VFhnMWE3X3Vac3RUdzBZZ1JBWUo5ZldBUUdaWkhoZmgtdlRQcGRyekotVnpfVURhbkdUb1ptNTlva1VvSWtBMDVMV2xiOF9EWEJMUHJQUQ?oc=5",
+   "at": "2027-01-02T09:37:12.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews",
+    "gnews-magazin"
+   ],
+   "voices": 1,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "gnews-magazin: Karakuyu'nun iki yüzü! Fikriye'nin eli Ferda'nın kalbinde - Milliyet"
+   ]
+  },
+  {
+   "src": "haberturk",
+   "title": "Esin Moralıoğlu'nun acı günü",
+   "link": "https://www.haberturk.com/magazin/esin-moralioglu-nun-aci-gunu-3939593",
+   "at": "2027-01-02T09:30:14.000Z",
+   "searches": 0,
+   "sources": [
+    "haberturk",
+    "gnews-magazin"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "gnews-magazin: Esin Moralıoğlu'nun acı günü - Habertürk"
+   ]
+  },
+  {
+   "src": "haberturk-spor",
+   "title": "Championship'te Musaba fırtınası!",
+   "link": "https://www.haberturk.com/spor/ingiltere-championship-te-musaba-firtinasi-son-5-macta-4-gol-atti-3939594",
+   "at": "2027-01-02T09:29:20.000Z",
+   "searches": 0,
+   "sources": [
+    "haberturk-spor",
+    "haberturk"
+   ],
+   "voices": 1,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "haberturk: Championship'te Musaba fırtınası!"
+   ]
+  },
+  {
+   "src": "onedio-tv",
+   "title": "Tuzlu Kahve'den Ayrılıkları Doğrulayan Paylaşım: Sevilen Oyuncu Diziye Veda Etti!",
+   "link": "https://onedio.com/haber/tuzlu-kahve-den-ayriliklari-dogrulayan-paylasim-sevilen-oyuncu-diziye-veda-etti-1407397",
+   "at": "2027-01-02T09:26:47.000Z",
+   "searches": 0,
+   "sources": [
+    "onedio-tv",
+    "gnews-magazin"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "onedio-tv: Yeraltı'nda Bir Ayrılık Daha: Sevilen Oyuncu Diziye Veda Etti",
+    "gnews-magazin: Sabahların sevilen programı ekrana veda etti: Kararı Acun Ilıcalı verdi - Sözcü Gazetesi"
+   ]
+  },
+  {
+   "src": "hurriyet",
+   "title": "Evlenmek için 7 yıl el ele ne zorlukları aşmışlardı: Yıllanmış aşkıyla kendinden geçti!",
+   "link": "https://www.hurriyet.com.tr/kelebek/magazin/evlenmek-icin-7-yil-ne-zorluklari-asmislardi-yeni-yila-can-yoldasiyla-girdi-bitmeyen-askla-kendinden-gecti-gozlerini-acik-43434957",
+   "at": "2027-01-02T09:02:00.000Z",
+   "searches": 0,
+   "sources": [
+    "hurriyet",
+    "gnews-magazin"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "gnews-magazin: Evlenmek için 7 yıl el ele ne zorlukları aşmışlardı: Yıllanmış aşkıyla kendinden geçti! - Hürriyet"
+   ]
+  },
+  {
+   "src": "haberturk-spor",
+   "title": "\"Transfer için gece gündüz çalışıyoruz!\"",
+   "link": "https://www.haberturk.com/spor/yuksel-yildirim-transfer-icin-gece-gunduz-calisiyoruz-3939587",
+   "at": "2027-01-02T08:48:12.000Z",
+   "searches": 0,
+   "sources": [
+    "haberturk-spor",
+    "haberturk"
+   ],
+   "voices": 1,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "haberturk: \"Transfer için gece gündüz çalışıyoruz!\""
+   ]
+  },
+  {
+   "src": "gnews",
+   "title": "Samsung’dan Android tabanlı bir Galaxy Book dizüstü modeli geliyor - Teknoloji haberleri - LOG",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjJobXI0M3dEM2ZXZEhmelVDVGk5Wlp4c2g0Z0ZDR1dOb1ZudllybGlCMjVkN2doTC1wc0d5NG1sLXJoMW14Y0JYRENLN0J5aDZVOUJuc2RuUmUxR1FGX3ZHZk5yRE5YNFNjcU8yMjZVeS1vVy16TWdsMzhKZDc3cFpESlZJSDIweWpzYUpCN3I1dGM?oc=5",
+   "at": "2027-01-02T08:38:55.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews",
+    "shiftdelete"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "shiftdelete: Samsung Android dizüstü özellikleri belli oldu"
+   ]
+  },
+  {
+   "src": "aspor",
+   "title": "NBA'de Rockets, Alperen Şengün'ün 21 sayı attığı maçta Mavericks'e yenildi",
+   "link": "https://www.aspor.com.tr/basketbol/2027/01/02/nbade-rockets-alperen-sengunun-21-sayi-attigi-macta-maverickse-yenildi",
+   "at": "2027-01-02T07:55:32.000Z",
+   "searches": 0,
+   "sources": [
+    "aspor",
+    "cnnturk-spor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "cnnturk-spor: Alperen Şengün'lü Rockets, Batı Konferansı'nda geriledi"
+   ]
+  },
+  {
+   "src": "gnews",
+   "title": "Alzheimer'ın erken uyarı işaretleri kadınlarda ve erkeklerde farklılık gösterebilir - Habertürk",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUGR0UDd4V2pTeGZYLWU4bVM1UXZGOUxLTEZuRy1JMVQ0M2RLekVDdnJCZW1vcVNuUm1Bb2JFUXd5Z2o4R0d0YTNkVzBmT0VjQzhrbEtFWVFFN3lhcWNsWlF5bEtPZVpraHhWRkxzb1NFYTUyZkpGMUNaa3NQbzdzdGhXMHczWHRZa0syUTVNVE1IelFBVGJwYXBBNkxfcUtuRmY5NldvRnlmblBYUHZKMFFhSGg4WjBlN2s5bXZudjl2QQ?oc=5",
+   "at": "2027-01-02T07:15:02.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews",
+    "haberturk"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "haberturk: Alzheimer'ın erken uyarı işaretleri kadınlarda ve erkeklerde farklılık gösterebilir"
+   ]
+  },
+  {
+   "src": "trt",
+   "title": "Katar ve Suudi Arabistan hedef alındı",
+   "link": "https://www.trthaber.com/haber/dunya/katar-ve-suudi-arabistan-hedef-alindi-968878.html",
+   "at": "2027-01-02T06:58:00.000Z",
+   "searches": 0,
+   "sources": [
+    "trt",
+    "x"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "x: Katar ve Suudi Arabistan hedef alındı"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Fenerbahçe sol kanadını İtalya'da buldu! O rakam gözden çıkarıldı - A Spor",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeDZHeGROQnBnOXM2ZlVYQW9fNDhXVkx5Y25Pc2VLUDZkM2dhNlhXUDdNT00tYjZRNG5jNndfMVhLblB5Y1M4WHVqMlBPYkVmanF5bWZRRjRYaG5ZdUwteFE3d3RlcTNOMUtTODM2YWhyZzhiN2FCSllEQThtcC0wcHdIeHgxQk56TXNvN080VC1hYm1PSnJGRjJ0NHBBc1lMZ1l2SHdZeDVvbjU4S2hv0gG0AUFVX3lxTFBFOUpVUWlqTWdhYV9wUnFwQmNLb2VEaFBKOGZzV1FMRVpRSWR1cm5RdUN6QTBTaTIxSmI0NzFmUUdBMFNwaHVrQWZYdVJZcXZETTBPamxiNl9yR3p2VW5uMTd6M3RDTUlJMDZzV29oNHV3LXlDU2lLd2pyRXlRbm54VGtITDNxOXkta05USWV0OEtqZVBzOWkxcWRxakxlV3BmTVZqbTljWV9xMVpqdWZucnNPTA?oc=5",
+   "at": "2027-01-02T06:46:00.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "aspor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "aspor: Fenerbahçe sol kanadını İtalya'da buldu! O rakam gözden çıkarıldı"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Galatasaray’da Osimhen’in dönüş takvimi netleşti - CNN Türk",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSzNGU1EzRkJxRFFlcjNPcU43czB0QmhOUkhVaGxkM2l4ZmtUM2xxM1dJWU9BRlJHSmt5UU16NVNXdWIyOWJJX0pmTjE5cDQtd0YyVVh6QXhpMkt5aEJCRzdvdkp4M0ZYTHVVN3V6aGpBNUQyWWhPSC0yOVBGY2dHVlp6NmN3S2lldVoxU3k3VkFNTDRh?oc=5",
+   "at": "2027-01-02T06:32:56.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "cnnturk-spor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "cnnturk-spor: Galatasaray’da Osimhen’in dönüş takvimi netleşti"
+   ]
+  },
+  {
+   "src": "hurriyet",
+   "title": "Parlak bir yıldızdı yıllar önce... İşi, evi, parası...Hepsi elinden gitti: 'Hiç değerim yokmuş, ölsem kimse umursamaz'",
+   "link": "https://www.hurriyet.com.tr/kelebek/magazin/bir-donem-ekranda-parlayan-bir-yildizdi-isi-evi-parasi-elinden-gitti-hic-degerim-yokmus-olsem-kimse-umursamaz-43434748",
+   "at": "2027-01-02T05:40:50.000Z",
+   "searches": 0,
+   "sources": [
+    "hurriyet",
+    "gnews-magazin"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "gnews-magazin: Parlak bir yıldızdı yıllar önce... İşi, evi, parası...Hepsi elinden gitti: 'Hiç değerim yokmuş, ölsem kimse umursamaz' - Hürriyet"
+   ]
+  },
+  {
+   "src": "hurriyet",
+   "title": "Pınar Deniz: Keşke Fikret'in kokusunu kutuya koyabilsem",
+   "link": "https://www.hurriyet.com.tr/kelebek/hayat/pinar-deniz-keske-fikretin-kokusunu-kutuya-koyabilsem-43434895",
+   "at": "2027-01-02T05:27:00.000Z",
+   "searches": 0,
+   "sources": [
+    "hurriyet",
+    "gnews-magazin"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "gnews-magazin: Pınar Deniz: Keşke Fikret'in kokusunu kutuya koyabilsem - Hürriyet"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Amedspor'dan flaş karar, bir anda defter kapandı! Şimdi Galatasaray ve Trabzonspor karşı karşıya - NTVSpor",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZzNpVFRPbHpNZ0VSeXJMTU44S3piZnRudEFFb1lWTEllbkVtSGN2VUdkNDJTekRnYjdwNk82T2NabFpWLW1UZzluRm56VURMVGE3WWRoZFhXTzZXcndvVFVYTUJ2R0JmT1psbG9FRHZ0ZnpqZ2J6RG1KazJabU1IbUt4SzN1ZXdzX2E5TllrVDJwY3FwX0lFazVlc1lQaS1kTWpvSUg2NThzajYyOElzWXg1a0RXS0RDYWpVcUt3bm03bzBkSWZzMmlSZ0IzT2JlTzdEY9IB2gFBVV95cUxNMkJmTURxVWFrUGRxa3E0Y3FzUXRTTVJTUzZyejkyVV80eGsycW5aNHhNOHZiRU83cTl6Uk5WTTd0S09Ba3NTUFJfNWpMRXRod2JuTWtIUk5kanhyaEJIWkZmelpBZEYzbFhGYWE4UE9kcURLV2t3eUd2dTU5bU9DdS1Cakhkd3Flb2hEczJrbTZuT2piM1FiUU5CdDUxbzRwV0dadGRqUHlfMVZYdHBKY1BFSi0taVptVVlYVXR5ODVrZ2hnV2QzeWhUY25NWU5kZzA5NnVzaW1udw?oc=5",
+   "at": "2027-01-02T05:19:52.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "aspor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "aspor: Galatasaray'ın golcü adayından transferde flaş karar!"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Fenerbahçe'de 4 ayrılık! 1'i Galatasaray'a - Hürriyet",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSkMzLUNZUTNRdGlqTzVyWmJTeS12OXZnQXp2TW5pT0FXR193VG42TVdpVE1TYTYta2xPTjhqS3JvUHhrQVlDNTl5VVJVa3hOR3p6X0hZSmVLUzJubnBVcU43a2lIVU1BaWVpYlZTTGJPOHZWNTd1cURPNk1Ycko3eUIweXpuVGJrakVDRHhR?oc=5",
+   "at": "2027-01-02T05:10:18.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "hurriyet-spor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "hurriyet-spor: Fenerbahçe'de 4 ayrılık! 1'i Galatasaray'a"
+   ]
+  },
+  {
+   "src": "hurriyet",
+   "title": "Bugün ne pişirsem diyenlere: Günün ev yemeği menüsü (2 Ocak 2027)",
+   "link": "https://www.hurriyet.com.tr/lezizz/galeri-bugun-ne-pisirsem-diyenlere-gunun-ev-yemegi-menusu-2-ocak-2027-43434275",
+   "at": "2027-01-02T04:07:25.000Z",
+   "searches": 0,
+   "sources": [
+    "hurriyet",
+    "cnnturk-spor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "hurriyet: Bugün ne pişirsem diyenlere: Günün ev yemeği menüsü (2 Ocak 2027)",
+    "cnnturk-spor: GÜNÜN MAÇLARI 2 OCAK 2027: Bugünkü Maçlar Neler? Günün Maçları Hangi Kanalda, Saat Kaçta? 2 Ocak Cumartesi Günün Maçları"
+   ]
+  },
+  {
+   "src": "hurriyet",
+   "title": "Emel Sayın, Tarık Akan'ı anlattı: O gerçek bir aşktı",
+   "link": "https://www.hurriyet.com.tr/kelebek/hayat/emel-sayin-tarik-akani-anlatti-o-gercek-bir-askti-43434766",
+   "at": "2027-01-02T04:00:00.000Z",
+   "searches": 0,
+   "sources": [
+    "hurriyet",
+    "gnews-magazin"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "gnews-magazin: Emel Sayın, Tarık Akan'la 4 Yıllık Aşkını ve Son Telefon Konuşmalarını Anlattı: \"Emel'im Sen Başkasın\" - Onedio"
+   ]
+  },
+  {
+   "src": "hurriyet-spor",
+   "title": "Potada dev derbi: Fenerbahçe-Galatasaray!",
+   "link": "https://www.hurriyet.com.tr/sporarena/potada-dev-derbi-fenerbahce-galatasaray-43434869",
+   "at": "2027-01-02T04:00:00.000Z",
+   "searches": 0,
+   "sources": [
+    "hurriyet-spor",
+    "cnnturk-spor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "cnnturk-spor: Derbi Fenerbahçe'nin! Horton-Tucker'dan Galatasaray potasına 34 sayı"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Galatasaray'dan orta sahaya genç takviye! Kislyak olmazsa Fransa'ya yönelinecek - A Spor",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlpRcEJxSEx3NHJtMzdKQWZySGxrYnBqcDlNNVlzQThDNEdzTDA2cHFBVm9JcmxaajhMYlRvdWdmNVducnZXX1EtVEdjRFJnUnZJc1ZlR1B3YVowZ2ctclhhVzBxLWJzWEYtc0FyQ1ZyemJYWkhOcDZPdDgwM3k2VHRPanJ0MDdtSm0xLWVSdE9DTG4zaktUZDNGaUlIZjdVZUVSYWN3SWQ0cDFBSFJBZDZfTTBmSVZtUFJJbUFtM29QZ9IBxwFBVV95cUxPZ1hoNmVSQVN4MWNET2ZCZWo3RjJRbXBoUV9NVUZHVXo1Ui10dllKcDdhaFBHN0t5QmlDQWozSjlIUEcybEVOTDgwdDVza0l4LW5aaUMyZzV1TWswQVVSc21qYVFaNkdLRlVGN1JKb3p3QmdFX1paZHFfNVJUX0pSNndLa3VjZHRRTWxpSkJZQVp3eVhiTDlYLWZhbFU4ZnlnNjM4RjdKQ2Z2a0JxUnZSWWJKYnJTVU56ajl0b05OTU5nSXhBSUFJ?oc=5",
+   "at": "2027-01-02T03:40:56.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "aspor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "aspor: Galatasaray'dan orta sahaya genç takviye! Kislyak olmazsa Fransa'ya yönelinecek"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Leeds United'a ilk yarıdaki 3 gol yetti: Yeni yıla galibiyetle başladı - NTVSpor",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeHhNSXlMNWN3RmFSRVVRVEJVZG5rT1NqU05fRkVzRmhvMncxUGZ1cmVhaXozcnlzemx2Ny15VjBXODJOYTM2LURJN0RSY3JnSFF5dTJMd2tQNmtIbnJpQlRJaG9sNmRwUkdvblptQWpQNE9KNDFvU2dsQ3N6UXdfYmFwRjUzSGgxd0xLTHJIOFNUTDI4YTdETXJiaHFidWI3MWkyR0ZVeWxiQdIBrwFBVV95cUxNeDJQVFZEZGQ4TUIxdW5WbHRQSWZQZ0ZuSlViR01FeWZUNGxYdDdUendydUZRX3dxeXF3aDFDT3d4ZE0zN2NFa3EzcVd5Z3I4RVQzYUNtVTRpN2k0OGZGYXVSaEdkXzVURkpxNlduYno0SnAzTk9XNWkwTlBlLWc5NkY4ZjZRaTRrV1g5ODlaUmx6dDQ2cksxa1M3U3YtVTFIbnNhWkozeWIyVVVJbS1N?oc=5",
+   "at": "2027-01-01T21:55:13.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "aspor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "aspor: Leeds United'dan Elland Road'da gövde gösterisi! Everton karşısında 3 gollü galibiyet"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Fenerbahçe, Beşiktaş'ın istediği Amir Rrahmani'yle temaslarını hızlandırdı - Habertürk",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ1NDLTUwUlpiN2xtaktveDZZMFA4UUhWVGNVd2tGU3pGazZubHRXdEROUGhHRjN4aUIxVmdYUTFsNEc2YXVsLTI0bmR1cEJCRWJEZ0JsWHJlN1lVbjdDLU4waEtfdTh0LW84emdZdFBRZDJibzVSXzVpMUVyQ1Z1S20tOGczUEd3WENESkR2NjFHbERjZUJ3NkJBZzNMRDB5dG94VklZVGkzOHl1dGdKOVJRVldfNTRB?oc=5",
+   "at": "2027-01-01T21:54:41.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "hurriyet-spor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "hurriyet-spor: Beşiktaş istedi, Fenerbahçe harekete geçti!"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Manchester United iddiaları sonrası Vlahovic gerçeği ortaya çıktı: Beşiktaş'taki geleceği netleşti - NTVSpor",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcHN0NGpwTy1PNmhFUkozdUhaSTc5b2g2eHM4b0xjMzh2TzBZYlRZSGxLUFJId0ROdEU0SzNoa0ZPNml6c25sV0Z5RUxGVGhaQkFSanhJa3RoTEtzTDlxR2VXMFhJN0RlQlNLNzFyUVFaY3haRmR4cXZxNE5LZkZEaXdzVGI4WEd0QWF2dzBkM2IweVJyUDJoX1RuNlJJMENyeXNMV01QSi1IN0RrTVVaa1EtTklpUTQ2ZG52dmNFOFFqU25mdXpCSjNKVnB1ZHNhUUJmaTAtTGzSAd4BQVVfeXFMTWN1ZWZWdjJwNV9kVVZISGg5WUpBY2NQYU4xMUJlYThPWk95ZWI0U0ROdnZCdUFSQ3JCeS00b2ZuYzdFNGJweVdmd3FpX2Z3T3l4a1l5SGxlX2Faamcwa2FMQXgwU08xZlNhS29xejNJeS1ZM0I0a29NWGNpdEdOejNRWDQxWkxsWjZ0OFotNFZVaFpFNmNvRWsxWHY3bFJnMC1mdkx6RmZJZkxRU0FvdWFsZE9GM3VJVmczUTJDcmwyM0g1Ml9XbFhvUWM5aGU4RHdCRnVZd3ppMmd4NUpB?oc=5",
+   "at": "2027-01-01T19:35:12.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "x"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "x: Manchester United iddiaları sonrası Vlahovic gerçeği ortaya çıktı: Beşiktaş'taki geleceği netleşti - NTVSpor"
+   ]
+  },
+  {
+   "src": "hurriyet-spor",
+   "title": "Trabzonspor’da Richarlison ilk antrenmanına çıktı!",
+   "link": "https://www.hurriyet.com.tr/sporarena/trabzonsporda-richarlison-ilk-antrenmanina-cikti-43434772",
+   "at": "2027-01-01T18:55:35.000Z",
+   "searches": 0,
+   "sources": [
+    "hurriyet-spor",
+    "aspor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "aspor: Trabzonspor'un yeni transferi Richarlison ilk antrenmanına çıktı"
+   ]
+  },
+  {
+   "src": "gnews-spor",
+   "title": "Fenerbahçe'de olmamıştı, İngiltere'de bambaşka birine dönüştü! Musaba yine konuşuluyor - NTVSpor",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRFI0cmwxOGcydXJsbmtOc1JJV0NVdGhJLUlTcjhJc1ZfUzhIVzVrT09nZkphdXNwbjFzUlBVUWtPWmdQdlRvbGdLcTQ1Ukx6SzFCdk9rWU9rS2R3TjhNNzZsQVNER3RwZW45Vk9ST3FaaGRqb2NINTJiTUVsQzRCbFB0TEdCU0UwNGRXZFZIVl9lLUpqMm96ckxiZkZfLTVNY18wRFVtY0hkSy1iRFBOWUVXZ1h0SG45SUo1U0JfQTZqRzZvYnfSAcsBQVVfeXFMT2JENVJpXzdTTnVNejdDcFQzeTBPbmZlejhMeXdBMEVCYjV1dXdWVkx0UEtpSnpPTm5iUkktSlpKSWVrS0tyUmJ2eEJjNkpxZnRjdUFobmRqOXVtT3dGZGFXcFdDblo3VUdqNmdVQ3llclBsa3B2OHBFc0pDUkt3SThWRU9iTkZRUTdld3EyRVBaTlNvNXJsdkZSdVF2VGRkczN2M1ZMcDNnNDA4MDZUVHBOWDJKRUV5c0xNMWhleUlUbU5zOFVtYUE0T3c?oc=5",
+   "at": "2027-01-01T17:33:17.000Z",
+   "searches": 0,
+   "sources": [
+    "gnews-spor",
+    "cnnturk-spor"
+   ],
+   "voices": 2,
+   "hot": false,
+   "huge": false,
+   "also": [
+    "cnnturk-spor: Fenerbahçe'den ayrıldı, İngiltere'de fırtına gibi esiyor! Anthony Musaba'dan müthiş performans"
+   ]
+  },
+  {
+   "src": "trends",
+   "title": "bursaspor (futbol takımı)",
+   "about": "Bursaspor, Antalya'da ilk provasına çıkıyor - Olay Gazetesi Bursa",
+   "link": "https://www.olay.com.tr/bursaspor-antalyada-ilk-provasina-cikiyor-1843056",
+   "at": "2027-01-02T16:00:00.000Z",
+   "searches": 500,
+   "sources": [
+    "trends"
+   ],
+   "voices": 1,
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "trends",
+   "title": "الوصل ضد النصر",
+   "about": "القمة التاريخية بين الوصل والنصر تتصدر انطلاقة الجولة الـ13 من دوري المحترفين",
+   "link": "https://emirates24.net/sports/0201/165158/",
+   "at": "2027-01-02T15:50:00.000Z",
+   "searches": 200,
+   "sources": [
+    "trends"
+   ],
+   "voices": 1,
+   "hot": false,
+   "huge": false,
+   "also": []
+  },
+  {
+   "src": "trends",
+   "title": "léo pereira",
+   "about": "Zagueiro do Flamengo, Léo Pereira passa Réveillon com os filhos em Balneário Camboriú",
+   "link": "https://camboriu.news/zagueiro-do-flamengo-leo-pereira-passa-reveillon-com-os-filhos-em-balneario-camboriu/",
+   "at": "2027-01-02T15:50:00.000Z",
+   "searches": 200,
+   "sources": [
+    "trends"
+   ],
+   "voices": 1,
+   "hot": false,
+   "huge": false,
+   "also": []
+  }
+ ]
+}
