@@ -9,6 +9,7 @@ His full words and the story behind each line: `lessons-archive.md` (search it w
 - Reach: our Reels reached 101 to 123 people, most photos and carousels 10 to 36. Make an idea a Reel when a good real clip exists. Exceptions came from the day: the broom on the day of the Harry Potter series (209), his Harry Potter pick (527 reached, 23 sends).
 - Put somebody into the clip who stands for a friend: penguins as colleagues 7 sends of 107, an empty rainy window 0 of 101 (hint, one against one).
 - Real sound (hint, one post): our first Reel with real singing reached 10 people. The rule stays; compare with N51 (job `real-sound-test`) before saying anything.
+- Originals (Instagram, 30 April 2026): accounts that mostly repost are not recommended, photos too. A shared picture or clip needs a real change of ours (`growth.md`).
 
 ## From Bertuğ: what he likes
 

@@ -648,6 +648,23 @@
    "at": "2027-01-02 14:37",
    "how": "Only agency pictures seen so far. Look at the university (Hakan Öniz) and the ministry's own pages. Found: a post with the owner named. Not found: end the job.",
    "state": "planned"
+  },
+  {
+   "id": "account-status",
+   "name": "Account Status: may Instagram recommend us? (growth.md)",
+   "desk": "analitik",
+   "at": "2027-01-03 14:37",
+   "needs": "Bertuğ, 1 minute, Instagram app",
+   "how": "ask him in the main chat if he has not answered in the growth thread",
+   "state": "planned"
+  },
+  {
+   "id": "growth-review",
+   "name": "Growth plan after two weeks: followers, friends, ads test yes or no (growth.md)",
+   "desk": "analitik",
+   "at": "2027-01-16 14:37",
+   "how": "put the numbers and one recommendation in front of Bertuğ",
+   "state": "planned"
   }
  ],
  "ran": {

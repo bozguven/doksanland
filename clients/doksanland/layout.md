@@ -21,6 +21,7 @@ clients/doksanland/
   news-log.json     our yes or no to every big story, with the reason (tools/news.mjs)
   tech.json         the daily health check (tools/tech.mjs, tech.yml, free); shifts.md: copy of the shift prompts
   jobs.json         every promised job that is not a post, and when each shift last ran (tools/jobs.mjs)
+  growth.md         the growth plan: friends, profile, ads, other platforms
   room.json         shift times and account status shown in the control room
   lessons.md        the shared notebook: what to do differently next time; lessons-archive.md the full words, for grep only
   economy.md        how we save Claude tokens: models, frequency, reading rules, numbers
