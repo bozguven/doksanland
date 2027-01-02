@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T00:41:32.808Z",
+ "at": "2027-01-02T00:42:18.907Z",
  "followers": 14,
  "posts_count": 36,
  "account": {
@@ -194,7 +194,9 @@
    "reach": 123,
    "views": 156,
    "shares": 1,
-   "saves": 0
+   "saves": 0,
+   "watch": 3.7,
+   "skip": 63.5
   },
   {
    "item": "N65",
@@ -242,7 +244,9 @@
    "reach": 110,
    "views": 167,
    "shares": 9,
-   "saves": 0
+   "saves": 0,
+   "watch": 5.4,
+   "skip": 57.3
   },
   {
    "item": "N144",
@@ -254,7 +258,9 @@
    "reach": 10,
    "views": 33,
    "shares": 1,
-   "saves": 0
+   "saves": 0,
+   "watch": 7.3,
+   "skip": 64.7
   },
   {
    "item": "N34",
@@ -278,7 +284,9 @@
    "reach": 122,
    "views": 196,
    "shares": 1,
-   "saves": 0
+   "saves": 0,
+   "watch": 7.8,
+   "skip": 40.9
   },
   {
    "item": "N66",
@@ -410,7 +418,9 @@
    "reach": 115,
    "views": 208,
    "shares": 2,
-   "saves": 1
+   "saves": 1,
+   "watch": 4.4,
+   "skip": 70.3
   },
   {
    "item": "N72",
@@ -434,7 +444,9 @@
    "reach": 119,
    "views": 210,
    "shares": 8,
-   "saves": 1
+   "saves": 1,
+   "watch": 6.5,
+   "skip": 58.6
   },
   {
    "item": "N53",
@@ -482,7 +494,9 @@
    "reach": 103,
    "views": 150,
    "shares": 0,
-   "saves": 2
+   "saves": 2,
+   "watch": 3.9,
+   "skip": 69.5
   },
   {
    "item": "N32",
@@ -518,7 +532,9 @@
    "reach": 13,
    "views": 49,
    "shares": 6,
-   "saves": 1
+   "saves": 1,
+   "watch": 11.1,
+   "skip": 39.1
   },
   {
    "item": "N13",
@@ -530,7 +546,9 @@
    "reach": 109,
    "views": 175,
    "shares": 7,
-   "saves": 1
+   "saves": 1,
+   "watch": 3.8,
+   "skip": 77.4
   },
   {
    "item": "N02",
