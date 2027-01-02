@@ -8900,7 +8900,7 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "ready",
+      "status": "approved",
       "star": "esya",
       "hook": "The Early Bronze Age shipwreck off Kekova (4,400 to 4,700 years old) is first on the BBC's list of the seven most important scientific discoveries of 2026; one jar may have been a churn (first analysis only)",
       "send_to": "the friend whose mother asks for the lid of every box she ever lent",
@@ -8939,6 +8939,10 @@
         "by": "haklar-guvenlik",
         "at": "2027-01-02T13:54:48Z",
         "note": "Two Turkish sources and the university's release opened; BBC's own page not, but a syndicated copy agrees (seven, the wreck comes first, no ranking; we say only that the list begins with it). Churn only as 'may be'. Photo from the university's own release on this wreck, not in any of the agency or ministry sets compared; no caption there, so that this jar belongs to the wreck rests on the release. Diver masked, adult. No diving or sea accident in Türkiye found this week."
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2027-01-02T13:54:48Z"
       }
     }
   ]

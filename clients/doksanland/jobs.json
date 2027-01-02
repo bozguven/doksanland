@@ -681,11 +681,20 @@
    "at": "2027-01-03 10:00",
    "how": "brief, Picture quality. Owner's post through the workflow viral (Meta's hourly limit was reached on 2 January), or a bigger copy of the same still. None: write lowres on the photo. Then render, check, upload-media.sh",
    "state": "planned"
+  },
+  {
+   "id": "erzurum-check",
+   "name": "Hospital line post (N147, 10 January): any new bad news about the Erzurum bus accident?",
+   "desk": "yonetmen",
+   "at": "2027-01-09 14:37",
+   "needs": "",
+   "how": "One news search. Bad news about the injured: move N147 again, at least a week.",
+   "state": "planned"
   }
  ],
  "ran": {
   "Morning meeting": "2027-01-02 08:14",
   "Evening shift": "2027-01-01 23:43",
-  "News and comments": "2027-01-01 21:26"
+  "News and comments": "2027-01-02 14:55"
  }
 }
