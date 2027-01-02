@@ -1,21 +1,11 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2027-01-02T07:00:19.280Z",
+ "at": "2027-01-02T07:08:23.336Z",
  "errors": 1,
  "findings": [
   {
    "level": "note",
-   "what": "only 0 posts in the stock",
-   "fix": "Humor and daily life make new timeless ones"
-  },
-  {
-   "level": "note",
-   "what": "1 post(s) of the next 3 days without a decision of the editor in chief: N92",
-   "fix": "The next shift starts the editor (gunluk.md, step 7)"
-  },
-  {
-   "level": "note",
-   "what": "no place for the talk of the day on 01-02, 01-03, 01-04, 01-05",
+   "what": "no place for the talk of the day on 01-02, 01-03, 01-04",
    "fix": "Move a timeless post, then campaign.mjs open"
   },
   {
@@ -26,7 +16,7 @@
  ],
  "numbers": {
   "posts_ready_3_days": 16,
-  "stock": 0,
+  "stock": 5,
   "ai_share": 12
  },
  "jobs": {
@@ -96,7 +86,7 @@
    "last": "success"
   },
   "tech": {
-   "runs": 6,
+   "runs": 8,
    "failed": 0,
    "last": "success"
   },
