@@ -3,8 +3,8 @@
 **Profiles to look at for the rights gate (Bertuğ's yes, 29 Dec 2026), first thing in the daily round, in the same Chrome tab:** Instagram's API can't show personal accounts, so the round opens the owner's profile and the one post, one at a time, only those on this list. Read: "no repost" (any language) in the bio or the post? Another filmer named? Only look: no follow, no like, no copying of anything else. Private, gone, or a warning from Instagram: write that and stop, never try around it.
 Write the answer behind the line (`looked <date>: clean` or what it says, in our own words), push, and put the same sentence into `notes` of the post in campaign.json. The next shift with the rights desk gates it again.
 Format: `- <post id> @<owner> <link to the post>`. Waiting now:
-- N156 @ozlem.eroglu https://www.instagram.com/reel/DhisIfXJKRr/
-- N153 @jikal.ha https://www.instagram.com/reel/DhktOq-oori/
+- N156 @ozlem.eroglu https://www.instagram.com/reel/DhisIfXJKRr/ → looked 2 Jan 2027: clean (no 'no repost' in the bio or the post; the post has no caption and names no other filmer; bio gives only a contact for collaborations).
+- N153 @jikal.ha https://www.instagram.com/reel/DhktOq-oori/ → looked 2 Jan 2027: clean (no 'no repost' in the bio or the post; the post names no other filmer; bio gives a contact mail only).
 - N138 @1yagmurcnn https://www.instagram.com/reel/DhFTrMbtvSe/ → 29 Dec 2026: clean
 
 **Followed on 24 Dec 2026 (15), each profile opened first:** @halkekmag @onediocom @listelistcom @emrahablak @nuri.cetin
