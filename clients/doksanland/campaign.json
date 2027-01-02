@@ -8877,6 +8877,48 @@
         "standing": "2026-12-24",
         "gate": "2027-01-02T10:16:00+03:00"
       }
+    },
+    {
+      "id": "N162",
+      "date": "2027-01-02",
+      "time": "19:23",
+      "desk": "gundem",
+      "format": "post",
+      "title": "4.400-4.700 yıllık saklama kabı. Annem görse: “Bunun kapağı nerede?” (Kekova batığı, gerçek fotoğraf)",
+      "caption_tr": "bbc 2026’nın en önemli yedi bilimsel keşfini seçti. liste antalya’daki kekova batığıyla başlıyor.\ngemideki kaplardan biri yayık olabilirmiş. demek tereyağını dışarıdan almıyorlarmış.\n\nFotoğraf: Akdeniz Üniversitesi\nKaynak: Akdeniz Üniversitesi, Hürriyet, Diken",
+      "visuals": [
+        "n162-1"
+      ],
+      "channel": "instagram",
+      "mode": "auto",
+      "credit": null,
+      "needs": [],
+      "status": "draft",
+      "star": "esya",
+      "hook": "The Early Bronze Age shipwreck off Kekova (4,400 to 4,700 years old) is first on the BBC's list of the seven most important scientific discoveries of 2026; one jar may have been a churn (first analysis only)",
+      "send_to": "the friend whose mother asks for the lid of every box she ever lent",
+      "subjects": [
+        "Kekova",
+        "batık",
+        "=amfora",
+        "saklama kabı",
+        "=yayık"
+      ],
+      "today": "first on the BBC's list of 2026 and still told everywhere this weekend; the university's own pictures were found this afternoon",
+      "sources": [
+        "https://akdeniz.edu.tr/tr/haber/akdeniz_universitesinden_dunya_arkeoloji_tarihine_gececek_kesif-4477",
+        "https://www.hurriyet.com.tr/gundem/bbcnin-2026-yilinin-en-onemli-7-bilimsel-kesfi-listesinde-ilk-sirada-turkiye-var-43434432",
+        "https://www.diken.com.tr/bbc-derledi-yilin-en-onemli-yedi-kesfi-birinci-turkiyeden/"
+      ],
+      "design": {
+        "tried": [
+          "muze",
+          "manset",
+          "bolu"
+        ],
+        "why": "an old pot under a serious museum label, and mother asks for the lid; the only form that shows the 1600 px photo without stretching it"
+      },
+      "notes": "Lines tried: 1) this one. 2) “4.700 yıl denizde kalmış. Annem: Atma, yoğurt koyarız.” 3) “Dünyanın en eski batığında yayık olabilirmiş. Peyniri evden götürmüşler.” The BBC article itself could not be opened (https://www.bbc.com/news/articles/cwlym70y08n7o). The university's gallery has no captions: nothing says that the jar in the photo is the churn, so we don't either. The cargo may also have been wine: left out on purpose."
     }
   ]
 }

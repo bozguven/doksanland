@@ -2567,5 +2567,17 @@
   "text": "Zombi istilasında apartman\nnasıl korunur?",
   "at": "top",
   "type": "manset"
+ },
+ {
+  "id": "n162-1",
+  "format": "post",
+  "look": "muze",
+  "wall": "gri",
+  "photo": "kekova-amfora",
+  "focus": "58% 50%",
+  "title": "Saklama kabı",
+  "year": "4.400-4.700 yıllık",
+  "tech": "Kekova batığı, Antalya",
+  "note": "Annem görse:\n“Bunun kapağı nerede?”"
  }
 ]

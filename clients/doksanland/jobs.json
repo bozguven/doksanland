@@ -653,7 +653,9 @@
    "desk": "gundem",
    "at": "2027-01-02 14:37",
    "how": "Only agency pictures seen so far. Look at the university (Hakan Öniz) and the ministry's own pages. Found: a post with the owner named. Not found: end the job.",
-   "state": "planned"
+   "state": "done",
+   "last": "2027-01-02 14:47",
+   "result": "Found: the university's own excavation pictures, post N162 (draft for 2 January, 19:23)"
   },
   {
    "id": "account-status",
