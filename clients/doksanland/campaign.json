@@ -8908,10 +8908,8 @@
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
-      "needs": [
-        "Bertuğ picks one of three versions: n162-1 lionfish, n162-2 robot vacuum, n162-3 name tag"
-      ],
-      "status": "draft",
+      "needs": [],
+      "status": "approved",
       "star": "esya",
       "hook": "The Early Bronze Age shipwreck off Kekova (4,400 to 4,700 years old) is first on the BBC's list of the seven most important scientific discoveries of 2026; one jar may have been a churn (first analysis only)",
       "send_to": "the friend who always says it was already broken",
@@ -8936,8 +8934,10 @@
         ],
         "why": "diver and lionfish beside a broken jar: two speech bubbles make the scene; wide photo kept sharp (not stretched) with water above it"
       },
-      "notes": "Bertuğ said no to the lid line and to “Kim kırdı bunu?” (2 Jan 2027). n162-2 and n162-3 are the other two versions; if one of them is picked, point visuals at it, and for n162-2 say in the caption that it is the excavation robot. The BBC article itself could not be opened (https://www.bbc.com/news/articles/cwlym70y08n7o). The university's gallery has no captions: nothing says that the jar in the photo is the churn, so we don't either. The cargo may also have been wine: left out on purpose.",
-      "approval": null
+      "notes": "Bertuğ picked the lionfish version on a card, 2 Jan 2027, 15:17Z, after refusing the lid line and “Kim kırdı bunu?”. The BBC article itself could not be opened (https://www.bbc.com/news/articles/cwlym70y08n7o). The university's gallery has no captions: nothing says that the jar in the photo is the churn, so we don't either. The cargo may also have been wine: left out on purpose.",
+      "approval": {
+        "bertug": "2027-01-02"
+      }
     }
   ]
 }

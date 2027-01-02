@@ -20,7 +20,7 @@ His full words and the story behind each line: `lessons-archive.md` (search it w
 - He likes @halkekmag, @heterosavar, @tatsizfotolar. What every page does (real faces, trends, AI jokes, viral clips) we do too, in our way.
 - A trend may be used even when it is not funny by itself; the numbers decide (`trend.md`, "Trend test").
 - On the page Drafts, 1 Jan 2027, pressed without words: yes to the airport skateboard (N153), the O Ses chair (N156) and the castle behind the building fence (N46); no to three posts about the new bands (N141, N142, N155), the 1996 home list (N105) and the father with the TV remote (N90). Real clips and one big scene, not lists and questions (our reading, he gave no reason).
-- 2 Jan 2027, Kekova wreck (N162): “didnt find the joke funny… play with the picture” about a museum label with a mother asking for the lid. A label beside an object is no scene; give what is in the photo something to say or do. (Our reading of why.)
+- 2 Jan 2027, Kekova wreck (N162): “didnt find the joke funny… play with the picture” about a museum label with a mother asking for the lid. A label beside an object is no scene; give what is in the photo something to say or do. (Our reading of why.) Of four tries he took the fourth: the lionfish answering the visit, “Haber verseydiniz ortalığı toplardım.”, over “who broke it”, a robot vacuum and a name tag.
 
 ## From Bertuğ: how we work
 

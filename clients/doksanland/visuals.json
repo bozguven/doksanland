@@ -2586,27 +2586,5 @@
     "tail": "tr"
    }
   ]
- },
- {
-  "id": "n162-2",
-  "format": "post",
-  "photo": "kekova-robot",
-  "lower": 900,
-  "ground": "linear-gradient(180deg,#06346e 0,#0a78cc 45%)",
-  "focus": "32% 50%",
-  "head": "Robot süpürge 4.400 yıllık batığa inmiş.",
-  "text": "Bizimki terliği geçemiyor.",
-  "type": "etiket"
- },
- {
-  "id": "n162-3",
-  "format": "post",
-  "photo": "kekova-etiket",
-  "lower": 900,
-  "ground": "linear-gradient(180deg,#06346e 0,#0a78cc 45%)",
-  "focus": "60% 50%",
-  "head": "4.400 yıl denizde durmuş.",
-  "text": "İlk gelen üstüne\nadını yazmış.",
-  "type": "etiket"
  }
 ]
