@@ -21,6 +21,9 @@ else {
     for (const [n, a] of Object.entries(g).sort((x, y) => med(y[1].map((p) => p.send)) - med(x[1].map((p) => p.send)))) L.push(`| ${n} | ${a.length} | ${r(med(a.map((p) => p.send)))} | ${r(med(a.map((p) => p.save)))} | ${Math.round(med(a.map((p) => p.reach)))} | ${a.length < 5 ? 'hint only' : a.length < 12 ? 'fair' : 'good'} |`);
     L.push('');
   }
+  const W3 = P.filter((p) => p.format === 'reel' && p.watch != null).sort((a, b) => b.watch - a.watch);
+  if (W3.length) L.push('## Reels: how long people stay', '', 'Watched = average seconds, replays count. Gone = share who swiped away in the first 3 seconds.', '', '| Reel | Reach | Watched | Gone |', '| --- | --- | --- | --- |',
+    ...W3.map((p) => `| ${p.item} ${p.i.title} | ${p.reach} | ${p.watch} s | ${p.skip == null ? '?' : p.skip + '%'} |`), '');
   const o = [...P].sort((a, b) => b.send - a.send), row = (p) => `- ${p.item} "${p.i.title}" (${p.desk}, ${p.format}${p.music ? `, ${p.music}` : ''}): ${r(p.send)} sends, reach ${p.reach}`;
   L.push('## Best', '', ...o.slice(0, 5).map(row), ''); if (o.length > 5) L.push('## Weakest', '', ...o.slice(-Math.min(5, o.length - 5)).map(row), '');
 }

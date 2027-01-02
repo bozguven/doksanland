@@ -457,12 +457,18 @@ if (cmd === 'plan') {
   const history = [...old.history.filter((h) => h.day !== day), { ...old.history.find((h) => h.day === day), day, followers: me.followers_count, posts: me.media_count }];
   const byId = Object.fromEntries((c.items || []).flatMap((i) => Object.values(i.published || {}).map((p) => [p.id, i.id])));
   // reach, views, shares and saves need instagram_manage_insights; a post too new or a missing permission just leaves them out
-  const insight = async (id) => {
-    const r = await api('GET', `${id}/insights`, { metric: 'reach,views,shares,saved' }).catch((e) => (log(`no insights for ${byId[id] || id}: ${e.message}`), { data: [] }));
-    return Object.fromEntries(r.data.map((q) => [q.name === 'saved' ? 'saves' : q.name, q.values?.[0]?.value ?? q.total_value?.value ?? 0]));
+  // Reels also say how long people stay: `watch` = average seconds watched, `skip` = per cent who swiped away in the first 3 seconds. Asked apart, so a refusal there never costs us reach and shares.
+  const ask = async (id, metric) => {
+    const r = await api('GET', `${id}/insights`, { metric }).catch((e) => (log(`no insights for ${byId[id] || id}: ${e.message}`), { data: [] }));
+    return Object.fromEntries(r.data.map((q) => [q.name, q.values?.[0]?.value ?? q.total_value?.value ?? 0]));
   };
-  const T1 = now.getTime(), had = Object.fromEntries((old.posts || []).filter((p) => p.reach != null).map(({ permalink, reach, views, shares, saves }) => [permalink, { reach, views, shares, saves }])), posts = [];
-  for (const p of m.data) posts.push({ item: byId[p.id] || null, permalink: p.permalink, type: p.media_type, at: p.timestamp, likes: p.like_count, comments: p.comments_count, ...(LIGHT && T1 - Date.parse(p.timestamp) > 48 * 36e5 && had[p.permalink] || await insight(p.id)) });
+  const insight = async (id, reel) => {
+    const { saved, ...o } = await ask(id, 'reach,views,shares,saved'); if (saved != null) o.saves = saved;
+    if (reel) { const w = await ask(id, 'ig_reels_avg_watch_time,reels_skip_rate'); if (w.ig_reels_avg_watch_time != null) o.watch = Math.round(w.ig_reels_avg_watch_time / 100) / 10; if (w.reels_skip_rate != null) o.skip = Math.round(w.reels_skip_rate * 10) / 10; }
+    return o;
+  };
+  const T1 = now.getTime(), had = Object.fromEntries((old.posts || []).filter((p) => p.reach != null).map(({ permalink, reach, views, shares, saves, watch, skip }) => [permalink, { reach, views, shares, saves, watch, skip }])), posts = [];
+  for (const p of m.data) posts.push({ item: byId[p.id] || null, permalink: p.permalink, type: p.media_type, at: p.timestamp, likes: p.like_count, comments: p.comments_count, ...(LIGHT && T1 - Date.parse(p.timestamp) > 48 * 36e5 && had[p.permalink] || await insight(p.id, p.media_type === 'VIDEO')) });
   // The account's own dashboard, like the one in the app. Meta gives daily curves only for reach, so today and yesterday are asked each time and kept.
   const acc = async (from, to, extra = {}) => { const o = {};
     const r = await api('GET', `${x.ig}/insights`, { metric: 'views,reach,accounts_engaged,total_interactions,profile_views,shares,saves', metric_type: 'total_value', period: 'day', since: String(Math.floor(from / 1e3)), until: String(Math.floor(to / 1e3)), ...extra }).catch((e) => (log(`no account numbers: ${e.message}`), { data: [] }));
