@@ -1,6 +1,6 @@
 {
  "_": "Written by tools/tech.mjs once a day. The desk Teknik works through it in the evening shift.",
- "at": "2027-01-01T23:49:38.677Z",
+ "at": "2027-01-02T07:00:19.280Z",
  "errors": 1,
  "findings": [
   {
@@ -22,26 +22,21 @@
    "level": "error",
    "what": "no news, trend or famous person on the page for 36 hours",
    "fix": "node tools/news.mjs: what does the country talk about?"
-  },
-  {
-   "level": "note",
-   "what": "no Reel on 2027-01-01",
-   "fix": "Reels reach about eight times more people than photos on our page (learned.md): turn one idea into a Reel"
   }
  ],
  "numbers": {
-  "posts_ready_3_days": 13,
+  "posts_ready_3_days": 16,
   "stock": 0,
-  "ai_share": 15
+  "ai_share": 12
  },
  "jobs": {
   "ai-image-pro": {
-   "runs": 3,
+   "runs": 5,
    "failed": 1,
    "last": "success"
   },
   "ai-image": {
-   "runs": 2,
+   "runs": 4,
    "failed": 0,
    "last": "success"
   },
@@ -61,7 +56,7 @@
    "last": "success"
   },
   "community": {
-   "runs": 293,
+   "runs": 294,
    "failed": 0,
    "last": "success"
   },
@@ -71,12 +66,12 @@
    "last": "success"
   },
   "peers": {
-   "runs": 3,
+   "runs": 5,
    "failed": 0,
    "last": "success"
   },
   "photo-search": {
-   "runs": 6,
+   "runs": 7,
    "failed": 0,
    "last": "success"
   },
@@ -87,21 +82,21 @@
   },
   "radar": {
    "runs": 293,
-   "failed": 2,
-   "last": "success"
-  },
-  "render": {
-   "runs": 16,
    "failed": 1,
    "last": "success"
   },
+  "render": {
+   "runs": 19,
+   "failed": 1,
+   "last": "cancelled"
+  },
   "stats": {
-   "runs": 49,
+   "runs": 50,
    "failed": 0,
    "last": "success"
   },
   "tech": {
-   "runs": 5,
+   "runs": 6,
    "failed": 0,
    "last": "success"
   },
