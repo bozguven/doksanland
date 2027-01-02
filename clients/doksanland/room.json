@@ -130,9 +130,9 @@
   "repost": 0
  },
  "learn": {
-  "posts": 27,
+  "posts": 28,
   "needed": 20,
-  "reach": 1173,
+  "reach": 1184,
   "reach_needed": 3000,
   "shared": {
    "posts": 6,
@@ -149,14 +149,14 @@
  },
  "hours_from": "2027-01-02, six Turkish pages (workflow peers)",
  "hours_learn": {
-  "posts": 32,
+  "posts": 33,
   "needed": 30,
-  "reach": 1858,
+  "reach": 1869,
   "reach_needed": 3000,
   "each": 5,
   "count": {
    "07-11": 2,
-   "11-17": 14,
+   "11-17": 15,
    "17-21": 13,
    "21-24": 3
   }

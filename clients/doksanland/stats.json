@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T09:41:21.553Z",
+ "at": "2027-01-02T10:11:31.860Z",
  "followers": 14,
  "posts_count": 37,
  "account": {
@@ -27,8 +27,8 @@
     "FOLLOWER": 2809
    },
    "reach": {
-    "NON_FOLLOWER": 1438,
-    "FOLLOWER": 12
+    "FOLLOWER": 12,
+    "NON_FOLLOWER": 1438
    }
   }
  },
@@ -133,10 +133,10 @@
    "permalink": "https://www.instagram.com/p/Dhr0NkDF-Iq/",
    "type": "IMAGE",
    "at": "2027-01-02T07:14:32+0000",
-   "likes": 1,
+   "likes": 3,
    "comments": 0,
    "reach": 5,
-   "views": 16,
+   "views": 18,
    "shares": 0,
    "saves": 0
   },
