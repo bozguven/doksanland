@@ -70,3 +70,4 @@ His full words and the story behind each line: `lessons-archive.md` (search it w
 - `ready` comes after the PASS, not before.
 - After a post look at the page itself, not only at our calendar (N53 was there twice).
 - **Quality over savings (Bertuğ, 2 Jan 2027):** content must stay good. What is seen or judged (lines, editor, gate, design, video) runs on Opus; no move to a smaller model there without comparing on our own posts first.
+- **AI pictures and shared sentences (2 Jan 2027):** street signs, machines and cabinets come with invented letters and graffiti: zoom before the gate. A translated sentence of a shared post names its writer, also in a creator's pick.

@@ -6475,7 +6475,8 @@
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-28",
-        "note": "Lorenzo Lotto (died 1556), 1533–34, Cleveland Museum of Art 1950.250, public domain, only cropped. Artist and museum in the caption, saying confirmed word for word."
+        "note": "Lorenzo Lotto (died 1556), 1533–34, Cleveland Museum of Art 1950.250, public domain, only cropped. Artist and museum in the caption, saying confirmed word for word.",
+        "moved": "2027-01-02: new day looked at again: pass"
       },
       "moved": [
         {
@@ -6821,7 +6822,8 @@
         "pass": true,
         "by": "haklar-guvenlik",
         "at": "2026-12-29T07:26:02Z",
-        "note": "Museum page opened: Gustave Caillebotte (died 1894), Portrait of a Man, 1880, public domain, open access. Cropped only, no text in the picture, artist and museum in the caption. The line is a general home talk, no claim about the sitter."
+        "note": "Museum page opened: Gustave Caillebotte (died 1894), Portrait of a Man, 1880, public domain, open access. Cropped only, no text in the picture, artist and museum in the caption. The line is a general home talk, no claim about the sitter.",
+        "moved": "2027-01-02: new day looked at again: pass"
       },
       "moved": [
         {
@@ -8676,7 +8678,7 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "id": "N157",
       "date": "2027-01-06",
       "time": "17:53",
@@ -8705,7 +8707,10 @@
         "over": "waiting longer: after the first ten days of January the list is an old joke",
         "of": "wdm060"
       },
-      "approval": null,
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2027-01-02T10:16:00+03:00"
+      },
       "moved": [
         {
           "from": "2027-01-05 09:38",
@@ -8719,14 +8724,20 @@
           "on": "2027-01-02T06:58",
           "why": "swap with N80"
         }
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2027-01-02T10:16:00+03:00",
+        "note": "The sentence of the shared post as the creator asked, its writer named in the caption; the puppy is a free Pexels picture, credited."
+      }
     },
     {
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "id": "N159",
       "date": "2027-01-05",
       "time": "11:38",
@@ -8739,7 +8750,17 @@
       "star": "esya",
       "subjects": [
         "öğle yemeği"
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2027-01-02T10:16:00+03:00",
+        "note": "Tuesday 5 January and 11:38 match the picture, spelling right, free Pexels photo of a plate and a fork."
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2027-01-02T10:16:00+03:00"
+      }
     },
     {
       "id": "N160",
@@ -8774,7 +8795,7 @@
       "mode": "auto",
       "credit": null,
       "needs": [],
-      "status": "draft",
+      "status": "approved",
       "id": "N158",
       "date": "2027-01-11",
       "time": "21:12",
@@ -8811,7 +8832,17 @@
           "on": "2027-01-02T06:58",
           "why": "10 January has a picture of the same look two hours later"
         }
-      ]
+      ],
+      "gate": {
+        "pass": true,
+        "by": "haklar-guvenlik",
+        "at": "2027-01-02T10:16:00+03:00",
+        "note": "Our own AI picture as the creator asked, with the AI label line; no people, brand or readable invented letters after retouching."
+      },
+      "approval": {
+        "standing": "2026-12-24",
+        "gate": "2027-01-02T10:16:00+03:00"
+      }
     }
   ]
 }
