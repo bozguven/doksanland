@@ -4971,7 +4971,7 @@
     {
       "id": "N80",
       "date": "2027-01-06",
-      "time": "17:53",
+      "time": "15:24",
       "desk": "magazin",
       "channel": "instagram",
       "format": "post",
@@ -5023,6 +5023,12 @@
           "to": "2027-01-06 17:53",
           "on": "2026-12-29T09:24",
           "why": "works as well a few days later, Sunday belongs to the balcony concert"
+        },
+        {
+          "from": "2027-01-06 17:53",
+          "to": "2027-01-06 15:24",
+          "on": "2027-01-02T06:58",
+          "why": "swap with N157: cat and dog not back to back"
         }
       ],
       "design": {
@@ -5473,10 +5479,10 @@
       "decision": {
         "verdict": "yes",
         "by": "genel-yayin-yonetmeni",
-        "at": "2027-01-01T20:07Z",
-        "why": "Still the question of these days: everybody asks whether the old phone is closed now. The new caption says in the past tense that 1 January was no closing day. The drawer stays the joke.",
-        "over": "moving it again, which would make it old",
-        "of": "1miib76"
+        "at": "2027-01-02T06:57Z",
+        "why": "Old phones are a question of these days and the drawer full of them is in every home. The photo makes you look for your own phone, and the caption puts the rule right without spoiling the joke.",
+        "over": "holding it back: in two weeks nobody asks any more",
+        "of": "4nmb1e"
       },
       "today": "people ask after 1 January whether their old phone was closed",
       "gate": {
@@ -8663,8 +8669,8 @@
       "needs": [],
       "status": "draft",
       "id": "N157",
-      "date": "2027-01-05",
-      "time": "09:38",
+      "date": "2027-01-06",
+      "time": "17:53",
       "desk": "konuk",
       "pick": 135,
       "format": "post",
@@ -8681,7 +8687,30 @@
       ],
       "hook": "first days of January, last year's list gets a new title",
       "sources": [],
-      "notes": "Wish, made as asked: similar content, her sentence kept (in Turkish), the picture a sweet dog."
+      "notes": "Wish, made as asked: similar content, her sentence kept (in Turkish), the picture a sweet dog.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-02T06:58Z",
+        "why": "The whole laughing head is visible now, and that guilty grin is the joke: the list got a new title and nothing else. A day after the robot vacuum it stands alone. The dog was asked for, so a cat on the same morning is no reason to hold it back.",
+        "over": "waiting longer: after the first ten days of January the list is an old joke",
+        "of": "wdm060"
+      },
+      "approval": null,
+      "moved": [
+        {
+          "from": "2027-01-05 09:38",
+          "to": "2027-01-06 15:24",
+          "on": "2027-01-02T06:58",
+          "why": "5 January tells nearly the same joke (N113)"
+        },
+        {
+          "from": "2027-01-06 15:24",
+          "to": "2027-01-06 17:53",
+          "on": "2027-01-02T06:58",
+          "why": "swap with N80"
+        }
+      ]
     },
     {
       "channel": "instagram",
@@ -8738,8 +8767,8 @@
       "needs": [],
       "status": "draft",
       "id": "N158",
-      "date": "2027-01-10",
-      "time": "11:47",
+      "date": "2027-01-11",
+      "time": "21:12",
       "desk": "konuk",
       "pick": 136,
       "format": "post",
@@ -8757,7 +8786,23 @@
       ],
       "hook": "January, treadmills everywhere",
       "sources": [],
-      "notes": "Wish, made as asked: something like the shared post (how to protect your home in a zombie apocalypse, treadmills all around the house)."
+      "notes": "Wish, made as asked: something like the shared post (how to protect your home in a zombie apocalypse, treadmills all around the house).",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-02T06:57Z",
+        "why": "You ask the question, see the treadmills and laugh; the cat walking guard and the laundry make it our street. The notice from the building manager is a second joke. Something nobody else has.",
+        "over": "the castle behind the building fence on the same day, which needs the series to be known",
+        "of": "1oaku0a"
+      },
+      "moved": [
+        {
+          "from": "2027-01-10 11:47",
+          "to": "2027-01-11 21:12",
+          "on": "2027-01-02T06:58",
+          "why": "10 January has a picture of the same look two hours later"
+        }
+      ]
     }
   ]
 }
