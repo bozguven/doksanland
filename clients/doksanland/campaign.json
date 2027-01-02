@@ -4205,7 +4205,7 @@
         "n59-1"
       ],
       "needs": [],
-      "status": "approved",
+      "status": "published",
       "gate": {
         "pass": true,
         "by": "haklar-guvenlik",
@@ -4216,6 +4216,15 @@
       "approval": {
         "standing": "2026-12-24",
         "gate": "2026-12-27T10:41:26+03:00"
+      },
+      "attempts": {
+        "instagram_story": 1
+      },
+      "published": {
+        "instagram_story": {
+          "id": "17878966068642236",
+          "at": "2027-01-02T12:52:12.111Z"
+        }
       }
     },
     {
