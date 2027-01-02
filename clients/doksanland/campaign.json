@@ -8918,7 +8918,15 @@
         ],
         "why": "an old pot under a serious museum label, and mother asks for the lid; the only form that shows the 1600 px photo without stretching it"
       },
-      "notes": "Lines tried: 1) this one. 2) “4.700 yıl denizde kalmış. Annem: Atma, yoğurt koyarız.” 3) “Dünyanın en eski batığında yayık olabilirmiş. Peyniri evden götürmüşler.” The BBC article itself could not be opened (https://www.bbc.com/news/articles/cwlym70y08n7o). The university's gallery has no captions: nothing says that the jar in the photo is the churn, so we don't either. The cargo may also have been wine: left out on purpose."
+      "notes": "Lines tried: 1) this one. 2) “4.700 yıl denizde kalmış. Annem: Atma, yoğurt koyarız.” 3) “Dünyanın en eski batığında yayık olabilirmiş. Peyniri evden götürmüşler.” The BBC article itself could not be opened (https://www.bbc.com/news/articles/cwlym70y08n7o). The university's gallery has no captions: nothing says that the jar in the photo is the churn, so we don't either. The cargo may also have been wine: left out on purpose.",
+      "decision": {
+        "verdict": "yes",
+        "by": "genel-yayin-yonetmeni",
+        "at": "2027-01-02T13:48Z",
+        "why": "Every family has the mother who asks for the lid, and here the box is more than four thousand years old. The museum label plays it straight, the photo is real, sharp and blue, and a find from Antalya leads the science list people read this weekend. It goes out as a fifth post today: nobody moves. Two are already out, it stands 106 minutes after the chess post and 135 before the Salah post, and it keeps those two famous faces apart. Salah stays tonight, because his news is from 29 December and the next two days are fuller than this one. An exception for news of the day, not a new habit.",
+        "over": "a plain news card with the list, and the line about the churn, which needs explaining first",
+        "of": "11oed35"
+      }
     }
   ]
 }
