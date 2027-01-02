@@ -12,7 +12,7 @@ const out = {}, SHEET = process.env.SHEET === 'true';   // SHEET: the last 24 pi
 for (const h of process.argv.slice(2)) {
   try {
     let after = '', media = [], a;
-    for (let k = 0; k < (SHEET ? 1 : 3); k++) {
+    for (let k = 0; k < (SHEET ? 1 : +(process.env.PAGES || 3)); k++) {
       const q = `business_discovery.username(${h}){username,biography,followers_count,follows_count,media_count,media.limit(50)${after ? `.after(${after})` : ''}{id,timestamp,media_type,media_product_type,like_count,comments_count,view_count,caption,permalink${SHEET ? ',media_url,thumbnail_url' : LENGTH ? ',media_url' : ''}}}`;
       a = (await get(ig, { fields: q })).business_discovery;
       media.push(...(a.media?.data || [])); after = a.media?.paging?.cursors?.after; if (!after) break;
