@@ -356,6 +356,14 @@
     "flux"
    ],
    "prompt": "Documentary photograph, 35mm, overcast daylight, slight grain. An ordinary old four storey apartment building in an Istanbul neighbourhood with balconies and laundry, seen from the street. The pavement and the whole front of the entrance door are completely surrounded by dozens of gym treadmills standing side by side in a half circle, all with their running belts pointing away from the door toward the viewer, so anyone who steps on one walks in place and never reaches the door. One orange street cat sits calmly on the nearest treadmill. The upper third of the picture is plain grey sky. Plain unmarked surfaces, the street is empty of people."
+  },
+  {
+   "id": "zombi-apartman2",
+   "models": [
+    "mai",
+    "flux"
+   ],
+   "prompt": "Documentary photograph, 35mm, overcast daylight, slight grain. An ordinary old four storey apartment building in an Istanbul neighbourhood with balconies and laundry, seen from the street. The pavement and the whole front of the entrance door are completely surrounded by dozens of gym treadmills standing side by side in a half circle, all with their running belts pointing away from the door toward the viewer, so anyone who steps on one walks in place and never reaches the door. One orange street cat sits calmly on the nearest treadmill. The upper third of the picture is plain grey sky. All treadmills are matte solid black from end to end: the belts, side rails and motor covers are completely blank smooth black rubber and plastic, without any lettering, badge, sticker or red detail. The street is empty of people and there are no cars."
   }
  ]
 }
