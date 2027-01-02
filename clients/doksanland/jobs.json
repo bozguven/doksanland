@@ -669,6 +669,14 @@
    "at": "2027-01-16 14:37",
    "how": "put the numbers and one recommendation in front of Bertuğ",
    "state": "planned"
+  },
+  {
+   "id": "sharp-photos",
+   "name": "Bigger files for two soft pictures: N149 (Dumbledore, 4 January) and N108 (Ata Demirer, 8 January)",
+   "desk": "fotograf",
+   "at": "2027-01-03 10:00",
+   "how": "brief, Picture quality. Owner's post through the workflow viral (Meta's hourly limit was reached on 2 January), or a bigger copy of the same still. None: write lowres on the photo. Then render, check, upload-media.sh",
+   "state": "planned"
   }
  ],
  "ran": {

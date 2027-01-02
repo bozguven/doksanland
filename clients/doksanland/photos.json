@@ -435,6 +435,7 @@
   "ai-mandalina": {
    "source": "ai",
    "by": "Doksanland",
+   "lowres": "our own AI picture, this is its full size; the zoom is part of the design",
    "license": "AI picture made by us (MAI-Image-2.7 through Vercel AI Gateway)",
    "page": "https://github.com/bozguven/doksanland/tree/ai-images",
    "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/mandalina-b-r.jpg",
@@ -779,7 +780,7 @@
    "by": "Faruk Tokluoğlu",
    "license": "Pexels License",
    "page": "https://www.pexels.com/photo/hallway-of-a-apartment-8123019/",
-   "url": "https://images.pexels.com/photos/8123019/pexels-photo-8123019.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "url": "https://images.pexels.com/photos/8123019/pexels-photo-8123019.jpeg?auto=compress&cs=tinysrgb&w=3200",
    "shows": "dark corridor of a flat, open doors",
    "people": "none",
    "checked": "2026-12-27"
@@ -1087,7 +1088,7 @@
    "by": "Gylfi Gylfason",
    "license": "Pexels License",
    "page": "https://www.pexels.com/photo/stack-of-obsolete-phones-16388464/",
-   "url": "https://images.pexels.com/photos/16388464/pexels-photo-16388464.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "url": "https://images.pexels.com/photos/16388464/pexels-photo-16388464.jpeg?auto=compress&cs=tinysrgb&w=3200",
    "shows": "many old button phones on a wooden surface",
    "people": "none",
    "checked": "2026-12-29"
@@ -1160,6 +1161,7 @@
    "by": "Sami Uçan",
    "page": "https://www.instagram.com/p/Db0ytB9sMOS/",
    "file": "share-bardak-kedi-1.jpg",
+   "lowres": "the owner's own Instagram post is 1101x798, fetched again on 2 January: no bigger file",
    "license": "none (share rule)",
    "shows": "a red paper cup with a smiling face on a stone, beside it a black cat stares with yellow eyes and claws on the stone, sea behind",
    "people": "none",
@@ -1412,7 +1414,7 @@
    "by": "Maddy Freddie",
    "license": "Pexels License",
    "page": "https://www.pexels.com/photo/minimalist-white-plate-with-fork-on-table-39129712/",
-   "url": "https://images.pexels.com/photos/39129712/pexels-photo-39129712.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "url": "https://images.pexels.com/photos/39129712/pexels-photo-39129712.jpeg?auto=compress&cs=tinysrgb&w=3200",
    "shows": "an empty white plate with one fork on a white table, from above",
    "people": "none",
    "checked": "2027-01-02"
