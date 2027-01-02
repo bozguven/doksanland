@@ -18,6 +18,8 @@ render.mjs injects one entry of visuals.json as window.CARD and screenshots .car
   blur    [[x,y,w,h], ...] in % of the card: softens a phone number, a plate, a private name in the photo. Fades out softly, so nobody sees an oval
   inside  {text, x, y, size, turn}: words that belong to the scene (a year in a car mirror). x and y: the middle, in % of the card; size in px
           with photo2 (a second key in photos.json): shape [[x,y], ...] in % of the card cuts it out (a storm in a car mirror); focus2 and zoom2 choose the part of it
+  lower   pixels: the photo takes only this much of the card, from the bottom (a wide photo stays sharp); its top edge fades into `ground`. head: a short fact above it
+  bubbles [{t, x, y, w, tail}]: several speech bubbles (two who talk), placed like `bubble`; use with type "balon" and no text
   by_dark true when the photo is bright at the bottom left: the tiny line turns dark
   by      stories only, one tiny line at the bottom: when the licence asks for a name (CC BY), or "Fotoğraf temsili" when a news photo could be taken for the real event. Never a Pexels name
   paper   true for a drawing on light paper: no shade at the bottom, a dark wordmark
@@ -75,6 +77,9 @@ render.mjs injects one entry of visuals.json as window.CARD and screenshots .car
 .balon .tx{right:auto;bottom:auto!important;top:auto;transform:none;display:block;text-shadow:none}
 .balon .t{position:relative;background:#fff;color:#111;border:6px solid #111;border-radius:50%/50%;padding:52px 62px 56px;font:600 56px/1.16 Tel;text-align:center;text-wrap:balance}
 .balon .t svg{position:absolute;width:104px;height:92px;overflow:visible}
+.low .ph{top:auto;bottom:0;-webkit-mask:linear-gradient(#0000,#000 280px);mask:linear-gradient(#0000,#000 280px)}.low .sh{display:none}
+.hd{position:absolute;left:72px;right:72px;top:86px;font:900 76px/1.08 Archivo;letter-spacing:-.025em;text-wrap:balance;white-space:pre-line}
+.balon .tx.b .t{font-size:52px;padding:40px 44px 44px}
 .sub{font:700 38px/1.3 Archivo;opacity:.92;text-wrap:pretty}
 .ft{position:absolute;left:72px;right:72px;bottom:66px;display:flex;align-items:center;font:900 27px/1 Archivo;letter-spacing:.2em}
 .story .ft{bottom:430px}.story.at-top .ft{top:236px;bottom:auto;left:80px}
@@ -94,17 +99,20 @@ const c=window.CARD||{text:'Deneme',stamp:"24 12 '26"};
 const e=(s='')=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const second=()=>{if(!c.photo2_url||!c.inside?.shape)return '';const q=c.inside.shape,X=q.map(v=>+v[0]),Y=q.map(v=>+v[1]),l=Math.min(...X),t=Math.min(...Y);
   return `<div class="p2"><div style="clip-path:polygon(${q.map(v=>`${+v[0]}% ${+v[1]}%`).join(',')})"><img src="${e(c.photo2_url)}" style="left:${l}%;top:${t}%;width:${Math.max(...X)-l}%;height:${Math.max(...Y)-t}%;object-position:${e(c.inside.focus2||'50% 50%')};transform:scale(${+c.inside.zoom2||1});transform-origin:${e(c.inside.focus2||'50% 50%')}"></div></div>`};
+const tail=b=>{const q=b?.tail||'bl',r=q[1]==='r',up=q[0]==='t';   // the tail is drawn over the edge, so bubble and tail are one shape
+    return `<svg viewBox="0 0 104 92" style="${r?'right':'left'}:17%;${up?'top':'bottom'}:-74px;transform:scale(${r?-1:1},${up?-1:1})"><path d="M42 0C40 40 26 70 2 88 44 82 80 50 96 0z" fill="#fff"/><path d="M42 12C38 44 26 70 2 88 44 82 78 54 94 12" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>`};
 const words=()=>{const t=e(c.text),L=t.split('\n');
   if(c.type==='etiket')return L.map(l=>`<span>${l}</span>`).join('\n');
   if(c.type==='karisik')return L.length<2?`<em>${t}</em>`:`${L.slice(0,-1).join('\n')}<em>${L.at(-1)}</em>`;
   if(c.type==='manset')return t.replace(/\*([^*]+)\*/g,'<mark>$1</mark>');
-  if(c.type==='balon'){const q=c.bubble.tail||'bl',r=q[1]==='r',up=q[0]==='t';   // the tail is drawn over the edge, so bubble and tail are one shape
-    return `${t}<svg viewBox="0 0 104 92" style="${r?'right':'left'}:17%;${up?'top':'bottom'}:-74px;transform:scale(${r?-1:1},${up?-1:1})"><path d="M42 0C40 40 26 70 2 88 44 82 80 50 96 0z" fill="#fff"/><path d="M42 12C38 44 26 70 2 88 44 82 78 54 94 12" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>`}
+  if(c.type==='balon')return t+tail(c.bubble);
   return t};
+if(c.ground)document.head.insertAdjacentHTML('beforeend',`<style>.card.low{background:${e(c.ground)}}</style>`);
 document.documentElement.style.background=document.body.style.background='transparent';
-document.body.innerHTML=`<div class="card ${c.format||'post'} at-${c.at||'bottom'} ${c.type||'duz'} L-${c.layer||'all'}${c.clip?' clip':''}${c.paper?' paper':''}">
-<img class="ph" src="${e(c.photo_url)}" style="object-position:${e(c.focus||'50% 50%')};transform:scale(${+c.zoom||1});transform-origin:${e(c.focus||'50% 50%')}">
+document.body.innerHTML=`<div class="card ${c.format||'post'} at-${c.at||'bottom'} ${c.type||'duz'} L-${c.layer||'all'}${c.clip?' clip':''}${c.lower?' low':''}${c.paper?' paper':''}">
+<img class="ph" src="${e(c.photo_url)}" style="${c.lower?`height:${+c.lower}px;`:''}object-position:${e(c.focus||'50% 50%')};transform:scale(${+c.zoom||1});transform-origin:${e(c.focus||'50% 50%')}">
 ${(c.blur||[]).map(([x,y,w,h])=>`<div class="bl" style="left:${+x-w*.2}%;top:${+y-h*.2}%;width:${w*1.4}%;height:${h*1.4}%"></div>`).join('')}<div class="sh"></div>${second()}${c.inside?`<div class="in" style="left:${+c.inside.x}%;top:${+c.inside.y}%;font-size:${+c.inside.size||100}px;transform:translate(-50%,-50%) rotate(${+c.inside.turn||0}deg)">${e(c.inside.text)}</div>`:''}${c.text?`<div class="tx"${c.bubble?` style="left:${+c.bubble.x}%;top:${+c.bubble.y}%;width:${+c.bubble.w||46}%"`:c.down?` style="transform:translateY(${+c.down}px)"`:''}><div class="t">${words()}</div>${c.sub?`<div class="sub">${e(c.sub)}</div>`:''}</div>`:''}
+${c.head?`<div class="hd">${e(c.head)}</div>`:''}${(c.bubbles||[]).map(b=>`<div class="tx b" style="left:${+b.x}%;top:${+b.y}%;width:${+b.w||46}%"><div class="t">${e(b.t)}${tail(b)}</div></div>`).join('')}
 <div class="ft"${c.down?` style="transform:translateY(${+c.down}px)"`:''}><i></i>DOKSANLAND${c.credit?`<span class="r">Kaynak: ${e(c.credit)}</span>`:c.count&&!c.stamp?`<span class="r">${e(c.count)}</span>`:''}</div>
 ${c.by?`<div class="by${c.by_dark?' dk':''}">${e(c.by)}</div>`:''}
 ${c.stamp&&!c.credit?`<div class="st">${e(c.stamp)}</div>`:''}</div>`;

@@ -2571,13 +2571,27 @@
  {
   "id": "n162-1",
   "format": "post",
-  "look": "muze",
-  "wall": "gri",
   "photo": "kekova-amfora",
-  "focus": "58% 50%",
-  "title": "Saklama kabı",
-  "year": "4.400-4.700 yıllık",
-  "tech": "Kekova batığı, Antalya",
-  "note": "Annem görse:\n“Bunun kapağı nerede?”"
+  "lower": 900,
+  "ground": "linear-gradient(180deg,#06346e 0,#0a78cc 45%)",
+  "focus": "45% 50%",
+  "head": "Antalya’da 4.400 yıllık batık.",
+  "type": "balon",
+  "bubbles": [
+   {
+    "t": "Kim kırdı bunu?",
+    "x": 7,
+    "y": 34,
+    "w": 48,
+    "tail": "bl"
+   },
+   {
+    "t": "Ben geldiğimde kırıktı.",
+    "x": 47,
+    "y": 82.5,
+    "w": 47,
+    "tail": "tl"
+   }
+  ]
  }
 ]

@@ -8891,19 +8891,21 @@
       "time": "19:23",
       "desk": "gundem",
       "format": "post",
-      "title": "4.400-4.700 yıllık saklama kabı. Annem görse: “Bunun kapağı nerede?” (Kekova batığı, gerçek fotoğraf)",
-      "caption_tr": "bbc 2026’nın en önemli yedi bilimsel keşfini seçti. liste antalya’daki kekova batığıyla başlıyor.\ngemideki kaplardan biri yayık olabilirmiş. demek tereyağını dışarıdan almıyorlarmış.\n\nFotoğraf: Akdeniz Üniversitesi\nKaynak: Akdeniz Üniversitesi, Hürriyet, Diken",
+      "title": "Dalgıç: “Kim kırdı bunu?” Balık: “Ben geldiğimde kırıktı.” (Kekova batığı, gerçek fotoğraf)",
+      "caption_tr": "bbc 2026’nın en önemli yedi bilimsel keşfini seçti, liste kekova batığıyla başlıyor.\nbalık ifadesini değiştirmiyor.\n\nFotoğraf: Akdeniz Üniversitesi\nKaynak: Akdeniz Üniversitesi, Hürriyet, Diken",
       "visuals": [
         "n162-1"
       ],
       "channel": "instagram",
       "mode": "auto",
       "credit": null,
-      "needs": [],
+      "needs": [
+        "Bertuğ’s yes for the new joke"
+      ],
       "status": "draft",
       "star": "esya",
       "hook": "The Early Bronze Age shipwreck off Kekova (4,400 to 4,700 years old) is first on the BBC's list of the seven most important scientific discoveries of 2026; one jar may have been a churn (first analysis only)",
-      "send_to": "the friend whose mother asks for the lid of every box she ever lent",
+      "send_to": "the friend who always says it was already broken",
       "subjects": [
         "Kekova",
         "batık",
@@ -8919,31 +8921,14 @@
       ],
       "design": {
         "tried": [
+          "balon",
           "muze",
-          "manset",
-          "bolu"
+          "manset"
         ],
-        "why": "an old pot under a serious museum label, and mother asks for the lid; the only form that shows the 1600 px photo without stretching it"
+        "why": "diver and lionfish beside a broken jar: two speech bubbles make the scene; wide photo kept sharp (not stretched) with water above it"
       },
-      "notes": "Lines tried: 1) this one. 2) “4.700 yıl denizde kalmış. Annem: Atma, yoğurt koyarız.” 3) “Dünyanın en eski batığında yayık olabilirmiş. Peyniri evden götürmüşler.” The BBC article itself could not be opened (https://www.bbc.com/news/articles/cwlym70y08n7o). The university's gallery has no captions: nothing says that the jar in the photo is the churn, so we don't either. The cargo may also have been wine: left out on purpose.",
-      "decision": {
-        "verdict": "yes",
-        "by": "genel-yayin-yonetmeni",
-        "at": "2027-01-02T13:48Z",
-        "why": "Every family has the mother who asks for the lid, and here the box is more than four thousand years old. The museum label plays it straight, the photo is real, sharp and blue, and a find from Antalya leads the science list people read this weekend. It goes out as a fifth post today: nobody moves. Two are already out, it stands 106 minutes after the chess post and 135 before the Salah post, and it keeps those two famous faces apart. Salah stays tonight, because his news is from 29 December and the next two days are fuller than this one. An exception for news of the day, not a new habit.",
-        "over": "a plain news card with the list, and the line about the churn, which needs explaining first",
-        "of": "11oed35"
-      },
-      "gate": {
-        "pass": true,
-        "by": "haklar-guvenlik",
-        "at": "2027-01-02T13:54:48Z",
-        "note": "Two Turkish sources and the university's release opened; BBC's own page not, but a syndicated copy agrees (seven, the wreck comes first, no ranking; we say only that the list begins with it). Churn only as 'may be'. Photo from the university's own release on this wreck, not in any of the agency or ministry sets compared; no caption there, so that this jar belongs to the wreck rests on the release. Diver masked, adult. No diving or sea accident in Türkiye found this week."
-      },
-      "approval": {
-        "standing": "2026-12-24",
-        "gate": "2027-01-02T13:54:48Z"
-      }
+      "notes": "Bertuğ, 2 Jan 2027, on the first version (museum label, “Annem görse: Bunun kapağı nerede?”): not funny, try something else and play with the picture. This is the second version, held until his yes. Lines tried: 1) this one. 2) “4.700 yıl denizde kalmış. Annem: Atma, yoğurt koyarız.” 3) “Dünyanın en eski batığında yayık olabilirmiş. Peyniri evden götürmüşler.” The BBC article itself could not be opened (https://www.bbc.com/news/articles/cwlym70y08n7o). The university's gallery has no captions: nothing says that the jar in the photo is the churn, so we don't either. The cargo may also have been wine: left out on purpose.",
+      "approval": null
     }
   ]
 }
