@@ -1,6 +1,6 @@
 # What we learned from our own numbers
 
-Written by tools/learn.mjs after every count, last 2027-01-02T11:41:07.902Z. Do not edit by hand: judgement goes into lessons.md.
+Written by tools/learn.mjs after every count, last 2027-01-02T12:11:07.544Z. Do not edit by hand: judgement goes into lessons.md.
 
 Posts old enough to count: 33. Followers: 14. "Sends" = shares per 1,000 people reached, the number that decides.
 
@@ -90,7 +90,7 @@ Middle post: 67.2 sends, 19.4 saves, 458.3 likes per 1,000 reached.
 | Ride Of The Valkyries | 1 | 81.8 | 0.0 | 110 | hint only |
 | Pomp And Circumstance | 1 | 67.2 | 8.4 | 119 | hint only |
 | March of the Toy Soldiers | 1 | 64.2 | 9.2 | 109 | hint only |
-| Beethoven Symphony No. 5 10s | 1 | 17.4 | 8.7 | 115 | hint only |
+| Beethoven Symphony No. 5 10s | 1 | 17.2 | 8.6 | 116 | hint only |
 | Blue Danube | 1 | 8.2 | 0.0 | 122 | hint only |
 | La Habanera | 1 | 8.1 | 0.0 | 123 | hint only |
 | Vivaldi's Winter, second movement | 1 | 0.0 | 19.4 | 103 | hint only |
@@ -101,7 +101,7 @@ Middle post: 67.2 sends, 19.4 saves, 458.3 likes per 1,000 reached.
 | --- | --- | --- | --- | --- | --- |
 | 07-11 | 2 | 815.5 | 56.5 | 19 | hint only |
 | 21-24 | 3 | 100.0 | 90.9 | 11 | hint only |
-| 17-21 | 13 | 81.8 | 8.7 | 21 | good |
+| 17-21 | 13 | 81.8 | 8.6 | 21 | good |
 | 11-17 | 15 | 8.2 | 9.2 | 12 | good |
 
 ## Reels: how long people stay
@@ -115,7 +115,7 @@ Watched = average seconds, replays count. Gone = share who swiped away in the fi
 | N144 “Bir çay içip kalkarız” dediğimiz yer: (Dua Lipa, gerçek video) | 10 | 7.3 s | 64.7% |
 | N31 TDK 2026’nın kelimesini seçiyor. “Bizim adayımız: neyse.” (fok) | 119 | 6.5 s | 58.6% |
 | N37 Yarın yurt genelinde “seneye görüşürüz” şakası bekleniyor. | 110 | 5.3 s | 57.3% |
-| N16 “Biz yavaştan kalkalım.” “Çayı yeni demledim.” | 115 | 4.4 s | 70.3% |
+| N16 “Biz yavaştan kalkalım.” “Çayı yeni demledim.” | 116 | 4.4 s | 70.5% |
 | N23 İstanbul'da kar yağan tek yer: WhatsApp | 103 | 3.9 s | 69.5% |
 | N13 Öğle yemeğine çıkan ekip | 109 | 3.8 s | 77.4% |
 | N57 Dayım: “Ben hiç oynamam.” İki şarkı sonra: (Tom Hiddleston, Chuck'ın Hayatı) | 123 | 3.7 s | 63.8% |
