@@ -8900,7 +8900,7 @@
       "time": "19:23",
       "desk": "gundem",
       "format": "post",
-      "title": "4.400 yıl sonra ilk misafir. Balık: “Haber verseydiniz ortalığı toplardım.” (Kekova batığı, gerçek fotoğraf)",
+      "title": "4.400 yıl denizde durmuş. İlk gelen üstüne adını yazmış. (Kekova batığı, gerçek fotoğraf)",
       "caption_tr": "bbc 2026’nın en önemli yedi bilimsel keşfini seçti, liste kekova batığıyla başlıyor.\n\nFotoğraf: Akdeniz Üniversitesi\nKaynak: Akdeniz Üniversitesi, Hürriyet, Diken",
       "visuals": [
         "n162-1"
@@ -8912,7 +8912,7 @@
       "status": "approved",
       "star": "esya",
       "hook": "The Early Bronze Age shipwreck off Kekova (4,400 to 4,700 years old) is first on the BBC's list of the seven most important scientific discoveries of 2026; one jar may have been a churn (first analysis only)",
-      "send_to": "the friend who always says it was already broken",
+      "send_to": "the friend who writes their name on the yoghurt in the office fridge",
       "subjects": [
         "Kekova",
         "batık",
@@ -8928,13 +8928,13 @@
       ],
       "design": {
         "tried": [
+          "etiket",
           "balon",
-          "muze",
-          "manset"
+          "muze"
         ],
-        "why": "diver and lionfish beside a broken jar: two speech bubbles make the scene; wide photo kept sharp (not stretched) with water above it"
+        "why": "the paper finds label on the jar is the joke, seen at once; wide photo not stretched, water added above"
       },
-      "notes": "Bertuğ picked the lionfish version on a card, 2 Jan 2027, 15:17Z, after refusing the lid line and “Kim kırdı bunu?”. The BBC article itself could not be opened (https://www.bbc.com/news/articles/cwlym70y08n7o). The university's gallery has no captions: nothing says that the jar in the photo is the churn, so we don't either. The cargo may also have been wine: left out on purpose.",
+      "notes": "Bertuğ, 2 Jan 2027, 15:18Z, in the chat: “No changed my mind I want the ilk gelen ustune adini yazmis version” (after tapping the lionfish on the card). The BBC article itself could not be opened (https://www.bbc.com/news/articles/cwlym70y08n7o). The university's gallery has no captions: nothing says that the jar in the photo is the churn, so we don't either. The cargo may also have been wine: left out on purpose.",
       "approval": {
         "bertug": "2027-01-02"
       }
