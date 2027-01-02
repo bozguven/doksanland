@@ -1420,10 +1420,10 @@
    "source": "ai",
    "by": "Doksanland",
    "license": "AI picture made by us (MAI through Vercel AI Gateway)",
-   "page": "https://github.com/bozguven/doksanland/tree/ai-images",
-   "url": "https://raw.githubusercontent.com/bozguven/doksanland/ai-images/zombi-apartman-mai.jpg",
-   "prompt_id": "zombi-apartman",
-   "shows": "AI: an old apartment building ringed by treadmills, an orange cat on one",
+   "page": "https://github.com/bozguven/doksanland/tree/main/clients/doksanland/ai-retouched",
+   "url": "https://raw.githubusercontent.com/bozguven/doksanland/main/clients/doksanland/ai-retouched/zombi-apartman2-mai-r.jpg",
+   "prompt_id": "zombi-apartman2",
+   "shows": "AI: an old apartment building ringed by treadmills, an orange cat on one; street sign and graffiti retouched away",
    "people": "none",
    "checked": "2027-01-02"
   }
