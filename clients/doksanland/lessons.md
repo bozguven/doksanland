@@ -13,6 +13,7 @@ His full words and the story behind each line: `lessons-archive.md` (search it w
 
 ## From Bertuğ: what he likes
 
+- 2 Jan 2027: "You must always keep control room up to date". I had changed five pictures for publishing and said done; the control room still showed the old ones. A change is done when his page shows it (`control-room.md`, "Pictures first").
 - 2 Jan 2027, on the Salah post: "its nearly pixels… if we dont have a choice and we have to use a bad wuality we can but if we have a choice like in this case… we do it. Btw i like this post". We had a news site's small wide copy, cut to half; Salah's own post had the same picture at 3024×4032. Take the file from the owner's post (brief, "Picture quality").
 - A foreign figure with an ordinary Turkish problem, and a line every Turk says: Santa at the intercom ("Amazing just amazing!"). A world star in a small role from our own stairwell, drawn: N119 ("super funny"). The dancing peacock, the flying broom, the ice cream museum, the cat manager: one impossible thing in a real Turkish place and a witness who does not react.
 - A post needs a small scene that makes you laugh before you think. True but sad is no joke (lit office window). Picture and line meet at first sight: nothing to work out first, no sentence pattern you must know (squirrel and charger, N55).

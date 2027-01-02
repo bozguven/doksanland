@@ -19,6 +19,7 @@ Built from ZinAI's proven pipeline (github.com/bozguven/zinai), as a separate re
 4. **Read `clients/doksanland/lessons.md` and `learned.md` before making anything.** This is how the desks learn from each other: numbers, Bertuğ, rights gate.
    When Bertuğ says what he likes or not, write it into `lessons.md` the same minute.
 5. Bertuğ follows the work in the control room: `clients/doksanland/control-room.md`. Log what each desk really did.
+   **Always keep it up to date (Bertuğ, 2 January 2027), also outside a shift:** a changed picture or video is on the page in the same turn (`control-room.md`, "Pictures first"), before you say it is done.
 6. **`clients/doksanland/jobs.json` (`node tools/jobs.mjs`) holds every promise that is not a post:** follows, tests, renewals, monthly checks. Promised something? Put it there the same minute, with a desk and a time.
    Before telling Bertuğ what comes next, run it and name every job in it. Late jobs and shifts that did not report show up by themselves in the control room.
 7. **Every decision goes to GitHub the same minute** (Bertuğ, 25 Dec 2026): a rule, a desk, a tool, a lesson. Commit, push to `main`, check that `git status` is clean. An unsaved change does not exist for the next shift.
