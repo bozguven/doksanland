@@ -63,6 +63,8 @@ export function photoUrl(key) {
 
 const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
 let failed = 0;
+// Photo quality (Bertuğ, 2 Jan 2027): how many times each photo is stretched on the card. Over SMALL it shows as blocks on a phone.
+const SMALL = 1.25, stretched = {};
 for (const v of visuals) {
   const height = v.format === 'story' ? 1920 : 1350;
   const page = await browser.newPage({ viewport: { width: 1080, height }, deviceScaleFactor: 1 });
@@ -75,6 +77,10 @@ for (const v of visuals) {
     await page.goto(pathToFileURL(resolve(here, 'templates', v.look ? 'looks.html' : v.chat ? 'chat.html' : v.photo || v.clip ? 'photo.html' : 'card.html')).href);
     await page.waitForSelector('body[data-ready]', { timeout: 45000, state: 'attached' });
     const ok = await page.evaluate(() => document.body.dataset.ready); if (ok !== '1') throw new Error(ok === 'too long' ? 'the text runs off the paper: shorten it' : 'photo did not load');
+    const times = await page.evaluate(() => Math.max(0, ...[...document.querySelectorAll('img')].filter((i) => i.naturalWidth && i.offsetWidth && getComputedStyle(i).objectFit === 'cover').map((i) => {
+      const cut = /inset\(([^)]*)\)/.exec(getComputedStyle(i).objectViewBox || ''), [t, r = t, b = t, l = r] = (cut ? cut[1].split(' ') : [0]).map((x) => parseFloat(x) / 100);
+      return Math.max(i.offsetWidth / (i.naturalWidth * (1 - l - r)), i.offsetHeight / (i.naturalHeight * (1 - t - b))) * (i.getBoundingClientRect().width / i.offsetWidth); })));
+    if (times > SMALL) { stretched[v.id] = +times.toFixed(2); console.warn(`SMALL PHOTO ${v.id}: stretched ${times.toFixed(2)} times. Find a bigger file (brief, "Picture quality")`); }
     const el = page.locator('.card');
     await el.screenshot({ path: resolve(outDir, `${v.id}.png`), omitBackground: !!v.clip || v.layer === 'text' || !!v.transparent });
     if (!v.layer && !v.clip) await el.screenshot({ path: resolve(outDir, `${v.id}.jpg`), type: 'jpeg', quality: 93 });
@@ -83,4 +89,5 @@ for (const v of visuals) {
   await page.close();
 }
 await browser.close();
+writeFileSync(resolve(outDir, 'quality.json'), JSON.stringify(stretched));
 if (failed) process.exitCode = 1;

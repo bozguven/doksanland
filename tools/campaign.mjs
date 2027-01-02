@@ -179,6 +179,8 @@ if (cmd === 'today') {
   save(c);
 } else if (cmd === 'autopilot') {
   // Standing approval, see "Autopilot" in brief.md. The desk that made the item never fills in its own gate.
+  // Which pictures came out stretched (render.mjs, brief "Picture quality"): the list of the last render on the branch previews
+  let small = {}; try { execFileSync('git', ['fetch', '-q', 'origin', 'previews'], { cwd: ROOT, stdio: 'ignore' }); small = JSON.parse(execFileSync('git', ['show', 'FETCH_HEAD:quality.json'], { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] })); } catch {}
   for (const id of args.map((s) => s.toUpperCase())) {
     const i = c.items.find((x) => x.id === id), no = [];
     if (!i) { console.error(`unknown id ${id}`); process.exitCode = 1; continue; }
@@ -189,6 +191,7 @@ if (cmd === 'today') {
     if (i.desk === 'gundem' && (i.sources || []).length < 2) no.push('news needs two sources, the original one first');
     if (i.desk === 'magazin' && (i.sources || []).length < 2) no.push('a story about a famous person needs two sources');
     { const { clipsOf, sharedOf, viralProblems } = await import('./viral.mjs'), J = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'clients', CLIENT, f), 'utf8')), V = Object.fromEntries(J('visuals.json').map((v) => [v.id, v])), K = J('clips.json'), P = J('photos.json').photos;
+      for (const id of (i.visuals || []).filter((v) => small[v])) if (![V[id]?.photo, V[id]?.photo2, ...(V[id]?.cells || []).map((x) => x.photo)].some((k) => P[k]?.lowres)) no.push(`${id}: photo stretched ${small[id]} times: find a bigger file, or, if there is none, write "lowres": "<where you looked>" on the photo`);
       no.push(...viralProblems(i, { V, C: K.clips, P, blocked: J('do-not-repost.json').blocked, items: c.items, go: K.viral_go }));   // viral-video.md
       if (i.desk === 'repost' && !i.permission && !i.licensed && !clipsOf(i, V, K.clips).length && !sharedOf(i, V, P).length) no.push("someone else's work needs source shared or viral with its owner, a licence or a yes (viral-video.md)"); }
     // Picks of the two choosers: extra posts, so they never push out the plan

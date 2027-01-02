@@ -25,7 +25,8 @@ Every picture is still opened by itself at full size, every source and owner's p
 5. **Files:** every visual in `visuals` exists in `out/doksanland/` (PNG or MP4), carousels have 2 to 10 slides.
 6. **Ours:** cover our line. If the photo or clip says the same without it, FAIL: Instagram hides pages that mostly repost other people's pictures
    (brief, "How Instagram decides"). Stories: the time on the picture equals `time` in campaign.json, and the weekday is right.
-7. **Fit:** the format matches the slot; no duplicate of a post from the last 14 days.
+7. **Sharp:** open the card at full size. Blocky or soft, or `SMALL PHOTO` in the render: FAIL, unless the photo has `lowres` with where the desk looked (brief, "Picture quality").
+8. **Fit:** the format matches the slot; no duplicate of a post from the last 14 days.
 
 **Ideas of the two creators** (desk `oneri`, `konuk`; brief, "The two creators"): the scene, words and form they chose are not a reason to FAIL, also a still of a series that an agency sells too. FAIL only for facts, spelling, a missing credit, and point 5 there. Check one thing more: **is it what they asked for?** Compare with the list of the wish in `notes`; something else in its place is a FAIL.
 

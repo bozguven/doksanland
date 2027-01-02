@@ -131,6 +131,14 @@ Credit the photographer in the post's caption every time, even when the licence 
 AI-made images are never passed off as real photos: the publisher sets Instagram's AI label by itself and the caption says `Görsel: yapay zeka`. Invented adults are welcome in them, faces too (section "AI people"). No real or famous people, known characters, brands or children in them, and never on a news post. A stock photo on a news post is called "temsili" in the caption.
 Short clips and stills of TV, series, films and matches: yes, by the share rule (Bertuğ, 28 Dec 2026). No ad clips, no commercial music from a file. Press pictures of a film or series from its own page: yes, as shared. A brand visible in a street photo is fine; a logo as decoration is not.
 
+### Picture quality (Bertuğ, 2 January 2027)
+
+"Its nearly pixels": a phone must show a sharp picture. **The best file we can get, every time; a weak one only when there is no other.**
+- The part of the photo that is on the card is at least as big as the card: 1080×1350 for a post, 1080×1920 for a story. A wide news picture cut to portrait loses most of its width, so count after the cut.
+- **Go to the owner's own post first** (workflow `viral` with the link: full size). News sites and screenshots make it small: they are for finding the picture, not for the file.
+- `render.mjs` says `SMALL PHOTO` when a photo is stretched more than 1.25 times, and autopilot does not approve it. No bigger file anywhere? Write `"lowres": "<where you looked>"` on the photo in `photos.json`; then it may go out.
+- Videos: the same order, the owner's file before a copy of a copy.
+
 ## Share rule (Bertuğ, 27 and 28 December 2026)
 
 His words on 28 December: "You should stop worrying about sharing things and getting permissions and start sharing everything… and start being a real social media account." So **nobody is asked any more**: public photos and videos of others go out with the owner named, and are deleted at once if the owner objects.
